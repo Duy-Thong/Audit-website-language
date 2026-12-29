@@ -12,6 +12,5 @@ Lưu trữ toàn bộ dữ liệu trích xuất (không thao tác trình duyệt
 - `data/routes.json` — Danh sách `675` routes duy nhất đã khám phá.
 - `data/hardcoded_js_strings.json` — Danh sách chuỗi tiếng Việt hardcode trong JS chunks.
 - `data/download_manifest.json` — Thống kê HTTP status khi tải `5.400` trang.
-- `reports/` — Báo cáo Markdown tổng hợp ([summary.md](./reports/summary.md)), báo cáo chi tiết 8 ngôn ngữ (`vi.md`..`es.md`) và bảng chuỗi JS hardcode ([hardcoded_js_strings.md](./reports/hardcoded_js_strings.md)).
-- `audit-reports/` — Thư mục riêng chứa các đợt báo cáo audit sâu bằng AI theo thời gian chạy (`gemini_YYYYMMDD_HHMMSS/`, `ollama_YYYYMMDD_HHMMSS/`).
+- `audit-reports/` — Thư mục chứa toàn bộ báo cáo kiểm thử và các đợt audit sâu bằng AI theo thời gian chạy (`agy_YYYYMMDD_HHMMSS/`, `gemini_YYYYMMDD_HHMMSS/`).
 - `scripts/` — Bộ script cào/extract dữ liệu và 2 script AI Audit độc lập ([xem hướng dẫn](./scripts/README.md)).
