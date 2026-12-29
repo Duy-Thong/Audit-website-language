@@ -17,33 +17,25 @@ fallback chưa dịch bằng rule (0 request), sau đó **gom cả 7 ngôn ngữ
   - Muốn chạy tiếp vào đúng subfolder gần nhất sau khi tạm dừng: truyền `--run-id latest`.
 
 -----------------------------------------------------------------------------
-CÁCH CHẠY TRÊN GOOGLE COLAB (Chỉ cần CPU thường, không cần GPU)
+CÁCH 1 — CHẠY TRÊN GOOGLE COLAB (Chỉ cần CPU thường, hoạt động cả khi repo Private)
 -----------------------------------------------------------------------------
-# Cell 1: Cài thư viện
-!pip -q install -U google-genai
+1. Bật 2 secret ở biểu tượng chìa khóa (Colab Secrets) bên trái:
+     - `GEMINI_API_KEY`
+     - `GITHUB_TOKEN` (PAT có quyền push vào repo)
+2. Cell 1 (cài thư viện 1 lần):
+     !pip -q install -U google-genai
+3. Cell 2: dán trực tiếp toàn bộ nội dung file này vào cell rồi bấm ▶ Run
+   (hoặc upload file lên Colab rồi chạy `!python3 colab_llm_audit_articles_gemini.py`).
 
-# Cell 2: Đặt GEMINI_API_KEY và GITHUB_TOKEN (khuyên lưu trong Colab Secrets)
-import os
-try:
-    from google.colab import userdata
-    os.environ["GEMINI_API_KEY"] = userdata.get("GEMINI_API_KEY")
-    os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
-except Exception:
-    os.environ["GEMINI_API_KEY"] = "PASTE_YOUR_GEMINI_API_KEY_HERE"
-    os.environ["GITHUB_TOKEN"] = "PASTE_YOUR_GITHUB_TOKEN_HERE"
+-----------------------------------------------------------------------------
+CÁCH 2 — CHẠY LOCAL / TERMINAL CLI
+-----------------------------------------------------------------------------
+export GEMINI_API_KEY="..."
+export GITHUB_TOKEN="..."
+python3 scripts/colab_llm_audit_articles_gemini.py --scope all --push-every 10
 
-# Cell 3: Tải script mới nhất từ repo (nếu chưa có)
-# !wget -q -O colab_llm_audit_articles_gemini.py \
-#   https://raw.githubusercontent.com/Duy-Thong/Audit-website-language/main/scripts/colab_llm_audit_articles_gemini.py
-
-# Cell 4: Chạy thử 5 bài đầu tiên (tạo subfolder mới audit-reports/gemini_YYYYMMDD_HHMMSS/ và push lên GitHub)
-!python3 colab_llm_audit_articles_gemini.py --limit 5
-
-# Cell 5: Chạy toàn bộ repo (tự commit & push mỗi 10 bài)
-!python3 colab_llm_audit_articles_gemini.py --push-every 10
-
-# (Tùy chọn) Nếu bị dừng giữa chừng do hết quota ngày / ngắt Colab, chạy tiếp vào đúng subfolder vừa tạo:
-# !python3 colab_llm_audit_articles_gemini.py --run-id latest --push-every 10
+# Chạy tiếp vào đúng subfolder gần nhất nếu bị tạm dừng:
+python3 scripts/colab_llm_audit_articles_gemini.py --run-id latest
 """
 
 from __future__ import annotations
@@ -128,11 +120,29 @@ def now_vn() -> datetime:
     return datetime.now(VN_TZ)
 
 
+def _get_colab_secret(name: str) -> str:
+    try:
+        from google.colab import userdata  # type: ignore
+        val = userdata.get(name)
+        return val.strip() if isinstance(val, str) else ""
+    except Exception:
+        return ""
+
+
+def resolve_gemini_api_key() -> str:
+    for val in (os.environ.get("GEMINI_API_KEY", ""), _get_colab_secret("GEMINI_API_KEY")):
+        if val and val.strip():
+            return val.strip()
+    return ""
+
+
 def resolve_github_token(cli_token: str = "") -> str:
     for val in (
         cli_token,
         os.environ.get("GITHUB_TOKEN", ""),
         os.environ.get("GH_TOKEN", ""),
+        _get_colab_secret("GITHUB_TOKEN"),
+        _get_colab_secret("GH_TOKEN"),
     ):
         if val and val.strip():
             return val.strip()
@@ -1197,14 +1207,14 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Chạy lại và ghi đè cả những mục đã có file .md báo cáo.",
     )
-    return parser.parse_args()
+    return parser.parse_known_args()[0]
 
 
 def main() -> int:
     args = parse_args()
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    api_key = resolve_gemini_api_key()
     if not api_key:
-        print("LỖI: Chưa thiết lập biến môi trường GEMINI_API_KEY.")
+        print("LỖI: Chưa thiết lập GEMINI_API_KEY (trong biến môi trường hoặc Colab Secrets).")
         return 1
 
     github_token = resolve_github_token(args.github_token)
@@ -1420,4 +1430,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    if "ipykernel" not in sys.modules:
+        sys.exit(_rc)

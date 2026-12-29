@@ -15,38 +15,27 @@ trong folder riêng theo thời gian chạy (giờ VN UTC+7):
 trực tiếp lên GitHub** bằng `GITHUB_TOKEN` (không cần Google Drive).
 
 -----------------------------------------------------------------------------
-CÁCH CHẠY TRÊN GOOGLE COLAB (Chọn Runtime -> Change runtime type -> T4 / L4 GPU)
+CÁCH 1 — CHẠY TRÊN GOOGLE COLAB GPU (T4 / L4 / A100, hoạt động cả khi repo Private)
 -----------------------------------------------------------------------------
-# Cell 1: Cài Ollama & khởi động server
-!curl -fsSL https://ollama.com/install.sh | sh
-!pip -q install requests
-import subprocess, time
-subprocess.Popen(["ollama", "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-time.sleep(3)
-# Model mặc định `--model auto` sẽ tự chọn & tự pull theo VRAM:
-#   T4 (15GB) / L4 (24GB) -> qwen2.5:14b  (khuyên dùng, chất lượng dịch tốt cho cả 7 ngôn ngữ)
-#   A100 (40/80GB)        -> qwen2.5:32b  (tốt nhất)
-# Có thể pull trước để tiết kiệm thời gian:
-!ollama pull qwen2.5:14b
+1. Bật GPU: Runtime -> Change runtime type -> T4 / L4 / A100 GPU.
+2. Bật secret `GITHUB_TOKEN` ở biểu tượng chìa khóa (Colab Secrets) bên trái.
+3. Cell 1 (cài & bật Ollama 1 lần):
+     !curl -fsSL https://ollama.com/install.sh | sh
+     !pip -q install requests
+     import subprocess, time
+     subprocess.Popen(["ollama", "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+     time.sleep(3)
+4. Cell 2: dán trực tiếp toàn bộ nội dung file này vào cell rồi bấm ▶ Run
+   (hoặc upload file lên Colab rồi chạy `!python3 colab_llm_audit_articles.py`).
 
-# Cell 2: Đặt GITHUB_TOKEN (khuyên lưu trong Colab Secrets)
-import os
-try:
-    from google.colab import userdata
-    os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
-except Exception:
-    os.environ["GITHUB_TOKEN"] = "PASTE_YOUR_GITHUB_TOKEN_HERE"
+-----------------------------------------------------------------------------
+CÁCH 2 — CHẠY LOCAL / TERMINAL CLI
+-----------------------------------------------------------------------------
+export GITHUB_TOKEN="..."
+python3 scripts/colab_llm_audit_articles.py --scope all --model auto --push-every 5
 
-# Cell 3: Chạy audit (tạo subfolder mới audit-reports/ollama_YYYYMMDD_HHMMSS/ và tự push mỗi 5 bài)
-!python3 colab_llm_audit_articles.py \
-    --locales en,ja,ko,zh,fr,de,es \
-    --push-every 5
-
-# (Tùy chọn) Test nhanh 5 bài đầu tiên:
-# !python3 colab_llm_audit_articles.py --limit 5
-# (Tùy chọn) Chạy tiếp vào đúng subfolder gần nhất nếu bị ngắt Colab:
-# !python3 colab_llm_audit_articles.py --run-id latest --push-every 5
-# (Tùy chọn) Chỉ định model tay: --model qwen2.5:32b | qwen3:14b | gemma3:12b
+# Chạy tiếp vào đúng subfolder gần nhất nếu bị tạm dừng:
+python3 scripts/colab_llm_audit_articles.py --run-id latest
 """
 
 from __future__ import annotations
@@ -150,11 +139,22 @@ def now_vn() -> datetime:
     return datetime.now(VN_TZ)
 
 
+def _get_colab_secret(name: str) -> str:
+    try:
+        from google.colab import userdata  # type: ignore
+        val = userdata.get(name)
+        return val.strip() if isinstance(val, str) else ""
+    except Exception:
+        return ""
+
+
 def resolve_github_token(cli_token: str = "") -> str:
     for val in (
         cli_token,
         os.environ.get("GITHUB_TOKEN", ""),
         os.environ.get("GH_TOKEN", ""),
+        _get_colab_secret("GITHUB_TOKEN"),
+        _get_colab_secret("GH_TOKEN"),
     ):
         if val and val.strip():
             return val.strip()
@@ -1166,7 +1166,7 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Chạy lại và ghi đè cả những mục đã có file .md báo cáo.",
     )
-    return parser.parse_args()
+    return parser.parse_known_args()[0]
 
 
 def main() -> int:
@@ -1383,4 +1383,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    if "ipykernel" not in sys.modules:
+        sys.exit(_rc)
