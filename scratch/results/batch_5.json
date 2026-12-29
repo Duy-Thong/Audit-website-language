@@ -1,0 +1,68 @@
+{
+  "batch": 5,
+  "articles": {
+    "van-hoa__dak-lak__bao-tang-phu-yen": [],
+    "van-hoa__dak-lak__chua-bao-lam": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Tọa lạc tại phường Bình Kiến, tỉnh Đắk Lắk, chùa Bảo Lâm, còn được biết đến với tên gọi Tổ đình Bảo Lâm, là ngôi chùa có",
+        "target_text": "닥락성 빈키엔坊에 위치한 바오럼 사원은 바오럼 조정(祖庭)이라는 이름으로도 알려져 있으며, 오랜 역사를 지니고 지역 주민들의 문화와 신앙 생활과 깊이 연결된 사찰이다. 여러 차례 이전과 중수, 보수를 거쳐 오늘날의 ",
+        "severity": "MEDIUM",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+        "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+      }
+    ],
+    "van-hoa__dak-lak__chua-bao-tinh": [],
+    "van-hoa__dak-lak__chua-canh-phuoc": [],
+    "van-hoa__dak-lak__chua-co-lam-hoi-ton": [],
+    "van-hoa__dak-lak__chua-hoa-son": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Tọa lạc tại thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, chùa Hòa Sơn là ngôi bảo tự có lịch sử lâu đời và giá trị văn",
+        "target_text": "닥락성 빈키엔坊 푸방 마을에 위치한 호아선 사원은 오랜 역사와 독특한 문화적·영적 가치를 지닌 고찰입니다. 쩝짜이산 북쪽 기슭에 자리한 이 사원은 푸방 마을 주민들의 신앙생활과 깊이 연결되어 있을 뿐만 아니라, 지역",
+        "severity": "MEDIUM",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+        "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "Chùa Hòa Sơn hiện tọa lạc tại đường Nguyễn Tất Thành, thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, dưới chân phía bắc ",
+        "target_text": "호아선 사원은 현재 닥락성 빈키엔坊 푸방 마을 응우옌 떳 타인 거리에, 쩝짜이산 북쪽 기슭에 위치해 있습니다. 사원의 건축 복합체는 삼관문, 전정, 중앙정, 후정, 대웅전, 종루, 고루, 그리고 대웅전 뒤의 조당으로",
+        "severity": "MEDIUM",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+        "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+      }
+    ],
+    "van-hoa__dak-lak__chua-huong-tich": [],
+    "van-hoa__dak-lak__chua-khanh-son": [],
+    "van-hoa__dak-lak__chua-long-thanh": [],
+    "van-hoa__dak-lak__chua-nghia-phu": [],
+    "van-hoa__dak-lak__chua-phuoc-quang": [],
+    "van-hoa__dak-lak__chua-tan-binh": [],
+    "van-hoa__dak-lak__chua-thanh-luong": [],
+    "van-hoa__dak-lak__chua-thien-hung-chua-cat": [],
+    "van-hoa__dak-lak__chua-trieu-ton": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Triều Tôn (hay Tổ đình Triều Tôn) tọa lạc tại thôn Triều Sơn, xã Xuân Thọ, tỉnh Đắk Lắk. Được khai sơn vào năm 1803",
+        "target_text": "찌에우 똔 사찰(또는 찌에우 똔 조정)은 닥락성 쑤언 토社 찌에우 손 마을에 위치해 있습니다. 자롱 황제 치세인 1803년에 개산된 이래 200년 이상의 역사를 지닌 고찰로, 송꺼우 땅의 가장 오래된 불교 시설 중 ",
+        "severity": "MEDIUM",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Chữ Hán \"社\" lẫn trong văn bản tiếng Hàn (쑤언 토社).",
+        "suggestion": "Thay \"쑤언 토社\" bằng \"쑤언 토사\" hoặc \"쑤언 토면\"."
+      }
+    ],
+    "van-hoa__dak-lak__chua-tu-quang": [],
+    "van-hoa__dak-lak__chua-xuan-van": [],
+    "van-hoa__dak-lak__den-tho-luong-van-chanh": [],
+    "van-hoa__dak-lak__ho-son-co-tu": [],
+    "van-hoa__dak-lak__nha-tho-mang-lang": []
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "batch": 10,
+  "articles": {
+    "van-hoa__gia-lai__chua-huong-mai": [],
+    "van-hoa__gia-lai__chua-linh-son": [],
+    "van-hoa__gia-lai__chua-long-khanh": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Long Khánh, còn được biết đến với tên gọi Tổ đình Long Khánh, tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai.",
+        "target_text": "롱카인 사원은 롱카인 조정(祖庭)이라는 이름으로도 알려져 있으며, 자라이성 꾸이년坊에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+        "suggestion": "꾸이년방 또는 꾸이년동(꾸이년구)"
+      }
+    ],
+    "van-hoa__gia-lai__chua-long-phuoc": [
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "Chùa còn lưu giữ cuốn phổ hệ \"Lục tướng tăng vương phổ\" ghi chép về nguồn gốc võ phái.",
+        "target_text": "사원은 또한 Lục tướng tằng vương phổ라는 계보서를 보관하고 있으며",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Cụm từ tiếng Việt 'Lục tướng tăng vương phổ' bị giữ nguyên (và sai chính tả 'tằng') trong câu tiếng Hàn.",
+        "suggestion": "육장승왕보(Lục tướng tăng vương phổ)"
+      }
+    ],
+    "van-hoa__gia-lai__chua-minh-tinh": [],
+    "van-hoa__gia-lai__chua-nguyen-hue": [
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi 탑",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      }
+    ],
+    "van-hoa__gia-lai__chua-ong-nhieu": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Ông Nhiêu tọa lạc tại số 253 đường Bạch Đằng, phường Quy Nhơn, tỉnh Gia Lai.",
+        "target_text": "오 니에우 사원은 자라이성 꾸이년坊 박당 거리 253번지, 현재 꾸이년 도시 중심 지역에 위치해 있다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+        "suggestion": "꾸이년방 또는 꾸이년동"
+      }
+    ],
+    "van-hoa__gia-lai__chua-ong-nui-linh-phong-thien-tu": [],
+    "van-hoa__gia-lai__chua-pho-minh": [],
+    "van-hoa__gia-lai__chua-phuoc-sa": [],
+    "van-hoa__gia-lai__chua-tam-an": [],
+    "van-hoa__gia-lai__chua-thap-thap": [],
+    "van-hoa__gia-lai__chua-thien-hung": [],
+    "van-hoa__gia-lai__chua-tinh-quang": [
+      {
+        "locale": "ko",
+        "field": "title",
+        "vi_text": "Chùa Tịnh Quang - Gia Lai | Deep Culture",
+        "target_text": "뚜이프억 사원 - 자라이 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên chùa 'Tịnh Quang' bị dịch nhầm thành '뚜이프억' (Tuy Phước - tên địa danh).",
+        "suggestion": "정광사(띤꽝 사원) - 자라이 | Deep Culture"
+      }
+    ],
+    "van-hoa__gia-lai__chua-van-son": [
+      {
+        "locale": "ja",
+        "field": "blocks[6]",
+        "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+        "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Bản ja chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+        "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+        "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Bản ko chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+        "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+        "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Bản zh chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+        "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+      }
+    ],
+    "van-hoa__gia-lai__mo-thi-si-han-mac-tu": [],
+    "van-hoa__gia-lai__nha-tho-long-song": [],
+    "van-hoa__gia-lai__thap-doi": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Tháp Đôi, còn gọi là tháp Hưng Thạnh, nằm tại số 884A đường Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai.",
+        "target_text": "쌍탑은 흥타인 탑이라고도 불리며, 자라이성 꾸이년坊 쩐흥다오 거리 884A에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+        "suggestion": "꾸이년방 또는 꾸이년동"
+      }
+    ],
+    "van-hoa__gia-lai__tinh-xa-ngoc-hoa": [],
+    "van-hoa__gia-lai__to-dinh-son-long": [
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi 탑",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[16]",
+        "vi_text": "Tháp Đôi",
+        "target_text": "đôi塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+        "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+      }
+    ]
+  }
+}

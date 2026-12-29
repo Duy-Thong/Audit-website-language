@@ -948,5 +948,1973 @@
       "reason": "Không nhất quán tên gọi món ăn trong bài.",
       "suggestion": "保护高平卷粉汤"
     }
+  ],
+  "van-hoa__cao-bang__bao-tang-tinh-cao-bang": [
+    {
+      "locale": "ko",
+      "field": "blocks[4]",
+      "vi_text": "Bảo tàng tỉnh Cao Bằng nằm tại Khu hành chính tỉnh, phường Thục Phán, tỉnh Cao Bằng.",
+      "target_text": "까오방성 박물관은 까오방성 툭판坊 성 행정 중심지구에 위치해 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "Thay '툭판坊' bằng '툭판동'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[5]",
+      "vi_text": "Đền Kỳ Sầm",
+      "target_text": "Kỳ Sầm庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt 'Kỳ Sầm' với chữ Hán '庙'.",
+      "suggestion": "奇琛祠"
+    }
+  ],
+  "van-hoa__cao-bang__chua-pho-cu": [
+    {
+      "locale": "zh",
+      "field": "headings[5]",
+      "vi_text": "Đền Mẫu Ngọc Thanh",
+      "target_text": "Mẫu Ngọc Thanh庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+      "suggestion": "玉清圣母祠"
+    }
+  ],
+  "van-hoa__cao-bang__den-ky-sam": [
+    {
+      "locale": "zh",
+      "field": "headings[5]",
+      "vi_text": "Bảo Tàng Tỉnh Cao Bằng",
+      "target_text": "Tỉnh Cao Bằng博物馆",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt chưa dịch ('Tỉnh Cao Bằng') với chữ Hán.",
+      "suggestion": "高平省博物馆"
+    }
+  ],
+  "van-hoa__cao-bang__den-mau-ngoc-thanh": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Đền Mẫu Ngọc Thanh - Cao Bằng | Deep Culture",
+      "target_text": "응우옌 타인 모 사원 - 까오방 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_name",
+      "reason": "Dịch sai tên riêng 'Ngọc Thanh' thành '응우옌 타인' (Nguyễn Thanh).",
+      "suggestion": "응옥 타인 성모 사원 - 까오방 | Deep Culture"
+    }
+  ],
+  "van-hoa__cao-bang__di-tich-tham-sat-tong-chup": [
+    {
+      "locale": "ko",
+      "field": "blocks[4]",
+      "vi_text": "Địa điểm tưởng niệm Tổng Chúp nằm ở khu vực Đống Chúp, phường Thục Phán, tỉnh Cao Bằng (trước đây thuộc xã Hưng Đạo)",
+      "target_text": "똥쭙 추모 공간은 까오방성 투억판坊 동쭙 지역에 위치하며, 과거에는 까오방시 흥다오社에 속했습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '坊' và '社' vào văn bản tiếng Hàn.",
+      "suggestion": "Thay '투억판坊' thành '투억판동', '흥다오社' thành '흥다오사'."
+    }
+  ],
+  "van-hoa__cao-bang__lang-lam-giay-ban-dia-tren": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture",
+      "target_text": "라오까이 디아트렌 전통 종이 마을 - 까오방 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_place_name",
+      "reason": "Thêm nhầm địa danh '라오까이' (Lào Cai) dù làng nghề ở Cao Bằng.",
+      "suggestion": "디아트렌 전통 한지 마을 - 까오방 | Deep Culture"
+    },
+    {
+      "locale": "zh",
+      "field": "title",
+      "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture",
+      "target_text": "Trên Dìa 手工造纸村 - 高平 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Đảo ngược tên làng thành 'Trên Dìa' và trộn chữ Latin có dấu với chữ Hán.",
+      "suggestion": "上夷手工造纸村 - 高平 | Deep Culture"
+    },
+    {
+      "locale": "ja",
+      "field": "title",
+      "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture",
+      "target_text": "ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 | Deep Culture",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Phiên âm cả cụm 'Làm Giấy Bản' thành katakana rồi lặp lại '紙製造村'.",
+      "suggestion": "ディアチェン伝統手漉き紙の村 - カオバン省 | Deep Culture"
+    }
+  ],
+  "van-hoa__cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Chả mực Hạ Long – tiếng chày giã nên hương vị vùng biển Quảng Ninh - Quảng Ninh | Deep Culture",
+      "target_text": "하롱 찹쌀오징어 떡 – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_cultural_term",
+      "reason": "Dịch 'Chả mực' thành '찹쌀오징어 떡' (bánh nếp mực) là sai bản chất món ăn.",
+      "suggestion": "하롱 오징어 어묵(짜믁) – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 | Deep Culture"
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "Mảng headings có 6 phần tử",
+      "target_text": "Mảng headings có 5 phần tử (thiếu headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_index_shift",
+      "reason": "Lệch độ dài mảng headings (5 vs 6) làm lệch index từ headings[1] trở đi.",
+      "suggestion": "Đồng bộ số lượng phần tử mảng headings với bản vi."
+    }
+  ],
+  "van-hoa__com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do": [
+    {
+      "locale": "zh",
+      "field": "title",
+      "vi_text": "Cốm Mễ Trì - Sắc xanh thanh tao giữa lòng thủ đô - Hà Nội | Deep Culture",
+      "target_text": "麊池绿米糕——首都中心的清雅翠色 - 河内 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_cultural_term",
+      "reason": "Dịch sai 'Mễ Trì' thành '麊池' và 'Cốm' thành '绿米糕' (bánh cốm).",
+      "suggestion": "米池扁米——首都中心的清雅翠色 - 河内 | Deep Culture"
+    },
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "Mảng headings có 4 phần tử",
+      "target_text": "Mảng headings có 5 phần tử (dư 1 heading tiêu đề)",
+      "severity": "MEDIUM",
+      "error_type": "array_index_shift",
+      "reason": "Lệch độ dài mảng headings (5 vs 4) làm lệch index các mục.",
+      "suggestion": "Đồng bộ mảng headings với bản vi (4 phần tử)."
+    }
+  ],
+  "van-hoa__da-nang__bao-tang-ho-chi-minh": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Bảo tàng Hồ Chí Minh – Chi nhánh Quân khu 5 tọa lạc tại số 1 đường Duy Tân, phường Hòa Cường, thành phố Đà Nẵng",
+      "target_text": "호찌민 박물관 – 제5군구 지부는 다낭시 호아끄엉坊 즈이떤 거리 1번지에 위치하며...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "Thay '호아끄엉坊' bằng '호아끄엉동'."
+    }
+  ],
+  "van-hoa__da-nang__bao-tang-my-thuat-da-nang": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Bảo tàng Mỹ thuật Đà Nẵng tọa lạc tại số 78 Lê Duẩn, phường Hải Châu, thành phố Đà Nẵng",
+      "target_text": "다낭 미술관은 다낭시 하이쩌우坊 레주언 78번지에 위치하며...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "Thay '하이쩌우坊' bằng '하이쩌우동'."
+    }
+  ],
+  "van-hoa__da-nang__chua-linh-ung-bai-but": [
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Chùa Linh Ứng Bãi Bụt tọa lạc trên bán đảo Sơn Trà...",
+      "target_text": "Le pagode Linh Ứng Bãi Bụt est situé sur la péninsule de Sơn Trà...",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "'pagode' trong tiếng Pháp là danh từ giống cái (la pagode), dùng 'Le pagode' / 'du pagode' là sai ngữ pháp (lặp lại ở blocks[4,5,8,9,11]).",
+      "suggestion": "Đổi 'Le pagode' thành 'La pagode', 'du pagode' thành 'de la pagode' và chia tính từ giống cái."
+    }
+  ],
+  "van-hoa__da-nang__chua-linh-ung-ngu-hanh-son": [
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Chùa Linh Ứng Ngũ Hành Sơn là ngôi cổ tự lâu đời nhất...",
+      "target_text": "Le pagode Linh Ứng des Monts des Cinq Éléments est le plus ancien temple...",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "'pagode' là danh từ giống cái, dùng 'Le pagode' là sai ngữ pháp (lặp lại ở blocks[5,7,8,10,11,12]).",
+      "suggestion": "Đổi 'Le pagode' thành 'La pagode'."
+    }
+  ],
+  "van-hoa__da-nang__chua-my-khe": [
+    {
+      "locale": "zh",
+      "field": "headings[7]",
+      "vi_text": "Bảo tàng Mỹ thuật Đà Nẵng",
+      "target_text": "Mỹ thuật Đà Nẵng博物馆",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt chưa dịch với chữ Hán.",
+      "suggestion": "岘港美术博物馆"
+    }
+  ],
+  "van-hoa__da-nang__chua-quan-the-am": [
+    {
+      "locale": "en",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+      "target_text": "Quan The Am Pagoda is a renowned Buddhist center located at the foot of Kim Son Mountain...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Anh bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (Founded in 1957...) vào description."
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+      "target_text": "La pagode Quán Thế Âm est un centre bouddhique renommé situé au pied de la montagne Kim Sơn...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (Fondée en 1957...) vào description."
+    },
+    {
+      "locale": "de",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+      "target_text": "Die Pagode Quán Thế Âm ist ein renommiertes buddhistisches Zentrum am Fuße des Kim Sơn Berges...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Đức bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (1957 gegründet...) vào description."
+    }
+  ],
+  "van-hoa__da-nang__chua-tam-thai": [
+    {
+      "locale": "en",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+      "target_text": "Tam Thai Pagoda is a nearly 400-year-old ancient national pagoda located on the summit of Thuy Son Mountain...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Anh bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung năm khởi dựng 1630 (Founded in 1630...) vào description."
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+      "target_text": "La pagode Tam Thai est une pagode nationale ancienne de près de 400 ans, située au sommet du mont Thuy Son...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung năm khởi dựng 1630 (Fondée en 1630...) vào description."
+    },
+    {
+      "locale": "de",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+      "target_text": "Die Pagode Tam Thai ist eine fast 400 Jahre alte Nationalpagode auf dem Gipfel des Thủy Sơn...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Đức bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung năm khởi dựng 1630 (1630 gegründet...) vào description."
+    },
+    {
+      "locale": "es",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+      "target_text": "La Pagoda Tam Thai es una pagoda nacional de casi 400 años de antigüedad situada en la cima del Monte Thuy Son...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung năm khởi dựng 1630 (Fundada en 1630...) vào description."
+    }
+  ],
+  "van-hoa__da-nang__chua-tu-tam": [
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "Chùa Từ Tâm / ngôi chùa",
+      "target_text": "Le pagode / un pagode / au pagode / du pagode (13 lần)",
+      "severity": "HIGH",
+      "error_type": "grammar",
+      "reason": "Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), nhưng bản dịch dùng mạo từ/giới từ giống đực (le, un, au, du).",
+      "suggestion": "Đổi thành 'la pagode', 'une pagode', 'à la pagode', 'de la pagode'."
+    }
+  ],
+  "van-hoa__da-nang__dong-quan-am": [
+    {
+      "locale": "en",
+      "field": "description",
+      "vi_text": "Được phát hiện năm 1956, nơi đây...",
+      "target_text": "Quan Am Cave is a magnificent karst cave located within Kim Son Mountain...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Anh bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Discovered in 1956...) vào description."
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Được phát hiện năm 1956, nơi đây...",
+      "target_text": "La Grotte de Quan Âm est une grotte karstique majestueuse située au cœur du mont Kim Sơn...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Pháp bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Découverte en 1956...) vào description."
+    },
+    {
+      "locale": "es",
+      "field": "description",
+      "vi_text": "Được phát hiện năm 1956, nơi đây...",
+      "target_text": "La Cueva de Quan Am es una cueva kárstica majestuosa situada en el corazón del monte Kim Son...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Descubierta en 1956...) vào description."
+    }
+  ],
+  "van-hoa__da-nang__hoi-quan-phuoc-kien": [
+    {
+      "locale": "es",
+      "field": "description",
+      "vi_text": "Khởi dựng năm 1697 theo bố cục chữ Tam...",
+      "target_text": "La Casa de Asamblea de Fujian es un monumento arquitectónico y artístico representativo...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1697 có trong bản tiếng Việt.",
+      "suggestion": "Bổ sung năm khởi dựng 1697 (Fundada en 1697...) vào description."
+    }
+  ],
+  "van-hoa__da-nang__nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam)",
+      "target_text": "46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của ja có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ja."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của ko có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ko."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của zh có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và zh."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của fr có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và fr."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của de có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và de."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "45 phần tử",
+      "target_text": "46 phần tử",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của es có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và es."
+    }
+  ],
+  "van-hoa__dak-lak__chua-bao-lam": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Tọa lạc tại phường Bình Kiến, tỉnh Đắk Lắk, chùa Bảo Lâm, còn được biết đến với tên gọi Tổ đình Bảo Lâm, là ngôi chùa có",
+      "target_text": "닥락성 빈키엔坊에 위치한 바오럼 사원은 바오럼 조정(祖庭)이라는 이름으로도 알려져 있으며, 오랜 역사를 지니고 지역 주민들의 문화와 신앙 생활과 깊이 연결된 사찰이다. 여러 차례 이전과 중수, 보수를 거쳐 오늘날의 ",
+      "severity": "MEDIUM",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+      "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+    }
+  ],
+  "van-hoa__dak-lak__chua-hoa-son": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Tọa lạc tại thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, chùa Hòa Sơn là ngôi bảo tự có lịch sử lâu đời và giá trị văn",
+      "target_text": "닥락성 빈키엔坊 푸방 마을에 위치한 호아선 사원은 오랜 역사와 독특한 문화적·영적 가치를 지닌 고찰입니다. 쩝짜이산 북쪽 기슭에 자리한 이 사원은 푸방 마을 주민들의 신앙생활과 깊이 연결되어 있을 뿐만 아니라, 지역",
+      "severity": "MEDIUM",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+      "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "Chùa Hòa Sơn hiện tọa lạc tại đường Nguyễn Tất Thành, thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, dưới chân phía bắc ",
+      "target_text": "호아선 사원은 현재 닥락성 빈키엔坊 푸방 마을 응우옌 떳 타인 거리에, 쩝짜이산 북쪽 기슭에 위치해 있습니다. 사원의 건축 복합체는 삼관문, 전정, 중앙정, 후정, 대웅전, 종루, 고루, 그리고 대웅전 뒤의 조당으로",
+      "severity": "MEDIUM",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Chữ Hán \"坊\" lẫn trong văn bản tiếng Hàn (빈키엔坊).",
+      "suggestion": "Thay \"빈키엔坊\" bằng \"빈키엔방\" hoặc \"빈키엔동\"."
+    }
+  ],
+  "van-hoa__dak-lak__chua-trieu-ton": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Triều Tôn (hay Tổ đình Triều Tôn) tọa lạc tại thôn Triều Sơn, xã Xuân Thọ, tỉnh Đắk Lắk. Được khai sơn vào năm 1803",
+      "target_text": "찌에우 똔 사찰(또는 찌에우 똔 조정)은 닥락성 쑤언 토社 찌에우 손 마을에 위치해 있습니다. 자롱 황제 치세인 1803년에 개산된 이래 200년 이상의 역사를 지닌 고찰로, 송꺼우 땅의 가장 오래된 불교 시설 중 ",
+      "severity": "MEDIUM",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Chữ Hán \"社\" lẫn trong văn bản tiếng Hàn (쑤언 토社).",
+      "suggestion": "Thay \"쑤언 토社\" bằng \"쑤언 토사\" hoặc \"쑤언 토면\"."
+    }
+  ],
+  "van-hoa__dan-ca-quan-ho-bac-ninh-loi-hat-doi-dap-cua-vung-kinh-bac": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 24 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=23",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=25",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=25",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 24 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=24",
+      "target_text": "blocks length=25",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 24 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=44",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=44",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=44",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=44",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=46",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=46",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 45 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=45",
+      "target_text": "blocks length=46",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 45 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-e-de-nhung-con-thuyen-go-dai-neo-giua-dai-ngan-tay-nguyen": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 31 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=31",
+      "target_text": "blocks length=30",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 31 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 74 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=74",
+      "target_text": "blocks length=73",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 74 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của en (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của en cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ja (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ko (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của zh (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của fr (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của de (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của de cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 58 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "headings length=10",
+      "target_text": "headings length=11",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của es (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của es cho khớp 10 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=58",
+      "target_text": "blocks length=59",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 58 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 50 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=50",
+      "target_text": "blocks length=49",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 50 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dan-toc-muong-net-van-hoa-dac-sac-giua-vung-trung-du-va-mien-nui-bac-bo": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của en (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của en cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của en (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ja (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ja (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ko (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của ko (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của zh (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của zh (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của fr (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của fr (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của de (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của de cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của de (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 36 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "headings length=7",
+      "target_text": "headings length=8",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của es (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của es cho khớp 7 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=36",
+      "target_text": "blocks length=37",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng blocks của es (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 36 phần tử với bản vi."
+    }
+  ],
+  "van-hoa__dien-bien__den-hoang-cong-chat": [
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "dâng hương, văn nghệ, trò chơi dân gian, giao lưu, trải nghiệm ẩm thực truyền thống...",
+      "target_text": "...예술, 민속놀이, 교류 및 전통 음식 체험等活动이 진행됩니다.",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán giản thể tiếng Trung (等活动) vào giữa câu tiếng Hàn.",
+      "suggestion": "Thay 等活动이 bằng tiếng Hàn tự nhiên: 등의 활동이."
+    }
+  ],
+  "van-hoa__dien-bien__doi-a1": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của en (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của en cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ja (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của ko (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của zh (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của fr (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của de (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của de cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "headings length=14",
+      "target_text": "headings length=15",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Số lượng phần tử mảng headings của es (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+      "suggestion": "Đồng bộ lại mảng headings của es cho khớp 14 phần tử với bản vi."
+    },
+    {
+      "locale": "en",
+      "field": "headings[9]",
+      "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+      "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_truncated",
+      "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+      "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9]",
+      "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+      "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_truncated",
+      "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+      "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9]",
+      "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+      "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_truncated",
+      "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+      "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9]",
+      "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+      "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_truncated",
+      "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+      "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+    }
+  ],
+  "van-hoa__dien-bien__nghia-trang-liet-si": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "Nghĩa trang Liệt sĩ Quốc gia A1 nằm trên đường Võ Nguyên Giáp, thuộc phường Mường Thanh, tỉnh Điện Biên, cách Di tích...",
+      "target_text": "A1 국가 열사 묘지는 디엔비엔성 므엉타인 방의 보 응우옌 지압 거리에 있으며, A1 언덕 유적에서 남쪽으로 약 100300m 떨어져 있습니다. 이곳은 베트남 인민군 간부와 병사들이 영면한 곳입니다...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán không cần thiết (영면之地) trong văn bản tiếng Hàn.",
+      "suggestion": "Đổi 영면之地 thành 영면지 hoặc 안식처."
+    }
+  ],
+  "van-hoa__dien-bien__tran-dia-phao-105mm": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+      "target_text": "headings length=15: 105 mm Artillery Positions and the Special Feats of the Vietnam People's Army at the Dien Bien Ph...",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng headings của en có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+      "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+      "target_text": "headings length=15: 105mm砲陣地とディエンビエンフー戦場におけるベトナム人民軍の特別な戦功",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng headings của ja có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+      "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+      "target_text": "headings length=15: 105mm 포병 진지와 디엔비엔푸 전장에서의 베트남 인민군의 특별한 전공",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng headings của ko có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+      "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[3]",
+      "vi_text": "Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+      "target_text": "第806大隊とヒムラムへの最初の砲撃",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm Đại đội 806 (cấp đại đội = 中隊) thành 第806大隊 (tiểu đoàn).",
+      "suggestion": "Sửa 第806大隊 thành 第806中隊."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[3]",
+      "vi_text": "Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+      "target_text": "806대대와 힘람에 대한 첫 사격",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm Đại đội 806 (중대) thành 806대대 (tiểu đoàn).",
+      "suggestion": "Sửa 806대대 thành 806중대."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=21",
+      "target_text": "blocks length=19",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của zh chỉ có 19 phần tử, thiếu 2 phần tử so với vi (21).",
+      "suggestion": "Bổ sung 2 block bị thiếu để khớp độ dài mảng với bản tiếng Việt."
+    }
+  ],
+  "van-hoa__dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=39",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của en có 39 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=41",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của ja có 41 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=41",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của ko có 41 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=41",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của zh có 41 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=39",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của fr có 39 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=39",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của de có 39 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "blocks length=40",
+      "target_text": "blocks length=39",
+      "severity": "HIGH",
+      "error_type": "array_index_shift",
+      "reason": "Mảng blocks của es có 39 phần tử, lệch so với vi (40 phần tử).",
+      "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+    }
+  ],
+  "van-hoa__dong-nai__chua-buu-duc": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Bửu Đức, còn được biết đến với tên Soṇuttarārāma, nằm trên đường Huỳnh Văn Nghệ, phường Trấn Biên, tỉnh Đồng Nai...",
+      "target_text": "소눗따라라마(Soṇuttarārāma)로도 알려진 부득사는 동나이성 쩐비엔坊 후인반응에 거리에 위치합니다. 1970년에 창건된 이 사원은 남방불교 계통에 속하며 비엔호아의 많은 북방불교 사원과는 다른 건축 양식...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (쩐비엔坊) vào địa danh hành chính tiếng Hàn.",
+      "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+    }
+  ],
+  "van-hoa__dong-nai__chua-ong-that-phu-co-mieu": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Thất Phủ Cổ Miếu, thường được người dân gọi là Chùa Ông, nằm tại khu vực Cù lao Phố, phường Trấn Biên, tỉnh Đồng Nai....",
+      "target_text": "칠부고묘는 흔히 사람들에게 오공사로 불리며, 동나이성 쩐비엔坊 꾸라오포 지역에 위치해 있습니다. 1684년에 세워진 이 건축물은 17세기 말 비엔호아 지역에 정착하고 개척한 화교 공동체와 깊은 관련이 있습니다....",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (쩐비엔坊) vào địa danh hành chính tiếng Hàn.",
+      "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+    }
+  ],
+  "van-hoa__dong-nai__chua-phap-bao": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "Chùa Pháp Bảo là cơ sở Phật giáo khang trang tọa lạc tại xã Đại Phước. Khởi dựng từ đầu thế kỷ XX, ngôi tự viện nổi b...",
+      "target_text": "파프바오 사원은 다이프억社에 위치한 웅장한 불교 시설입니다. 20세기 초에 창건된 이 사원은 전통과 현대가 조화된 건축 양식, 녹음이 우거진 선원 공간, 그리고 활발한 자선 활동으로 두드러집니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (다이프억社) vào địa danh hành chính tiếng Hàn.",
+      "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+    }
+  ],
+  "van-hoa__dong-nai__chua-phuc-lam": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Phúc Lâm tọa lạc tại phường Tam Hiệp, tỉnh Đồng Nai và được thành lập năm 1956. Ngôi chùa là một địa điểm Phật g...",
+      "target_text": "푹럼 사원은 동나이성 땀히엡坊에 위치하며 1956년에 창건되었습니다. 이 사원은 고(故) 틱 푹 타인 화상의 포교 과정과 비엔호아에서의 북종 불교 전통 유지와 연결된 불교 명소입니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (땀히엡坊) vào địa danh hành chính tiếng Hàn.",
+      "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+    }
+  ],
+  "van-hoa__dong-nai__chua-thanh-luong": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai, là một trong những ngôi chùa cổ tại Biên Hòa, được tạo ...",
+      "target_text": "타인르엉 고사는 동나이성 비엔호아坊에 위치하며, 1684년경에 세워진 비엔호아의 고사 중 하나입니다. 이 사원은 동나이 지역에 화교 공동체가 정착한 과정과 연결되어 있으며, 역사적 가치를 지닌 건축 흔적과 유물...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (비엔호아坊) vào địa danh hành chính tiếng Hàn.",
+      "suggestion": "Đổi 비엔호아坊 thành 비엔호아동 hoặc 비엔호아방."
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Thanh Lương Cổ Tự là một trong những ngôi chùa cổ kính bậc nhất Biên Hòa với niên đại từ năm 1684. Tọa lạc ven sông Đ...",
+      "target_text": "Le Vieux Pagode Thanh Lương est l'un des plus anciens pagodes de Biên Hòa, datant de 1684. Situé au bord de la rivièr...",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Dùng sai giống danh từ pagode (giống cái: la/une/de la pagode, không phải le/du pagode).",
+      "suggestion": "Sửa Le Vieux Pagode thành La Vieille Pagode và du pagode thành de la pagode xuyên suốt bài."
+    }
+  ],
+  "van-hoa__dong-nai__chua-tinh-nghiem": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Chùa Tịnh Nghiêm - Đồng Nai | Deep Culture",
+      "target_text": "뚜이응이엠 사찰 - 동나이 | Deep Culture",
+      "severity": "MEDIUM",
+      "error_type": "wrong_proper_name",
+      "reason": "Chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 (giống Tuy Nghiêm) thay vì 띤응이엠.",
+      "suggestion": "띤응이엠 사찰 - 동나이 | Deep Culture"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "Chùa Tịnh Nghiêm được cố Hòa thượng Thích Đắc Lượng khai sơn vào năm 1964.",
+      "target_text": "뚜이응이엠 사찰은 1964년 고(故) 틱 도르엉 화상에 의해 창건되었습니다.",
+      "severity": "MEDIUM",
+      "error_type": "wrong_proper_name",
+      "reason": "Tên chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 và Thích Đắc Lượng thành 틱 도르엉.",
+      "suggestion": "띤응이엠 사찰은 1964년 고(故) 틱 닥 르엉 화상에 의해 창건되었습니다."
+    }
+  ],
+  "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan": [
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "Tổng thể công trình bố trí theo kiểu chữ Tam với ba không gian chính nối tiếp nhau là tiền đình, chính điện và hậu cung.",
+      "target_text": "전체 건물은 三자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다.",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Chữ Hán 三 đứng trơ trong văn bản tiếng Hàn thay vì viết 삼(三).",
+      "suggestion": "전체 건물은 삼(三)자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다."
+    }
+  ],
+  "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Nhà thờ Giáo xứ Đông Vinh tọa lạc tại khu phố Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai.",
+      "target_text": "동빈 본당 성당은 동나이성 호나이坊 동하이 2 마을에 위치해 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán 坊 trực tiếp vào từ tiếng Hàn 호나이坊 thay vì 호나이 동.",
+      "suggestion": "동빈 본당 성당은 동나이성 호나이 동 동하이 2 마을에 위치해 있습니다."
+    }
+  ],
+  "van-hoa__dong-thap__chua-lien-hoa": [
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+      "target_text": "14 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+      "severity": "HIGH",
+      "error_type": "array_shift",
+      "reason": "Mảng headings của de có 14 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+      "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+      "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+      "severity": "HIGH",
+      "error_type": "array_shift",
+      "reason": "Mảng headings của ja có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+      "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+      "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+      "severity": "HIGH",
+      "error_type": "array_shift",
+      "reason": "Mảng headings của ko có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+      "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+      "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+      "severity": "HIGH",
+      "error_type": "array_shift",
+      "reason": "Mảng headings của zh có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+      "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+      "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+      "severity": "HIGH",
+      "error_type": "array_shift",
+      "reason": "Mảng headings của es có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+      "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+    }
+  ],
+  "van-hoa__dong-thap__chua-vinh-trang": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Vĩnh Tràng tọa lạc tại đường Nguyễn Trung Trực, phường Mỹ Phong, tỉnh Đồng Tháp",
+      "target_text": "빈짱 사원은 동탑성 미퐁坊 응우옌쭝쯕 거리에 위치하며",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (미퐁坊).",
+      "suggestion": "Thay 坊 bằng 동 hoặc 구 (미퐁 동)."
+    }
+  ],
+  "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi": [
+    {
+      "locale": "de",
+      "field": "description",
+      "vi_text": "Khởi dựng từ năm 1906, ngôi thánh đường cổ kính nổi bật với kiến trúc Gothic - Phục Hưng",
+      "target_text": "Die Kathedrale Unserer Lieben Frau von der Unbefleckten Empfängnis ist das pastorale Zentrum...",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Thiếu thông tin năm khởi dựng 1906 trong bản dịch tiếng Đức.",
+      "suggestion": "Bổ sung năm 1906 (1906 erbaut) vào phần mô tả."
+    }
+  ],
+  "van-hoa__dong-thap__phap-bao-tu-theravada": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Pháp Bảo tọa lạc tại số 44/448 Lý Thường Kiệt, phường Đạo Thạnh, tỉnh Đồng Tháp",
+      "target_text": "법보사는 동탑성 다오타인坊 리트엉끼엣 거리 44/448번지에 위치한",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (다오타인坊).",
+      "suggestion": "Thay 坊 bằng 동 hoặc 구 (다오타인 동)."
+    }
+  ],
+  "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": [
+    {
+      "locale": "en",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(en blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(ja blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(ko blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(zh blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(fr blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(de blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[22]",
+      "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+      "target_text": "(es blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+      "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+    }
+  ],
+  "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": [
+    {
+      "locale": "fr",
+      "field": "blocks[19..23]",
+      "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+      "target_text": "(fr blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[19..23]",
+      "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+      "target_text": "(de blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[19..23]",
+      "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+      "target_text": "(es blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+    }
+  ],
+  "van-hoa__gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh": [
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "(vi headings length = 7)",
+      "target_text": "(zh headings length = 6)",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu 1 tiêu đề trong mảng headings (6 so với 7 của tiếng Việt).",
+      "suggestion": "Bổ sung tiêu đề còn thiếu để khớp 7 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[18]",
+      "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+      "target_text": "昔日Nam Định粉 (zh blocks length = 21 vs vi = 22)",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Thiếu 1 phần tử trong mảng blocks (21 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+      "suggestion": "Bổ sung đoạn dịch còn thiếu để khớp 22 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[18..22]",
+      "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+      "target_text": "(fr blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[18..22]",
+      "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+      "target_text": "(de blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[18..22]",
+      "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+      "target_text": "(es blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+      "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+    }
+  ],
+  "van-hoa__gia-lai__bao-tang-gia-lai": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Bảo tàng Gia Lai tọa lạc tại số 26 đường Nguyễn Huệ, phường Quy Nhơn, tỉnh Gia Lai",
+      "target_text": "자라이 박물관은 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (꾸이년坊).",
+      "suggestion": "Thay 坊 bằng 동 hoặc 구 (꾸이년 동)."
+    }
+  ],
+  "van-hoa__gia-lai__chua-long-khanh": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Long Khánh, còn được biết đến với tên gọi Tổ đình Long Khánh, tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai.",
+      "target_text": "롱카인 사원은 롱카인 조정(祖庭)이라는 이름으로도 알려져 있으며, 자라이성 꾸이년坊에 위치해 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+      "suggestion": "꾸이년방 또는 꾸이년동(꾸이년구)"
+    }
+  ],
+  "van-hoa__gia-lai__chua-long-phuoc": [
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "Chùa còn lưu giữ cuốn phổ hệ \"Lục tướng tăng vương phổ\" ghi chép về nguồn gốc võ phái.",
+      "target_text": "사원은 또한 Lục tướng tằng vương phổ라는 계보서를 보관하고 있으며",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Cụm từ tiếng Việt 'Lục tướng tăng vương phổ' bị giữ nguyên (và sai chính tả 'tằng') trong câu tiếng Hàn.",
+      "suggestion": "육장승왕보(Lục tướng tăng vương phổ)"
+    }
+  ],
+  "van-hoa__gia-lai__chua-nguyen-hue": [
+    {
+      "locale": "ja",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi塔",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi 탑",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi塔",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    }
+  ],
+  "van-hoa__gia-lai__chua-ong-nhieu": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Ông Nhiêu tọa lạc tại số 253 đường Bạch Đằng, phường Quy Nhơn, tỉnh Gia Lai.",
+      "target_text": "오 니에우 사원은 자라이성 꾸이년坊 박당 거리 253번지, 현재 꾸이년 도시 중심 지역에 위치해 있다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+      "suggestion": "꾸이년방 또는 꾸이년동"
+    }
+  ],
+  "van-hoa__gia-lai__chua-tinh-quang": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Chùa Tịnh Quang - Gia Lai | Deep Culture",
+      "target_text": "뚜이프억 사원 - 자라이 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_proper_name",
+      "reason": "Tên chùa 'Tịnh Quang' bị dịch nhầm thành '뚜이프억' (Tuy Phước - tên địa danh).",
+      "suggestion": "정광사(띤꽝 사원) - 자라이 | Deep Culture"
+    }
+  ],
+  "van-hoa__gia-lai__chua-van-son": [
+    {
+      "locale": "ja",
+      "field": "blocks[6]",
+      "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+      "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Bản ja chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+      "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[6]",
+      "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+      "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Bản ko chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+      "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[6]",
+      "vi_text": "Dấu mốc đổi tên và xây dựng đời sống Phật giáo",
+      "target_text": "(gộp blocks[6] và blocks[7] thành 1 block)",
+      "severity": "HIGH",
+      "error_type": "index_shift",
+      "reason": "Bản zh chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau.",
+      "suggestion": "Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi."
+    }
+  ],
+  "van-hoa__gia-lai__thap-doi": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Tháp Đôi, còn gọi là tháp Hưng Thạnh, nằm tại số 884A đường Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai.",
+      "target_text": "쌍탑은 흥타인 탑이라고도 불리며, 자라이성 꾸이년坊 쩐흥다오 거리 884A에 위치해 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊').",
+      "suggestion": "꾸이년방 또는 꾸이년동"
+    }
+  ],
+  "van-hoa__gia-lai__to-dinh-son-long": [
+    {
+      "locale": "ja",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi塔",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi 탑",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[16]",
+      "vi_text": "Tháp Đôi",
+      "target_text": "đôi塔",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên riêng 'Tháp Đôi' bị dịch nửa vời thành chữ Việt viết thường 'đôi' ghép với chữ CJK/Hangul.",
+      "suggestion": "双塔 (ja/zh) / 쌍탑 (ko)"
+    }
   ]
 }

@@ -14,8 +14,8 @@ Bài chưa dịch hoàn toàn đã có ở Giai đoạn 3a (`articles_hard_check
 - Kết quả đã có: `scripts/agy_phase3b/wave_results.json` (dict slug -> list lỗi).
 
 ## Cách chạy
-Mỗi wave ~8–10 subagent (loại `research`, model inherit) chạy song song, mỗi agent 1 batch.
-Mỗi agent phải **ghi kết quả ra file** `scratch/results/batch_N.json` (lần trước chỉ trả qua tin nhắn nên mất dữ liệu).
+Mỗi wave ~8–10 subagent (loại `self` hoặc subagent có quyền ghi file — **không dùng `research`** vì `research` chỉ đọc) chạy song song, mỗi agent 1 batch.
+Mỗi agent bắt buộc **tự ghi kết quả ra file** `scratch/results/batch_N.json` ngay khi làm xong (để lỡ agent chết/timeout giữa chừng thì vẫn còn file trên đĩa, không bị mất dữ liệu như chỉ trả qua tin nhắn).
 Sau mỗi wave: gộp các `batch_N.json` vào `wave_results.json` -> `render_all(...)` -> `git add audit-reports && git commit && git pull --rebase origin main && git push origin main`.
 Slug có thể bị agent gắn đuôi `.json`; `render_all` tự bỏ.
 

@@ -1,0 +1,119 @@
+{
+  "batch": 8,
+  "articles": {
+    "van-hoa__dong-nai__chua-tinh-nghiem": [
+      {
+        "locale": "ko",
+        "field": "title",
+        "vi_text": "Chùa Tịnh Nghiêm - Đồng Nai | Deep Culture",
+        "target_text": "뚜이응이엠 사찰 - 동나이 | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 (giống Tuy Nghiêm) thay vì 띤응이엠.",
+        "suggestion": "띤응이엠 사찰 - 동나이 | Deep Culture"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "Chùa Tịnh Nghiêm được cố Hòa thượng Thích Đắc Lượng khai sơn vào năm 1964.",
+        "target_text": "뚜이응이엠 사찰은 1964년 고(故) 틱 도르엉 화상에 의해 창건되었습니다.",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 và Thích Đắc Lượng thành 틱 도르엉.",
+        "suggestion": "띤응이엠 사찰은 1964년 고(故) 틱 닥 르엉 화상에 의해 창건되었습니다."
+      }
+    ],
+    "van-hoa__dong-nai__chua-vien-giac": [],
+    "van-hoa__dong-nai__den-tho-nguyen-huu-canh": [],
+    "van-hoa__dong-nai__hien-lam-son-tu": [],
+    "van-hoa__dong-nai__hoang-an-co-tu": [],
+    "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan": [
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "Tổng thể công trình bố trí theo kiểu chữ Tam với ba không gian chính nối tiếp nhau là tiền đình, chính điện và hậu cung.",
+        "target_text": "전체 건물은 三자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Chữ Hán 三 đứng trơ trong văn bản tiếng Hàn thay vì viết 삼(三).",
+        "suggestion": "전체 건물은 삼(三)자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다."
+      }
+    ],
+    "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Nhà thờ Giáo xứ Đông Vinh tọa lạc tại khu phố Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai.",
+        "target_text": "동빈 본당 성당은 동나이성 호나이坊 동하이 2 마을에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán 坊 trực tiếp vào từ tiếng Hàn 호나이坊 thay vì 호나이 동.",
+        "suggestion": "동빈 본당 성당은 동나이성 호나이 동 동하이 2 마을에 위치해 있습니다."
+      }
+    ],
+    "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc": [],
+    "van-hoa__dong-nai__tinh-xa-ngoc-dang": [],
+    "van-hoa__dong-nai__to-dinh-long-thien": [],
+    "van-hoa__dong-nai__van-mieu-tran-bien": [],
+    "van-hoa__dong-thap__buu-lam-co-tu": [],
+    "van-hoa__dong-thap__chua-buu-lam-chua-to": [],
+    "van-hoa__dong-thap__chua-hoa-long": [],
+    "van-hoa__dong-thap__chua-hung-thien": [],
+    "van-hoa__dong-thap__chua-huong-sa-dec": [],
+    "van-hoa__dong-thap__chua-lien-hoa": [
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+        "target_text": "14 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "severity": "HIGH",
+        "error_type": "array_shift",
+        "reason": "Mảng headings của de có 14 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "severity": "HIGH",
+        "error_type": "array_shift",
+        "reason": "Mảng headings của ja có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "severity": "HIGH",
+        "error_type": "array_shift",
+        "reason": "Mảng headings của ko có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "severity": "HIGH",
+        "error_type": "array_shift",
+        "reason": "Mảng headings của zh có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
+        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "severity": "HIGH",
+        "error_type": "array_shift",
+        "reason": "Mảng headings của es có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
+        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+      }
+    ],
+    "van-hoa__dong-thap__chua-linh-quang": [],
+    "van-hoa__dong-thap__chua-phat-an": [],
+    "van-hoa__dong-thap__chua-sac-tu-linh-thuu": []
+  }
+}

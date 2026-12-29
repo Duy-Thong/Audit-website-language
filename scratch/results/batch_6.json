@@ -1,0 +1,855 @@
+{
+  "batch": 6,
+  "articles": {
+    "van-hoa__dak-lak__thien-vien-truc-lam-phu-yen": [],
+    "van-hoa__dan-ca-quan-ho-bac-ninh-loi-hat-doi-dap-cua-vung-kinh-bac": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 24 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=23",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (23) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=25",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=25",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 24 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=24",
+        "target_text": "blocks length=25",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (25) không khớp với vi (24), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 24 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=44",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=44",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=44",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=44",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (44) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=46",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=46",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 45 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=45",
+        "target_text": "blocks length=46",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (46) không khớp với vi (45), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 45 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-e-de-nhung-con-thuyen-go-dai-neo-giua-dai-ngan-tay-nguyen": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 31 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=31",
+        "target_text": "blocks length=30",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (30) không khớp với vi (31), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 31 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 74 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=74",
+        "target_text": "blocks length=73",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (73) không khớp với vi (74), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 74 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của en (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của en cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ja (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ko (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của zh (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của fr (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của de (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của de cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 58 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "headings length=10",
+        "target_text": "headings length=11",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của es (11) không khớp với vi (10), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của es cho khớp 10 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=58",
+        "target_text": "blocks length=59",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (59) không khớp với vi (58), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 58 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 50 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=50",
+        "target_text": "blocks length=49",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (49) không khớp với vi (50), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 50 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dan-toc-muong-net-van-hoa-dac-sac-giua-vung-trung-du-va-mien-nui-bac-bo": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của en (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của en cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của en (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của en cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ja (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ja (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ja cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ko (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của ko (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của ko cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của zh (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của zh (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của zh cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của fr (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của fr (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của fr cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của de (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của de cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của de (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của de cho khớp 36 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "headings length=7",
+        "target_text": "headings length=8",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của es (8) không khớp với vi (7), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của es cho khớp 7 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=36",
+        "target_text": "blocks length=37",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng blocks của es (37) không khớp với vi (36), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng blocks của es cho khớp 36 phần tử với bản vi."
+      }
+    ],
+    "van-hoa__dien-bien__ban-che-can": [],
+    "van-hoa__dien-bien__ban-long": [],
+    "van-hoa__dien-bien__ban-men": [],
+    "van-hoa__dien-bien__ban-van-hoa-du-lich-phieng-loi": [],
+    "van-hoa__dien-bien__bao-tang-chien-thang": [],
+    "van-hoa__dien-bien__chua-linh-quang": [],
+    "van-hoa__dien-bien__chua-linh-son": [],
+    "van-hoa__dien-bien__den-hoang-cong-chat": [
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "dâng hương, văn nghệ, trò chơi dân gian, giao lưu, trải nghiệm ẩm thực truyền thống...",
+        "target_text": "...예술, 민속놀이, 교류 및 전통 음식 체험等活动이 진행됩니다.",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán giản thể tiếng Trung (等活动) vào giữa câu tiếng Hàn.",
+        "suggestion": "Thay 等活动이 bằng tiếng Hàn tự nhiên: 등의 활동이."
+      }
+    ],
+    "van-hoa__dien-bien__den-tho-liet-si-tai-chien-truong-dien-bien-phu": [],
+    "van-hoa__dien-bien__doi-a1": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của en (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của en cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ja (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ja cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của ko (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của ko cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của zh (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của zh cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của fr (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của fr cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của de (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của de cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "headings length=14",
+        "target_text": "headings length=15",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Số lượng phần tử mảng headings của es (15) không khớp với vi (14), gây lệch chỉ số mảng.",
+        "suggestion": "Đồng bộ lại mảng headings của es cho khớp 14 phần tử với bản vi."
+      },
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_truncated",
+        "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+        "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_truncated",
+        "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+        "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_truncated",
+        "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+        "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_truncated",
+        "reason": "Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙).",
+        "suggestion": "Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ."
+      }
+    ],
+    "van-hoa__dien-bien__doi-d1": []
+  }
+}

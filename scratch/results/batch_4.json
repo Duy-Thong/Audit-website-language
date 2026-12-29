@@ -1,0 +1,221 @@
+{
+  "batch": 4,
+  "articles": {
+    "van-hoa__da-nang__chua-nam-hai": [],
+    "van-hoa__da-nang__chua-nam-son": [],
+    "van-hoa__da-nang__chua-phap-bao": [],
+    "van-hoa__da-nang__chua-phap-lam": [],
+    "van-hoa__da-nang__chua-pho-da": [],
+    "van-hoa__da-nang__chua-pho-quang": [],
+    "van-hoa__da-nang__chua-phuoc-lam": [],
+    "van-hoa__da-nang__chua-quan-the-am": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+        "target_text": "Quan The Am Pagoda is a renowned Buddhist center located at the foot of Kim Son Mountain...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Anh bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (Founded in 1957...) vào description."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+        "target_text": "La pagode Quán Thế Âm est un centre bouddhique renommé situé au pied de la montagne Kim Sơn...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (Fondée en 1957...) vào description."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1957 bởi Hòa thượng...",
+        "target_text": "Die Pagode Quán Thế Âm ist ein renommiertes buddhistisches Zentrum am Fuße des Kim Sơn Berges...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Đức bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm khởi dựng 1957 (1957 gegründet...) vào description."
+      }
+    ],
+    "van-hoa__da-nang__chua-quang-minh": [],
+    "van-hoa__da-nang__chua-tam-thai": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+        "target_text": "Tam Thai Pagoda is a nearly 400-year-old ancient national pagoda located on the summit of Thuy Son Mountain...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Anh bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung năm khởi dựng 1630 (Founded in 1630...) vào description."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+        "target_text": "La pagode Tam Thai est une pagode nationale ancienne de près de 400 ans, située au sommet du mont Thuy Son...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung năm khởi dựng 1630 (Fondée en 1630...) vào description."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+        "target_text": "Die Pagode Tam Thai ist eine fast 400 Jahre alte Nationalpagode auf dem Gipfel des Thủy Sơn...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Đức bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung năm khởi dựng 1630 (1630 gegründet...) vào description."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1630, ngôi cổ tự...",
+        "target_text": "La Pagoda Tam Thai es una pagoda nacional de casi 400 años de antigüedad situada en la cima del Monte Thuy Son...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung năm khởi dựng 1630 (Fundada en 1630...) vào description."
+      }
+    ],
+    "van-hoa__da-nang__chua-thai-son": [],
+    "van-hoa__da-nang__chua-tu-tam": [
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Chùa Từ Tâm / ngôi chùa",
+        "target_text": "Le pagode / un pagode / au pagode / du pagode (13 lần)",
+        "severity": "HIGH",
+        "error_type": "grammar",
+        "reason": "Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), nhưng bản dịch dùng mạo từ/giới từ giống đực (le, un, au, du).",
+        "suggestion": "Đổi thành 'la pagode', 'une pagode', 'à la pagode', 'de la pagode'."
+      }
+    ],
+    "van-hoa__da-nang__dong-quan-am": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "Được phát hiện năm 1956, nơi đây...",
+        "target_text": "Quan Am Cave is a magnificent karst cave located within Kim Son Mountain...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Anh bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Discovered in 1956...) vào description."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Được phát hiện năm 1956, nơi đây...",
+        "target_text": "La Grotte de Quan Âm est une grotte karstique majestueuse située au cœur du mont Kim Sơn...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Pháp bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Découverte en 1956...) vào description."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "Được phát hiện năm 1956, nơi đây...",
+        "target_text": "La Cueva de Quan Am es una cueva kárstica majestuosa situada en el corazón del monte Kim Son...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm phát hiện 1956 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung thông tin năm phát hiện 1956 (Descubierta en 1956...) vào description."
+      }
+    ],
+    "van-hoa__da-nang__hoi-quan-hai-nam": [],
+    "van-hoa__da-nang__hoi-quan-phuoc-kien": [
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1697 theo bố cục chữ Tam...",
+        "target_text": "La Casa de Asamblea de Fujian es un monumento arquitectónico y artístico representativo...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1697 có trong bản tiếng Việt.",
+        "suggestion": "Bổ sung năm khởi dựng 1697 (Fundada en 1697...) vào description."
+      }
+    ],
+    "van-hoa__da-nang__nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam)",
+        "target_text": "46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối)",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của ja có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ja."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của ko có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ko."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của zh có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và zh."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của fr có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và fr."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của de có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và de."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "45 phần tử",
+        "target_text": "46 phần tử",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Mảng blocks của es có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+        "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và es."
+      }
+    ],
+    "van-hoa__da-nang__pho-co-hoi-an": [],
+    "van-hoa__da-nang__thien-vien-bo-de": [],
+    "van-hoa__da-nang__tinh-xa-ngoc-cam": [],
+    "van-hoa__da-nang__to-dinh-van-duc": []
+  }
+}

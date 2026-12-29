@@ -1,0 +1,56 @@
+{
+  "batch": 3,
+  "articles": {
+    "van-hoa__cao-bang__bao-tang-tinh-cao-bang": [
+      {"locale": "ko", "field": "blocks[4]", "vi_text": "Bảo tàng tỉnh Cao Bằng nằm tại Khu hành chính tỉnh, phường Thục Phán, tỉnh Cao Bằng.", "target_text": "까오방성 박물관은 까오방성 툭판坊 성 행정 중심지구에 위치해 있습니다.", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.", "suggestion": "Thay '툭판坊' bằng '툭판동'."},
+      {"locale": "zh", "field": "headings[5]", "vi_text": "Đền Kỳ Sầm", "target_text": "Kỳ Sầm庙", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Latin có dấu tiếng Việt 'Kỳ Sầm' với chữ Hán '庙'.", "suggestion": "奇琛祠"}
+    ],
+    "van-hoa__cao-bang__chua-pho-cu": [
+      {"locale": "zh", "field": "headings[5]", "vi_text": "Đền Mẫu Ngọc Thanh", "target_text": "Mẫu Ngọc Thanh庙", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.", "suggestion": "玉清圣母祠"}
+    ],
+    "van-hoa__cao-bang__den-ky-sam": [
+      {"locale": "zh", "field": "headings[5]", "vi_text": "Bảo Tàng Tỉnh Cao Bằng", "target_text": "Tỉnh Cao Bằng博物馆", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Latin có dấu tiếng Việt chưa dịch ('Tỉnh Cao Bằng') với chữ Hán.", "suggestion": "高平省博物馆"}
+    ],
+    "van-hoa__cao-bang__den-mau-ngoc-thanh": [
+      {"locale": "ko", "field": "title", "vi_text": "Đền Mẫu Ngọc Thanh - Cao Bằng | Deep Culture", "target_text": "응우옌 타인 모 사원 - 까오방 | Deep Culture", "severity": "HIGH", "error_type": "wrong_name", "reason": "Dịch sai tên riêng 'Ngọc Thanh' thành '응우옌 타인' (Nguyễn Thanh).", "suggestion": "응옥 타인 성모 사원 - 까오방 | Deep Culture"}
+    ],
+    "van-hoa__cao-bang__di-tich-tham-sat-tong-chup": [
+      {"locale": "ko", "field": "blocks[4]", "vi_text": "Địa điểm tưởng niệm Tổng Chúp nằm ở khu vực Đống Chúp, phường Thục Phán, tỉnh Cao Bằng (trước đây thuộc xã Hưng Đạo)", "target_text": "똥쭙 추모 공간은 까오방성 투억판坊 동쭙 지역에 위치하며, 과거에는 까오방시 흥다오社에 속했습니다.", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Hán '坊' và '社' vào văn bản tiếng Hàn.", "suggestion": "Thay '투억판坊' thành '투억판동', '흥다오社' thành '흥다오사'."}
+    ],
+    "van-hoa__cao-bang__dia-diem-luu-niem-dong-chi-hoang-dinh-giong": [],
+    "van-hoa__cao-bang__khu-di-tich-lich-su-nam-lin": [],
+    "van-hoa__cao-bang__lang-huong-phia-thap": [],
+    "van-hoa__cao-bang__lang-lam-giay-ban-dia-tren": [
+      {"locale": "ko", "field": "title", "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture", "target_text": "라오까이 디아트렌 전통 종이 마을 - 까오방 | Deep Culture", "severity": "HIGH", "error_type": "wrong_place_name", "reason": "Thêm nhầm địa danh '라오까이' (Lào Cai) dù làng nghề ở Cao Bằng.", "suggestion": "디아트렌 전통 한지 마을 - 까오방 | Deep Culture"},
+      {"locale": "zh", "field": "title", "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture", "target_text": "Trên Dìa 手工造纸村 - 高平 | Deep Culture", "severity": "HIGH", "error_type": "mixed_script", "reason": "Đảo ngược tên làng thành 'Trên Dìa' và trộn chữ Latin có dấu với chữ Hán.", "suggestion": "上夷手工造纸村 - 高平 | Deep Culture"},
+      {"locale": "ja", "field": "title", "vi_text": "Làng Làm Giấy Bản Dìa Trên - Cao Bằng | Deep Culture", "target_text": "ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 | Deep Culture", "severity": "MEDIUM", "error_type": "mistranslation", "reason": "Phiên âm cả cụm 'Làm Giấy Bản' thành katakana rồi lặp lại '紙製造村'.", "suggestion": "ディアチェン伝統手漉き紙の村 - カオバン省 | Deep Culture"}
+    ],
+    "van-hoa__cao-bang__lang-nghe-lam-ngoi-dat-nung-lung-ri": [],
+    "van-hoa__cao-bang__lang-nghe-ren-phuc-sen": [],
+    "van-hoa__cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh": [
+      {"locale": "ko", "field": "title", "vi_text": "Chả mực Hạ Long – tiếng chày giã nên hương vị vùng biển Quảng Ninh - Quảng Ninh | Deep Culture", "target_text": "하롱 찹쌀오징어 떡 – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 | Deep Culture", "severity": "HIGH", "error_type": "wrong_cultural_term", "reason": "Dịch 'Chả mực' thành '찹쌀오징어 떡' (bánh nếp mực) là sai bản chất món ăn.", "suggestion": "하롱 오징어 어묵(짜믁) – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 | Deep Culture"},
+      {"locale": "zh", "field": "headings", "vi_text": "Mảng headings có 6 phần tử", "target_text": "Mảng headings có 5 phần tử (thiếu headings[1])", "severity": "MEDIUM", "error_type": "array_index_shift", "reason": "Lệch độ dài mảng headings (5 vs 6) làm lệch index từ headings[1] trở đi.", "suggestion": "Đồng bộ số lượng phần tử mảng headings với bản vi."}
+    ],
+    "van-hoa__com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do": [
+      {"locale": "zh", "field": "title", "vi_text": "Cốm Mễ Trì - Sắc xanh thanh tao giữa lòng thủ đô - Hà Nội | Deep Culture", "target_text": "麊池绿米糕——首都中心的清雅翠色 - 河内 | Deep Culture", "severity": "HIGH", "error_type": "wrong_cultural_term", "reason": "Dịch sai 'Mễ Trì' thành '麊池' và 'Cốm' thành '绿米糕' (bánh cốm).", "suggestion": "米池扁米——首都中心的清雅翠色 - 河内 | Deep Culture"},
+      {"locale": "en", "field": "headings", "vi_text": "Mảng headings có 4 phần tử", "target_text": "Mảng headings có 5 phần tử (dư 1 heading tiêu đề)", "severity": "MEDIUM", "error_type": "array_index_shift", "reason": "Lệch độ dài mảng headings (5 vs 4) làm lệch index các mục.", "suggestion": "Đồng bộ mảng headings với bản vi (4 phần tử)."}
+    ],
+    "van-hoa__com-tu-le-yen-bai-huong-nep-non-duoi-chan-deo-khau-pha": [],
+    "van-hoa__da-nang__bao-tang-ho-chi-minh": [
+      {"locale": "ko", "field": "blocks[5]", "vi_text": "Bảo tàng Hồ Chí Minh – Chi nhánh Quân khu 5 tọa lạc tại số 1 đường Duy Tân, phường Hòa Cường, thành phố Đà Nẵng", "target_text": "호찌민 박물관 – 제5군구 지부는 다낭시 호아끄엉坊 즈이떤 거리 1번지에 위치하며...", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.", "suggestion": "Thay '호아끄엉坊' bằng '호아끄엉동'."}
+    ],
+    "van-hoa__da-nang__bao-tang-my-thuat-da-nang": [
+      {"locale": "ko", "field": "blocks[5]", "vi_text": "Bảo tàng Mỹ thuật Đà Nẵng tọa lạc tại số 78 Lê Duẩn, phường Hải Châu, thành phố Đà Nẵng", "target_text": "다낭 미술관은 다낭시 하이쩌우坊 레주언 78번지에 위치하며...", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn.", "suggestion": "Thay '하이쩌우坊' bằng '하이쩌우동'."}
+    ],
+    "van-hoa__da-nang__chua-bat-nha": [],
+    "van-hoa__da-nang__chua-linh-ung-bai-but": [
+      {"locale": "fr", "field": "description", "vi_text": "Chùa Linh Ứng Bãi Bụt tọa lạc trên bán đảo Sơn Trà...", "target_text": "Le pagode Linh Ứng Bãi Bụt est situé sur la péninsule de Sơn Trà...", "severity": "MEDIUM", "error_type": "grammar", "reason": "'pagode' trong tiếng Pháp là danh từ giống cái (la pagode), dùng 'Le pagode' / 'du pagode' là sai ngữ pháp (lặp lại ở blocks[4,5,8,9,11]).", "suggestion": "Đổi 'Le pagode' thành 'La pagode', 'du pagode' thành 'de la pagode' và chia tính từ giống cái."}
+    ],
+    "van-hoa__da-nang__chua-linh-ung-ngu-hanh-son": [
+      {"locale": "fr", "field": "description", "vi_text": "Chùa Linh Ứng Ngũ Hành Sơn là ngôi cổ tự lâu đời nhất...", "target_text": "Le pagode Linh Ứng des Monts des Cinq Éléments est le plus ancien temple...", "severity": "MEDIUM", "error_type": "grammar", "reason": "'pagode' là danh từ giống cái, dùng 'Le pagode' là sai ngữ pháp (lặp lại ở blocks[5,7,8,10,11,12]).", "suggestion": "Đổi 'Le pagode' thành 'La pagode'."}
+    ],
+    "van-hoa__da-nang__chua-my-khe": [
+      {"locale": "zh", "field": "headings[7]", "vi_text": "Bảo tàng Mỹ thuật Đà Nẵng", "target_text": "Mỹ thuật Đà Nẵng博物馆", "severity": "MEDIUM", "error_type": "mixed_script", "reason": "Trộn chữ Latin có dấu tiếng Việt chưa dịch với chữ Hán.", "suggestion": "岘港美术博物馆"}
+    ]
+  }
+}

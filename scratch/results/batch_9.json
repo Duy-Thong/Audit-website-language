@@ -1,0 +1,222 @@
+{
+  "batch": 9,
+  "articles": {
+    "van-hoa__dong-thap__chua-sac-tu-long-an": [],
+    "van-hoa__dong-thap__chua-thanh-luong": [],
+    "van-hoa__dong-thap__chua-vinh-trang": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Vĩnh Tràng tọa lạc tại đường Nguyễn Trung Trực, phường Mỹ Phong, tỉnh Đồng Tháp",
+        "target_text": "빈짱 사원은 동탑성 미퐁坊 응우옌쭝쯕 거리에 위치하며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (미퐁坊).",
+        "suggestion": "Thay 坊 bằng 동 hoặc 구 (미퐁 동)."
+      }
+    ],
+    "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut": [],
+    "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac": [],
+    "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac": [],
+    "van-hoa__dong-thap__kien-an-cung": [],
+    "van-hoa__dong-thap__linh-son-co-tu": [],
+    "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi": [
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "Khởi dựng từ năm 1906, ngôi thánh đường cổ kính nổi bật với kiến trúc Gothic - Phục Hưng",
+        "target_text": "Die Kathedrale Unserer Lieben Frau von der Unbefleckten Empfängnis ist das pastorale Zentrum...",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Thiếu thông tin năm khởi dựng 1906 trong bản dịch tiếng Đức.",
+        "suggestion": "Bổ sung năm 1906 (1906 erbaut) vào phần mô tả."
+      }
+    ],
+    "van-hoa__dong-thap__phap-bao-tu-theravada": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Pháp Bảo tọa lạc tại số 44/448 Lý Thường Kiệt, phường Đạo Thạnh, tỉnh Đồng Tháp",
+        "target_text": "법보사는 동탑성 다오타인坊 리트엉끼엣 거리 44/448번지에 위치한",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (다오타인坊).",
+        "suggestion": "Thay 坊 bằng 동 hoặc 구 (다오타인 동)."
+      }
+    ],
+    "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac": [],
+    "van-hoa__dong-thap__to-dinh-phuoc-lam": [],
+    "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": [
+      {
+        "locale": "en",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(en blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(ja blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(ko blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(zh blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(fr blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(de blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[22]",
+        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
+        "target_text": "(es blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
+        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": [
+      {
+        "locale": "fr",
+        "field": "blocks[19..23]",
+        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+        "target_text": "(fr blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[19..23]",
+        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+        "target_text": "(de blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[19..23]",
+        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
+        "target_text": "(es blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh": [
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "(vi headings length = 7)",
+        "target_text": "(zh headings length = 6)",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu 1 tiêu đề trong mảng headings (6 so với 7 của tiếng Việt).",
+        "suggestion": "Bổ sung tiêu đề còn thiếu để khớp 7 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[18]",
+        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+        "target_text": "昔日Nam Định粉 (zh blocks length = 21 vs vi = 22)",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Thiếu 1 phần tử trong mảng blocks (21 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+        "suggestion": "Bổ sung đoạn dịch còn thiếu để khớp 22 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[18..22]",
+        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+        "target_text": "(fr blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[18..22]",
+        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+        "target_text": "(de blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[18..22]",
+        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
+        "target_text": "(es blocks length = 23 vs vi = 22; index shifted from blocks[18])",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
+        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__gia-lai__bao-tang-gia-lai": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Bảo tàng Gia Lai tọa lạc tại số 26 đường Nguyễn Huệ, phường Quy Nhơn, tỉnh Gia Lai",
+        "target_text": "자라이 박물관은 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (꾸이년坊).",
+        "suggestion": "Thay 坊 bằng 동 hoặc 구 (꾸이년 동)."
+      }
+    ],
+    "van-hoa__gia-lai__bao-tang-quang-trung": [],
+    "van-hoa__gia-lai__chua-bich-nam": [],
+    "van-hoa__gia-lai__chua-giac-hai": [],
+    "van-hoa__gia-lai__chua-hien-nam": []
+  }
+}

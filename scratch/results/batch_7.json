@@ -1,0 +1,233 @@
+{
+  "batch": 7,
+  "articles": {
+    "van-hoa__dien-bien__doi-him-lam": [],
+    "van-hoa__dien-bien__ham-chi-huy-tap-doan-cu-diem-dien-bien-phu": [],
+    "van-hoa__dien-bien__khu-tuong-niem-chu-tich-ho-chi-minh-doi-e1-e2": [],
+    "van-hoa__dien-bien__nghia-trang-liet-si": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Nghĩa trang Liệt sĩ Quốc gia A1 nằm trên đường Võ Nguyên Giáp, thuộc phường Mường Thanh, tỉnh Điện Biên, cách Di tích...",
+        "target_text": "A1 국가 열사 묘지는 디엔비엔성 므엉타인 방의 보 응우옌 지압 거리에 있으며, A1 언덕 유적에서 남쪽으로 약 100300m 떨어져 있습니다. 이곳은 베트남 인민군 간부와 병사들이 영면한 곳입니다...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán không cần thiết (영면之地) trong văn bản tiếng Hàn.",
+        "suggestion": "Đổi 영면之地 thành 영면지 hoặc 안식처."
+      }
+    ],
+    "van-hoa__dien-bien__so-chi-huy-chien-dich-dien-bien-phu": [],
+    "van-hoa__dien-bien__thanh-ban-phu": [],
+    "van-hoa__dien-bien__tran-dia-phao-105mm": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "headings length=15: 105 mm Artillery Positions and the Special Feats of the Vietnam People's Army at the Dien Bien Ph...",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng headings của en có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+        "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "headings length=15: 105mm砲陣地とディエンビエンフー戦場におけるベトナム人民軍の特別な戦功",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng headings của ja có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+        "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "headings length=14: Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "headings length=15: 105mm 포병 진지와 디엔비엔푸 전장에서의 베트남 인민군의 특별한 전공",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng headings của ko có 15 phần tử, lệch so với vi (14 phần tử) do dư 1 heading ở index 2.",
+        "suggestion": "Xóa heading dư ở index 2 để khớp cấu trúc mảng với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3]",
+        "vi_text": "Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "第806大隊とヒムラムへの最初の砲撃",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm Đại đội 806 (cấp đại đội = 中隊) thành 第806大隊 (tiểu đoàn).",
+        "suggestion": "Sửa 第806大隊 thành 第806中隊."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[3]",
+        "vi_text": "Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "806대대와 힘람에 대한 첫 사격",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm Đại đội 806 (중대) thành 806대대 (tiểu đoàn).",
+        "suggestion": "Sửa 806대대 thành 806중대."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=21",
+        "target_text": "blocks length=19",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của zh chỉ có 19 phần tử, thiếu 2 phần tử so với vi (21).",
+        "suggestion": "Bổ sung 2 block bị thiếu để khớp độ dài mảng với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__dien-bien__trung-tam-de-khang-him-lam": [],
+    "van-hoa__dien-bien__tuong-dai-keo-phao": [],
+    "van-hoa__dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=39",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của en có 39 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=41",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của ja có 41 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=41",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của ko có 41 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=41",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của zh có 41 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=39",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của fr có 39 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=39",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của de có 39 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "blocks length=40",
+        "target_text": "blocks length=39",
+        "severity": "HIGH",
+        "error_type": "array_index_shift",
+        "reason": "Mảng blocks của es có 39 phần tử, lệch so với vi (40 phần tử).",
+        "suggestion": "Đồng bộ lại số lượng và chỉ mục các phần tử trong mảng blocks với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__dong-nai__chua-buu-duc": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Bửu Đức, còn được biết đến với tên Soṇuttarārāma, nằm trên đường Huỳnh Văn Nghệ, phường Trấn Biên, tỉnh Đồng Nai...",
+        "target_text": "소눗따라라마(Soṇuttarārāma)로도 알려진 부득사는 동나이성 쩐비엔坊 후인반응에 거리에 위치합니다. 1970년에 창건된 이 사원은 남방불교 계통에 속하며 비엔호아의 많은 북방불교 사원과는 다른 건축 양식...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (쩐비엔坊) vào địa danh hành chính tiếng Hàn.",
+        "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+      }
+    ],
+    "van-hoa__dong-nai__chua-co-dam": [],
+    "van-hoa__dong-nai__chua-dai-giac": [],
+    "van-hoa__dong-nai__chua-dai-phuoc": [],
+    "van-hoa__dong-nai__chua-ong-that-phu-co-mieu": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Thất Phủ Cổ Miếu, thường được người dân gọi là Chùa Ông, nằm tại khu vực Cù lao Phố, phường Trấn Biên, tỉnh Đồng Nai....",
+        "target_text": "칠부고묘는 흔히 사람들에게 오공사로 불리며, 동나이성 쩐비엔坊 꾸라오포 지역에 위치해 있습니다. 1684년에 세워진 이 건축물은 17세기 말 비엔호아 지역에 정착하고 개척한 화교 공동체와 깊은 관련이 있습니다....",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (쩐비엔坊) vào địa danh hành chính tiếng Hàn.",
+        "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+      }
+    ],
+    "van-hoa__dong-nai__chua-phap-bao": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Chùa Pháp Bảo là cơ sở Phật giáo khang trang tọa lạc tại xã Đại Phước. Khởi dựng từ đầu thế kỷ XX, ngôi tự viện nổi b...",
+        "target_text": "파프바오 사원은 다이프억社에 위치한 웅장한 불교 시설입니다. 20세기 초에 창건된 이 사원은 전통과 현대가 조화된 건축 양식, 녹음이 우거진 선원 공간, 그리고 활발한 자선 활동으로 두드러집니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (다이프억社) vào địa danh hành chính tiếng Hàn.",
+        "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+      }
+    ],
+    "van-hoa__dong-nai__chua-phap-hoa-long-thanh": [],
+    "van-hoa__dong-nai__chua-phuc-lam": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Phúc Lâm tọa lạc tại phường Tam Hiệp, tỉnh Đồng Nai và được thành lập năm 1956. Ngôi chùa là một địa điểm Phật g...",
+        "target_text": "푹럼 사원은 동나이성 땀히엡坊에 위치하며 1956년에 창건되었습니다. 이 사원은 고(故) 틱 푹 타인 화상의 포교 과정과 비엔호아에서의 북종 불교 전통 유지와 연결된 불교 명소입니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (땀히엡坊) vào địa danh hành chính tiếng Hàn.",
+        "suggestion": "Chuyển đơn vị hành chính (坊/社) sang Hangul (동/방/사)."
+      }
+    ],
+    "van-hoa__dong-nai__chua-quoc-an-khai-tuong": [],
+    "van-hoa__dong-nai__chua-thanh-luong": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai, là một trong những ngôi chùa cổ tại Biên Hòa, được tạo ...",
+        "target_text": "타인르엉 고사는 동나이성 비엔호아坊에 위치하며, 1684년경에 세워진 비엔호아의 고사 중 하나입니다. 이 사원은 동나이 지역에 화교 공동체가 정착한 과정과 연결되어 있으며, 역사적 가치를 지닌 건축 흔적과 유물...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (비엔호아坊) vào địa danh hành chính tiếng Hàn.",
+        "suggestion": "Đổi 비엔호아坊 thành 비엔호아동 hoặc 비엔호아방."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Thanh Lương Cổ Tự là một trong những ngôi chùa cổ kính bậc nhất Biên Hòa với niên đại từ năm 1684. Tọa lạc ven sông Đ...",
+        "target_text": "Le Vieux Pagode Thanh Lương est l'un des plus anciens pagodes de Biên Hòa, datant de 1684. Situé au bord de la rivièr...",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Dùng sai giống danh từ pagode (giống cái: la/une/de la pagode, không phải le/du pagode).",
+        "suggestion": "Sửa Le Vieux Pagode thành La Vieille Pagode và du pagode thành de la pagode xuyên suốt bài."
+      }
+    ]
+  }
+}
