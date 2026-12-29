@@ -10,9 +10,9 @@ LLM local chạy trên GPU Google Colab (qua Ollama: `qwen2.5:7b`, `qwen2.5:14b`
 7 ngôn ngữ (`en`, `ja`, `ko`, `zh`, `fr`, `de`, `es`).
 
 Với mỗi bài viết, script xuất ra **1 file Markdown báo cáo riêng** dạng bảng
-(`reports/articles_llm/<slug>.md`) có đủ: Route, URL, cặp Tiếng Việt – Ngôn ngữ đích,
-Mức độ sai (`CRITICAL`, `HIGH`, `MEDIUM`, `LOW`), Loại lỗi và Đề xuất sửa, kèm file
-tổng hợp `reports/articles_llm/INDEX.md`.
+trong folder riêng theo thời gian chạy (giờ VN UTC+7):
+`audit-reports/ollama_YYYYMMDD_HHMMSS/<slug>.md` kèm `INDEX.md`, và **tự động commit & push
+trực tiếp lên GitHub** bằng `GITHUB_TOKEN` (không cần Google Drive).
 
 -----------------------------------------------------------------------------
 CÁCH CHẠY TRÊN GOOGLE COLAB (Chọn Runtime -> Change runtime type -> T4 / L4 GPU)
@@ -29,23 +29,23 @@ time.sleep(3)
 # Có thể pull trước để tiết kiệm thời gian:
 !ollama pull qwen2.5:14b
 
-# Cell 2: Đặt GIT_TOKEN (dùng 1 trong các tên: GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN)
+# Cell 2: Đặt GITHUB_TOKEN (khuyên lưu trong Colab Secrets)
 import os
 try:
     from google.colab import userdata
-    os.environ["GIT_TOKEN"] = userdata.get("GIT_TOKEN")
+    os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
 except Exception:
-    os.environ["GIT_TOKEN"] = "PASTE_YOUR_GIT_TOKEN_HERE"
+    os.environ["GITHUB_TOKEN"] = "PASTE_YOUR_GITHUB_TOKEN_HERE"
 
-# Cell 3: Chạy audit (tự pull repo, tự resume từ Git, tự commit & push mỗi 5 bài, không cần Drive)
+# Cell 3: Chạy audit (tạo subfolder mới audit-reports/ollama_YYYYMMDD_HHMMSS/ và tự push mỗi 5 bài)
 !python3 colab_llm_audit_articles.py \
     --locales en,ja,ko,zh,fr,de,es \
     --push-every 5
 
 # (Tùy chọn) Test nhanh 5 bài đầu tiên:
 # !python3 colab_llm_audit_articles.py --limit 5
-# (Tùy chọn) Dùng repo GitLab:
-# !python3 colab_llm_audit_articles.py --repo-url https://gitlab.com/<user>/<repo>.git --git-branch main
+# (Tùy chọn) Chạy tiếp vào đúng subfolder gần nhất nếu bị ngắt Colab:
+# !python3 colab_llm_audit_articles.py --run-id latest --push-every 5
 # (Tùy chọn) Chỉ định model tay: --model qwen2.5:32b | qwen3:14b | gemma3:12b
 """
 
@@ -58,7 +58,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, urlsplit, urlunsplit
@@ -68,6 +68,9 @@ import requests
 REPO_URL = "https://github.com/Duy-Thong/Audit-website-language.git"
 BASE_SITE_URL = "https://v3-deepculture.vercel.app"
 SOURCE_LOCALE = "vi"
+DEFAULT_REPORTS_ROOT = "audit-reports"
+RUN_PREFIX = "ollama"
+VN_TZ = timezone(timedelta(hours=7))
 
 LOCALE_NAMES: dict[str, str] = {
     "vi": "Tiếng Việt",
@@ -143,11 +146,13 @@ OLLAMA_RESPONSE_SCHEMA: dict[str, Any] = {
 }
 
 
-def resolve_git_token(cli_token: str = "") -> str:
+def now_vn() -> datetime:
+    return datetime.now(VN_TZ)
+
+
+def resolve_github_token(cli_token: str = "") -> str:
     for val in (
         cli_token,
-        os.environ.get("GIT_TOKEN", ""),
-        os.environ.get("GITLAB_TOKEN", ""),
         os.environ.get("GITHUB_TOKEN", ""),
         os.environ.get("GH_TOKEN", ""),
     ):
@@ -156,17 +161,16 @@ def resolve_git_token(cli_token: str = "") -> str:
     return ""
 
 
-def build_auth_repo_url(repo_url: str, git_token: str) -> str:
-    """Chèn token vào HTTPS URL cho cả GitLab (oauth2) và GitHub (x-access-token)."""
-    if not git_token:
+def build_github_auth_url(repo_url: str, github_token: str) -> str:
+    """Chèn GitHub PAT vào HTTPS URL bằng x-access-token."""
+    if not github_token:
         return repo_url
     parsed = urlsplit(repo_url)
     if parsed.scheme not in ("http", "https"):
         return repo_url
     host = parsed.netloc.split("@")[-1]
-    username = "oauth2" if "gitlab" in host.lower() else "x-access-token"
-    encoded_token = quote(git_token, safe="")
-    return urlunsplit((parsed.scheme, f"{username}:{encoded_token}@{host}", parsed.path, parsed.query, parsed.fragment))
+    encoded_token = quote(github_token, safe="")
+    return urlunsplit((parsed.scheme, f"x-access-token:{encoded_token}@{host}", parsed.path, parsed.query, parsed.fragment))
 
 
 def redact_secrets(text: str, secrets: list[str] | None) -> str:
@@ -211,12 +215,14 @@ def sync_repo(
     repo_dir: Path,
     repo_url: str,
     branch: str,
-    git_token: str = "",
+    reports_root: str = DEFAULT_REPORTS_ROOT,
+    github_token: str = "",
     sparse: bool = True,
 ) -> Path:
-    """Clone hoặc pull bản mới nhất từ Git (sparse-checkout data/articles/by-slug và reports)."""
-    auth_url = build_auth_repo_url(repo_url, git_token)
-    secrets = [git_token] if git_token else []
+    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout data/articles/by-slug và reports_root)."""
+    auth_url = build_github_auth_url(repo_url, github_token)
+    secrets = [github_token] if github_token else []
+    clean_root = reports_root.strip("/")
 
     if not (repo_dir / ".git").exists():
         repo_dir.parent.mkdir(parents=True, exist_ok=True)
@@ -236,16 +242,17 @@ def sync_repo(
                 ],
                 secrets=secrets,
             )
-            # Cone mode chỉ nhận thư mục; kéo kèm `reports` để resume từ Git & push trực tiếp.
-            run_cmd(
-                ["git", "sparse-checkout", "set", "data/articles/by-slug", "reports"],
-                cwd=repo_dir,
-            )
+            sparse_dirs = ["data/articles/by-slug"]
+            if clean_root:
+                sparse_dirs.append(clean_root)
+            run_cmd(["git", "sparse-checkout", "set", *sparse_dirs], cwd=repo_dir)
         else:
             run_cmd(["git", "clone", "--depth", "1", "--branch", branch, auth_url, str(repo_dir)], secrets=secrets)
         # Xóa token khỏi .git/config để không lưu plaintext trên đĩa
         run_cmd(["git", "remote", "set-url", "origin", repo_url], cwd=repo_dir)
     else:
+        if sparse and clean_root:
+            run_cmd(["git", "sparse-checkout", "add", clean_root], cwd=repo_dir, check=False, capture=True)
         run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets)
 
     by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
@@ -254,17 +261,41 @@ def sync_repo(
     return by_slug_dir
 
 
+def resolve_run_output_dir(
+    repo_dir: Path,
+    reports_root: str,
+    run_id: str,
+    prefix: str = RUN_PREFIX,
+) -> tuple[Path, str]:
+    """Tạo hoặc chọn subfolder theo thời gian chạy trong <repo_dir>/<reports_root>/."""
+    root_dir = repo_dir / reports_root.strip("/")
+    rid = run_id.strip()
+    if rid.lower() == "latest":
+        if root_dir.exists():
+            candidates = sorted(
+                p.name for p in root_dir.iterdir() if p.is_dir() and p.name.startswith(f"{prefix}_")
+            )
+            if candidates:
+                chosen = candidates[-1]
+                return root_dir / chosen, chosen
+        rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
+        return root_dir / rid, rid
+    if not rid:
+        rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
+    return root_dir / rid, rid
+
+
 def git_commit_and_push(
     repo_dir: Path,
     output_dir: Path,
     repo_url: str,
     branch: str,
-    git_token: str,
+    github_token: str,
     message: str,
     git_user_name: str,
     git_user_email: str,
 ) -> bool:
-    """Commit toàn bộ báo cáo trong output_dir và push thẳng lên Git (không cần Drive)."""
+    """Commit toàn bộ báo cáo trong output_dir và push thẳng lên GitHub."""
     if not (repo_dir / ".git").exists():
         print("  ! Bỏ qua git push: không tìm thấy .git trong --repo-dir.")
         return False
@@ -273,13 +304,13 @@ def git_commit_and_push(
         rel_out = output_dir.resolve().relative_to(repo_dir.resolve())
     except ValueError:
         print(
-            f"  ! Bỏ qua git push: --output-dir ({output_dir.resolve()}) "
+            f"  ! Bỏ qua git push: thư mục báo cáo ({output_dir.resolve()}) "
             f"phải nằm bên trong --repo-dir ({repo_dir.resolve()})."
         )
         return False
 
-    secrets = [git_token] if git_token else []
-    auth_url = build_auth_repo_url(repo_url, git_token)
+    secrets = [github_token] if github_token else []
+    auth_url = build_github_auth_url(repo_url, github_token)
 
     run_cmd(["git", "config", "user.name", git_user_name], cwd=repo_dir, capture=True)
     run_cmd(["git", "config", "user.email", git_user_email], cwd=repo_dir, capture=True)
@@ -804,27 +835,27 @@ def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], mod
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Pull repo Audit-website-language, dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md từng bài viết và push thẳng lên Git."
+        description="Pull repo Audit-website-language, dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md vào subfolder theo thời gian chạy và push thẳng lên GitHub."
     )
     parser.add_argument(
         "--repo-url",
         default=REPO_URL,
-        help=f"URL repo GitHub/GitLab (mặc định: {REPO_URL}).",
+        help=f"URL repo GitHub (mặc định: {REPO_URL}).",
     )
     parser.add_argument(
         "--repo-dir",
         default="./Audit-website-language",
-        help="Thư mục clone/pull repo Git (mặc định: ./Audit-website-language).",
+        help="Thư mục clone/pull repo GitHub (mặc định: ./Audit-website-language).",
     )
     parser.add_argument(
         "--git-branch",
         default="main",
-        help="Nhánh Git để pull & push báo cáo (mặc định: main).",
+        help="Nhánh GitHub để pull & push báo cáo (mặc định: main).",
     )
     parser.add_argument(
-        "--git-token",
+        "--github-token",
         default="",
-        help="Personal Access Token cho GitLab/GitHub (hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN).",
+        help="GitHub Personal Access Token (hoặc đặt biến môi trường GITHUB_TOKEN / GH_TOKEN).",
     )
     parser.add_argument(
         "--git-user-name",
@@ -837,25 +868,33 @@ def parse_args() -> argparse.Namespace:
         help="Email tác giả git commit.",
     )
     parser.add_argument(
+        "--reports-root",
+        default=DEFAULT_REPORTS_ROOT,
+        help=f"Thư mục gốc riêng chứa các đợt báo cáo trong repo (mặc định: {DEFAULT_REPORTS_ROOT}).",
+    )
+    parser.add_argument(
+        "--run-id",
+        default="",
+        help=(
+            "Tên subfolder cho đợt chạy (mặc định bỏ trống: tự tạo mới theo giờ VN `ollama_YYYYMMDD_HHMMSS`). "
+            "Truyền `latest` để chạy tiếp vào subfolder gần nhất, hoặc truyền tên cụ thể để resume."
+        ),
+    )
+    parser.add_argument(
         "--push-every",
         type=int,
         default=5,
-        help="Tự động commit & push lên Git sau mỗi N bài mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
+        help="Tự động commit & push lên GitHub sau mỗi N bài mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
     )
     parser.add_argument(
         "--no-push",
         action="store_true",
-        help="Không tự động commit & push lên Git (chỉ dùng khi test local).",
+        help="Không tự động commit & push lên GitHub (chỉ dùng khi test local).",
     )
     parser.add_argument(
         "--skip-pull",
         action="store_true",
         help="Bỏ qua bước git clone/pull nếu đã có sẵn dữ liệu ở --repo-dir.",
-    )
-    parser.add_argument(
-        "--output-dir",
-        default="",
-        help="Thư mục lưu các file .md báo cáo (mặc định: <repo-dir>/reports/articles_llm).",
     )
     parser.add_argument(
         "--model",
@@ -933,17 +972,16 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    git_token = resolve_git_token(args.git_token)
-    if not args.no_push and not git_token:
+    github_token = resolve_github_token(args.github_token)
+    if not args.no_push and not github_token:
         print(
-            "LỖI: Chưa có Git token để push báo cáo lên Git.\n"
-            "Hãy truyền --git-token <TOKEN> hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN\n"
+            "LỖI: Chưa có GitHub token để push báo cáo lên GitHub.\n"
+            "Hãy truyền --github-token <TOKEN> hoặc đặt biến môi trường GITHUB_TOKEN / GH_TOKEN\n"
             "(hoặc thêm --no-push nếu chỉ muốn chạy thử local)."
         )
         return 1
 
     repo_dir = Path(args.repo_dir)
-    output_dir = Path(args.output_dir) if args.output_dir else (repo_dir / "reports" / "articles_llm")
 
     target_locales = [
         loc.strip().lower()
@@ -951,15 +989,16 @@ def main() -> int:
         if loc.strip() and loc.strip().lower() != SOURCE_LOCALE
     ]
 
-    # Clone TRƯỚC khi tạo output_dir: output mặc định nằm trong repo_dir, nếu tạo trước
+    # Clone TRƯỚC khi tạo output_dir: thư mục báo cáo nằm trong repo_dir, nếu tạo trước
     # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
     if not args.skip_pull:
-        print("[1/3] Đang pull dữ liệu mới nhất từ Git...")
+        print("[1/3] Đang pull dữ liệu mới nhất từ GitHub...")
         by_slug_dir = sync_repo(
             repo_dir=repo_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
-            git_token=git_token,
+            reports_root=args.reports_root,
+            github_token=github_token,
             sparse=True,
         )
     else:
@@ -968,6 +1007,12 @@ def main() -> int:
             print(f"Không tìm thấy {by_slug_dir}")
             return 1
 
+    output_dir, run_id = resolve_run_output_dir(
+        repo_dir=repo_dir,
+        reports_root=args.reports_root,
+        run_id=args.run_id,
+        prefix=RUN_PREFIX,
+    )
     output_dir.mkdir(parents=True, exist_ok=True)
     meta_cache_path = output_dir / "_index_state.json"
 
@@ -986,8 +1031,8 @@ def main() -> int:
         slug_files = slug_files[: args.limit]
 
     print(
-        f"[3/3] Bắt đầu audit {len(slug_files)} bài viết trên {len(target_locales)} ngôn ngữ | "
-        f"Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
+        f"[3/3] Đợt chạy: `{args.reports_root}/{run_id}` | {len(slug_files)} bài viết trên "
+        f"{len(target_locales)} ngôn ngữ | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
     )
 
     index_state: dict[str, dict[str, Any]] = {}
@@ -1002,13 +1047,13 @@ def main() -> int:
         nonlocal unpushed
         if args.no_push or unpushed == 0:
             return
-        msg = f"chore(audit-ollama): {reason} (+{unpushed} articles, total {len(index_state)})"
+        msg = f"chore(audit-ollama): {run_id} {reason} (+{unpushed} articles, total {len(index_state)})"
         if git_commit_and_push(
             repo_dir=repo_dir,
             output_dir=output_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
-            git_token=git_token,
+            github_token=github_token,
             message=msg,
             git_user_name=args.git_user_name,
             git_user_email=args.git_user_email,
@@ -1077,13 +1122,14 @@ def main() -> int:
         print("\n⚠️ Đã nhận tín hiệu dừng (Ctrl+C), đang lưu & push tiến độ hiện tại...")
         write_index_markdown(output_dir, list(index_state.values()), args.model)
         flush_git("checkpoint on interrupt")
+        print(f"Để chạy tiếp vào đúng thư mục này, chạy lại với: --run-id {run_id} (hoặc --run-id latest)")
         return 130
 
     write_index_markdown(output_dir, list(index_state.values()), args.model)
     flush_git("completed batch")
     print(
         f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
-        f"Báo cáo lưu tại: {output_dir.resolve()}"
+        f"Thư mục báo cáo: {output_dir.resolve()} (`{args.reports_root}/{run_id}`)"
     )
     return 0
 

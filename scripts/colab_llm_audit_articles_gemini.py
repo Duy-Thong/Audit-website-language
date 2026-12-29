@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """
-Gemini Flash-Lite Article Translation Auditor (Colab CPU / Local + Auto Git Push)
-=================================================================================
-Tự động `git clone` / `git pull` dữ liệu bài viết từ repo (GitHub hoặc GitLab):
+Gemini Flash-Lite Article Translation Auditor (Colab CPU / Local + Auto GitHub Push)
+====================================================================================
+Tự động `git clone` / `git pull` dữ liệu bài viết từ repo GitHub:
     https://github.com/Duy-Thong/Audit-website-language
-(sparse-checkout `data/articles/by-slug` và `reports`), lọc nhanh các trang thiếu /
+(sparse-checkout `data/articles/by-slug` và `audit-reports`), lọc nhanh các trang thiếu /
 fallback chưa dịch bằng rule (0 request), sau đó **gom cả 7 ngôn ngữ (`en`, `ja`,
 `ko`, `zh`, `fr`, `de`, `es`) của 1 bài viết vào chung 1 request** gửi lên Gemini API:
   - Model chính: `gemini-3.5-flash-lite` (1M context, 65k output)
   - Tự động fallback sang `gemini-3.1-flash-lite` khi hết quota / gặp 429 liên tiếp
   - Tự kiểm soát tốc độ mặc định 12 RPM (~5s/request) + exponential backoff khi gặp 429/503
-  - Xuất **1 file Markdown báo cáo dạng bảng cho mỗi bài viết** kèm `INDEX.md` tổng hợp
-  - **Tự động commit & push trực tiếp lên Git** bằng token (`GIT_TOKEN` / `GITLAB_TOKEN` /
-    `GITHUB_TOKEN`) định kỳ mỗi `--push-every` bài và khi kết thúc/tạm dừng — KHÔNG cần
-    mount Google Drive; chạy lại trên session mới tự động resume từ Git.
+  - Xuất báo cáo vào **folder riêng có subfolder theo thời gian chạy (giờ VN UTC+7)**:
+    `audit-reports/gemini_YYYYMMDD_HHMMSS/<slug>.md` và `INDEX.md`
+  - **Tự động commit & push trực tiếp lên GitHub** bằng `GITHUB_TOKEN` định kỳ mỗi
+    `--push-every` bài và khi kết thúc/tạm dừng — KHÔNG cần mount Google Drive.
+  - Muốn chạy tiếp vào đúng subfolder gần nhất sau khi tạm dừng: truyền `--run-id latest`.
 
 -----------------------------------------------------------------------------
 CÁCH CHẠY TRÊN GOOGLE COLAB (Chỉ cần CPU thường, không cần GPU)
@@ -21,31 +22,28 @@ CÁCH CHẠY TRÊN GOOGLE COLAB (Chỉ cần CPU thường, không cần GPU)
 # Cell 1: Cài thư viện
 !pip -q install -U google-genai
 
-# Cell 2: Đặt GEMINI_API_KEY và GIT_TOKEN (khuyên lưu trong Colab Secrets)
+# Cell 2: Đặt GEMINI_API_KEY và GITHUB_TOKEN (khuyên lưu trong Colab Secrets)
 import os
 try:
     from google.colab import userdata
     os.environ["GEMINI_API_KEY"] = userdata.get("GEMINI_API_KEY")
-    # Dùng 1 trong các tên: GIT_TOKEN, GITLAB_TOKEN, GITHUB_TOKEN
-    os.environ["GIT_TOKEN"] = userdata.get("GIT_TOKEN")
+    os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
 except Exception:
     os.environ["GEMINI_API_KEY"] = "PASTE_YOUR_GEMINI_API_KEY_HERE"
-    os.environ["GIT_TOKEN"] = "PASTE_YOUR_GIT_TOKEN_HERE"
+    os.environ["GITHUB_TOKEN"] = "PASTE_YOUR_GITHUB_TOKEN_HERE"
 
 # Cell 3: Tải script mới nhất từ repo (nếu chưa có)
 # !wget -q -O colab_llm_audit_articles_gemini.py \
 #   https://raw.githubusercontent.com/Duy-Thong/Audit-website-language/main/scripts/colab_llm_audit_articles_gemini.py
 
-# Cell 4: Chạy thử 5 bài đầu tiên và push thẳng lên Git
+# Cell 4: Chạy thử 5 bài đầu tiên (tạo subfolder mới audit-reports/gemini_YYYYMMDD_HHMMSS/ và push lên GitHub)
 !python3 colab_llm_audit_articles_gemini.py --limit 5
 
-# Cell 5: Chạy toàn bộ repo (tự resume từ Git, tự commit & push mỗi 10 bài)
+# Cell 5: Chạy toàn bộ repo (tự commit & push mỗi 10 bài)
 !python3 colab_llm_audit_articles_gemini.py --push-every 10
 
-# (Tùy chọn) Nếu dùng repo GitLab:
-# !python3 colab_llm_audit_articles_gemini.py \
-#     --repo-url https://gitlab.com/<user>/<repo>.git \
-#     --git-branch main
+# (Tùy chọn) Nếu bị dừng giữa chừng do hết quota ngày / ngắt Colab, chạy tiếp vào đúng subfolder vừa tạo:
+# !python3 colab_llm_audit_articles_gemini.py --run-id latest --push-every 10
 """
 
 from __future__ import annotations
@@ -58,7 +56,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, urlsplit, urlunsplit
@@ -69,6 +67,9 @@ from google.genai import types
 REPO_URL = "https://github.com/Duy-Thong/Audit-website-language.git"
 BASE_SITE_URL = "https://v3-deepculture.vercel.app"
 SOURCE_LOCALE = "vi"
+DEFAULT_REPORTS_ROOT = "audit-reports"
+RUN_PREFIX = "gemini"
+VN_TZ = timezone(timedelta(hours=7))
 
 DEFAULT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 DEFAULT_TARGET_LOCALES = ["en", "ja", "ko", "zh", "fr", "de", "es"]
@@ -123,11 +124,13 @@ class RateLimiter:
         self._last_ts = time.monotonic()
 
 
-def resolve_git_token(cli_token: str = "") -> str:
+def now_vn() -> datetime:
+    return datetime.now(VN_TZ)
+
+
+def resolve_github_token(cli_token: str = "") -> str:
     for val in (
         cli_token,
-        os.environ.get("GIT_TOKEN", ""),
-        os.environ.get("GITLAB_TOKEN", ""),
         os.environ.get("GITHUB_TOKEN", ""),
         os.environ.get("GH_TOKEN", ""),
     ):
@@ -136,17 +139,16 @@ def resolve_git_token(cli_token: str = "") -> str:
     return ""
 
 
-def build_auth_repo_url(repo_url: str, git_token: str) -> str:
-    """Chèn token vào HTTPS URL cho cả GitLab (oauth2) và GitHub (x-access-token)."""
-    if not git_token:
+def build_github_auth_url(repo_url: str, github_token: str) -> str:
+    """Chèn GitHub PAT vào HTTPS URL bằng x-access-token."""
+    if not github_token:
         return repo_url
     parsed = urlsplit(repo_url)
     if parsed.scheme not in ("http", "https"):
         return repo_url
     host = parsed.netloc.split("@")[-1]
-    username = "oauth2" if "gitlab" in host.lower() else "x-access-token"
-    encoded_token = quote(git_token, safe="")
-    return urlunsplit((parsed.scheme, f"{username}:{encoded_token}@{host}", parsed.path, parsed.query, parsed.fragment))
+    encoded_token = quote(github_token, safe="")
+    return urlunsplit((parsed.scheme, f"x-access-token:{encoded_token}@{host}", parsed.path, parsed.query, parsed.fragment))
 
 
 def redact_secrets(text: str, secrets: list[str] | None) -> str:
@@ -191,12 +193,14 @@ def sync_repo(
     repo_dir: Path,
     repo_url: str,
     branch: str,
-    git_token: str = "",
+    reports_root: str = DEFAULT_REPORTS_ROOT,
+    github_token: str = "",
     sparse: bool = True,
 ) -> Path:
-    """Clone hoặc pull bản mới nhất từ Git (sparse-checkout data/articles/by-slug và reports)."""
-    auth_url = build_auth_repo_url(repo_url, git_token)
-    secrets = [git_token] if git_token else []
+    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout data/articles/by-slug và reports_root)."""
+    auth_url = build_github_auth_url(repo_url, github_token)
+    secrets = [github_token] if github_token else []
+    clean_root = reports_root.strip("/")
 
     if not (repo_dir / ".git").exists():
         repo_dir.parent.mkdir(parents=True, exist_ok=True)
@@ -216,17 +220,17 @@ def sync_repo(
                 ],
                 secrets=secrets,
             )
-            # Chỉ truyền thư mục vào sparse-checkout (cone mode không nhận file lẻ).
-            # Kéo kèm `reports` để tự động resume tiến độ từ Git và push báo cáo sạch sẽ.
-            run_cmd(
-                ["git", "sparse-checkout", "set", "data/articles/by-slug", "reports"],
-                cwd=repo_dir,
-            )
+            sparse_dirs = ["data/articles/by-slug"]
+            if clean_root:
+                sparse_dirs.append(clean_root)
+            run_cmd(["git", "sparse-checkout", "set", *sparse_dirs], cwd=repo_dir)
         else:
             run_cmd(["git", "clone", "--depth", "1", "--branch", branch, auth_url, str(repo_dir)], secrets=secrets)
         # Xóa token khỏi .git/config để không lưu plaintext trên đĩa
         run_cmd(["git", "remote", "set-url", "origin", repo_url], cwd=repo_dir)
     else:
+        if sparse and clean_root:
+            run_cmd(["git", "sparse-checkout", "add", clean_root], cwd=repo_dir, check=False, capture=True)
         run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets)
 
     by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
@@ -235,17 +239,41 @@ def sync_repo(
     return by_slug_dir
 
 
+def resolve_run_output_dir(
+    repo_dir: Path,
+    reports_root: str,
+    run_id: str,
+    prefix: str = RUN_PREFIX,
+) -> tuple[Path, str]:
+    """Tạo hoặc chọn subfolder theo thời gian chạy trong <repo_dir>/<reports_root>/."""
+    root_dir = repo_dir / reports_root.strip("/")
+    rid = run_id.strip()
+    if rid.lower() == "latest":
+        if root_dir.exists():
+            candidates = sorted(
+                p.name for p in root_dir.iterdir() if p.is_dir() and p.name.startswith(f"{prefix}_")
+            )
+            if candidates:
+                chosen = candidates[-1]
+                return root_dir / chosen, chosen
+        rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
+        return root_dir / rid, rid
+    if not rid:
+        rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
+    return root_dir / rid, rid
+
+
 def git_commit_and_push(
     repo_dir: Path,
     output_dir: Path,
     repo_url: str,
     branch: str,
-    git_token: str,
+    github_token: str,
     message: str,
     git_user_name: str,
     git_user_email: str,
 ) -> bool:
-    """Commit toàn bộ báo cáo trong output_dir và push thẳng lên Git (không cần Drive)."""
+    """Commit toàn bộ báo cáo trong output_dir và push thẳng lên GitHub."""
     if not (repo_dir / ".git").exists():
         print("  ! Bỏ qua git push: không tìm thấy .git trong --repo-dir.")
         return False
@@ -254,13 +282,13 @@ def git_commit_and_push(
         rel_out = output_dir.resolve().relative_to(repo_dir.resolve())
     except ValueError:
         print(
-            f"  ! Bỏ qua git push: --output-dir ({output_dir.resolve()}) "
+            f"  ! Bỏ qua git push: thư mục báo cáo ({output_dir.resolve()}) "
             f"phải nằm bên trong --repo-dir ({repo_dir.resolve()})."
         )
         return False
 
-    secrets = [git_token] if git_token else []
-    auth_url = build_auth_repo_url(repo_url, git_token)
+    secrets = [github_token] if github_token else []
+    auth_url = build_github_auth_url(repo_url, github_token)
 
     run_cmd(["git", "config", "user.name", git_user_name], cwd=repo_dir, capture=True)
     run_cmd(["git", "config", "user.email", git_user_email], cwd=repo_dir, capture=True)
@@ -812,27 +840,27 @@ def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], mod
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Pull repo Audit-website-language, dùng Gemini 3.5/3.1 Flash-Lite xuất báo cáo .md từng bài viết và push thẳng lên Git."
+        description="Pull repo Audit-website-language, dùng Gemini 3.5/3.1 Flash-Lite xuất báo cáo .md vào subfolder theo thời gian chạy và push thẳng lên GitHub."
     )
     parser.add_argument(
         "--repo-url",
         default=REPO_URL,
-        help=f"URL repo GitHub/GitLab (mặc định: {REPO_URL}).",
+        help=f"URL repo GitHub (mặc định: {REPO_URL}).",
     )
     parser.add_argument(
         "--repo-dir",
         default="./Audit-website-language",
-        help="Thư mục clone/pull repo Git (mặc định: ./Audit-website-language).",
+        help="Thư mục clone/pull repo GitHub (mặc định: ./Audit-website-language).",
     )
     parser.add_argument(
         "--git-branch",
         default="main",
-        help="Nhánh Git để pull & push báo cáo (mặc định: main).",
+        help="Nhánh GitHub để pull & push báo cáo (mặc định: main).",
     )
     parser.add_argument(
-        "--git-token",
+        "--github-token",
         default="",
-        help="Personal Access Token cho GitLab/GitHub (hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN).",
+        help="GitHub Personal Access Token (hoặc đặt biến môi trường GITHUB_TOKEN / GH_TOKEN).",
     )
     parser.add_argument(
         "--git-user-name",
@@ -845,25 +873,33 @@ def parse_args() -> argparse.Namespace:
         help="Email tác giả git commit.",
     )
     parser.add_argument(
+        "--reports-root",
+        default=DEFAULT_REPORTS_ROOT,
+        help=f"Thư mục gốc riêng chứa các đợt báo cáo trong repo (mặc định: {DEFAULT_REPORTS_ROOT}).",
+    )
+    parser.add_argument(
+        "--run-id",
+        default="",
+        help=(
+            "Tên subfolder cho đợt chạy (mặc định bỏ trống: tự tạo mới theo giờ VN `gemini_YYYYMMDD_HHMMSS`). "
+            "Truyền `latest` để chạy tiếp vào subfolder gần nhất, hoặc truyền tên cụ thể để resume."
+        ),
+    )
+    parser.add_argument(
         "--push-every",
         type=int,
         default=10,
-        help="Tự động commit & push lên Git sau mỗi N bài mới (mặc định: 10; 0 = chỉ push 1 lần lúc xong).",
+        help="Tự động commit & push lên GitHub sau mỗi N bài mới (mặc định: 10; 0 = chỉ push 1 lần lúc xong).",
     )
     parser.add_argument(
         "--no-push",
         action="store_true",
-        help="Không tự động commit & push lên Git (chỉ dùng khi test local).",
+        help="Không tự động commit & push lên GitHub (chỉ dùng khi test local).",
     )
     parser.add_argument(
         "--skip-pull",
         action="store_true",
         help="Bỏ qua bước git clone/pull nếu đã có sẵn dữ liệu ở --repo-dir.",
-    )
-    parser.add_argument(
-        "--output-dir",
-        default="",
-        help="Thư mục lưu các file .md báo cáo (mặc định: <repo-dir>/reports/articles_gemini).",
     )
     parser.add_argument(
         "--models",
@@ -925,11 +961,11 @@ def main() -> int:
         print("LỖI: Chưa thiết lập biến môi trường GEMINI_API_KEY.")
         return 1
 
-    git_token = resolve_git_token(args.git_token)
-    if not args.no_push and not git_token:
+    github_token = resolve_github_token(args.github_token)
+    if not args.no_push and not github_token:
         print(
-            "LỖI: Chưa có Git token để push báo cáo lên Git.\n"
-            "Hãy truyền --git-token <TOKEN> hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN\n"
+            "LỖI: Chưa có GitHub token để push báo cáo lên GitHub.\n"
+            "Hãy truyền --github-token <TOKEN> hoặc đặt biến môi trường GITHUB_TOKEN / GH_TOKEN\n"
             "(hoặc thêm --no-push nếu chỉ muốn chạy thử local)."
         )
         return 1
@@ -942,17 +978,17 @@ def main() -> int:
     ]
 
     repo_dir = Path(args.repo_dir)
-    output_dir = Path(args.output_dir) if args.output_dir else (repo_dir / "reports" / "articles_gemini")
 
-    # Clone TRƯỚC khi tạo output_dir: output mặc định nằm trong repo_dir, nếu tạo trước
+    # Clone TRƯỚC khi tạo output_dir: thư mục báo cáo nằm trong repo_dir, nếu tạo trước
     # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
     if not args.skip_pull:
-        print("[1/2] Đang pull dữ liệu mới nhất từ Git...")
+        print("[1/2] Đang pull dữ liệu mới nhất từ GitHub...")
         by_slug_dir = sync_repo(
             repo_dir=repo_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
-            git_token=git_token,
+            reports_root=args.reports_root,
+            github_token=github_token,
             sparse=True,
         )
     else:
@@ -961,6 +997,12 @@ def main() -> int:
             print(f"Không tìm thấy {by_slug_dir}")
             return 1
 
+    output_dir, run_id = resolve_run_output_dir(
+        repo_dir=repo_dir,
+        reports_root=args.reports_root,
+        run_id=args.run_id,
+        prefix=RUN_PREFIX,
+    )
     output_dir.mkdir(parents=True, exist_ok=True)
     meta_cache_path = output_dir / "_index_state.json"
 
@@ -975,8 +1017,9 @@ def main() -> int:
 
     auditor = GeminiAuditorClient(api_key=api_key, models=models, rpm=args.rpm)
     print(
-        f"[2/2] Bắt đầu audit {len(slug_files)} bài viết (gom {len(target_locales)} ngôn ngữ/request) | "
-        f"Models: {models} | Rate limit: {args.rpm} RPM | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
+        f"[2/2] Đợt chạy: `{args.reports_root}/{run_id}` | {len(slug_files)} bài viết "
+        f"(gom {len(target_locales)} ngôn ngữ/request) | Models: {models} | "
+        f"Rate limit: {args.rpm} RPM | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
     )
 
     index_state: dict[str, dict[str, Any]] = {}
@@ -991,13 +1034,13 @@ def main() -> int:
         nonlocal unpushed
         if args.no_push or unpushed == 0:
             return
-        msg = f"chore(audit-gemini): {reason} (+{unpushed} articles, total {len(index_state)})"
+        msg = f"chore(audit-gemini): {run_id} {reason} (+{unpushed} articles, total {len(index_state)})"
         if git_commit_and_push(
             repo_dir=repo_dir,
             output_dir=output_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
-            git_token=git_token,
+            github_token=github_token,
             message=msg,
             git_user_name=args.git_user_name,
             git_user_email=args.git_user_email,
@@ -1068,12 +1111,16 @@ def main() -> int:
         print(f"\n⚠️ TẠM DỪNG DO HẾT QUOTA: {exc}")
         write_index_markdown(output_dir, list(index_state.values()), models)
         flush_git("checkpoint before quota pause")
-        print(f"Đã lưu & push tiến độ ({processed} bài mới). Số request đã dùng: {auditor.requests_by_model}")
+        print(
+            f"Đã lưu & push tiến độ ({processed} bài mới) vào `{args.reports_root}/{run_id}`.\n"
+            f"Để chạy tiếp vào đúng thư mục này, chạy lại với: --run-id {run_id} (hoặc --run-id latest)"
+        )
         return 2
     except KeyboardInterrupt:
         print("\n⚠️ Đã nhận tín hiệu dừng (Ctrl+C), đang lưu & push tiến độ hiện tại...")
         write_index_markdown(output_dir, list(index_state.values()), models)
         flush_git("checkpoint on interrupt")
+        print(f"Để chạy tiếp vào đúng thư mục này, chạy lại với: --run-id {run_id} (hoặc --run-id latest)")
         return 130
 
     write_index_markdown(output_dir, list(index_state.values()), models)
@@ -1081,7 +1128,7 @@ def main() -> int:
     print(
         f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
         f"Số request theo model: {auditor.requests_by_model}. "
-        f"Báo cáo lưu tại: {output_dir.resolve()}"
+        f"Thư mục báo cáo: {output_dir.resolve()} (`{args.reports_root}/{run_id}`)"
     )
     return 0
 
