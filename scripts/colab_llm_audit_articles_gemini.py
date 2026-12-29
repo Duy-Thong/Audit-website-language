@@ -254,10 +254,10 @@ def resolve_run_output_dir(
     run_id: str,
     prefix: str = RUN_PREFIX,
 ) -> tuple[Path, str]:
-    """Tạo hoặc chọn subfolder theo thời gian chạy trong <repo_dir>/<reports_root>/."""
+    """Dùng lại subfolder lần đầu chạy (mặc định 'latest'); chỉ tạo subfolder mới khi chưa có hoặc run_id='new'."""
     root_dir = repo_dir / reports_root.strip("/")
     rid = run_id.strip()
-    if rid.lower() == "latest":
+    if not rid or rid.lower() in ("latest", "auto"):
         if root_dir.exists():
             candidates = sorted(
                 p.name for p in root_dir.iterdir() if p.is_dir() and p.name.startswith(f"{prefix}_")
@@ -267,7 +267,7 @@ def resolve_run_output_dir(
                 return root_dir / chosen, chosen
         rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
         return root_dir / rid, rid
-    if not rid:
+    if rid.lower() == "new":
         rid = f"{prefix}_{now_vn().strftime('%Y%m%d_%H%M%S')}"
     return root_dir / rid, rid
 
@@ -1237,10 +1237,10 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--run-id",
-        default="",
+        default="latest",
         help=(
-            "Tên subfolder cho đợt chạy (mặc định bỏ trống: tự tạo mới theo giờ VN `gemini_YYYYMMDD_HHMMSS`). "
-            "Truyền `latest` để chạy tiếp vào subfolder gần nhất, hoặc truyền tên cụ thể để resume."
+            "Tên subfolder đợt chạy (mặc định `latest`: dùng lại subfolder lần đầu chạy, chưa có thì tạo mới theo giờ VN `gemini_YYYYMMDD_HHMMSS`). "
+            "Truyền `new` để tạo subfolder mới."
         ),
     )
     parser.add_argument(
@@ -1443,7 +1443,7 @@ def main() -> int:
             rel_md = task["rel_md"]
             md_path = output_dir / rel_md
 
-            if md_path.exists() and not args.force and rel_md in index_state:
+            if md_path.exists() and not args.force:
                 print(f"  [{i}/{len(tasks)}] Bỏ qua (đã có): {rel_md}")
                 continue
 
