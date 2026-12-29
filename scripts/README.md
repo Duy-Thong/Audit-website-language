@@ -28,21 +28,21 @@ python3 scripts/extract_articles.py
 
 ---
 
-## 2. Nhóm 2 Script AI Audit Độc lập (`i18n` + `functional` + `articles`)
+## 2. Nhóm AI Audit Toàn Website (`i18n` + `functional` + `articles`)
 
-| # | Script | Mục đích | Đầu vào (sparse-checkout bằng `GITHUB_TOKEN`) | Đầu ra (tự push lên GitHub) |
-|---|---|---|---|---|
-| 6 | `colab_llm_audit_articles_gemini.py` | Audit toàn site bằng **Gemini API** (`gemini-3.5-flash-lite` → auto fallback `gemini-3.1-flash-lite`), gom 7 ngôn ngữ/request, 12 RPM + backoff. Chạy CPU thường. | `data/i18n/`, `data/functional/by-slug/`, `data/articles/by-slug/` | `audit-reports/gemini_YYYYMMDD_HHMMSS/` (`INDEX.md`, `i18n/`, `functional/`, `articles/`) |
-| 7 | `colab_llm_audit_articles.py` | Audit toàn site bằng **Ollama Local LLM** (`--model auto`: `qwen2.5:32b`/`14b`/`7b` theo VRAM). Chạy GPU T4 / L4 / A100. | `data/i18n/`, `data/functional/by-slug/`, `data/articles/by-slug/` | `audit-reports/ollama_YYYYMMDD_HHMMSS/` (`INDEX.md`, `i18n/`, `functional/`, `articles/`) |
+| # | File | Mục đích | Đầu ra (tự push lên GitHub) |
+|---|---|---|---|
+| 6 | `colab_audit_gemini.ipynb` | **Notebook Colab tự chứa 100% code (upload thẳng lên Colab, chạy tốt cả khi repo Private)** — dùng Gemini API (`gemini-3.5-flash-lite` → `3.1-flash-lite`), CPU thường, chỉ 1 ô bấm ▶ Play. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
+| 7 | `colab_audit_ollama.ipynb` | **Notebook Colab tự chứa 100% code (upload thẳng lên Colab, chạy tốt cả khi repo Private)** — dùng Ollama Local LLM trên GPU T4 / L4 / A100 (`--model auto`). | `audit-reports/ollama_YYYYMMDD_HHMMSS/` |
+| 8 | `colab_llm_audit_articles_gemini.py` | Bản CLI chạy local/terminal cho Gemini API. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
+| 9 | `colab_llm_audit_articles.py` | Bản CLI chạy local/terminal cho Ollama. | `audit-reports/ollama_YYYYMMDD_HHMMSS/` |
 
-### Cách chạy 1 — Google Colab (hoạt động cả khi repo Private)
-1. Bật `GITHUB_TOKEN` (và `GEMINI_API_KEY` nếu dùng bản Gemini) trong **Colab Secrets** (biểu tượng chìa khóa bên trái).
-2. Cài thư viện ở Cell 1:
-   - Bản Gemini: `!pip -q install -U google-genai`
-   - Bản Ollama (bật GPU T4/L4/A100): cài & bật `ollama serve` (xem hướng dẫn đầu file `colab_llm_audit_articles.py`).
-3. Cell 2: **dán thẳng toàn bộ file `.py` vào cell rồi bấm ▶ Run** (script tự đọc Colab Secrets, tự clone/pull repo bằng `GITHUB_TOKEN` và tự push kết quả định kỳ lên GitHub).
+### Cách 1 — Google Colab (Upload trực tiếp file `.ipynb`, hoạt động cả khi repo Private)
+1. Trên Colab chọn **File → Upload notebook**, chọn `scripts/colab_audit_gemini.ipynb` (CPU thường) hoặc `scripts/colab_audit_ollama.ipynb` (bật GPU).
+2. Bật `GITHUB_TOKEN` (và `GEMINI_API_KEY` cho bản Gemini) trong **Colab Secrets** (biểu tượng chìa khóa bên trái).
+3. Chọn `MODE` (`new_run` / `resume_latest`) & `SCOPE` (`all`) rồi bấm **▶ Play** — toàn bộ code nằm sẵn bên trong file `.ipynb`, không tải raw URL nên không bao giờ lỗi khi repo Private.
 
-### Cách chạy 2 — Local / Terminal CLI
+### Cách 2 — Local / Terminal CLI
 ```bash
 # Bản Gemini API
 export GEMINI_API_KEY="..."
