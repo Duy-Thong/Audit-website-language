@@ -1,0 +1,265 @@
+{
+  "batch": 20,
+  "part": "d",
+  "articles": {
+    "van-hoa__lang-lua-van-phuc-net-dep-nghe-det-truyen-thong-giua-long-ha-noi": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+        "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Bản dịch chèn thêm tiêu đề phụ 'Van Phuc Silk Village - The Beauty of a Traditional Weaving Craft...' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+        "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+        "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Bản dịch chèn thêm tiêu đề phụ 'ヴァンフック絹織物村 - ハノイの中心部に息づく伝統的な織物の美' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+        "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+        "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Bản dịch chèn thêm tiêu đề phụ '반푹 비단 마을 - 하노이 중심부에 이어지는 전통 직조의 아름다움' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+        "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+        "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Bản dịch chèn thêm tiêu đề phụ '万福丝绸村——河内市中心的传统织造之美' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+        "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+      }
+    ],
+    "van-hoa__lang-nghe-bat-trang": [
+      {
+        "locale": "en",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Nghề gốm Bát Tràng",
+        "target_text": "Bat Trang Craft Village",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'Nghề gốm Bát Tràng' thành 'Bat Trang Craft Village' (Làng nghề Bát Tràng), làm mất yếu tố 'gốm' (pottery/ceramics).",
+        "suggestion": "Đổi thành 'Bat Trang Pottery Craft' hoặc 'Bat Trang Ceramics Craft'."
+      },
+      {
+        "locale": "ja",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Nghề gốm Bát Tràng",
+        "target_text": "バッチャン工芸村",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'Nghề gốm Bát Tràng' thành 'バッチャン工芸村' (Làng nghề Bát Tràng), thiếu yếu tố 'gốm' (陶芸/焼き物).",
+        "suggestion": "Đổi thành 'バッチャン陶芸' hoặc 'バッチャン焼の伝統工芸'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, blocks[4..22]",
+        "vi_text": "Bát Tràng",
+        "target_text": "h1: 밧짱 / blocks[4..19]: 바트짱 / blocks[20,22]: 박짱",
+        "severity": "MEDIUM",
+        "error_type": "inconsistent_terminology",
+        "reason": "Phiên âm địa danh 'Bát Tràng' không nhất quán trong cùng một bài viết với 3 cách viết khác nhau (밧짱, 바트짱, 박짱).",
+        "suggestion": "Thống nhất dùng một cách phiên âm chuẩn (ví dụ '밧짱')."
+      },
+      {
+        "locale": "zh",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Nghề gốm Bát Tràng",
+        "target_text": "八场村",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'Nghề gốm Bát Tràng' thành '八场村' (Làng Bát Tràng), bỏ sót hoàn toàn nghĩa 'nghề gốm'.",
+        "suggestion": "Đổi thành '八场制陶工艺' hoặc '八场陶瓷工艺'."
+      },
+      {
+        "locale": "zh",
+        "field": "description, headings[1..4], blocks[4..19]",
+        "vi_text": "Bát Tràng; Bồ Bát",
+        "target_text": "Bat Trang 陶瓷...; 来自 Bồ Bát 地区",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Chữ Latin 'Bat Trang' và chữ Việt có dấu 'Bồ Bát' bị sót giữa câu tiếng Trung, trong khi title/h1 và blocks[20,22] lại dùng '八场'.",
+        "suggestion": "Thống nhất dịch thành '八场' và '蒲拔' (Bồ Bát)."
+      }
+    ],
+    "van-hoa__lang-nghe-cham-khac-bac-dong-xam": [],
+    "van-hoa__lang-nghe-det-chieu-coi-nga-son-net-son-van-hoa-xu-thanh": [
+      {
+        "locale": "ja",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Nga Sơn",
+        "target_text": "ナーソン村のイグサ筵織り職人村：タインホア地方の文化的輝き",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Phiên âm sai địa danh 'Nga Sơn' thành 'ナーソン' (Na Son), không khớp với 'ガーソン' (Ga Son) dùng ở các đoạn thân bài.",
+        "suggestion": "Sửa 'ナーソン' thành 'ガーソン'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[21]",
+        "vi_text": "nghề dệt chiếu cói Nga Sơn... sản phẩm cói Nga Sơn",
+        "target_text": "ガマのござ織りのガーソン村... 地元のガマから... ガーソン村のガマ製品",
+        "severity": "MEDIUM",
+        "error_type": "wrong_term",
+        "reason": "Đoạn cuối đổi từ 'イグサ' (cói/lác) sang 'ガマ' (cỏ nến/bồ hoàng - loài thực vật khác) và đổi văn phong sang です/ます.",
+        "suggestion": "Thống nhất dùng 'イグサ' (hoặc 'イグサ筵') như các đoạn trên."
+      },
+      {
+        "locale": "zh",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Nga Sơn",
+        "target_text": "娥山蒲草席编织村：清化沿海地区的文化瑰宝",
+        "severity": "MEDIUM",
+        "error_type": "inconsistent_terminology",
+        "reason": "Dùng '娥山' ở tiêu đề nhưng toàn bộ phần description và thân bài lại dùng '俄山' (và các xã 俄清、俄新、俄莲...).",
+        "suggestion": "Thống nhất dùng '俄山' hoặc '娥山' xuyên suốt cả bài."
+      }
+    ],
+    "van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung": [
+      {
+        "locale": "en",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "severity": "HIGH",
+        "error_type": "untranslated_field",
+        "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Anh dù toàn bộ thân bài đã dịch.",
+        "suggestion": "Dịch thành 'Indigo in the Borderlands - Upstream to Discover the Beauty of the Nung People'."
+      },
+      {
+        "locale": "ja",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "severity": "HIGH",
+        "error_type": "untranslated_field",
+        "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Nhật dù toàn bộ thân bài đã dịch.",
+        "suggestion": "Dịch thành '辺境の藍色――ヌン族の美を訪ねる逆流の旅'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "severity": "HIGH",
+        "error_type": "untranslated_field",
+        "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Hàn dù toàn bộ thân bài đã dịch.",
+        "suggestion": "Dịch thành '국경 너머의 남색 - 눙족의 아름다움을 찾아 거슬러 올라가는 여정'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, blocks[0], blocks[3]",
+        "vi_text": "Lạng Sơn",
+        "target_text": "랑선",
+        "severity": "MEDIUM",
+        "error_type": "encoding_error",
+        "reason": "Tên tỉnh 'Lạng Sơn' dùng ký tự Hangul Jamo tách rời (U+1105 U+1161...) thay vì âm tiết Hangul ghép chuẩn '랑선'.",
+        "suggestion": "Chuẩn hóa Unicode thành '랑선'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+        "target_text": "headings: 11 (thừa '주변 장소', 'Khu di tích...'); blocks: 35 (thừa blocks[33..34])",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Thừa mục '주변 장소' (Địa điểm lân cận) và tên di tích tiếng Việt chưa dịch 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn' ở cuối headings và blocks.",
+        "suggestion": "Xóa 2 phần tử thừa ở cuối hoặc bổ sung/dịch đồng bộ với bản gốc."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[31..32]",
+        "vi_text": "hát Then, hát Sli",
+        "target_text": "Then 노래와 Sli 노래; Sli 노래",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ Latin 'Then', 'Sli' trong câu tiếng Hàn dù các đoạn trên (blocks[15,19]) đã phiên âm thành '뗀', '슬리'.",
+        "suggestion": "Thống nhất dùng '뗀 노래', '슬리 노래'."
+      },
+      {
+        "locale": "zh",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+        "severity": "HIGH",
+        "error_type": "untranslated_field",
+        "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Trung dù toàn bộ thân bài đã dịch.",
+        "suggestion": "Dịch thành '边远之地的蓝靛色——逆流探寻侬族之美'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+        "target_text": "headings: 11 (thừa '附近地点', 'Khu di tích...'); blocks: 35 (thừa blocks[33..34])",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Thừa mục '附近地点' (Địa điểm lân cận) và tên di tích tiếng Việt chưa dịch 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn' ở cuối headings và blocks.",
+        "suggestion": "Xóa 2 phần tử thừa ở cuối hoặc bổ sung/dịch đồng bộ với bản gốc."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[24]",
+        "vi_text": "vịt quay nhồi lá và quả mắc mật",
+        "target_text": "填叶烤鸭和木鳖果",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'quả mắc mật' (Clausena indica, gia vị đặc trưng vùng cao) thành '木鳖果' (quả gấc, Momordica cochinchinensis).",
+        "suggestion": "Sửa '木鳖果' thành '黄皮果/麻密果（mắc mật）'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[13, 19, 31, 32]",
+        "vi_text": "ông Pựt, bà Then; hát Sli; Lồng Tồng",
+        "target_text": "Pựt公、Then婆; Sli对唱; Lồng Tồng节",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót nhiều từ tiếng Việt có dấu ('Pựt', 'Lồng Tồng', 'mắc', 'mật') và chữ Latin ('Then', 'Sli') giữa câu tiếng Trung.",
+        "suggestion": "Phiên âm hoặc dịch sang chữ Hán kèm chú thích nếu cần."
+      },
+      {
+        "locale": "fr",
+        "field": "headings, blocks",
+        "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+        "target_text": "headings: 11 (thừa 'LIEUX À PROXIMITÉ', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('LIEUX À PROXIMITÉ' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+        "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+      },
+      {
+        "locale": "de",
+        "field": "headings, blocks",
+        "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+        "target_text": "headings: 11 (thừa 'ORTE IN DER NÄHE', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('ORTE IN DER NÄHE' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+        "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+      },
+      {
+        "locale": "es",
+        "field": "headings, blocks",
+        "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+        "target_text": "headings: 11 (thừa 'LUGARES CERCANOS', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('LUGARES CERCANOS' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+        "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+      }
+    ]
+  }
+}

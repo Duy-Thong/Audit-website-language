@@ -1,0 +1,286 @@
+{
+  "batch": 21,
+  "part": "a",
+  "articles": {
+    "van-hoa__lao-cai__ban-cat-cat": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm phường Sa Pa khoảng 2–3 km",
+        "target_text": "사파 중심지에서 약 23km 떨어져 있습니다.",
+        "severity": "HIGH",
+        "error_type": "WRONG_NUMBER",
+        "reason": "Mất dấu gạch ngang khiến khoảng cách \"2–3 km\" bị dịch sai thành \"23km\".",
+        "suggestion": "사파 중심지에서 약 2~3km 떨어져 있습니다."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "Đời sống truyền thống của cộng đồng gắn với trồng lúa, ngô, chăn nuôi và các nghề thủ công.",
+        "target_text": "社区的傳統生活与种植水稻、玉米、畜牧以及各种手工艺紧密相连。",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Lẫn chữ Hán phồn thể \"傳統\" trong văn bản tiếng Trung giản thể.",
+        "suggestion": "社区的传统生活与种植水稻、玉米、畜牧以及各种手工艺紧密相连。"
+      }
+    ],
+    "van-hoa__lao-cai__bao-an-thien-tu": [
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "Khi trời quang, từ khu vực thiền tự có thể cảm nhận rõ không gian núi cao rộng mở",
+        "target_text": "Par temps clair, depuis la zone du thiền tự, on perçoit nettement l'ouverture de l'espace de haute montagne",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"thiền tự\" (danh từ chung) chưa dịch sang tiếng Pháp.",
+        "suggestion": "Par temps clair, depuis la zone du temple zen, on perçoit nettement l'ouverture de l'espace de haute montagne"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "Năm 2019, thiền tự từng là điểm dừng trong hành trình chiêm bái quần thể tâm linh Fansipan",
+        "target_text": "En 2019, le thiền tự a été une halte du parcours de pèlerinage du complexe spirituel de Fansipan",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"thiền tự\" (danh từ chung) chưa dịch sang tiếng Pháp.",
+        "suggestion": "En 2019, le temple zen a été une halte du parcours de pèlerinage du complexe spirituel de Fansipan"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "Khi trời quang, từ khu vực thiền tự có thể cảm nhận rõ không gian núi cao rộng mở",
+        "target_text": "Bei klarem Himmel ist vom Bereich des Thiền Tự aus der weite Raum der Hochgebirgswelt deutlich zu spüren",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"Thiền Tự\" (danh từ chung) chưa dịch sang tiếng Đức.",
+        "suggestion": "Bei klarem Himmel ist vom Bereich des Zen-Tempels aus der weite Raum der Hochgebirgswelt deutlich zu spüren"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "Năm 2019, thiền tự từng là điểm dừng trong hành trình chiêm bái quần thể tâm linh Fansipan",
+        "target_text": "Im Jahr 2019 war das Thiền Tự eine Station auf dem Pilgerweg durch das spirituelle Ensemble des Fansipan",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"Thiền Tự\" (danh từ chung) chưa dịch sang tiếng Đức.",
+        "suggestion": "Im Jahr 2019 war der Zen-Tempel eine Station auf dem Pilgerweg durch das spirituelle Ensemble des Fansipan"
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "Bảo An Thiền Tự, còn được gọi là Chùa Trình",
+        "target_text": "Templo zen de Bảo An, también conocida como Pagoda Trình",
+        "severity": "MEDIUM",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Templo\" là giống đực nhưng dùng tính từ giống cái \"conocida\".",
+        "suggestion": "Templo zen de Bảo An, también conocido como Pagoda Trình"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "Bảo An Thiền Tự, còn gọi là Chùa Trình",
+        "target_text": "Templo zen de Bảo An, también llamada Pagoda Trình",
+        "severity": "MEDIUM",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Templo\" là giống đực nhưng dùng tính từ giống cái \"llamada\".",
+        "suggestion": "Templo zen de Bảo An, también llamado Pagoda Trình"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "Được xây dựng trong quần thể du lịch hiện đại, Bảo An Thiền Tự nổi bật... Khi ghé thăm, du khách nên...",
+        "target_text": "Construida dentro de un complejo turístico moderno, Templo zen de Bảo An destaca... Al visitarla...",
+        "severity": "MEDIUM",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Construida\" và \"visitarla\" dùng giống cái cho danh từ giống đực \"Templo\".",
+        "suggestion": "Construido dentro de un complejo turístico moderno, Templo zen de Bảo An destaca... Al visitarlo..."
+      }
+    ],
+    "van-hoa__lao-cai__bao-tang-tinh-lao-cai": [
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "Những ngày đầu, bảo tàng chỉ có hơn mười hiện vật.",
+        "target_text": "最初，博物馆仅有十餘件文物。",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Lẫn chữ Hán phồn thể \"餘\" trong văn bản tiếng Trung giản thể.",
+        "suggestion": "最初，博物馆仅有十余件文物。"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "các cộng đồng dân tộc Mông, Dao, Tày, Giáy, Nùng, Hà Nhì, Phù Lá, Xa Phó...",
+        "target_text": "苗族、瑶族、岱依族、热依族、侬族、哈尼族、夫拉族、拉祜族等民族社区的生活。",
+        "severity": "MEDIUM",
+        "error_type": "MISTRANSLATION",
+        "reason": "Dịch sai tên dân tộc \"Xa Phó\" (nhóm địa phương của dân tộc Phù Lá) thành \"拉祜族\" (dân tộc La Hủ).",
+        "suggestion": "苗族、瑶族、岱依族、热依族、侬族、哈尼族、夫拉族、沙坡族等民族社区的生活。"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "sau khi tỉnh Lào Cai được tái lập.",
+        "target_text": "après la réétablissement de la province de Lào Cai.",
+        "severity": "LOW",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống và chính tả tiếng Pháp: \"établissement\" là giống đực và viết là \"le rétablissement\", không phải \"la réétablissement\".",
+        "suggestion": "après le rétablissement de la province de Lào Cai."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "sau khi tỉnh Lào Cai được tái lập.",
+        "target_text": "tras la restablecimiento de la provincia de Lao Cai.",
+        "severity": "MEDIUM",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"restablecimiento\" là giống đực nên phải dùng \"el\", không phải \"la\".",
+        "suggestion": "tras el restablecimiento de la provincia de Lao Cai."
+      }
+    ],
+    "van-hoa__lao-cai__bao-tang-yen-bai": [
+      {
+        "locale": "es",
+        "field": "headings[3]",
+        "vi_text": "Kiến trúc nhà sàn Thái giữa không gian bảo tàng",
+        "target_text": "Arquitectura de casa sobre pilotes tailandesa en el espacio del museo",
+        "severity": "MEDIUM",
+        "error_type": "CULTURAL_TERM",
+        "reason": "Dịch \"Thái\" (dân tộc Thái ở Việt Nam) thành \"tailandesa\" (thuộc nước Thái Lan).",
+        "suggestion": "Arquitectura de casa sobre pilotes de la etnia thái en el espacio del museo"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "Kiến trúc nhà sàn Thái giữa không gian bảo tàng",
+        "target_text": "Arquitectura de casa sobre pilotes tailandesa en el espacio del museo",
+        "severity": "MEDIUM",
+        "error_type": "CULTURAL_TERM",
+        "reason": "Dịch \"Thái\" (dân tộc Thái ở Việt Nam) thành \"tailandesa\" (thuộc nước Thái Lan).",
+        "suggestion": "Arquitectura de casa sobre pilotes de la etnia thái en el espacio del museo"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "nhà sàn truyền thống của đồng bào Thái ở Mường Lò – Nghĩa Lộ",
+        "target_text": "la casa tradicional sobre pilotes de la etnia tailandesa en Mường Lò – Nghĩa Lộ",
+        "severity": "MEDIUM",
+        "error_type": "CULTURAL_TERM",
+        "reason": "Dịch \"đồng bào Thái\" (dân tộc Thái) thành \"etnia tailandesa\" (người Thái Lan).",
+        "suggestion": "la casa tradicional sobre pilotes de la etnia thái en Mường Lò – Nghĩa Lộ"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "Bên cạnh kiến trúc mang dáng dấp nhà sàn Thái",
+        "target_text": "Además de la arquitectura inspirada en la casa tailandesa sobre pilotes",
+        "severity": "MEDIUM",
+        "error_type": "CULTURAL_TERM",
+        "reason": "Dịch \"nhà sàn Thái\" thành \"casa tailandesa\" (nhà của Thái Lan).",
+        "suggestion": "Además de la arquitectura inspirada en la casa sobre pilotes de la etnia thái"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "Bảo tàng giới thiệu nhiều hiện vật tiêu biểu như nhà sàn Thái",
+        "target_text": "El museo exhibe numerosos artefactos representativos como la casa tailandesa sobre pilotes",
+        "severity": "MEDIUM",
+        "error_type": "CULTURAL_TERM",
+        "reason": "Dịch \"nhà sàn Thái\" thành \"casa tailandesa\" (nhà của Thái Lan).",
+        "suggestion": "El museo exhibe numerosos artefactos representativos como la casa sobre pilotes de la etnia thái"
+      }
+    ],
+    "van-hoa__lao-cai__chua-cam-lo-den-doi-co": [
+      {
+        "locale": "en",
+        "field": "headings[8]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai Museum",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"tỉnh\" chưa dịch sang tiếng Anh trong tên địa điểm.",
+        "suggestion": "Lao Cai Provincial Museum"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[17]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai Museum",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót từ tiếng Việt \"tỉnh\" chưa dịch sang tiếng Anh trong tên địa điểm.",
+        "suggestion": "Lao Cai Provincial Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物館",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Nhật.",
+        "suggestion": "ラオカイ省博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[17]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物館",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Nhật.",
+        "suggestion": "ラオカイ省博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai 박물관",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Hàn.",
+        "suggestion": "라오까이성 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[17]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai 박물관",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Hàn.",
+        "suggestion": "라오까이성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物馆",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Trung.",
+        "suggestion": "老街省博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[17]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物馆",
+        "severity": "MEDIUM",
+        "error_type": "UNTRANSLATED_TERM",
+        "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Trung.",
+        "suggestion": "老街省博物馆"
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Đền Đôi Cô và Chùa Cam Lộ",
+        "target_text": "Le Temple Đôi Cô et le Pagode Cam Lộ",
+        "severity": "MEDIUM",
+        "error_type": "GRAMMAR_ERROR",
+        "reason": "Sai giống ngữ pháp tiếng Pháp: \"pagode\" là danh từ giống cái nên phải dùng \"la Pagode\", không phải \"le Pagode\".",
+        "suggestion": "Le Temple Đôi Cô et la Pagode Cam Lộ"
+      }
+    ]
+  }
+}

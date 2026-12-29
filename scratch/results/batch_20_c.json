@@ -1,0 +1,95 @@
+{
+  "batch": 20,
+  "part": "c",
+  "articles": {
+    "van-hoa__lam-dong__thanh-that-da-phuoc": [
+      {
+        "locale": "fr",
+        "field": "h1, title, blocks[4..10]",
+        "vi_text": "Thánh thất Đa Phước",
+        "target_text": "Saint-Siège de Đa Phước",
+        "severity": "MEDIUM",
+        "error_type": "terminology_error",
+        "reason": "'Thánh thất' là cơ sở thờ tự Cao Đài địa phương, nhưng bị dịch thành 'Saint-Siège' (Tòa Thánh), trùng với 'Tòa Thánh Tây Ninh' (Saint-Siège de Tây Ninh) trong cùng đoạn.",
+        "suggestion": "Temple caodaïste de Đa Phước"
+      },
+      {
+        "locale": "es",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (palacio/mansión) thành 'Đình' (casa comunal).",
+        "suggestion": "Palacio I Bảo Đại"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5], blocks[6], blocks[9]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "el Santo Sede de Tây Ninh",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: 'Sede' là danh từ giống cái nên phải dùng 'la Santa Sede'.",
+        "suggestion": "la Santa Sede de Tây Ninh"
+      }
+    ],
+    "van-hoa__lam-dong__thung-lung-tinh-yeu": [
+      {
+        "locale": "en",
+        "field": "blocks[5]",
+        "vi_text": "địa danh này được gọi là Thung lũng Hòa Bình.",
+        "target_text": "this place was called Thung lũng Hòa Bình.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Cụm từ 'Thung lũng Hòa Bình' bị để nguyên tiếng Việt giữa câu tiếng Anh thay vì dịch nghĩa như các ngôn ngữ khác.",
+        "suggestion": "this place was called the Valley of Peace."
+      }
+    ],
+    "van-hoa__lam-dong__trung-tam-luu-tru-quoc-gia-iv": [
+      {
+        "locale": "ja",
+        "field": "headings[10], blocks[19]",
+        "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+        "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Tên riêng 'Gia Thịnh Farm' bị phiên âm sai thành 'ザイン・ファーム' và 'Hồng treo gió' bị phiên âm katakana khó hiểu.",
+        "suggestion": "ザーティン農園（Gia Thịnh Farm）吊るし柿観光スポット"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Dinh III Bảo Đại",
+        "target_text": "바오다이 별장 3세",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dùng sai hậu tố '3세' (vị vua thứ 3) cho tên dinh thự số 3 (Dinh III), trong khi các bài khác dịch là '바오다이 3호 저택'.",
+        "suggestion": "바오다이 3호 저택"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7], blocks[8], blocks[9]",
+        "vi_text": "khối tài liệu Mộc bản triều Nguyễn",
+        "target_text": "el conjunto documental de la Mộc bản triều Nguyễn",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để nguyên cụm từ tiếng Việt 'Mộc bản triều Nguyễn' và 'mộc bản' trong câu tiếng Tây Ban Nha.",
+        "suggestion": "los Bloques de madera de la dinastía Nguyễn"
+      }
+    ],
+    "van-hoa__lam-dong__truong-cao-dang-da-lat": [
+      {
+        "locale": "es",
+        "field": "headings[10], blocks[17]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (palacio/mansión) thành 'Đình' (casa comunal).",
+        "suggestion": "Palacio I Bảo Đại"
+      }
+    ],
+    "van-hoa__lam-dong__vien-nghien-cuu-khoa-hoc-tay-nguyen": []
+  }
+}

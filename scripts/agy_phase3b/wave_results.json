@@ -17568,5 +17568,1747 @@
       "reason": "Để sót từ tiếng Việt 'hoa' viết thường chưa dịch.",
       "suggestion": "万成花村"
     }
+  ],
+  "van-hoa__lam-dong__dinh-i-bao-dai": [
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Ẩn mình giữa rừng thông xanh mát, Dinh I Bảo Đại nổi bật...",
+      "target_text": "Nichée au milieu d'une forêt de pins verdoyante, le Palais I Bảo Đại se distingue...",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Participle 'Nichée' is feminine singular while its subject 'le Palais I Bảo Đại' is masculine singular.",
+      "suggestion": "Niché au milieu d'une forêt de pins verdoyante, le Palais I Bảo Đại se distingue..."
+    },
+    {
+      "locale": "es",
+      "field": "title, h1, headings[0], blocks[2,4-9]",
+      "vi_text": "Dinh I Bảo Đại / Dinh Gia Long",
+      "target_text": "Casa comunal I Bảo Đại / Casa comunal Gia Long",
+      "severity": "HIGH",
+      "error_type": "cultural_mistranslation",
+      "reason": "'Dinh' here refers to a royal palace/mansion, not a Vietnamese village communal house ('đình làng' = casa comunal).",
+      "suggestion": "Palacio I Bảo Đại / Palacio Gia Long (or Dinh I Bảo Đại)"
+    }
+  ],
+  "van-hoa__lam-dong__dinh-iii-bao-dai": [
+    {
+      "locale": "ja",
+      "field": "title, description, h1, headings[0], blocks[2,4-11]",
+      "vi_text": "Dinh III Bảo Đại / Dinh III",
+      "target_text": "バオダイ3世邸 / 3世邸",
+      "severity": "HIGH",
+      "error_type": "historical_error",
+      "reason": "'3世' means 'the 3rd' as a monarch's regnal number (Bảo Đại III), whereas 'III' refers to Palace No. 3.",
+      "suggestion": "バオダイ第3宮（ディンIII） / 第3宮"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+      "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_error",
+      "reason": "Proper noun 'Gia Thịnh Farm' is garbled into 'ザイン・ファーム' (Zain Farm) with an extraneous 'ザ' (The).",
+      "suggestion": "ザ・ティン・ファーム（Gia Thịnh Farm）吊るし柿観光スポット"
+    },
+    {
+      "locale": "ko",
+      "field": "title, description, h1, headings[0], blocks[2,4-11]",
+      "vi_text": "Dinh III Bảo Đại / Dinh III",
+      "target_text": "바오다이 별장 3세 / 별장 3세",
+      "severity": "HIGH",
+      "error_type": "historical_error",
+      "reason": "'3세' means 'the 3rd' as a monarch's regnal/generational title, not Villa/Palace No. 3.",
+      "suggestion": "바오다이 3호 별장 / 3호 별장"
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Ẩn mình giữa rừng thông trên đồi Ái Ân, Dinh III Bảo Đại mang vẻ đẹp...",
+      "target_text": "Nichée au milieu de la forêt de pins sur la colline Ái Ân, le palais III de Bảo Đại présente...",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Participle 'Nichée' is feminine singular while its subject 'le palais III de Bảo Đại' is masculine singular.",
+      "suggestion": "Niché au milieu de la forêt de pins sur la colline Ái Ân, le palais III de Bảo Đại présente..."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "...hoạt động của chính quyền Quốc gia Việt Nam và Hoàng triều Cương thổ.",
+      "target_text": "...Regierung des Staates Vietnam und des Kaiserreichs Cương thổ.",
+      "severity": "LOW",
+      "error_type": "cultural_mistranslation",
+      "reason": "Hoàng triều Cương thổ was the Crown Domain (special administrative territory), not an empire ('Kaiserreich').",
+      "suggestion": "...und der Krondomäne (Hoàng triều Cương thổ)."
+    }
+  ],
+  "van-hoa__lam-dong__ga-da-lat": [
+    {
+      "locale": "ja",
+      "field": "blocks[6]",
+      "vi_text": "...được liên tưởng đến ba đỉnh núi Langbiang và dáng mái nhà rông Tây Nguyên.",
+      "target_text": "...ランギアン山の三つの峰と西原のロンハウスの屋根の形を連想させます。",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_error",
+      "reason": "Mount Langbiang is misspelled as 'ランギアン山' (Rangian) instead of 'ランビアン山' (Ranbian).",
+      "suggestion": "...ランビアン山の三つの峰..."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[6]",
+      "vi_text": "...và dáng mái nhà rông Tây Nguyên.",
+      "target_text": "...以及西原地区 communal house 的屋顶造型。",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Leftover English phrase 'communal house' inside Chinese text for 'nhà rông'.",
+      "suggestion": "...以及西原地区公房（Rông屋）的屋顶造型。"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "...trải nghiệm du lịch đặc trưng của vùng đất ngàn hoa.",
+      "target_text": "...besonderes touristisches Erlebnisort der Region des tausend Blumen.",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Incorrect genitive singular article 'des' with plural noun 'tausend Blumen' (should be 'der').",
+      "suggestion": "...der Region der tausend Blumen."
+    },
+    {
+      "locale": "es",
+      "field": "headings[8], blocks[15]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "cultural_mistranslation",
+      "reason": "'Dinh I Bảo Đại' is a royal palace/mansion, not a village communal house ('casa comunal').",
+      "suggestion": "Palacio I Bảo Đại"
+    }
+  ],
+  "van-hoa__lam-dong__ho-xuan-huong": [
+    {
+      "locale": "es",
+      "field": "headings[11], blocks[17]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "cultural_mistranslation",
+      "reason": "'Dinh I Bảo Đại' is a royal palace/mansion, not a village communal house ('casa comunal').",
+      "suggestion": "Palacio I Bảo Đại"
+    }
+  ],
+  "van-hoa__lam-dong__lang-hoa-van-thanh": [
+    {
+      "locale": "ko",
+      "field": "blocks[6]",
+      "vi_text": "...nhiều giống hoa có màu sắc phong phú như hồng nhung, hồng phấn, hồng vàng và hồng cánh sen.",
+      "target_text": "...홍융, 분홍, 노랑, 연꽃잎 장미 등 다양한 색상의 품종을 탄생시켰습니다.",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "'hồng nhung' (velvet red rose) is left as Sino-Korean phonetic '홍융', which is not a standard Korean term.",
+      "suggestion": "...벨벳 장미, 분홍 장미, 노랑 장미, 연꽃잎 장미..."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[6]",
+      "vi_text": "...như hồng nhung, hồng phấn, hồng vàng và hồng cánh sen.",
+      "target_text": "...wie Samtrose, Zartrosa, Gelbrosa und Lotosrosa.",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Confused 'hồng' (rose) with the color 'rosa' (pink), turning 'hồng vàng' (yellow rose) into 'Gelbrosa' (yellow-pink).",
+      "suggestion": "...wie Samtrose, zartrosa Rose, gelbe Rose und Lotosrose."
+    }
+  ],
+  "van-hoa__lam-dong__nha-tho-giao-xu-da-loc": [
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "Nằm trên cung đường từ Đà Lạt đi Đơn Dương, Nhà thờ Đa Lộc mang vẻ đẹp giản dị, thanh bình",
+      "target_text": "多禄教堂位于从大叻前往多农的路上，在高原景观中展现出朴素、宁静之美。",
+      "severity": "HIGH",
+      "error_type": "wrong_place_name",
+      "reason": "Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (tỉnh Đắk Nông).",
+      "suggestion": "Sửa 多农 thành 单阳 (Đơn Dương)."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[4]",
+      "vi_text": "Tọa lạc tại khu vực Túy Sơn, trên tuyến đường từ Đà Lạt đi Đơn Dương, Nhà thờ Giáo xứ Đa Lộc",
+      "target_text": "多禄堂区教堂坐落于绥山地区，位于从大叻前往多农的路线上",
+      "severity": "HIGH",
+      "error_type": "wrong_place_name",
+      "reason": "Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (Đắk Nông).",
+      "suggestion": "Sửa 多农 thành 单阳 (Đơn Dương)."
+    },
+    {
+      "locale": "es",
+      "field": "headings[7]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (dinh thự/cung điện) thành 'Đình' (nhà công cộng/đình làng - Casa comunal).",
+      "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[16]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (dinh thự/cung điện) thành 'Đình' (Casa comunal).",
+      "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+    }
+  ],
+  "van-hoa__lam-dong__nha-tho-giao-xu-thanh-mau-da-lat": [
+    {
+      "locale": "en",
+      "field": "headings[6]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm Cathedral",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Nhà thờ giáo xứ (Parish Church) bị dịch nhầm thành Cathedral (Nhà thờ chính tòa) và còn sót 'Giáo Xứ' chưa dịch.",
+      "suggestion": "Sửa thành 'Thien Lam Parish Church'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm Cathedral",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Nhà thờ giáo xứ bị dịch nhầm thành Cathedral và sót 'Giáo Xứ' chưa dịch.",
+      "suggestion": "Sửa thành 'Thien Lam Parish Church'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[6]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 大聖堂 (Nhà thờ chính tòa) thay vì 教区教会.",
+      "suggestion": "Sửa thành 'ティエンラム教区教会'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[15]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 大聖堂 (Nhà thờ chính tòa).",
+      "suggestion": "Sửa thành 'ティエンラム教区教会'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "đồng thời là điểm dừng chân dành cho du khách yêu thích tìm hiểu kiến trúc và văn hóa Công giáo.",
+      "target_text": "동시에 가톨릭 건축과 문화를 탐구하기 좋아하는 여행자들을 위한 들러리입니다.",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'들러리' trong tiếng Hàn nghĩa là phù dâu/phù rể hoặc người làm nền, sai nghĩa hoàn toàn với 'điểm dừng chân'.",
+      "suggestion": "Sửa '들러리입니다' thành '들를 만한 곳입니다' hoặc '방문지입니다'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[6]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm 대성당",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 대성당 (Nhà thờ chính tòa).",
+      "suggestion": "Sửa thành '티엔럼 본당 성당'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[15]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm 대성당",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 대성당 (Nhà thờ chính tòa).",
+      "suggestion": "Sửa thành '티엔럼 본당 성당'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm大教堂",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch thành 大教堂 (Nhà thờ lớn/chính tòa) thay vì 堂区教堂.",
+      "suggestion": "Sửa thành '善林教区教堂'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[15]",
+      "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+      "target_text": "Giáo Xứ Thiện Lâm大教堂",
+      "severity": "MEDIUM",
+      "error_type": "wrong_cultural_term",
+      "reason": "Sót 'Giáo Xứ' chưa dịch và dịch thành 大教堂 thay vì 堂区教堂.",
+      "suggestion": "Sửa thành '善林教区教堂'."
+    }
+  ],
+  "van-hoa__lam-dong__nha-tho-giao-xu-thien-lam": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Ban đầu, cộng đoàn mang tên giáo họ Thánh Tâm, trực thuộc Giáo xứ Thánh Mẫu, sau đó chuyển về Giáo xứ Đa Thiện.",
+      "target_text": "처음에는 공동체가 타인땀 성심 공동체라는 이름으로 탄린 성모 본당에 속해 있었고, 이후 달티엔 본당으로 옮겨졌습니다.",
+      "severity": "MEDIUM",
+      "error_type": "wrong_name",
+      "reason": "Dịch thừa chữ '탄린' vào tên Giáo xứ Thánh Mẫu (성모 본당) và phiên âm sai 'Đa Thiện' thành '달티엔' (thừa âm 'ㄹ').",
+      "suggestion": "Sửa '탄린 성모 본당' thành '성모 본당' và '달티엔' thành '다티엔'."
+    },
+    {
+      "locale": "es",
+      "field": "headings[11]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (dinh thự) thành 'Đình' (Casa comunal).",
+      "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[22]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (dinh thự) thành 'Đình' (Casa comunal).",
+      "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+    }
+  ],
+  "van-hoa__lam-dong__nha-tho-mai-anh": [
+    {
+      "locale": "ja",
+      "field": "headings[9]",
+      "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+      "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+      "severity": "LOW",
+      "error_type": "wrong_name",
+      "reason": "Phiên âm sai tên riêng 'Gia Thịnh' thành 'ザイン' (Zain) và dùng katakana tiếng Anh cho 'Hồng treo gió'.",
+      "suggestion": "Sửa thành 'ザーティン農園（干し柿）観光スポット'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[18]",
+      "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+      "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+      "severity": "LOW",
+      "error_type": "wrong_name",
+      "reason": "Phiên âm sai tên riêng 'Gia Thịnh' thành 'ザイン' (Zain).",
+      "suggestion": "Sửa thành 'ザーティン農園（干し柿）観光スポット'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[10]",
+      "vi_text": "Dinh III Bảo Đại",
+      "target_text": "바오다이 별장 3세",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'3세' nghĩa là 'đời thứ 3' (dùng cho vua chúa), không dùng cho số thứ tự công trình 'Dinh III'.",
+      "suggestion": "Sửa thành '바오다이 3호 별장' hoặc '바오다이 제3별장'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[19]",
+      "vi_text": "Dinh III Bảo Đại",
+      "target_text": "바오다이 별장 3세",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'3세' nghĩa là 'đời thứ 3' (dùng cho vua chúa), sai khi dịch 'Dinh III'.",
+      "suggestion": "Sửa thành '바오다이 3호 별장' hoặc '바오다이 제3별장'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[4]",
+      "vi_text": "Tọa lạc trên đồi Mai Anh, tại số 01 đường Ngô Quyền",
+      "target_text": "마이안 언덕, 응오꾸옌街 01번지에 자리한",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Lẫn chữ Hán '街' (phố/đường) vào giữa câu tiếng Hàn.",
+      "suggestion": "Sửa '응오꾸옌街' thành '응오꾸옌 거리'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "sự hỗ trợ của gia đình Toàn quyền Đông Dương Jean Decoux.",
+      "target_text": "신자 공동체의 기여와 동양 총독 장 드쿠 부부의 지원이 있었습니다.",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'Đông Dương' (Indochina / 인도차이나) thành '동양' (Đông Á / Phương Đông), và 'gia đình' thành '부부' (vợ chồng).",
+      "suggestion": "Sửa '동양 총독 장 드쿠 부부' thành '인도차이나 총독 장 드쿠 가족'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[9]",
+      "vi_text": "phu nhân Toàn quyền Jean Decoux",
+      "target_text": "동양 총독 장 드쿠의 부인으로",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'Đông Dương' thành '동양' (Phương Đông) trong '동양 총독' (đúng ra là 인도차이나 총독).",
+      "suggestion": "Sửa '동양 총독' thành '인도차이나 총독' hoặc '총독'."
+    },
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "mái dốc gợi dáng nhà rông Tây Nguyên.",
+      "target_text": "令人联想到西原地区 communal house 的陡峭屋顶而闻名。",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Để sót cụm tiếng Anh 'communal house' giữa câu tiếng Trung.",
+      "suggestion": "Dịch 'communal house' thành '公社' hoặc '传统高脚长屋（Nhà Rông）'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[6]",
+      "vi_text": "gợi liên tưởng đến mái nhà rông của đồng bào dân tộc bản địa",
+      "target_text": "高耸的陡峭屋顶系统令人联想到当地民族的 communal house 屋顶",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Để sót cụm tiếng Anh 'communal house' giữa câu tiếng Trung.",
+      "suggestion": "Dịch 'communal house' thành '公社' hoặc '传统长屋（Nhà Rông）'."
+    }
+  ],
+  "van-hoa__lam-dong__thanh-that-da-phuoc": [
+    {
+      "locale": "fr",
+      "field": "h1, title, blocks[4..10]",
+      "vi_text": "Thánh thất Đa Phước",
+      "target_text": "Saint-Siège de Đa Phước",
+      "severity": "MEDIUM",
+      "error_type": "terminology_error",
+      "reason": "'Thánh thất' là cơ sở thờ tự Cao Đài địa phương, nhưng bị dịch thành 'Saint-Siège' (Tòa Thánh), trùng với 'Tòa Thánh Tây Ninh' (Saint-Siège de Tây Ninh) trong cùng đoạn.",
+      "suggestion": "Temple caodaïste de Đa Phước"
+    },
+    {
+      "locale": "es",
+      "field": "headings[7], blocks[16]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (palacio/mansión) thành 'Đình' (casa comunal).",
+      "suggestion": "Palacio I Bảo Đại"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[5], blocks[6], blocks[9]",
+      "vi_text": "Tòa Thánh Tây Ninh",
+      "target_text": "el Santo Sede de Tây Ninh",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: 'Sede' là danh từ giống cái nên phải dùng 'la Santa Sede'.",
+      "suggestion": "la Santa Sede de Tây Ninh"
+    }
+  ],
+  "van-hoa__lam-dong__thung-lung-tinh-yeu": [
+    {
+      "locale": "en",
+      "field": "blocks[5]",
+      "vi_text": "địa danh này được gọi là Thung lũng Hòa Bình.",
+      "target_text": "this place was called Thung lũng Hòa Bình.",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Cụm từ 'Thung lũng Hòa Bình' bị để nguyên tiếng Việt giữa câu tiếng Anh thay vì dịch nghĩa như các ngôn ngữ khác.",
+      "suggestion": "this place was called the Valley of Peace."
+    }
+  ],
+  "van-hoa__lam-dong__trung-tam-luu-tru-quoc-gia-iv": [
+    {
+      "locale": "ja",
+      "field": "headings[10], blocks[19]",
+      "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+      "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Tên riêng 'Gia Thịnh Farm' bị phiên âm sai thành 'ザイン・ファーム' và 'Hồng treo gió' bị phiên âm katakana khó hiểu.",
+      "suggestion": "ザーティン農園（Gia Thịnh Farm）吊るし柿観光スポット"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[18]",
+      "vi_text": "Dinh III Bảo Đại",
+      "target_text": "바오다이 별장 3세",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dùng sai hậu tố '3세' (vị vua thứ 3) cho tên dinh thự số 3 (Dinh III), trong khi các bài khác dịch là '바오다이 3호 저택'.",
+      "suggestion": "바오다이 3호 저택"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7], blocks[8], blocks[9]",
+      "vi_text": "khối tài liệu Mộc bản triều Nguyễn",
+      "target_text": "el conjunto documental de la Mộc bản triều Nguyễn",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Để nguyên cụm từ tiếng Việt 'Mộc bản triều Nguyễn' và 'mộc bản' trong câu tiếng Tây Ban Nha.",
+      "suggestion": "los Bloques de madera de la dinastía Nguyễn"
+    }
+  ],
+  "van-hoa__lam-dong__truong-cao-dang-da-lat": [
+    {
+      "locale": "es",
+      "field": "headings[10], blocks[17]",
+      "vi_text": "Dinh I Bảo Đại",
+      "target_text": "Casa comunal I Bảo Đại",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Nhầm 'Dinh' (palacio/mansión) thành 'Đình' (casa comunal).",
+      "suggestion": "Palacio I Bảo Đại"
+    }
+  ],
+  "van-hoa__lang-lua-van-phuc-net-dep-nghe-det-truyen-thong-giua-long-ha-noi": [
+    {
+      "locale": "en",
+      "field": "headings, blocks",
+      "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+      "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Bản dịch chèn thêm tiêu đề phụ 'Van Phuc Silk Village - The Beauty of a Traditional Weaving Craft...' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+      "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+    },
+    {
+      "locale": "ja",
+      "field": "headings, blocks",
+      "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+      "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Bản dịch chèn thêm tiêu đề phụ 'ヴァンフック絹織物村 - ハノイの中心部に息づく伝統的な織物の美' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+      "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+      "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Bản dịch chèn thêm tiêu đề phụ '반푹 비단 마을 - 하노이 중심부에 이어지는 전통 직조의 아름다움' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+      "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "headings: 4 phần tử; blocks: 21 phần tử",
+      "target_text": "headings: 5 (thừa headings[1]); blocks: 22 (thừa blocks[4] lặp tiêu đề từ description)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Bản dịch chèn thêm tiêu đề phụ '万福丝绸村——河内市中心的传统织造之美' ở headings[1] và blocks[4] không có trong bản gốc tiếng Việt.",
+      "suggestion": "Xóa headings[1] và blocks[4] để khớp cấu trúc 4 headings và 21 blocks của bản tiếng Việt."
+    }
+  ],
+  "van-hoa__lang-nghe-bat-trang": [
+    {
+      "locale": "en",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Nghề gốm Bát Tràng",
+      "target_text": "Bat Trang Craft Village",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'Nghề gốm Bát Tràng' thành 'Bat Trang Craft Village' (Làng nghề Bát Tràng), làm mất yếu tố 'gốm' (pottery/ceramics).",
+      "suggestion": "Đổi thành 'Bat Trang Pottery Craft' hoặc 'Bat Trang Ceramics Craft'."
+    },
+    {
+      "locale": "ja",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Nghề gốm Bát Tràng",
+      "target_text": "バッチャン工芸村",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'Nghề gốm Bát Tràng' thành 'バッチャン工芸村' (Làng nghề Bát Tràng), thiếu yếu tố 'gốm' (陶芸/焼き物).",
+      "suggestion": "Đổi thành 'バッチャン陶芸' hoặc 'バッチャン焼の伝統工芸'."
+    },
+    {
+      "locale": "ko",
+      "field": "title, h1, blocks[4..22]",
+      "vi_text": "Bát Tràng",
+      "target_text": "h1: 밧짱 / blocks[4..19]: 바트짱 / blocks[20,22]: 박짱",
+      "severity": "MEDIUM",
+      "error_type": "inconsistent_terminology",
+      "reason": "Phiên âm địa danh 'Bát Tràng' không nhất quán trong cùng một bài viết với 3 cách viết khác nhau (밧짱, 바트짱, 박짱).",
+      "suggestion": "Thống nhất dùng một cách phiên âm chuẩn (ví dụ '밧짱')."
+    },
+    {
+      "locale": "zh",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Nghề gốm Bát Tràng",
+      "target_text": "八场村",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'Nghề gốm Bát Tràng' thành '八场村' (Làng Bát Tràng), bỏ sót hoàn toàn nghĩa 'nghề gốm'.",
+      "suggestion": "Đổi thành '八场制陶工艺' hoặc '八场陶瓷工艺'."
+    },
+    {
+      "locale": "zh",
+      "field": "description, headings[1..4], blocks[4..19]",
+      "vi_text": "Bát Tràng; Bồ Bát",
+      "target_text": "Bat Trang 陶瓷...; 来自 Bồ Bát 地区",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Chữ Latin 'Bat Trang' và chữ Việt có dấu 'Bồ Bát' bị sót giữa câu tiếng Trung, trong khi title/h1 và blocks[20,22] lại dùng '八场'.",
+      "suggestion": "Thống nhất dịch thành '八场' và '蒲拔' (Bồ Bát)."
+    }
+  ],
+  "van-hoa__lang-nghe-det-chieu-coi-nga-son-net-son-van-hoa-xu-thanh": [
+    {
+      "locale": "ja",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Nga Sơn",
+      "target_text": "ナーソン村のイグサ筵織り職人村：タインホア地方の文化的輝き",
+      "severity": "HIGH",
+      "error_type": "wrong_place_name",
+      "reason": "Phiên âm sai địa danh 'Nga Sơn' thành 'ナーソン' (Na Son), không khớp với 'ガーソン' (Ga Son) dùng ở các đoạn thân bài.",
+      "suggestion": "Sửa 'ナーソン' thành 'ガーソン'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[21]",
+      "vi_text": "nghề dệt chiếu cói Nga Sơn... sản phẩm cói Nga Sơn",
+      "target_text": "ガマのござ織りのガーソン村... 地元のガマから... ガーソン村のガマ製品",
+      "severity": "MEDIUM",
+      "error_type": "wrong_term",
+      "reason": "Đoạn cuối đổi từ 'イグサ' (cói/lác) sang 'ガマ' (cỏ nến/bồ hoàng - loài thực vật khác) và đổi văn phong sang です/ます.",
+      "suggestion": "Thống nhất dùng 'イグサ' (hoặc 'イグサ筵') như các đoạn trên."
+    },
+    {
+      "locale": "zh",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Nga Sơn",
+      "target_text": "娥山蒲草席编织村：清化沿海地区的文化瑰宝",
+      "severity": "MEDIUM",
+      "error_type": "inconsistent_terminology",
+      "reason": "Dùng '娥山' ở tiêu đề nhưng toàn bộ phần description và thân bài lại dùng '俄山' (và các xã 俄清、俄新、俄莲...).",
+      "suggestion": "Thống nhất dùng '俄山' hoặc '娥山' xuyên suốt cả bài."
+    }
+  ],
+  "van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung": [
+    {
+      "locale": "en",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "severity": "HIGH",
+      "error_type": "untranslated_field",
+      "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Anh dù toàn bộ thân bài đã dịch.",
+      "suggestion": "Dịch thành 'Indigo in the Borderlands - Upstream to Discover the Beauty of the Nung People'."
+    },
+    {
+      "locale": "ja",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "severity": "HIGH",
+      "error_type": "untranslated_field",
+      "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Nhật dù toàn bộ thân bài đã dịch.",
+      "suggestion": "Dịch thành '辺境の藍色――ヌン族の美を訪ねる逆流の旅'."
+    },
+    {
+      "locale": "ko",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "severity": "HIGH",
+      "error_type": "untranslated_field",
+      "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Hàn dù toàn bộ thân bài đã dịch.",
+      "suggestion": "Dịch thành '국경 너머의 남색 - 눙족의 아름다움을 찾아 거슬러 올라가는 여정'."
+    },
+    {
+      "locale": "ko",
+      "field": "title, blocks[0], blocks[3]",
+      "vi_text": "Lạng Sơn",
+      "target_text": "랑선",
+      "severity": "MEDIUM",
+      "error_type": "encoding_error",
+      "reason": "Tên tỉnh 'Lạng Sơn' dùng ký tự Hangul Jamo tách rời (U+1105 U+1161...) thay vì âm tiết Hangul ghép chuẩn '랑선'.",
+      "suggestion": "Chuẩn hóa Unicode thành '랑선'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+      "target_text": "headings: 11 (thừa '주변 장소', 'Khu di tích...'); blocks: 35 (thừa blocks[33..34])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Thừa mục '주변 장소' (Địa điểm lân cận) và tên di tích tiếng Việt chưa dịch 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn' ở cuối headings và blocks.",
+      "suggestion": "Xóa 2 phần tử thừa ở cuối hoặc bổ sung/dịch đồng bộ với bản gốc."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[31..32]",
+      "vi_text": "hát Then, hát Sli",
+      "target_text": "Then 노래와 Sli 노래; Sli 노래",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót chữ Latin 'Then', 'Sli' trong câu tiếng Hàn dù các đoạn trên (blocks[15,19]) đã phiên âm thành '뗀', '슬리'.",
+      "suggestion": "Thống nhất dùng '뗀 노래', '슬리 노래'."
+    },
+    {
+      "locale": "zh",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "target_text": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng",
+      "severity": "HIGH",
+      "error_type": "untranslated_field",
+      "reason": "Tiêu đề bài viết ở title, h1, headings[0], blocks[2] chưa được dịch sang tiếng Trung dù toàn bộ thân bài đã dịch.",
+      "suggestion": "Dịch thành '边远之地的蓝靛色——逆流探寻侬族之美'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+      "target_text": "headings: 11 (thừa '附近地点', 'Khu di tích...'); blocks: 35 (thừa blocks[33..34])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Thừa mục '附近地点' (Địa điểm lân cận) và tên di tích tiếng Việt chưa dịch 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn' ở cuối headings và blocks.",
+      "suggestion": "Xóa 2 phần tử thừa ở cuối hoặc bổ sung/dịch đồng bộ với bản gốc."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[24]",
+      "vi_text": "vịt quay nhồi lá và quả mắc mật",
+      "target_text": "填叶烤鸭和木鳖果",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai 'quả mắc mật' (Clausena indica, gia vị đặc trưng vùng cao) thành '木鳖果' (quả gấc, Momordica cochinchinensis).",
+      "suggestion": "Sửa '木鳖果' thành '黄皮果/麻密果（mắc mật）'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[13, 19, 31, 32]",
+      "vi_text": "ông Pựt, bà Then; hát Sli; Lồng Tồng",
+      "target_text": "Pựt公、Then婆; Sli对唱; Lồng Tồng节",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót nhiều từ tiếng Việt có dấu ('Pựt', 'Lồng Tồng', 'mắc', 'mật') và chữ Latin ('Then', 'Sli') giữa câu tiếng Trung.",
+      "suggestion": "Phiên âm hoặc dịch sang chữ Hán kèm chú thích nếu cần."
+    },
+    {
+      "locale": "fr",
+      "field": "headings, blocks",
+      "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+      "target_text": "headings: 11 (thừa 'LIEUX À PROXIMITÉ', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('LIEUX À PROXIMITÉ' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+      "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+    },
+    {
+      "locale": "de",
+      "field": "headings, blocks",
+      "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+      "target_text": "headings: 11 (thừa 'ORTE IN DER NÄHE', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('ORTE IN DER NÄHE' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+      "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "headings: 9 phần tử; blocks: 33 phần tử",
+      "target_text": "headings: 11 (thừa 'LUGARES CERCANOS', 'Khu di tích...'); blocks: 36 (thừa banner + 2 mục cuối)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Ngoài banner thông báo chưa dịch ở blocks[4], mảng headings và blocks thừa 2 phần tử cuối ('LUGARES CERCANOS' và 'Khu di tích lịch sử Khởi nghĩa Bắc Sơn') không có ở bản tiếng Việt.",
+      "suggestion": "Xóa 2 phần tử thừa ở cuối để khớp cấu trúc bản gốc."
+    }
+  ],
+  "van-hoa__lao-cai__ban-cat-cat": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "cách trung tâm phường Sa Pa khoảng 2–3 km",
+      "target_text": "사파 중심지에서 약 23km 떨어져 있습니다.",
+      "severity": "HIGH",
+      "error_type": "WRONG_NUMBER",
+      "reason": "Mất dấu gạch ngang khiến khoảng cách \"2–3 km\" bị dịch sai thành \"23km\".",
+      "suggestion": "사파 중심지에서 약 2~3km 떨어져 있습니다."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "Đời sống truyền thống của cộng đồng gắn với trồng lúa, ngô, chăn nuôi và các nghề thủ công.",
+      "target_text": "社区的傳統生活与种植水稻、玉米、畜牧以及各种手工艺紧密相连。",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Lẫn chữ Hán phồn thể \"傳統\" trong văn bản tiếng Trung giản thể.",
+      "suggestion": "社区的传统生活与种植水稻、玉米、畜牧以及各种手工艺紧密相连。"
+    }
+  ],
+  "van-hoa__lao-cai__bao-an-thien-tu": [
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "Khi trời quang, từ khu vực thiền tự có thể cảm nhận rõ không gian núi cao rộng mở",
+      "target_text": "Par temps clair, depuis la zone du thiền tự, on perçoit nettement l'ouverture de l'espace de haute montagne",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"thiền tự\" (danh từ chung) chưa dịch sang tiếng Pháp.",
+      "suggestion": "Par temps clair, depuis la zone du temple zen, on perçoit nettement l'ouverture de l'espace de haute montagne"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "Năm 2019, thiền tự từng là điểm dừng trong hành trình chiêm bái quần thể tâm linh Fansipan",
+      "target_text": "En 2019, le thiền tự a été une halte du parcours de pèlerinage du complexe spirituel de Fansipan",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"thiền tự\" (danh từ chung) chưa dịch sang tiếng Pháp.",
+      "suggestion": "En 2019, le temple zen a été une halte du parcours de pèlerinage du complexe spirituel de Fansipan"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "Khi trời quang, từ khu vực thiền tự có thể cảm nhận rõ không gian núi cao rộng mở",
+      "target_text": "Bei klarem Himmel ist vom Bereich des Thiền Tự aus der weite Raum der Hochgebirgswelt deutlich zu spüren",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"Thiền Tự\" (danh từ chung) chưa dịch sang tiếng Đức.",
+      "suggestion": "Bei klarem Himmel ist vom Bereich des Zen-Tempels aus der weite Raum der Hochgebirgswelt deutlich zu spüren"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[10]",
+      "vi_text": "Năm 2019, thiền tự từng là điểm dừng trong hành trình chiêm bái quần thể tâm linh Fansipan",
+      "target_text": "Im Jahr 2019 war das Thiền Tự eine Station auf dem Pilgerweg durch das spirituelle Ensemble des Fansipan",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"Thiền Tự\" (danh từ chung) chưa dịch sang tiếng Đức.",
+      "suggestion": "Im Jahr 2019 war der Zen-Tempel eine Station auf dem Pilgerweg durch das spirituelle Ensemble des Fansipan"
+    },
+    {
+      "locale": "es",
+      "field": "description",
+      "vi_text": "Bảo An Thiền Tự, còn được gọi là Chùa Trình",
+      "target_text": "Templo zen de Bảo An, también conocida como Pagoda Trình",
+      "severity": "MEDIUM",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Templo\" là giống đực nhưng dùng tính từ giống cái \"conocida\".",
+      "suggestion": "Templo zen de Bảo An, también conocido como Pagoda Trình"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[5]",
+      "vi_text": "Bảo An Thiền Tự, còn gọi là Chùa Trình",
+      "target_text": "Templo zen de Bảo An, también llamada Pagoda Trình",
+      "severity": "MEDIUM",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Templo\" là giống đực nhưng dùng tính từ giống cái \"llamada\".",
+      "suggestion": "Templo zen de Bảo An, también llamado Pagoda Trình"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[11]",
+      "vi_text": "Được xây dựng trong quần thể du lịch hiện đại, Bảo An Thiền Tự nổi bật... Khi ghé thăm, du khách nên...",
+      "target_text": "Construida dentro de un complejo turístico moderno, Templo zen de Bảo An destaca... Al visitarla...",
+      "severity": "MEDIUM",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"Construida\" và \"visitarla\" dùng giống cái cho danh từ giống đực \"Templo\".",
+      "suggestion": "Construido dentro de un complejo turístico moderno, Templo zen de Bảo An destaca... Al visitarlo..."
+    }
+  ],
+  "van-hoa__lao-cai__bao-tang-tinh-lao-cai": [
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "Những ngày đầu, bảo tàng chỉ có hơn mười hiện vật.",
+      "target_text": "最初，博物馆仅有十餘件文物。",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Lẫn chữ Hán phồn thể \"餘\" trong văn bản tiếng Trung giản thể.",
+      "suggestion": "最初，博物馆仅有十余件文物。"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[10]",
+      "vi_text": "các cộng đồng dân tộc Mông, Dao, Tày, Giáy, Nùng, Hà Nhì, Phù Lá, Xa Phó...",
+      "target_text": "苗族、瑶族、岱依族、热依族、侬族、哈尼族、夫拉族、拉祜族等民族社区的生活。",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "Dịch sai tên dân tộc \"Xa Phó\" (nhóm địa phương của dân tộc Phù Lá) thành \"拉祜族\" (dân tộc La Hủ).",
+      "suggestion": "苗族、瑶族、岱依族、热依族、侬族、哈尼族、夫拉族、沙坡族等民族社区的生活。"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "sau khi tỉnh Lào Cai được tái lập.",
+      "target_text": "après la réétablissement de la province de Lào Cai.",
+      "severity": "LOW",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống và chính tả tiếng Pháp: \"établissement\" là giống đực và viết là \"le rétablissement\", không phải \"la réétablissement\".",
+      "suggestion": "après le rétablissement de la province de Lào Cai."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "sau khi tỉnh Lào Cai được tái lập.",
+      "target_text": "tras la restablecimiento de la provincia de Lao Cai.",
+      "severity": "MEDIUM",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: \"restablecimiento\" là giống đực nên phải dùng \"el\", không phải \"la\".",
+      "suggestion": "tras el restablecimiento de la provincia de Lao Cai."
+    }
+  ],
+  "van-hoa__lao-cai__bao-tang-yen-bai": [
+    {
+      "locale": "es",
+      "field": "headings[3]",
+      "vi_text": "Kiến trúc nhà sàn Thái giữa không gian bảo tàng",
+      "target_text": "Arquitectura de casa sobre pilotes tailandesa en el espacio del museo",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM",
+      "reason": "Dịch \"Thái\" (dân tộc Thái ở Việt Nam) thành \"tailandesa\" (thuộc nước Thái Lan).",
+      "suggestion": "Arquitectura de casa sobre pilotes de la etnia thái en el espacio del museo"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[6]",
+      "vi_text": "Kiến trúc nhà sàn Thái giữa không gian bảo tàng",
+      "target_text": "Arquitectura de casa sobre pilotes tailandesa en el espacio del museo",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM",
+      "reason": "Dịch \"Thái\" (dân tộc Thái ở Việt Nam) thành \"tailandesa\" (thuộc nước Thái Lan).",
+      "suggestion": "Arquitectura de casa sobre pilotes de la etnia thái en el espacio del museo"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "nhà sàn truyền thống của đồng bào Thái ở Mường Lò – Nghĩa Lộ",
+      "target_text": "la casa tradicional sobre pilotes de la etnia tailandesa en Mường Lò – Nghĩa Lộ",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM",
+      "reason": "Dịch \"đồng bào Thái\" (dân tộc Thái) thành \"etnia tailandesa\" (người Thái Lan).",
+      "suggestion": "la casa tradicional sobre pilotes de la etnia thái en Mường Lò – Nghĩa Lộ"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[8]",
+      "vi_text": "Bên cạnh kiến trúc mang dáng dấp nhà sàn Thái",
+      "target_text": "Además de la arquitectura inspirada en la casa tailandesa sobre pilotes",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM",
+      "reason": "Dịch \"nhà sàn Thái\" thành \"casa tailandesa\" (nhà của Thái Lan).",
+      "suggestion": "Además de la arquitectura inspirada en la casa sobre pilotes de la etnia thái"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[10]",
+      "vi_text": "Bảo tàng giới thiệu nhiều hiện vật tiêu biểu như nhà sàn Thái",
+      "target_text": "El museo exhibe numerosos artefactos representativos como la casa tailandesa sobre pilotes",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM",
+      "reason": "Dịch \"nhà sàn Thái\" thành \"casa tailandesa\" (nhà của Thái Lan).",
+      "suggestion": "El museo exhibe numerosos artefactos representativos como la casa sobre pilotes de la etnia thái"
+    }
+  ],
+  "van-hoa__lao-cai__chua-cam-lo-den-doi-co": [
+    {
+      "locale": "en",
+      "field": "headings[8]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai Museum",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"tỉnh\" chưa dịch sang tiếng Anh trong tên địa điểm.",
+      "suggestion": "Lao Cai Provincial Museum"
+    },
+    {
+      "locale": "en",
+      "field": "blocks[17]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai Museum",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót từ tiếng Việt \"tỉnh\" chưa dịch sang tiếng Anh trong tên địa điểm.",
+      "suggestion": "Lao Cai Provincial Museum"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物館",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Nhật.",
+      "suggestion": "ラオカイ省博物館"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[17]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物館",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Nhật.",
+      "suggestion": "ラオカイ省博物館"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai 박물관",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Hàn.",
+      "suggestion": "라오까이성 박물관"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[17]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai 박물관",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Hàn.",
+      "suggestion": "라오까이성 박물관"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物馆",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Trung.",
+      "suggestion": "老街省博物馆"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[17]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物馆",
+      "severity": "MEDIUM",
+      "error_type": "UNTRANSLATED_TERM",
+      "reason": "Sót cụm tiếng Việt \"tỉnh Lào Cai\" chưa dịch sang tiếng Trung.",
+      "suggestion": "老街省博物馆"
+    },
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Đền Đôi Cô và Chùa Cam Lộ",
+      "target_text": "Le Temple Đôi Cô et le Pagode Cam Lộ",
+      "severity": "MEDIUM",
+      "error_type": "GRAMMAR_ERROR",
+      "reason": "Sai giống ngữ pháp tiếng Pháp: \"pagode\" là danh từ giống cái nên phải dùng \"la Pagode\", không phải \"le Pagode\".",
+      "suggestion": "Le Temple Đôi Cô et la Pagode Cam Lộ"
+    }
+  ],
+  "van-hoa__lao-cai__chua-tan-bao": [
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Chùa Tân Bảo, thường được gọi là Chùa Lê Lợi, là một cơ sở Phật giáo lâu đời",
+      "target_text": "Le pagode Tân Bảo, communément appelé pagode Lê Lợi, est un établissement bouddhique ancien",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Trong tiếng Pháp, danh từ 'pagode' mang giống cái (la pagode), nhưng bản dịch dùng giống đực (Le pagode, appelé).",
+      "suggestion": "La pagode Tân Bảo, communément appelée pagode Lê Lợi, est un établissement bouddhique ancien"
+    },
+    {
+      "locale": "fr",
+      "field": "headings[4]",
+      "vi_text": "Kiến trúc và sinh hoạt văn hóa tại Chùa Tân Bảo",
+      "target_text": "Architecture et vie culturelle au pagode Tân Bảo",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Dùng sai mạo từ giống đực 'au pagode' thay vì giống cái 'à la pagode' (cũng lặp lại ở blocks[4] và blocks[10]).",
+      "suggestion": "Architecture et vie culturelle à la pagode Tân Bảo"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Tân Bảo Lào Cai, còn được gọi là Chùa Lê Lợi... Ngôi chùa nằm ngay dưới chân núi Mai Lĩnh",
+      "target_text": "Le pagode Tân Bảo Lào Cai, également appelé pagode Lê Lợi... Le pagode se trouve juste au pied de la montagne Mai Lĩnh",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Dùng sai giống đực 'Le pagode / du pagode' xuyên suốt các đoạn blocks[5]–blocks[12] thay vì giống cái 'La pagode / de la pagode'.",
+      "suggestion": "La pagode Tân Bảo Lào Cai, également appelée pagode Lê Lợi... La pagode se trouve juste au pied..."
+    }
+  ],
+  "van-hoa__lao-cai__chua-tung-lam": [
+    {
+      "locale": "en",
+      "field": "blocks[7]",
+      "vi_text": "ban đầu chỉ là một am nhỏ làm bằng tre, nứa và lá.",
+      "target_text": "at first only a small hermitage made of bamboo, rattan, and leaves.",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "'nứa' là một loại tre/trúc thân mỏng (thin bamboo), không phải 'rattan' (cây mây).",
+      "suggestion": "at first only a small hermitage made of bamboo, thin bamboo (nứa), and leaves."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "ban đầu chỉ là một am nhỏ làm bằng tre, nứa và lá.",
+      "target_text": "当初は竹、籐、葉で作られた小さな庵にすぎませんでした。",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "'nứa' bị dịch thành '籐' (cây mây) thay vì loại tre nứa thân mỏng.",
+      "suggestion": "当初は竹や葉で作られた小さな庵にすぎませんでした。"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "ban đầu chỉ là một am nhỏ làm bằng tre, nứa và lá.",
+      "target_text": "처음에는 대나무와 갈대로 만든 작은 암자에 불과했다.",
+      "severity": "LOW",
+      "error_type": "omission",
+      "reason": "Dịch sót yếu tố 'và lá' (나뭇잎) và dịch 'nứa' thành '갈대' (cây sậy).",
+      "suggestion": "처음에는 대나무와 나뭇잎으로 만든 작은 암자에 불과했다."
+    }
+  ],
+  "van-hoa__lao-cai__den-bao-ha": [
+    {
+      "locale": "ja",
+      "field": "description",
+      "vi_text": "Đền thờ Thần Vệ Quốc Hoàng Bảy",
+      "target_text": "祠は、敵と戦った功績により人々から敬われている神威国ホアンバイを祀っています。",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai chữ Hán 'Vệ quốc' (衛国/護国 - bảo vệ đất nước) thành '威国' (Uy quốc).",
+      "suggestion": "護国神ホアンバイ（または衛国神ホアンバイ）"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[2]",
+      "vi_text": "Đền Bảo Hà – Nơi lưu giữ tín ngưỡng Thần Vệ quốc Hoàng Bảy",
+      "target_text": "バオハー祠 – 神威国ホアンバイの信仰を伝える場所",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dùng sai chữ Hán '神威国' cho 'Thần Vệ quốc' (cũng lặp lại ở headings[3], blocks[4], blocks[5], blocks[6]).",
+      "suggestion": "バオハー祠 – 護国神ホアンバイの信仰を伝える場所"
+    }
+  ],
+  "van-hoa__lao-cai__den-cam": [
+    {
+      "locale": "ja",
+      "field": "blocks[11]",
+      "vi_text": "gồm Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu cùng các công trình phụ trợ.",
+      "target_text": "大電、後宮、左廡、右廡、コーの楼、カウの楼、および付属施設を含む。",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Lỗi sai chữ Hán nghiêm trọng: 'Đại điện' (大殿 - điện chính) bị viết nhầm thành '大電' (điện lực/sấm sét).",
+      "suggestion": "大殿、後宮、左廡、右廡、コーの楼、カウの楼、および付属施設を含む。"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "giữa tục thờ rừng của người Giáy với tín ngưỡng thờ Mẫu Tam phủ, Tứ phủ của người Việt.",
+      "target_text": "在于岱依族（Giáy）的森林崇拜与京族的三府、四府母神信仰之间的交融。",
+      "severity": "HIGH",
+      "error_type": "cultural_term",
+      "reason": "'岱依族' là tên tiếng Trung của dân tộc Tày, không phải người Giáy (lặp lại ở headings[4], blocks[7], blocks[10], blocks[13]).",
+      "suggestion": "在于热依族（Giáy）的森林崇拜与京族的三府、四府母神信仰之间的交融。"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[11]",
+      "vi_text": "gồm Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu cùng các công trình phụ trợ.",
+      "target_text": "comprenant le Đại điện, le hậu cung, le Tả vu, le Hữu vu, la tour Cô, la tour Cậu et d'autres ouvrages annexes.",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót nhiều thuật ngữ kiến trúc tiếng Việt (Đại điện, hậu cung, Tả vu, Hữu vu) chưa dịch trong câu tiếng Pháp.",
+      "suggestion": "comprenant le grand sanctuaire, le sanctuaire arrière, les ailes gauche et droite, le pavillon Cô, le pavillon Cậu..."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[11]",
+      "vi_text": "gồm Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu cùng các công trình phụ trợ.",
+      "target_text": "bestehend aus Đại điện, hậu cung, Tả vu, Hữu vu, Cô-Turm, Cậu-Turm und weiteren Nebengebäuden.",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót nhiều thuật ngữ kiến trúc tiếng Việt (Đại điện, hậu cung, Tả vu, Hữu vu) chưa dịch trong câu tiếng Đức.",
+      "suggestion": "bestehend aus Haupthalle, hinterem Heiligtum, linkem und rechtem Seitenflügel, Cô-Pavillon, Cậu-Pavillon..."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[11]",
+      "vi_text": "gồm Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu cùng các công trình phụ trợ.",
+      "target_text": "que incluye el Đại điện, el hậu cung, el Tả vu, el Hữu vu, el lầu Cô, el lầu Cậu y otras estructuras auxiliares.",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót toàn bộ thuật ngữ kiến trúc tiếng Việt (Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu) chưa dịch trong câu tiếng Tây Ban Nha.",
+      "suggestion": "que incluye el salón principal, el santuario posterior, las alas izquierda y derecha, los pabellones Cô y Cậu..."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[11]",
+      "vi_text": "gồm Đại điện, hậu cung, Tả vu, Hữu vu, lầu Cô, lầu Cậu cùng các công trình phụ trợ.",
+      "target_text": "including the Main Hall, the rear palace, the Left and Right corridors, the lầu Cô, lầu Cậu, and auxiliary structures.",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót cụm từ tiếng Việt 'lầu Cô, lầu Cậu' chưa được dịch hoặc giải thích trong câu tiếng Anh.",
+      "suggestion": "including the Main Hall, the rear palace, the Left and Right corridors, the Cô and Cậu pavilions..."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "tín ngưỡng thờ Mẫu Tam phủ, Tứ phủ của người Việt.",
+      "target_text": "베트남인의 삼부 사원, 사부 사원 마우 숭배 신앙이 교차한다는 것입니다.",
+      "severity": "LOW",
+      "error_type": "cultural_term",
+      "reason": "'Tam phủ, Tứ phủ' là ba/bốn miền vũ trụ trong Đạo Mẫu, dịch thành '삼부 사원, 사부 사원' (đền/chùa Tam phủ, Tứ phủ) làm lệch nghĩa.",
+      "suggestion": "베트남인의 삼부·사부 마우 숭배 신앙이 교차한다는 것입니다."
+    }
+  ],
+  "van-hoa__lao-cai__den-co-tan-an-co": [
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "Địa điểm này thường được gọi là Đền Cô Bé Tân An, Đền Cô Tân An hoặc Đền Cô Bé Thượng Ngàn.",
+      "target_text": "此地通常被称为姑婆新安庙、姑婆新安庙或姑婆上元庙。",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Lặp lại cụm '姑婆新安庙' hai lần, làm mất sự phân biệt giữa 'Đền Cô Bé Tân An' và 'Đền Cô Tân An'.",
+      "suggestion": "此地通常被称为新安小姑庙、新安姑庙或上元小姑庙。"
+    }
+  ],
+  "van-hoa__lao-cai__den-co-tan-an": [
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "con gái của Thần vệ quốc Hoàng Bảy",
+      "target_text": "護国神ホアン・バーの娘",
+      "severity": "HIGH",
+      "error_type": "WRONG_NAME",
+      "reason": "Tên nhân vật 'Hoàng Bảy' bị phiên âm sai thành 'ホアン・バー' (âm giống 'Hoàng Ba'), dễ gây nhầm lẫn nhân vật.",
+      "suggestion": "護国神ホアン・バイの娘"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[11]",
+      "vi_text": "câu chuyện về người con gái của Hoàng Bảy",
+      "target_text": "ホアン・バーの娘に関する物語",
+      "severity": "HIGH",
+      "error_type": "WRONG_NAME",
+      "reason": "Tên nhân vật 'Hoàng Bảy' tiếp tục bị phiên âm sai thành 'ホアン・バー'.",
+      "suggestion": "ホアン・バイの娘に関する物語"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7]",
+      "vi_text": "Đền Bảo Hà",
+      "target_text": "Bảo Hà祠",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Bảo Hà祠', tương tự ở headings[8..9] và blocks[14..16]).",
+      "suggestion": "バオハー祠"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "khu vực Quy Hóa, Châu Thủy Vỹ và Châu Văn Bàn",
+      "target_text": "꾸이호아, 쭈어투이비, 쭈어번반 지역",
+      "severity": "HIGH",
+      "error_type": "WRONG_TERM",
+      "reason": "Từ 'Châu' (đơn vị hành chính) bị phiên âm nhầm thành '쭈어' (chùa), làm sai lệch địa danh lịch sử.",
+      "suggestion": "꾸이호아, 쩌우 투이비, 쩌우 번반 지역"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7]",
+      "vi_text": "Đền Bảo Hà",
+      "target_text": "Bảo Hà庙",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Bảo Hà庙', tương tự ở headings[8..9] và blocks[14..16]).",
+      "suggestion": "保河庙"
+    }
+  ],
+  "van-hoa__lao-cai__den-hang-pho": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Đền Hàng Phố - Lào Cai | Deep Culture",
+      "target_text": "하방포 사당 - 라오까이 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "WRONG_NAME",
+      "reason": "Tên địa danh 'Hàng Phố' bị phiên âm sai thành '하방포' (Habangpo) xuyên suốt toàn bộ bài (description, h1, headings, blocks).",
+      "suggestion": "항포 사당 - 라오까이 | Deep Culture"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[12]",
+      "vi_text": "đền Hàng Phố là điểm dừng chân thuận tiện để tìm hiểu lịch sử",
+      "target_text": "하방포 사당은 사파의 역사...알아보기에 편리한 들러리 장소이며",
+      "severity": "HIGH",
+      "error_type": "MISTRANSLATION",
+      "reason": "Dịch sai 'điểm dừng chân' thành '들러리 장소' ('들러리' nghĩa là người làm nền/phù dâu/phù rể), sai hoàn toàn ngữ nghĩa.",
+      "suggestion": "항포 사당은 ... 알아보기에 편리하게 들를 수 있는 곳이며"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8]",
+      "vi_text": "Đền Mẫu Sơn",
+      "target_text": "Mẫu Sơn祠",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Mẫu Sơn祠', lặp lại ở blocks[15]).",
+      "suggestion": "母山祠"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8]",
+      "vi_text": "Đền Mẫu Sơn",
+      "target_text": "Mẫu Sơn庙",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Mẫu Sơn庙', lặp lại ở blocks[15]).",
+      "suggestion": "母山庙"
+    }
+  ],
+  "van-hoa__lao-cai__den-mau-son": [
+    {
+      "locale": "ja",
+      "field": "headings[8]",
+      "vi_text": "Đền Hàng Phố",
+      "target_text": "Hàng Phố祠",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Hàng Phố祠', lặp lại ở blocks[15]).",
+      "suggestion": "ハンフォー祠"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8]",
+      "vi_text": "Đền Hàng Phố",
+      "target_text": "Hàng Phố庙",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Hàng Phố庙', lặp lại ở blocks[15]).",
+      "suggestion": "行街祠"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "Nơi đây thờ Thánh Mẫu Liễu Hạnh",
+      "target_text": "这里供奉圣母女柳杏",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_NAME",
+      "reason": "Thừa chữ '女' trong tên '圣母女柳杏', cách viết chuẩn tiếng Trung là '圣母柳杏'.",
+      "suggestion": "这里供奉圣母柳杏"
+    }
+  ],
+  "van-hoa__lao-cai__den-mau-thuong": [
+    {
+      "locale": "ja",
+      "field": "blocks[10]",
+      "vi_text": "lễ dâng hương, tế lễ, hầu đồng và thực hành tín ngưỡng",
+      "target_text": "献香、祭祀、童託（ホンダオ）など、母神三府信仰の儀礼",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_TERM",
+      "reason": "Thuật ngữ văn hóa 'hầu đồng' bị phiên âm sai trong ngoặc thành 'ホンダオ' (âm giống 'hồn đạo').",
+      "suggestion": "献香、祭祀、童託（ハウドン）など、母神三府信仰の儀礼"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9]",
+      "vi_text": "Đền Hàng Phố",
+      "target_text": "Hàng Phố祠",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Hàng Phố祠', lặp lại ở blocks[16]).",
+      "suggestion": "ハンフォー祠"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "bên cạnh Đền Mẫu Sơn và Đền Hàng Phố",
+      "target_text": "선모우 사원과 항포 사원과 함께 있습니다",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_NAME",
+      "reason": "Tên 'Đền Mẫu Sơn' bị dịch ngược và sai âm thành '선모우 사원' (cũng gặp ở blocks[10]), không nhất quán với '마우선 사당' ở headings[11].",
+      "suggestion": "마우선 사당과 항포 사당과 함께 있습니다"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9]",
+      "vi_text": "Đền Hàng Phố",
+      "target_text": "Hàng Phố庙",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Hàng Phố庙', lặp lại ở blocks[16]).",
+      "suggestion": "行街祠"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "Đền thờ Thánh Mẫu Liễu Hạnh",
+      "target_text": "祠庙供奉圣母女柳杏",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_NAME",
+      "reason": "Thừa chữ '女' trong tên '圣母女柳杏', cách viết chuẩn tiếng Trung là '圣母柳杏'.",
+      "suggestion": "祠庙供奉圣母柳杏"
+    }
+  ],
+  "van-hoa__lao-cai__den-mau": [
+    {
+      "locale": "ja",
+      "field": "headings[7]",
+      "vi_text": "Chùa Tân Bảo",
+      "target_text": "Tân Bảo寺",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Tân Bảo寺', tương tự ở headings[8..9] và blocks[14..16]).",
+      "suggestion": "タンバオ寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7]",
+      "vi_text": "Chùa Tân Bảo",
+      "target_text": "Tân Bảo寺",
+      "severity": "LOW",
+      "error_type": "MIXED_SCRIPT",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Tân Bảo寺', tương tự ở headings[8..9] và blocks[14..16]).",
+      "suggestion": "新宝寺"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "thờ Thánh Mẫu Liễu Hạnh",
+      "target_text": "供奉圣母女柳杏",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_NAME",
+      "reason": "Thừa chữ '女' trong tên '圣母女柳杏' (lặp lại ở blocks[7] và blocks[10]), cách viết chuẩn là '圣母柳杏'.",
+      "suggestion": "供奉圣母柳杏"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[11]",
+      "vi_text": "nổi bật là lễ vía ngày 27 tháng Hai",
+      "target_text": "突出的是农历二月二十七日的忌日礼",
+      "severity": "MEDIUM",
+      "error_type": "WRONG_TERM",
+      "reason": "'lễ vía' (ngày sinh/ngày hiển linh/lễ kỷ niệm) bị dịch thành '忌日礼' (lễ giỗ/ngày mất), sai sắc thái thuật ngữ tín ngưỡng.",
+      "suggestion": "突出的是农历二月二十七日的诞辰礼"
+    }
+  ],
+  "van-hoa__lao-cai__den-phuc-khanh": [
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "nay là xã Bảo Yên, tỉnh Lào Cai",
+      "target_text": "现为老街省保安县",
+      "severity": "MEDIUM",
+      "error_type": "wrong_terminology",
+      "reason": "Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên).",
+      "suggestion": "Sửa thành '老街省保安社'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "nay thuộc xã Bảo Yên, tỉnh Lào Cai",
+      "target_text": "现属老街省保安县",
+      "severity": "MEDIUM",
+      "error_type": "wrong_terminology",
+      "reason": "Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên).",
+      "suggestion": "Sửa thành '现属老街省保安社'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[2]",
+      "vi_text": "Đền Phúc Khánh – Dấu ấn chúa Bầu trên đồi Tấp",
+      "target_text": "福庆祠——塔丘上的主簿王印记",
+      "severity": "HIGH",
+      "error_type": "wrong_cultural_term",
+      "reason": "Danh xưng lịch sử 'chúa Bầu' (họ Vũ) bị dịch sai thành '主簿王' (vua chủ bộ/thư ký). Lặp lại ở headings[3], blocks[4,5,7,11].",
+      "suggestion": "Sửa '主簿王' thành '瓢主' hoặc '保主' (hoặc giữ nguyên 'Bầu主')."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "lập đền để tưởng nhớ ông và dòng họ Vũ",
+      "target_text": "ont érigé un temple pour commémorer lui et la famille Vũ",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Lỗi ngữ pháp tiếng Pháp: 'commémorer lui' không đúng; đại từ 'lui' không đứng trực tiếp sau ngoại động từ 'commémorer'.",
+      "suggestion": "Sửa thành 'pour le commémorer, lui et la famille Vũ' hoặc 'pour commémorer sa mémoire et celle de la famille Vũ'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[10]",
+      "vi_text": "cổng nách, trụ biểu",
+      "target_text": "portones laterales, pilares biểu",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'biểu' trong cụm 'pilares biểu'.",
+      "suggestion": "Dịch sang tiếng Tây Ban Nha là 'pilares ceremoniales' hoặc 'pilares de entrada'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[11]",
+      "vi_text": "vào ngày Thìn đầu tháng Giêng âm lịch",
+      "target_text": "el primer día Thin del mes de Gieng según el calendario lunar",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'Thin' và 'Gieng' giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Sửa thành 'el primer día del Dragón del primer mes lunar'."
+    }
+  ],
+  "van-hoa__lao-cai__den-quan": [
+    {
+      "locale": "en",
+      "field": "blocks[8]",
+      "vi_text": "trùng tu theo kiến trúc chữ Đinh",
+      "target_text": "restored with a chữ Đinh architectural layout",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'chữ' trong câu tiếng Anh.",
+      "suggestion": "Sửa thành 'with a Đinh-shaped (T-shaped) architectural layout'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[10]",
+      "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+      "target_text": "holds Thượng nguyên, vào hạ, ra hè, and tất niên ceremonies",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Các từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' bị giữ nguyên không dịch hay giải thích.",
+      "suggestion": "Dịch nghĩa sang tiếng Anh (vd: 'entering-summer, ending-summer, and year-end ceremonies')."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[11]",
+      "vi_text": "cây đa tía cao hơn 30m",
+      "target_text": "a tía banyan tree over 30m tall",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'tía' trong câu tiếng Anh.",
+      "suggestion": "Sửa 'tía' thành 'purple' hoặc 'red' ('a purple banyan tree')."
+    },
+    {
+      "locale": "ja",
+      "field": "title",
+      "vi_text": "Đền Quan - Lào Cai | Deep Culture",
+      "target_text": "関帝廟 - ラオカイ省 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_cultural_term",
+      "reason": "Đền Quan thờ Quan Đệ Nhị Giám sát trong tín ngưỡng Tứ phủ, không phải Quan Công (関帝廟). Lỗi lặp ở h1, description, headings[0,2,3], blocks[2,4,5,7,8,10,11].",
+      "suggestion": "Sửa '関帝廟' thành 'クアン祠' hoặc '官祠', không dùng '関帝'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[10]",
+      "vi_text": "còn gọi Quan Đệ Nhị Thượng Ngàn",
+      "target_text": "別名関帝第二上Ngànを祀っています",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán và chữ Quốc ngữ có dấu ('上Ngàn') đồng thời dịch nhầm 'Quan' thành '関帝'.",
+      "suggestion": "Sửa thành 'クアン・デ・ニ・トゥオン・ガン（Quan Đệ Nhị Thượng Ngàn）'."
+    },
+    {
+      "locale": "zh",
+      "field": "title",
+      "vi_text": "Đền Quan - Lào Cai | Deep Culture",
+      "target_text": "关帝庙 - 老街 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "wrong_cultural_term",
+      "reason": "Đền Quan thờ Quan Đệ Nhị Giám sát (Tứ phủ), không phải Quan Công/Quan Thánh Đế Quân (关帝庙). Lỗi lặp ở h1, description, headings[0,2,3], blocks[2,4,5,7,8,10,11].",
+      "suggestion": "Sửa '关帝庙' thành '官祠' hoặc '关祠' (nhất quán với '二监关')."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+      "target_text": "les cérémonies de Thượng nguyên, vào hạ, ra hè et tất niên",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót các cụm từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' không dịch sang tiếng Pháp.",
+      "suggestion": "Dịch nghĩa sang tiếng Pháp (vd: 'entrée en été, sortie d'été et fin d'année')."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "được công nhận là Cây Di sản Việt Nam",
+      "target_text": "der als Vietnamesisches Erbe-Baum anerkannt ist",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Sai giống tính từ tiếng Đức: 'Baum' là giống đực (der Baum), phải dùng 'Vietnamesischer', không phải 'Vietnamesisches'. Lặp lại ở blocks[11].",
+      "suggestion": "Sửa thành 'Vietnamesischer Erbe-Baum' (hoặc 'vietnamesischer Kulturerbe-Baum')."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[10]",
+      "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+      "target_text": "die Zeremonien Thượng nguyên, vào hạ, ra hè und tất niên",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót các cụm từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' không dịch sang tiếng Đức.",
+      "suggestion": "Dịch nghĩa sang tiếng Đức (vd: 'Sommerbeginn-, Sommerende- und Jahresabschlusszeremonien')."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[10]",
+      "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+      "target_text": "ceremonias de Thuong nguyen, vao ha, ra he y de fin de año",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót cụm từ tiếng Việt 'vao ha, ra he' giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch nghĩa sang tiếng Tây Ban Nha (vd: 'inicio del verano, fin del verano')."
+    }
+  ],
+  "van-hoa__lao-cai__den-thuong": [
+    {
+      "locale": "en",
+      "field": "blocks[11]",
+      "vi_text": "cây đa cổ thụ hơn 300 năm tuổi",
+      "target_text": "is a ancient banyan tree over 300 years old",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Lỗi mạo từ tiếng Anh: 'a ancient' phải là 'an ancient'.",
+      "suggestion": "Sửa thành 'an ancient banyan tree'."
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "phường Lào Cai, tỉnh Lào Cai",
+      "target_text": "라오까이省 라오까이坊",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán ('省', '坊') trực tiếp vào văn bản tiếng Hàn. Lặp lại ở blocks[5].",
+      "suggestion": "Sửa thành '라오까이성 라오까이방'."
+    },
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "trên đồi Hỏa Hiệu thuộc núi Mai Lĩnh",
+      "target_text": "坐落于老街省老街坊迈岭山火烧号山丘上",
+      "severity": "LOW",
+      "error_type": "wrong_terminology",
+      "reason": "'Hỏa Hiệu' (火号 - tín hiệu lửa) bị dịch thành '火烧号'. Lặp lại ở headings[2,3] và blocks[5,7].",
+      "suggestion": "Sửa '火烧号' thành '火号'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+      "target_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... système de hoành phi et de câu đối",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tiền đường', 'trung đường', 'hậu cung', 'hoành phi', 'câu đối') không dịch sang tiếng Pháp.",
+      "suggestion": "Dịch sang tiếng Pháp (vd: 'hall avant, hall central, sanctuaire arrière... panneaux horizontaux et sentences parallèles')."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+      "target_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... System von hoành phi und câu đối",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tiền đường', 'trung đường', 'hậu cung', 'hoành phi', 'câu đối') không dịch sang tiếng Đức.",
+      "suggestion": "Dịch sang tiếng Đức (vd: 'Vorhalle, Mittelhalle, Allerheiligstes... horizontalen Tafeln und Spruchpaaren')."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[11]",
+      "vi_text": "được công nhận là Cây Di sản Việt Nam",
+      "target_text": "wurde der Banyanbaum von Thượng-Tempel als Vietnamesisches Erbe-Baum anerkannt",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Sai giống tính từ tiếng Đức: 'Baum' là giống đực, phải dùng 'Vietnamesischer', không phải 'Vietnamesisches'.",
+      "suggestion": "Sửa thành 'Vietnamesischer Erbe-Baum'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[8]",
+      "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+      "target_text": "tien duong, trung duong, hau cung, Ta vu, Huu vu... sistema de hoanh phi y cau doi",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tien duong', 'trung duong', 'hau cung', 'hoanh phi', 'cau doi') không dịch sang tiếng Tây Ban Nha.",
+      "suggestion": "Dịch sang tiếng Tây Ban Nha (vd: 'sala delantera, sala central, santuario trasero... placas horizontales y dísticos')."
+    }
+  ],
+  "van-hoa__lao-cai__den-van-hoa": [
+    {
+      "locale": "en",
+      "field": "headings[7]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai Museum",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'tỉnh' trong tên địa điểm. Lặp lại ở blocks[15].",
+      "suggestion": "Sửa thành 'Lao Cai Provincial Museum'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物館",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với chữ Hán '博物館'. Lặp lại ở blocks[15].",
+      "suggestion": "Sửa thành 'ラオカイ省博物館'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[5]",
+      "vi_text": "Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+      "target_text": "国 công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '国' với cụm tiếng Việt có dấu chưa dịch.",
+      "suggestion": "Dịch đầy đủ sang tiếng Nhật: '国公節制興道大王チャン・クオック・トゥアン'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "giao Quốc Tuấn tiết chế... Hưng Đạo Vương từng đưa quân",
+      "target_text": "陳朝は国 Tuấn に水陸軍を統率させ... フン Đạo Vương が紅河を遡って",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Nhật ('国', 'フン') với từ tiếng Việt có dấu ('Tuấn', 'Đạo Vương'). Lặp lại 'フン Đạo Vương' ở blocks[11].",
+      "suggestion": "Dịch/phiên âm đồng bộ sang tiếng Nhật ('クオック・トゥアン', 'フン・ダオ・ヴオン')."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai 박물관",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với tiếng Hàn. Lặp lại ở blocks[15].",
+      "suggestion": "Sửa thành '라오까이성 박물관'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "năm Đinh Tỵ (1257)",
+      "target_text": "정티년(1257년)에",
+      "severity": "LOW",
+      "error_type": "wrong_terminology",
+      "reason": "Can chi 'Đinh Tỵ' (丁巳) trong tiếng Hàn đọc là '정사년', không phải '정티년'.",
+      "suggestion": "Sửa '정티년' thành '정사년'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7]",
+      "vi_text": "Bảo tàng tỉnh Lào Cai",
+      "target_text": "tỉnh Lào Cai博物馆",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với chữ Hán. Lặp lại ở blocks[15].",
+      "suggestion": "Sửa thành '老街省博物馆'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+      "target_text": "与国 công tiết chế 兴道大王陈国峻的信仰",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn tiếng Việt có dấu 'công tiết chế' vào giữa câu tiếng Trung.",
+      "suggestion": "Sửa thành '国公节制兴道大王陈国峻'."
+    }
   ]
 }

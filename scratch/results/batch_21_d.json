@@ -1,0 +1,325 @@
+{
+  "batch": 21,
+  "part": "d",
+  "articles": {
+    "van-hoa__lao-cai__den-phuc-khanh": [
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "nay là xã Bảo Yên, tỉnh Lào Cai",
+        "target_text": "现为老街省保安县",
+        "severity": "MEDIUM",
+        "error_type": "wrong_terminology",
+        "reason": "Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên).",
+        "suggestion": "Sửa thành '老街省保安社'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "nay thuộc xã Bảo Yên, tỉnh Lào Cai",
+        "target_text": "现属老街省保安县",
+        "severity": "MEDIUM",
+        "error_type": "wrong_terminology",
+        "reason": "Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên).",
+        "suggestion": "Sửa thành '现属老街省保安社'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[2]",
+        "vi_text": "Đền Phúc Khánh – Dấu ấn chúa Bầu trên đồi Tấp",
+        "target_text": "福庆祠——塔丘上的主簿王印记",
+        "severity": "HIGH",
+        "error_type": "wrong_cultural_term",
+        "reason": "Danh xưng lịch sử 'chúa Bầu' (họ Vũ) bị dịch sai thành '主簿王' (vua chủ bộ/thư ký). Lặp lại ở headings[3], blocks[4,5,7,11].",
+        "suggestion": "Sửa '主簿王' thành '瓢主' hoặc '保主' (hoặc giữ nguyên 'Bầu主')."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "lập đền để tưởng nhớ ông và dòng họ Vũ",
+        "target_text": "ont érigé un temple pour commémorer lui et la famille Vũ",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Lỗi ngữ pháp tiếng Pháp: 'commémorer lui' không đúng; đại từ 'lui' không đứng trực tiếp sau ngoại động từ 'commémorer'.",
+        "suggestion": "Sửa thành 'pour le commémorer, lui et la famille Vũ' hoặc 'pour commémorer sa mémoire et celle de la famille Vũ'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "cổng nách, trụ biểu",
+        "target_text": "portones laterales, pilares biểu",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt 'biểu' trong cụm 'pilares biểu'.",
+        "suggestion": "Dịch sang tiếng Tây Ban Nha là 'pilares ceremoniales' hoặc 'pilares de entrada'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "vào ngày Thìn đầu tháng Giêng âm lịch",
+        "target_text": "el primer día Thin del mes de Gieng según el calendario lunar",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt 'Thin' và 'Gieng' giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Sửa thành 'el primer día del Dragón del primer mes lunar'."
+      }
+    ],
+    "van-hoa__lao-cai__den-quan": [
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "trùng tu theo kiến trúc chữ Đinh",
+        "target_text": "restored with a chữ Đinh architectural layout",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt 'chữ' trong câu tiếng Anh.",
+        "suggestion": "Sửa thành 'with a Đinh-shaped (T-shaped) architectural layout'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+        "target_text": "holds Thượng nguyên, vào hạ, ra hè, and tất niên ceremonies",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Các từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' bị giữ nguyên không dịch hay giải thích.",
+        "suggestion": "Dịch nghĩa sang tiếng Anh (vd: 'entering-summer, ending-summer, and year-end ceremonies')."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "cây đa tía cao hơn 30m",
+        "target_text": "a tía banyan tree over 30m tall",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt 'tía' trong câu tiếng Anh.",
+        "suggestion": "Sửa 'tía' thành 'purple' hoặc 'red' ('a purple banyan tree')."
+      },
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Đền Quan - Lào Cai | Deep Culture",
+        "target_text": "関帝廟 - ラオカイ省 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "wrong_cultural_term",
+        "reason": "Đền Quan thờ Quan Đệ Nhị Giám sát trong tín ngưỡng Tứ phủ, không phải Quan Công (関帝廟). Lỗi lặp ở h1, description, headings[0,2,3], blocks[2,4,5,7,8,10,11].",
+        "suggestion": "Sửa '関帝廟' thành 'クアン祠' hoặc '官祠', không dùng '関帝'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "còn gọi Quan Đệ Nhị Thượng Ngàn",
+        "target_text": "別名関帝第二上Ngànを祀っています",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán và chữ Quốc ngữ có dấu ('上Ngàn') đồng thời dịch nhầm 'Quan' thành '関帝'.",
+        "suggestion": "Sửa thành 'クアン・デ・ニ・トゥオン・ガン（Quan Đệ Nhị Thượng Ngàn）'."
+      },
+      {
+        "locale": "zh",
+        "field": "title",
+        "vi_text": "Đền Quan - Lào Cai | Deep Culture",
+        "target_text": "关帝庙 - 老街 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "wrong_cultural_term",
+        "reason": "Đền Quan thờ Quan Đệ Nhị Giám sát (Tứ phủ), không phải Quan Công/Quan Thánh Đế Quân (关帝庙). Lỗi lặp ở h1, description, headings[0,2,3], blocks[2,4,5,7,8,10,11].",
+        "suggestion": "Sửa '关帝庙' thành '官祠' hoặc '关祠' (nhất quán với '二监关')."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+        "target_text": "les cérémonies de Thượng nguyên, vào hạ, ra hè et tất niên",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót các cụm từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' không dịch sang tiếng Pháp.",
+        "suggestion": "Dịch nghĩa sang tiếng Pháp (vd: 'entrée en été, sortie d'été et fin d'année')."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[5]",
+        "vi_text": "được công nhận là Cây Di sản Việt Nam",
+        "target_text": "der als Vietnamesisches Erbe-Baum anerkannt ist",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống tính từ tiếng Đức: 'Baum' là giống đực (der Baum), phải dùng 'Vietnamesischer', không phải 'Vietnamesisches'. Lặp lại ở blocks[11].",
+        "suggestion": "Sửa thành 'Vietnamesischer Erbe-Baum' (hoặc 'vietnamesischer Kulturerbe-Baum')."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+        "target_text": "die Zeremonien Thượng nguyên, vào hạ, ra hè und tất niên",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót các cụm từ tiếng Việt 'vào hạ', 'ra hè', 'tất niên' không dịch sang tiếng Đức.",
+        "suggestion": "Dịch nghĩa sang tiếng Đức (vd: 'Sommerbeginn-, Sommerende- und Jahresabschlusszeremonien')."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "các lễ Thượng nguyên, vào hạ, ra hè và tất niên",
+        "target_text": "ceremonias de Thuong nguyen, vao ha, ra he y de fin de año",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót cụm từ tiếng Việt 'vao ha, ra he' giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch nghĩa sang tiếng Tây Ban Nha (vd: 'inicio del verano, fin del verano')."
+      }
+    ],
+    "van-hoa__lao-cai__den-thuong": [
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "cây đa cổ thụ hơn 300 năm tuổi",
+        "target_text": "is a ancient banyan tree over 300 years old",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Lỗi mạo từ tiếng Anh: 'a ancient' phải là 'an ancient'.",
+        "suggestion": "Sửa thành 'an ancient banyan tree'."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "phường Lào Cai, tỉnh Lào Cai",
+        "target_text": "라오까이省 라오까이坊",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán ('省', '坊') trực tiếp vào văn bản tiếng Hàn. Lặp lại ở blocks[5].",
+        "suggestion": "Sửa thành '라오까이성 라오까이방'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "trên đồi Hỏa Hiệu thuộc núi Mai Lĩnh",
+        "target_text": "坐落于老街省老街坊迈岭山火烧号山丘上",
+        "severity": "LOW",
+        "error_type": "wrong_terminology",
+        "reason": "'Hỏa Hiệu' (火号 - tín hiệu lửa) bị dịch thành '火烧号'. Lặp lại ở headings[2,3] và blocks[5,7].",
+        "suggestion": "Sửa '火烧号' thành '火号'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+        "target_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... système de hoành phi et de câu đối",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tiền đường', 'trung đường', 'hậu cung', 'hoành phi', 'câu đối') không dịch sang tiếng Pháp.",
+        "suggestion": "Dịch sang tiếng Pháp (vd: 'hall avant, hall central, sanctuaire arrière... panneaux horizontaux et sentences parallèles')."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+        "target_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... System von hoành phi und câu đối",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tiền đường', 'trung đường', 'hậu cung', 'hoành phi', 'câu đối') không dịch sang tiếng Đức.",
+        "suggestion": "Dịch sang tiếng Đức (vd: 'Vorhalle, Mittelhalle, Allerheiligstes... horizontalen Tafeln und Spruchpaaren')."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "được công nhận là Cây Di sản Việt Nam",
+        "target_text": "wurde der Banyanbaum von Thượng-Tempel als Vietnamesisches Erbe-Baum anerkannt",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống tính từ tiếng Đức: 'Baum' là giống đực, phải dùng 'Vietnamesischer', không phải 'Vietnamesisches'.",
+        "suggestion": "Sửa thành 'Vietnamesischer Erbe-Baum'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "tiền đường, trung đường, hậu cung, Tả vu, Hữu vu... hoành phi, câu đối",
+        "target_text": "tien duong, trung duong, hau cung, Ta vu, Huu vu... sistema de hoanh phi y cau doi",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót nhiều từ kiến trúc tiếng Việt ('tien duong', 'trung duong', 'hau cung', 'hoanh phi', 'cau doi') không dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Dịch sang tiếng Tây Ban Nha (vd: 'sala delantera, sala central, santuario trasero... placas horizontales y dísticos')."
+      }
+    ],
+    "van-hoa__lao-cai__den-van-hoa": [
+      {
+        "locale": "en",
+        "field": "headings[7]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt 'tỉnh' trong tên địa điểm. Lặp lại ở blocks[15].",
+        "suggestion": "Sửa thành 'Lao Cai Provincial Museum'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với chữ Hán '博物館'. Lặp lại ở blocks[15].",
+        "suggestion": "Sửa thành 'ラオカイ省博物館'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "target_text": "国 công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '国' với cụm tiếng Việt có dấu chưa dịch.",
+        "suggestion": "Dịch đầy đủ sang tiếng Nhật: '国公節制興道大王チャン・クオック・トゥアン'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "giao Quốc Tuấn tiết chế... Hưng Đạo Vương từng đưa quân",
+        "target_text": "陳朝は国 Tuấn に水陸軍を統率させ... フン Đạo Vương が紅河を遡って",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Nhật ('国', 'フン') với từ tiếng Việt có dấu ('Tuấn', 'Đạo Vương'). Lặp lại 'フン Đạo Vương' ở blocks[11].",
+        "suggestion": "Dịch/phiên âm đồng bộ sang tiếng Nhật ('クオック・トゥアン', 'フン・ダオ・ヴオン')."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với tiếng Hàn. Lặp lại ở blocks[15].",
+        "suggestion": "Sửa thành '라오까이성 박물관'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "năm Đinh Tỵ (1257)",
+        "target_text": "정티년(1257년)에",
+        "severity": "LOW",
+        "error_type": "wrong_terminology",
+        "reason": "Can chi 'Đinh Tỵ' (丁巳) trong tiếng Hàn đọc là '정사년', không phải '정티년'.",
+        "suggestion": "Sửa '정티년' thành '정사년'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Bảo tàng tỉnh Lào Cai",
+        "target_text": "tỉnh Lào Cai博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lào Cai' trộn với chữ Hán. Lặp lại ở blocks[15].",
+        "suggestion": "Sửa thành '老街省博物馆'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "target_text": "与国 công tiết chế 兴道大王陈国峻的信仰",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn tiếng Việt có dấu 'công tiết chế' vào giữa câu tiếng Trung.",
+        "suggestion": "Sửa thành '国公节制兴道大王陈国峻'."
+      }
+    ],
+    "van-hoa__lao-cai__truc-lam-dai-giac": []
+  }
+}

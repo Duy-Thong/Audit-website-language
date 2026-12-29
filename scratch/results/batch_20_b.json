@@ -1,0 +1,265 @@
+{
+  "batch": 20,
+  "part": "b",
+  "articles": {
+    "van-hoa__lam-dong__nha-tho-chanh-toa-giao-phan-da-lat": [],
+    "van-hoa__lam-dong__nha-tho-giao-xu-da-loc": [
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Nằm trên cung đường từ Đà Lạt đi Đơn Dương, Nhà thờ Đa Lộc mang vẻ đẹp giản dị, thanh bình",
+        "target_text": "多禄教堂位于从大叻前往多农的路上，在高原景观中展现出朴素、宁静之美。",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (tỉnh Đắk Nông).",
+        "suggestion": "Sửa 多农 thành 单阳 (Đơn Dương)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Tọa lạc tại khu vực Túy Sơn, trên tuyến đường từ Đà Lạt đi Đơn Dương, Nhà thờ Giáo xứ Đa Lộc",
+        "target_text": "多禄堂区教堂坐落于绥山地区，位于从大叻前往多农的路线上",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (Đắk Nông).",
+        "suggestion": "Sửa 多农 thành 单阳 (Đơn Dương)."
+      },
+      {
+        "locale": "es",
+        "field": "headings[7]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (dinh thự/cung điện) thành 'Đình' (nhà công cộng/đình làng - Casa comunal).",
+        "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[16]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (dinh thự/cung điện) thành 'Đình' (Casa comunal).",
+        "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+      }
+    ],
+    "van-hoa__lam-dong__nha-tho-giao-xu-thanh-mau-da-lat": [
+      {
+        "locale": "en",
+        "field": "headings[6]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm Cathedral",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Nhà thờ giáo xứ (Parish Church) bị dịch nhầm thành Cathedral (Nhà thờ chính tòa) và còn sót 'Giáo Xứ' chưa dịch.",
+        "suggestion": "Sửa thành 'Thien Lam Parish Church'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[15]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm Cathedral",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Nhà thờ giáo xứ bị dịch nhầm thành Cathedral và sót 'Giáo Xứ' chưa dịch.",
+        "suggestion": "Sửa thành 'Thien Lam Parish Church'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 大聖堂 (Nhà thờ chính tòa) thay vì 教区教会.",
+        "suggestion": "Sửa thành 'ティエンラム教区教会'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[15]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 大聖堂 (Nhà thờ chính tòa).",
+        "suggestion": "Sửa thành 'ティエンラム教区教会'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "đồng thời là điểm dừng chân dành cho du khách yêu thích tìm hiểu kiến trúc và văn hóa Công giáo.",
+        "target_text": "동시에 가톨릭 건축과 문화를 탐구하기 좋아하는 여행자들을 위한 들러리입니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'들러리' trong tiếng Hàn nghĩa là phù dâu/phù rể hoặc người làm nền, sai nghĩa hoàn toàn với 'điểm dừng chân'.",
+        "suggestion": "Sửa '들러리입니다' thành '들를 만한 곳입니다' hoặc '방문지입니다'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm 대성당",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 대성당 (Nhà thờ chính tòa).",
+        "suggestion": "Sửa thành '티엔럼 본당 성당'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[15]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm 대성당",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch nhầm thành 대성당 (Nhà thờ chính tòa).",
+        "suggestion": "Sửa thành '티엔럼 본당 성당'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm大教堂",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch thành 大教堂 (Nhà thờ lớn/chính tòa) thay vì 堂区教堂.",
+        "suggestion": "Sửa thành '善林教区教堂'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[15]",
+        "vi_text": "Nhà Thờ Giáo Xứ Thiện Lâm",
+        "target_text": "Giáo Xứ Thiện Lâm大教堂",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Sót 'Giáo Xứ' chưa dịch và dịch thành 大教堂 thay vì 堂区教堂.",
+        "suggestion": "Sửa thành '善林教区教堂'."
+      }
+    ],
+    "van-hoa__lam-dong__nha-tho-giao-xu-thien-lam": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Ban đầu, cộng đoàn mang tên giáo họ Thánh Tâm, trực thuộc Giáo xứ Thánh Mẫu, sau đó chuyển về Giáo xứ Đa Thiện.",
+        "target_text": "처음에는 공동체가 타인땀 성심 공동체라는 이름으로 탄린 성모 본당에 속해 있었고, 이후 달티엔 본당으로 옮겨졌습니다.",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Dịch thừa chữ '탄린' vào tên Giáo xứ Thánh Mẫu (성모 본당) và phiên âm sai 'Đa Thiện' thành '달티엔' (thừa âm 'ㄹ').",
+        "suggestion": "Sửa '탄린 성모 본당' thành '성모 본당' và '달티엔' thành '다티엔'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[11]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (dinh thự) thành 'Đình' (Casa comunal).",
+        "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[22]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Dinh' (dinh thự) thành 'Đình' (Casa comunal).",
+        "suggestion": "Sửa thành 'Palacio I Bảo Đại'."
+      }
+    ],
+    "van-hoa__lam-dong__nha-tho-mai-anh": [
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+        "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+        "severity": "LOW",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên riêng 'Gia Thịnh' thành 'ザイン' (Zain) và dùng katakana tiếng Anh cho 'Hồng treo gió'.",
+        "suggestion": "Sửa thành 'ザーティン農園（干し柿）観光スポット'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[18]",
+        "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+        "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+        "severity": "LOW",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên riêng 'Gia Thịnh' thành 'ザイン' (Zain).",
+        "suggestion": "Sửa thành 'ザーティン農園（干し柿）観光スポット'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10]",
+        "vi_text": "Dinh III Bảo Đại",
+        "target_text": "바오다이 별장 3세",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'3세' nghĩa là 'đời thứ 3' (dùng cho vua chúa), không dùng cho số thứ tự công trình 'Dinh III'.",
+        "suggestion": "Sửa thành '바오다이 3호 별장' hoặc '바오다이 제3별장'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[19]",
+        "vi_text": "Dinh III Bảo Đại",
+        "target_text": "바오다이 별장 3세",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'3세' nghĩa là 'đời thứ 3' (dùng cho vua chúa), sai khi dịch 'Dinh III'.",
+        "suggestion": "Sửa thành '바오다이 3호 별장' hoặc '바오다이 제3별장'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Tọa lạc trên đồi Mai Anh, tại số 01 đường Ngô Quyền",
+        "target_text": "마이안 언덕, 응오꾸옌街 01번지에 자리한",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lẫn chữ Hán '街' (phố/đường) vào giữa câu tiếng Hàn.",
+        "suggestion": "Sửa '응오꾸옌街' thành '응오꾸옌 거리'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "sự hỗ trợ của gia đình Toàn quyền Đông Dương Jean Decoux.",
+        "target_text": "신자 공동체의 기여와 동양 총독 장 드쿠 부부의 지원이 있었습니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm 'Đông Dương' (Indochina / 인도차이나) thành '동양' (Đông Á / Phương Đông), và 'gia đình' thành '부부' (vợ chồng).",
+        "suggestion": "Sửa '동양 총독 장 드쿠 부부' thành '인도차이나 총독 장 드쿠 가족'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[9]",
+        "vi_text": "phu nhân Toàn quyền Jean Decoux",
+        "target_text": "동양 총독 장 드쿠의 부인으로",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm 'Đông Dương' thành '동양' (Phương Đông) trong '동양 총독' (đúng ra là 인도차이나 총독).",
+        "suggestion": "Sửa '동양 총독' thành '인도차이나 총독' hoặc '총독'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mái dốc gợi dáng nhà rông Tây Nguyên.",
+        "target_text": "令人联想到西原地区 communal house 的陡峭屋顶而闻名。",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Để sót cụm tiếng Anh 'communal house' giữa câu tiếng Trung.",
+        "suggestion": "Dịch 'communal house' thành '公社' hoặc '传统高脚长屋（Nhà Rông）'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "gợi liên tưởng đến mái nhà rông của đồng bào dân tộc bản địa",
+        "target_text": "高耸的陡峭屋顶系统令人联想到当地民族的 communal house 屋顶",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Để sót cụm tiếng Anh 'communal house' giữa câu tiếng Trung.",
+        "suggestion": "Dịch 'communal house' thành '公社' hoặc '传统长屋（Nhà Rông）'."
+      }
+    ]
+  }
+}

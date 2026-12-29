@@ -1,0 +1,156 @@
+{
+  "batch": 20,
+  "part": "a",
+  "articles": {
+    "van-hoa__lam-dong__dinh-i-bao-dai": [
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Ẩn mình giữa rừng thông xanh mát, Dinh I Bảo Đại nổi bật...",
+        "target_text": "Nichée au milieu d'une forêt de pins verdoyante, le Palais I Bảo Đại se distingue...",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Participle 'Nichée' is feminine singular while its subject 'le Palais I Bảo Đại' is masculine singular.",
+        "suggestion": "Niché au milieu d'une forêt de pins verdoyante, le Palais I Bảo Đại se distingue..."
+      },
+      {
+        "locale": "es",
+        "field": "title, h1, headings[0], blocks[2,4-9]",
+        "vi_text": "Dinh I Bảo Đại / Dinh Gia Long",
+        "target_text": "Casa comunal I Bảo Đại / Casa comunal Gia Long",
+        "severity": "HIGH",
+        "error_type": "cultural_mistranslation",
+        "reason": "'Dinh' here refers to a royal palace/mansion, not a Vietnamese village communal house ('đình làng' = casa comunal).",
+        "suggestion": "Palacio I Bảo Đại / Palacio Gia Long (or Dinh I Bảo Đại)"
+      }
+    ],
+    "van-hoa__lam-dong__dinh-iii-bao-dai": [
+      {
+        "locale": "ja",
+        "field": "title, description, h1, headings[0], blocks[2,4-11]",
+        "vi_text": "Dinh III Bảo Đại / Dinh III",
+        "target_text": "バオダイ3世邸 / 3世邸",
+        "severity": "HIGH",
+        "error_type": "historical_error",
+        "reason": "'3世' means 'the 3rd' as a monarch's regnal number (Bảo Đại III), whereas 'III' refers to Palace No. 3.",
+        "suggestion": "バオダイ第3宮（ディンIII） / 第3宮"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[19]",
+        "vi_text": "Điểm tham quan Hồng treo gió Gia Thịnh Farm",
+        "target_text": "ザ・ウィンドドライ・パーシモン・ザイン・ファーム観光スポット",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Proper noun 'Gia Thịnh Farm' is garbled into 'ザイン・ファーム' (Zain Farm) with an extraneous 'ザ' (The).",
+        "suggestion": "ザ・ティン・ファーム（Gia Thịnh Farm）吊るし柿観光スポット"
+      },
+      {
+        "locale": "ko",
+        "field": "title, description, h1, headings[0], blocks[2,4-11]",
+        "vi_text": "Dinh III Bảo Đại / Dinh III",
+        "target_text": "바오다이 별장 3세 / 별장 3세",
+        "severity": "HIGH",
+        "error_type": "historical_error",
+        "reason": "'3세' means 'the 3rd' as a monarch's regnal/generational title, not Villa/Palace No. 3.",
+        "suggestion": "바오다이 3호 별장 / 3호 별장"
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Ẩn mình giữa rừng thông trên đồi Ái Ân, Dinh III Bảo Đại mang vẻ đẹp...",
+        "target_text": "Nichée au milieu de la forêt de pins sur la colline Ái Ân, le palais III de Bảo Đại présente...",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Participle 'Nichée' is feminine singular while its subject 'le palais III de Bảo Đại' is masculine singular.",
+        "suggestion": "Niché au milieu de la forêt de pins sur la colline Ái Ân, le palais III de Bảo Đại présente..."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "...hoạt động của chính quyền Quốc gia Việt Nam và Hoàng triều Cương thổ.",
+        "target_text": "...Regierung des Staates Vietnam und des Kaiserreichs Cương thổ.",
+        "severity": "LOW",
+        "error_type": "cultural_mistranslation",
+        "reason": "Hoàng triều Cương thổ was the Crown Domain (special administrative territory), not an empire ('Kaiserreich').",
+        "suggestion": "...und der Krondomäne (Hoàng triều Cương thổ)."
+      }
+    ],
+    "van-hoa__lam-dong__ga-da-lat": [
+      {
+        "locale": "ja",
+        "field": "blocks[6]",
+        "vi_text": "...được liên tưởng đến ba đỉnh núi Langbiang và dáng mái nhà rông Tây Nguyên.",
+        "target_text": "...ランギアン山の三つの峰と西原のロンハウスの屋根の形を連想させます。",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Mount Langbiang is misspelled as 'ランギアン山' (Rangian) instead of 'ランビアン山' (Ranbian).",
+        "suggestion": "...ランビアン山の三つの峰..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "...và dáng mái nhà rông Tây Nguyên.",
+        "target_text": "...以及西原地区 communal house 的屋顶造型。",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Leftover English phrase 'communal house' inside Chinese text for 'nhà rông'.",
+        "suggestion": "...以及西原地区公房（Rông屋）的屋顶造型。"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "...trải nghiệm du lịch đặc trưng của vùng đất ngàn hoa.",
+        "target_text": "...besonderes touristisches Erlebnisort der Region des tausend Blumen.",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Incorrect genitive singular article 'des' with plural noun 'tausend Blumen' (should be 'der').",
+        "suggestion": "...der Region der tausend Blumen."
+      },
+      {
+        "locale": "es",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "cultural_mistranslation",
+        "reason": "'Dinh I Bảo Đại' is a royal palace/mansion, not a village communal house ('casa comunal').",
+        "suggestion": "Palacio I Bảo Đại"
+      }
+    ],
+    "van-hoa__lam-dong__ho-xuan-huong": [
+      {
+        "locale": "es",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "Dinh I Bảo Đại",
+        "target_text": "Casa comunal I Bảo Đại",
+        "severity": "HIGH",
+        "error_type": "cultural_mistranslation",
+        "reason": "'Dinh I Bảo Đại' is a royal palace/mansion, not a village communal house ('casa comunal').",
+        "suggestion": "Palacio I Bảo Đại"
+      }
+    ],
+    "van-hoa__lam-dong__lang-hoa-van-thanh": [
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "...nhiều giống hoa có màu sắc phong phú như hồng nhung, hồng phấn, hồng vàng và hồng cánh sen.",
+        "target_text": "...홍융, 분홍, 노랑, 연꽃잎 장미 등 다양한 색상의 품종을 탄생시켰습니다.",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'hồng nhung' (velvet red rose) is left as Sino-Korean phonetic '홍융', which is not a standard Korean term.",
+        "suggestion": "...벨벳 장미, 분홍 장미, 노랑 장미, 연꽃잎 장미..."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "...như hồng nhung, hồng phấn, hồng vàng và hồng cánh sen.",
+        "target_text": "...wie Samtrose, Zartrosa, Gelbrosa und Lotosrosa.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Confused 'hồng' (rose) with the color 'rosa' (pink), turning 'hồng vàng' (yellow rose) into 'Gelbrosa' (yellow-pink).",
+        "suggestion": "...wie Samtrose, zartrosa Rose, gelbe Rose und Lotosrose."
+      }
+    ]
+  }
+}

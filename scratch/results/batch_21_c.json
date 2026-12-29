@@ -1,0 +1,226 @@
+{
+  "batch": 21,
+  "part": "c",
+  "articles": {
+    "van-hoa__lao-cai__den-co-tan-an": [
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "con gái của Thần vệ quốc Hoàng Bảy",
+        "target_text": "護国神ホアン・バーの娘",
+        "severity": "HIGH",
+        "error_type": "WRONG_NAME",
+        "reason": "Tên nhân vật 'Hoàng Bảy' bị phiên âm sai thành 'ホアン・バー' (âm giống 'Hoàng Ba'), dễ gây nhầm lẫn nhân vật.",
+        "suggestion": "護国神ホアン・バイの娘"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "câu chuyện về người con gái của Hoàng Bảy",
+        "target_text": "ホアン・バーの娘に関する物語",
+        "severity": "HIGH",
+        "error_type": "WRONG_NAME",
+        "reason": "Tên nhân vật 'Hoàng Bảy' tiếp tục bị phiên âm sai thành 'ホアン・バー'.",
+        "suggestion": "ホアン・バイの娘に関する物語"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Đền Bảo Hà",
+        "target_text": "Bảo Hà祠",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Bảo Hà祠', tương tự ở headings[8..9] và blocks[14..16]).",
+        "suggestion": "バオハー祠"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "khu vực Quy Hóa, Châu Thủy Vỹ và Châu Văn Bàn",
+        "target_text": "꾸이호아, 쭈어투이비, 쭈어번반 지역",
+        "severity": "HIGH",
+        "error_type": "WRONG_TERM",
+        "reason": "Từ 'Châu' (đơn vị hành chính) bị phiên âm nhầm thành '쭈어' (chùa), làm sai lệch địa danh lịch sử.",
+        "suggestion": "꾸이호아, 쩌우 투이비, 쩌우 번반 지역"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Đền Bảo Hà",
+        "target_text": "Bảo Hà庙",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Bảo Hà庙', tương tự ở headings[8..9] và blocks[14..16]).",
+        "suggestion": "保河庙"
+      }
+    ],
+    "van-hoa__lao-cai__den-hang-pho": [
+      {
+        "locale": "ko",
+        "field": "title",
+        "vi_text": "Đền Hàng Phố - Lào Cai | Deep Culture",
+        "target_text": "하방포 사당 - 라오까이 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "WRONG_NAME",
+        "reason": "Tên địa danh 'Hàng Phố' bị phiên âm sai thành '하방포' (Habangpo) xuyên suốt toàn bộ bài (description, h1, headings, blocks).",
+        "suggestion": "항포 사당 - 라오까이 | Deep Culture"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[12]",
+        "vi_text": "đền Hàng Phố là điểm dừng chân thuận tiện để tìm hiểu lịch sử",
+        "target_text": "하방포 사당은 사파의 역사...알아보기에 편리한 들러리 장소이며",
+        "severity": "HIGH",
+        "error_type": "MISTRANSLATION",
+        "reason": "Dịch sai 'điểm dừng chân' thành '들러리 장소' ('들러리' nghĩa là người làm nền/phù dâu/phù rể), sai hoàn toàn ngữ nghĩa.",
+        "suggestion": "항포 사당은 ... 알아보기에 편리하게 들를 수 있는 곳이며"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền Mẫu Sơn",
+        "target_text": "Mẫu Sơn祠",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Mẫu Sơn祠', lặp lại ở blocks[15]).",
+        "suggestion": "母山祠"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền Mẫu Sơn",
+        "target_text": "Mẫu Sơn庙",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Mẫu Sơn庙', lặp lại ở blocks[15]).",
+        "suggestion": "母山庙"
+      }
+    ],
+    "van-hoa__lao-cai__den-mau-son": [
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền Hàng Phố",
+        "target_text": "Hàng Phố祠",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Hàng Phố祠', lặp lại ở blocks[15]).",
+        "suggestion": "ハンフォー祠"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền Hàng Phố",
+        "target_text": "Hàng Phố庙",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Hàng Phố庙', lặp lại ở blocks[15]).",
+        "suggestion": "行街祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "Nơi đây thờ Thánh Mẫu Liễu Hạnh",
+        "target_text": "这里供奉圣母女柳杏",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_NAME",
+        "reason": "Thừa chữ '女' trong tên '圣母女柳杏', cách viết chuẩn tiếng Trung là '圣母柳杏'.",
+        "suggestion": "这里供奉圣母柳杏"
+      }
+    ],
+    "van-hoa__lao-cai__den-mau-thuong": [
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "lễ dâng hương, tế lễ, hầu đồng và thực hành tín ngưỡng",
+        "target_text": "献香、祭祀、童託（ホンダオ）など、母神三府信仰の儀礼",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_TERM",
+        "reason": "Thuật ngữ văn hóa 'hầu đồng' bị phiên âm sai trong ngoặc thành 'ホンダオ' (âm giống 'hồn đạo').",
+        "suggestion": "献香、祭祀、童託（ハウドン）など、母神三府信仰の儀礼"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Đền Hàng Phố",
+        "target_text": "Hàng Phố祠",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Hàng Phố祠', lặp lại ở blocks[16]).",
+        "suggestion": "ハンフォー祠"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "bên cạnh Đền Mẫu Sơn và Đền Hàng Phố",
+        "target_text": "선모우 사원과 항포 사원과 함께 있습니다",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_NAME",
+        "reason": "Tên 'Đền Mẫu Sơn' bị dịch ngược và sai âm thành '선모우 사원' (cũng gặp ở blocks[10]), không nhất quán với '마우선 사당' ở headings[11].",
+        "suggestion": "마우선 사당과 항포 사당과 함께 있습니다"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền Hàng Phố",
+        "target_text": "Hàng Phố庙",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Hàng Phố庙', lặp lại ở blocks[16]).",
+        "suggestion": "行街祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "Đền thờ Thánh Mẫu Liễu Hạnh",
+        "target_text": "祠庙供奉圣母女柳杏",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_NAME",
+        "reason": "Thừa chữ '女' trong tên '圣母女柳杏', cách viết chuẩn tiếng Trung là '圣母柳杏'.",
+        "suggestion": "祠庙供奉圣母柳杏"
+      }
+    ],
+    "van-hoa__lao-cai__den-mau": [
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Chùa Tân Bảo",
+        "target_text": "Tân Bảo寺",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ('Tân Bảo寺', tương tự ở headings[8..9] và blocks[14..16]).",
+        "suggestion": "タンバオ寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Chùa Tân Bảo",
+        "target_text": "Tân Bảo寺",
+        "severity": "LOW",
+        "error_type": "MIXED_SCRIPT",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ('Tân Bảo寺', tương tự ở headings[8..9] và blocks[14..16]).",
+        "suggestion": "新宝寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "thờ Thánh Mẫu Liễu Hạnh",
+        "target_text": "供奉圣母女柳杏",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_NAME",
+        "reason": "Thừa chữ '女' trong tên '圣母女柳杏' (lặp lại ở blocks[7] và blocks[10]), cách viết chuẩn là '圣母柳杏'.",
+        "suggestion": "供奉圣母柳杏"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "nổi bật là lễ vía ngày 27 tháng Hai",
+        "target_text": "突出的是农历二月二十七日的忌日礼",
+        "severity": "MEDIUM",
+        "error_type": "WRONG_TERM",
+        "reason": "'lễ vía' (ngày sinh/ngày hiển linh/lễ kỷ niệm) bị dịch thành '忌日礼' (lễ giỗ/ngày mất), sai sắc thái thuật ngữ tín ngưỡng.",
+        "suggestion": "突出的是农历二月二十七日的诞辰礼"
+      }
+    ]
+  }
+}
