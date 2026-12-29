@@ -1,0 +1,122 @@
+{
+  "i18n/common.md": {
+    "category": "i18n",
+    "route": "i18n:common",
+    "title": "UI i18n `common` (171 keys)",
+    "md_name": "i18n/common.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "i18n/home.md": {
+    "category": "i18n",
+    "route": "i18n:home",
+    "title": "UI i18n `home` (75 keys)",
+    "md_name": "i18n/home.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "i18n/vanHoa.md": {
+    "category": "i18n",
+    "route": "i18n:vanHoa",
+    "title": "UI i18n `vanHoa` (162 keys)",
+    "md_name": "i18n/vanHoa.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 1,
+    "high": 3,
+    "medium": 0,
+    "low": 7,
+    "total_issues": 11
+  },
+  "i18n/restore.md": {
+    "category": "i18n",
+    "route": "i18n:restore",
+    "title": "UI i18n `restore` (159 keys)",
+    "md_name": "i18n/restore.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 15,
+    "medium": 7,
+    "low": 0,
+    "total_issues": 22
+  },
+  "i18n/keChuyen.md": {
+    "category": "i18n",
+    "route": "i18n:keChuyen",
+    "title": "UI i18n `keChuyen` (44 keys)",
+    "md_name": "i18n/keChuyen.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "i18n/chatbot.md": {
+    "category": "i18n",
+    "route": "i18n:chatbot",
+    "title": "UI i18n `chatbot` (94 keys)",
+    "md_name": "i18n/chatbot.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "i18n/heritage.md": {
+    "category": "i18n",
+    "route": "i18n:heritage",
+    "title": "UI i18n `heritage` (18 keys)",
+    "md_name": "i18n/heritage.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "functional/chat.md": {
+    "category": "functional",
+    "route": "/chat",
+    "title": "Trợ lý Deep Culture | Deep Culture",
+    "md_name": "functional/chat.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 3,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 3
+  },
+  "functional/cong-dong.md": {
+    "category": "functional",
+    "route": "/cong-dong",
+    "title": "Cộng đồng | Deep Culture",
+    "md_name": "functional/cong-dong.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 99,
+    "high": 18,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 117
+  },
+  "functional/cong-dong__khoanh-khac.md": {
+    "category": "functional",
+    "route": "/cong-dong/khoanh-khac",
+    "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+    "md_name": "functional/cong-dong__khoanh-khac.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 14,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 14
+  }
+}
