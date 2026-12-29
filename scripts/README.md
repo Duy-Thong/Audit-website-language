@@ -33,14 +33,12 @@ python3 scripts/extract_articles.py
 | # | File | Mục đích | Đầu ra (tự push lên GitHub) |
 |---|---|---|---|
 | 6 | `colab_audit_gemini.ipynb` | **Notebook Colab tự chứa 100% code (upload thẳng lên Colab, chạy tốt cả khi repo Private)** — dùng Gemini API (`gemini-3.5-flash-lite` → `3.1-flash-lite`), CPU thường, chỉ 1 ô bấm ▶ Play. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
-| 7 | `colab_audit_ollama.ipynb` | **Notebook Colab tự chứa 100% code (upload thẳng lên Colab, chạy tốt cả khi repo Private)** — dùng Ollama Local LLM trên GPU T4 / L4 / A100 (`--model auto`). | `audit-reports/ollama_YYYYMMDD_HHMMSS/` |
-| 8 | `colab_llm_audit_articles_gemini.py` | Bản CLI chạy local/terminal cho Gemini API. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
-| 9 | `colab_llm_audit_articles.py` | Bản CLI chạy local/terminal cho Ollama. | `audit-reports/ollama_YYYYMMDD_HHMMSS/` |
+| 7 | `colab_llm_audit_articles_gemini.py` | Bản CLI chạy local/terminal cho Gemini API. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
 
 ### Cách 1 — Google Colab (Upload trực tiếp file `.ipynb`, hoạt động cả khi repo Private)
-1. Trên Colab chọn **File → Upload notebook**, chọn `scripts/colab_audit_gemini.ipynb` (CPU thường) hoặc `scripts/colab_audit_ollama.ipynb` (bật GPU).
-2. Bật `GITHUB_TOKEN` (và `GEMINI_API_KEY` cho bản Gemini) trong **Colab Secrets** (biểu tượng chìa khóa bên trái).
-3. Chọn `SCOPE` (`all`, `i18n`, `functional`, hoặc `articles`) rồi bấm **Runtime → Run all** — toàn bộ code nằm sẵn bên trong file `.ipynb`, không tải raw URL nên không bao giờ lỗi khi repo Private. Mỗi đợt chạy sẽ tạo 1 folder mới (`audit-reports/<prefix>_YYYYMMDD_HHMMSS/`), chạy xong mới push **1 lần duy nhất** lên GitHub và không ghi đè các đợt chạy cũ.
+1. Trên Colab chọn **File → Upload notebook**, chọn `scripts/colab_audit_gemini.ipynb` (CPU thường).
+2. Bật `GITHUB_TOKEN` và `GEMINI_API_KEY` trong **Colab Secrets** (biểu tượng chìa khóa bên trái).
+3. Chọn `SCOPE` (`all`, `i18n`, `functional`, hoặc `articles`) rồi bấm **Runtime → Run all** — toàn bộ code nằm sẵn bên trong file `.ipynb`, không tải raw URL nên không bao giờ lỗi khi repo Private. Mỗi đợt chạy sẽ tạo 1 folder mới (`audit-reports/gemini_YYYYMMDD_HHMMSS/`), chạy xong mới push **1 lần duy nhất** lên GitHub và không ghi đè các đợt chạy cũ.
 
 ### Cách 2 — Local / Terminal CLI
 ```bash
@@ -48,10 +46,6 @@ python3 scripts/extract_articles.py
 export GEMINI_API_KEY="..."
 export GITHUB_TOKEN="..."
 python3 scripts/colab_llm_audit_articles_gemini.py --scope all
-
-# Bản Ollama GPU local (chạy xong push 1 lần vào folder mới)
-export GITHUB_TOKEN="..."
-python3 scripts/colab_llm_audit_articles.py --scope all --model auto
 
 # (Tuỳ chọn) Nếu muốn chạy tiếp vào một folder đã có mà không ghi đè file đã tạo:
 python3 scripts/colab_llm_audit_articles_gemini.py --run-id latest
