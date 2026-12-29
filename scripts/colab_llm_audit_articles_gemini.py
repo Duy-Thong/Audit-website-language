@@ -418,13 +418,15 @@ def detect_fast_rule_issues(
     return issues, False
 
 
-def build_article_payload_for_gemini(
+def build_article_payloads_for_gemini(
     vi_art: dict[str, Any],
     locales_to_check: dict[str, dict[str, Any]],
     max_blocks: int,
     max_chars_per_block: int,
-) -> dict[str, Any]:
-    """Đóng gói bản gốc VI + tối đa 7 bản dịch vào 1 JSON gọn để gửi trong 1 request duy nhất."""
+    chunk_size: int = 25,
+    overlap: int = 2,
+) -> list[dict[str, Any]]:
+    """Chia trang/bài viết thành các chunk nhỏ (mặc định 25 đoạn/lần) để Gemini không bỏ sót lỗi ở bài dài."""
 
     def clip(text: str) -> str:
         s = normalize_text(text)
@@ -432,22 +434,81 @@ def build_article_payload_for_gemini(
             return s[:max_chars_per_block]
         return s
 
-    def pack_art(art: dict[str, Any]) -> dict[str, Any]:
-        blocks = [clip(b) for b in art.get("blocks", []) if normalize_text(b)]
-        if max_blocks > 0:
-            blocks = blocks[:max_blocks]
-        return {
-            "title": clip(art.get("title", "")),
-            "description": clip(art.get("description", "")),
-            "h1": clip(art.get("h1", "")),
-            "block_count": len(blocks),
-            "blocks": [{"idx": i + 1, "text": txt} for i, txt in enumerate(blocks)],
-        }
+    def clean_blocks(art: dict[str, Any]) -> list[str]:
+        blks = [clip(b) for b in art.get("blocks", []) if normalize_text(b)]
+        return blks[:max_blocks] if max_blocks > 0 else blks
 
-    return {
-        "source_vi": pack_art(vi_art),
-        "translations": {loc: pack_art(art) for loc, art in locales_to_check.items()},
-    }
+    vi_blocks = clean_blocks(vi_art)
+    tgt_blocks_map = {loc: clean_blocks(art) for loc, art in locales_to_check.items()}
+    n_vi = len(vi_blocks)
+
+    # 95% bài viết (<= 25 đoạn) giữ nguyên 1 request duy nhất
+    if n_vi <= chunk_size or chunk_size <= 0:
+        return [
+            {
+                "chunk_info": "full",
+                "source_vi": {
+                    "title": clip(vi_art.get("title", "")),
+                    "description": clip(vi_art.get("description", "")),
+                    "h1": clip(vi_art.get("h1", "")),
+                    "block_count": n_vi,
+                    "blocks": [{"idx": i + 1, "text": txt} for i, txt in enumerate(vi_blocks)],
+                },
+                "translations": {
+                    loc: {
+                        "title": clip(art.get("title", "")),
+                        "description": clip(art.get("description", "")),
+                        "h1": clip(art.get("h1", "")),
+                        "block_count": len(tgt_blocks_map[loc]),
+                        "blocks": [{"idx": i + 1, "text": txt} for i, txt in enumerate(tgt_blocks_map[loc])],
+                    }
+                    for loc, art in locales_to_check.items()
+                },
+            }
+        ]
+
+    payloads: list[dict[str, Any]] = []
+    for idx, start in enumerate(range(0, n_vi, chunk_size)):
+        end = min(n_vi, start + chunk_size)
+        is_first = idx == 0
+        src_vi: dict[str, Any] = {
+            "block_range": f"{start + 1}-{end}/{n_vi}",
+            "blocks": [{"idx": i + 1, "text": vi_blocks[i]} for i in range(start, end)],
+        }
+        if is_first:
+            src_vi["title"] = clip(vi_art.get("title", ""))
+            src_vi["description"] = clip(vi_art.get("description", ""))
+            src_vi["h1"] = clip(vi_art.get("h1", ""))
+
+        trans: dict[str, Any] = {}
+        for loc, art in locales_to_check.items():
+            tb = tgt_blocks_map[loc]
+            n_t = len(tb)
+            if n_t == n_vi:
+                t_start, t_end = start, end
+            elif n_t == 0:
+                t_start, t_end = 0, 0
+            else:
+                t_start = max(0, int(round(start * n_t / n_vi)) - overlap)
+                t_end = min(n_t, int(round(end * n_t / n_vi)) + overlap)
+            t_obj: dict[str, Any] = {
+                "block_range": f"{t_start + 1}-{t_end}/{n_t}" if t_end > t_start else f"0/{n_t}",
+                "blocks": [{"idx": i + 1, "text": tb[i]} for i in range(t_start, t_end)],
+            }
+            if is_first:
+                t_obj["title"] = clip(art.get("title", ""))
+                t_obj["description"] = clip(art.get("description", ""))
+                t_obj["h1"] = clip(art.get("h1", ""))
+            trans[loc] = t_obj
+
+        payloads.append(
+            {
+                "chunk_info": f"part {idx + 1} (vi blocks {start + 1}-{end}/{n_vi}; có overlap ở mép, chỉ báo missing_content nếu mất hẳn ý)",
+                "source_vi": src_vi,
+                "translations": trans,
+            }
+        )
+    return payloads
 
 
 def build_response_schema(active_locales: list[str]) -> types.Schema:
@@ -723,22 +784,23 @@ def audit_single_article(
         if not skip_llm:
             locales_need_gemini[loc] = tgt_art
 
-    # Bước 2: Gom tất cả ngôn ngữ cần check vào ĐÚNG 1 request Gemini
+    # Bước 2: Chia chunk vừa phải (<= 25 đoạn/request) và gom 7 ngôn ngữ vào từng request Gemini
     if locales_need_gemini:
         active_locs = list(locales_need_gemini.keys())
-        payload = build_article_payload_for_gemini(
+        payloads = build_article_payloads_for_gemini(
             vi_art=vi_art,
             locales_to_check=locales_need_gemini,
             max_blocks=max_blocks,
             max_chars_per_block=max_chars_per_block,
         )
-        res, used_model = auditor.audit_article_multilingual(
-            route=route,
-            payload=payload,
-            active_locales=active_locs,
-        )
-        for iss in res.get("issues", []):
-            all_issues.append(iss)
+        for payload in payloads:
+            res, used_model = auditor.audit_article_multilingual(
+                route=route,
+                payload=payload,
+                active_locales=active_locs,
+            )
+            for iss in res.get("issues", []):
+                all_issues.append(iss)
 
     # Chuẩn hóa + khử trùng lặp từng dòng lỗi kèm route/url cụ thể
     formatted_issues: list[dict[str, str]] = []
@@ -879,7 +941,7 @@ def audit_i18n_section(
     target_flats: dict[str, dict[str, str]],
     target_locales: list[str],
     auditor: GeminiAuditorClient,
-    i18n_chunk_size: int = 50,
+    i18n_chunk_size: int = 30,
 ) -> dict[str, Any]:
     all_issues: list[dict[str, str]] = []
     translations_payload: dict[str, dict[str, str]] = {loc: {} for loc in target_locales}
