@@ -21,4 +21,4 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title` | Chùa Tịnh Quang - Gia Lai \| Deep Culture | 뚜이프억 사원 - 자라이 \| Deep Culture | `wrong_proper_name` | Tên chùa 'Tịnh Quang' bị dịch nhầm thành '뚜이프억' (Tuy Phước - tên địa danh). **→ Gợi ý:** 정광사(띤꽝 사원) - 자라이 \| Deep Culture |
+| `ko` | 🟠 HIGH | `title, h1, headings[0,2,3], blocks[2,4,5,7,11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_name` | Toàn bộ bài viết dịch sai tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước). **→ Gợi ý:** Sửa tất cả thành '띤꽝 사원' hoặc '정광사'. |

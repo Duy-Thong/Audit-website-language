@@ -12,7 +12,7 @@
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,6 +21,8 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | (gộp blocks[6] và blocks[7] thành 1 block) | `index_shift` | Bản ja chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau. **→ Gợi ý:** Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi. |
-| `ko` | 🟠 HIGH | `blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | (gộp blocks[6] và blocks[7] thành 1 block) | `index_shift` | Bản ko chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau. **→ Gợi ý:** Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi. |
-| `zh` | 🟠 HIGH | `blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | (gộp blocks[6] và blocks[7] thành 1 block) | `index_shift` | Bản zh chỉ có 22 blocks (so với 23 ở vi) do gộp heading blocks[6] và đoạn văn blocks[7], gây lệch index toàn bộ phần sau. **→ Gợi ý:** Tách lại blocks[6] (heading) và blocks[7] (paragraph) khớp với cấu trúc mảng của vi. |
+| `ja` | 🟠 HIGH | `headings[3], blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | 改名と仏教生活の構築の節目 - ヴァンソン寺の歴史は1900年頃に始まる。村民がフオンホイ亭を北東に移し、新しい土地に... | `array_mismatch` | Gộp tiêu đề headings[3] và đoạn văn blocks[7] vào cùng headings[3] và blocks[6], làm mảng blocks còn 22 phần tử (vi có 23). **→ Gợi ý:** Tách phần đoạn văn 1900年... ra thành blocks[7] riêng, chỉ giữ tiêu đề ở headings[3] và blocks[6]. |
+| `ko` | 🟠 HIGH | `headings[3], blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | 개명과 불교 생활 건설의 이정표 - 반선사의 역사는 1900년경 마을 주민들이 흐엉호이 정사를 북동쪽으로 이전하고... | `array_mismatch` | Gộp tiêu đề headings[3] và đoạn văn blocks[7] vào cùng headings[3] và blocks[6], làm mảng blocks còn 22 phần tử (vi có 23). **→ Gợi ý:** Tách đoạn văn 1900년경... ra thành blocks[7] riêng, chỉ giữ tiêu đề ở headings[3] và blocks[6]. |
+| `zh` | 🟠 HIGH | `headings[3], blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | 更名与建设佛教生活的里程碑 - 云山寺的历史始于约1900年，当时村民将香会亭迁往东北方向，并在新土地上建造了一... | `array_mismatch` | Gộp tiêu đề headings[3] và đoạn văn blocks[7] vào cùng headings[3] và blocks[6], làm mảng blocks còn 22 phần tử (vi có 23). **→ Gợi ý:** Tách đoạn văn 1900年... ra thành blocks[7] riêng, chỉ giữ tiêu đề ở headings[3] và blocks[6]. |
+| `zh` | 🟡 MEDIUM | `blocks[5], blocks[8]` | Hòa thượng Thích Như Hòa, hiệu Tâm Ấn | 释如和和尚（法号心安） | `wrong_name` | Dịch sai pháp hiệu: 'Tâm Ấn' bị dịch thành '心安' (Tâm An) thay vì '心印'. **→ Gợi ý:** Sửa '法号心安' thành '法号心印'. |
+| `zh` | 🟡 MEDIUM | `description` | Ngôi chùa trên đỉnh núi Long Bích với tầm nhìn ôm trọn hồ Nhơn Sơn thơ mộng. | （参考）位于龙山山顶的寺庙，可俯瞰诗意的仁山湖全景。 | `wrong_name` | Sai tên núi: 'núi Long Bích' bị dịch thành '龙山' (Long Sơn), thiếu chữ '壁' (Bích). **→ Gợi ý:** Sửa '龙山' thành '龙壁山'. |

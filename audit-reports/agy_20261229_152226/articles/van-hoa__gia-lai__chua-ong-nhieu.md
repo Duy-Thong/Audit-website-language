@@ -13,7 +13,7 @@
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-ong-nhieu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-ong-nhieu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-ong-nhieu | 🟢 OK | 0 | 0 | 0 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-ong-nhieu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-ong-nhieu | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-ong-nhieu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/gia-lai/chua-ong-nhieu | 🟢 OK | 0 | 0 | 0 | 0 |
 
@@ -21,4 +21,5 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Ông Nhiêu tọa lạc tại số 253 đường Bạch Đằng, phường Quy Nhơn, tỉnh Gia Lai. | 오 니에우 사원은 자라이성 꾸이년坊 박당 거리 253번지, 현재 꾸이년 도시 중심 지역에 위치해 있다. | `mixed_script` | Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊'). **→ Gợi ý:** 꾸이년방 또는 꾸이년동 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 박당 거리 253번지 | `mixed_script` | Trộn chữ Hán "坊" vào giữa câu tiếng Hàn thay vì viết Hangul ("방"). **→ Gợi ý:** 자라이성 꾸이년 방 박당 거리 253번지 |
+| `fr` | 🔵 LOW | `blocks[5]` | từ những cộng đồng cư dân đầu tiên | depuis les premières communautés de habitants | `grammar` | Sai ngữ pháp tiếng Pháp: "de" đứng trước "habitants" (h câm) phải lược âm thành "d'habitants". **→ Gợi ý:** depuis les premières communautés d'habitants |

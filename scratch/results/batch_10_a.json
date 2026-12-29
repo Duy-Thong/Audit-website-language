@@ -1,0 +1,106 @@
+{
+  "batch": 10,
+  "part": "a",
+  "articles": {
+    "van-hoa__gia-lai__chua-huong-mai": [
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Chùa Tịnh Quang",
+        "target_text": "뚜이프억 사원",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "\"Chùa Tịnh Quang\" bị dịch nhầm thành \"뚜이프억 사원\" (Chùa Tuy Phước).",
+        "suggestion": "정광 사원 (hoặc 띤꽝 사원)"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[19]",
+        "vi_text": "Chùa Giác Hải",
+        "target_text": "자각해 사원",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "\"Giác Hải\" (覺海) bị dư âm tiết \"자\" thành \"자각해\".",
+        "suggestion": "각해 사원 (hoặc 작하이 사원)"
+      }
+    ],
+    "van-hoa__gia-lai__chua-linh-son": [
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "cộng đồng cư dân từ miền Trung",
+        "target_text": "la communauté de habitants venus du Centre",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Thiếu tỉnh lược nguyên âm \"d'\" hoặc mạo từ \"des\" trước \"habitants\" (âm h câm): \"de habitants\" sai ngữ pháp tiếng Pháp.",
+        "suggestion": "la communauté d'habitants venus du Centre"
+      }
+    ],
+    "van-hoa__gia-lai__chua-long-khanh": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "(Tham khảo) Cổ tự hơn 300 năm tuổi ngay trung tâm thành phố Quy Nhơn, chốn tâm linh bề thế.",
+        "target_text": "（参考）クイニョン市中心部にある樹齢300年以上の古刹、壮大な聖地。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dùng \"樹齢\" (tuổi của cây) để chỉ tuổi của ngôi chùa (\"Cổ tự hơn 300 năm tuổi\").",
+        "suggestion": "（参考）クイニョン市中心部にある300年以上の歴史を持つ古刹、壮大な聖地。"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai.",
+        "target_text": "자라이성 꾸이년坊에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_characters",
+        "reason": "Trộn chữ Hán \"坊\" trực tiếp vào sau Hangul \"꾸이년\" thay vì viết bằng Hangul.",
+        "suggestion": "자라이성 꾸이년 방에 위치해 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[13]",
+        "vi_text": "vừa là một điểm dừng chân để tìm hiểu lịch sử Phật giáo địa phương.",
+        "target_text": "지역 불교 역사를 알아볼 수 있는 들러리 장소이기도 합니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm \"điểm dừng chân\" (nơi ghé thăm) thành \"들러리\" (người làm nền / phù dâu, phù rể).",
+        "suggestion": "지역 불교 역사를 알아볼 수 있는 방문지이기도 합니다."
+      }
+    ],
+    "van-hoa__gia-lai__chua-long-phuoc": [
+      {
+        "locale": "ko",
+        "field": "blocks[12]",
+        "vi_text": "một điểm dừng chân để tìm hiểu thêm về sự giao thoa",
+        "target_text": "교차를 더 알아볼 수 있는 들러리입니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm \"điểm dừng chân\" (nơi ghé thăm) thành \"들러리\" (người làm nền / phù dâu, phù rể).",
+        "suggestion": "교차를 더 알아볼 수 있는 방문지입니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[13], blocks[22]",
+        "vi_text": "Chùa Tịnh Quang",
+        "target_text": "뚜이프억 사원",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "\"Chùa Tịnh Quang\" bị dịch nhầm thành \"뚜이프억 사원\" (Chùa Tuy Phước).",
+        "suggestion": "정광 사원 (hoặc 띤꽝 사원)"
+      }
+    ],
+    "van-hoa__gia-lai__chua-minh-tinh": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại số 35 đường Hàm Nghi, phường Quy Nhơn Nam, tỉnh Gia Lai.",
+        "target_text": "잘라이성 꾸이년남방 껌응이 거리 35번지에 자리 잡고 있습니다.",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Tên đường \"Hàm Nghi\" bị phiên âm sai thành \"껌응이\" (trong khi description và blocks[8] viết đúng là \"함응이\").",
+        "suggestion": "잘라이성 꾸이년남 방 함응이 거리 35번지에 자리 잡고 있습니다."
+      }
+    ]
+  }
+}

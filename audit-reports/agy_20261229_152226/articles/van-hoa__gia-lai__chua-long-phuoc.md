@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-long-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-long-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-phuoc | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-phuoc | 🟠 HIGH | 2 | 2 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-long-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-long-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-long-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,4 +21,5 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[8]` | Chùa còn lưu giữ cuốn phổ hệ "Lục tướng tăng vương phổ" ghi chép về nguồn gốc võ phái. | 사원은 또한 Lục tướng tằng vương phổ라는 계보서를 보관하고 있으며 | `untranslated_term` | Cụm từ tiếng Việt 'Lục tướng tăng vương phổ' bị giữ nguyên (và sai chính tả 'tằng') trong câu tiếng Hàn. **→ Gợi ý:** 육장승왕보(Lục tướng tăng vương phổ) |
+| `ko` | 🟠 HIGH | `blocks[12]` | một điểm dừng chân để tìm hiểu thêm về sự giao thoa | 교차를 더 알아볼 수 있는 들러리입니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). **→ Gợi ý:** 교차를 더 알아볼 수 있는 방문지입니다. |
+| `ko` | 🟠 HIGH | `headings[13], blocks[22]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_place_name` | "Chùa Tịnh Quang" bị dịch nhầm thành "뚜이프억 사원" (Chùa Tuy Phước). **→ Gợi ý:** 정광 사원 (hoặc 띤꽝 사원) |

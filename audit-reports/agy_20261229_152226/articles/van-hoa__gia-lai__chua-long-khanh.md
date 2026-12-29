@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-khanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-long-khanh | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-khanh | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,4 +21,6 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Long Khánh, còn được biết đến với tên gọi Tổ đình Long Khánh, tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai. | 롱카인 사원은 롱카인 조정(祖庭)이라는 이름으로도 알려져 있으며, 자라이성 꾸이년坊에 위치해 있습니다. | `mixed_script` | Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊'). **→ Gợi ý:** 꾸이년방 또는 꾸이년동(꾸이년구) |
+| `ja` | 🟠 HIGH | `description` | (Tham khảo) Cổ tự hơn 300 năm tuổi ngay trung tâm thành phố Quy Nhơn, chốn tâm linh bề thế. | （参考）クイニョン市中心部にある樹齢300年以上の古刹、壮大な聖地。 | `mistranslation` | Dùng "樹齢" (tuổi của cây) để chỉ tuổi của ngôi chùa ("Cổ tự hơn 300 năm tuổi"). **→ Gợi ý:** （参考）クイニョン市中心部にある300年以上の歴史を持つ古刹、壮大な聖地。 |
+| `ko` | 🟠 HIGH | `blocks[13]` | vừa là một điểm dừng chân để tìm hiểu lịch sử Phật giáo địa phương. | 지역 불교 역사를 알아볼 수 있는 들러리 장소이기도 합니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). **→ Gợi ý:** 지역 불교 역사를 알아볼 수 있는 방문지이기도 합니다. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai. | 자라이성 꾸이년坊에 위치해 있습니다. | `mixed_characters` | Trộn chữ Hán "坊" trực tiếp vào sau Hangul "꾸이년" thay vì viết bằng Hangul. **→ Gợi ý:** 자라이성 꾸이년 방에 위치해 있습니다. |

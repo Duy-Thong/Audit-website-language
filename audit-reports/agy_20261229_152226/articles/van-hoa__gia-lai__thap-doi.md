@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/thap-doi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/thap-doi | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/thap-doi | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/thap-doi | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/thap-doi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/thap-doi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/thap-doi | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,4 +21,5 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Tháp Đôi, còn gọi là tháp Hưng Thạnh, nằm tại số 884A đường Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai. | 쌍탑은 흥타인 탑이라고도 불리며, 자라이성 꾸이년坊 쩐흥다오 거리 884A에 위치해 있습니다. | `mixed_script` | Trộn ký tự Hán '坊' trực tiếp vào văn bản tiếng Hàn ('꾸이년坊'). **→ Gợi ý:** 꾸이년방 또는 꾸이년동 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 | `mixed_script` | Lẫn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì viết Hangul '방'. **→ Gợi ý:** 자라이성 꾸이년방 |
+| `ko` | 🔵 LOW | `headings[13], blocks[19]` | Chùa Ông Nhiêu | 오 니에우 사원 | `wrong_place_name` | Từ 'Ông' bị phiên âm sai thành '오' (Ô/O) thay vì '옹' (Ông). **→ Gợi ý:** 옹니에우 사원 |

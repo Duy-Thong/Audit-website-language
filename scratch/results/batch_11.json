@@ -5,467 +5,1411 @@
       {
         "locale": "en",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
-        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
-      },
-      {
-        "locale": "ja",
-        "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
-        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
-      },
-      {
-        "locale": "ko",
-        "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
-        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
-      },
-      {
-        "locale": "zh",
-        "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
-        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
-      },
-      {
-        "locale": "zh",
-        "field": "headings[3]",
-        "vi_text": "Những nghi lễ và hoạt động văn hóa...",
-        "target_text": "雄王祠节中独特的礼仪与文化 activity",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Giỗ Tổ Hùng Vương..., [1] Hùng Kings' Commemoration Day...",
         "severity": "MEDIUM",
-        "error_type": "mixed_script",
-        "reason": "English word activity leaked into Chinese heading.",
-        "suggestion": "Replace activity with 活动."
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do sót h1 tiếng Việt ở headings[0] và lặp tiêu đề đã dịch ở headings[1].",
+        "suggestion": "Xóa headings[0] tiếng Việt, chỉ giữ tiêu đề đã dịch ở headings[0]."
       },
       {
         "locale": "en",
         "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
+        "vi_text": "25 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "26 phần tử: blocks[2] sót h1 tiếng Việt, blocks[4] lặp tiêu đề đã dịch",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (26 vs 25) do blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch, làm lệch chỉ số các block sau.",
+        "suggestion": "Thay blocks[2] bằng tiêu đề đã dịch và xóa blocks[4] bị lặp."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Giỗ Tổ Hùng Vương..., [1] フング王の命日 - ベトナム民族のルーツへの回帰",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do sót h1 tiếng Việt ở headings[0] và lặp tiêu đề đã dịch ở headings[1].",
+        "suggestion": "Xóa headings[0] tiếng Việt, chỉ giữ tiêu đề tiếng Nhật ở headings[0]."
       },
       {
         "locale": "ja",
         "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
+        "vi_text": "25 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "26 phần tử: blocks[2] sót h1 tiếng Việt, blocks[4] lặp tiêu đề tiếng Nhật",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (26 vs 25) do blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch.",
+        "suggestion": "Thay blocks[2] bằng tiêu đề tiếng Nhật và xóa blocks[4] bị lặp."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[24]",
+        "vi_text": "...duy trì trong các làng xã vùng Đất Tổ, tục thờ Vua Hùng dần lan tỏa...",
+        "target_text": "...Đất Tổ地方の村々で維持されてきた祭祀活動から、Vua Hùngを祀る慣習は...",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
+        "error_type": "untranslated_term",
+        "reason": "Sót cụm từ tiếng Việt 'Đất Tổ' và 'Vua Hùng' giữa câu tiếng Nhật, dù ở các đoạn trên đã dịch là 祖地 và フング王.",
+        "suggestion": "Thay 'Đất Tổ' bằng '祖地' và 'Vua Hùng' bằng 'フング王'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[25]",
+        "vi_text": "Lễ hội Đền Hùng không chỉ là dịp tưởng nhớ các Vua Hùng...",
+        "target_text": "Đền Hùngの祭りは、Vua Hùngを追悼する機会であるだけでなく...",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'Đền Hùng' và 'Vua Hùng' giữa câu tiếng Nhật, không nhất quán với フング祠 và フング王 ở trên.",
+        "suggestion": "Thay 'Đền Hùng' bằng 'フング祠' và 'Vua Hùng' bằng 'フング王'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Giỗ Tổ Hùng Vương..., [1] 훙왕 기일 - 베트남 민족의 뿌리를 향하여",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do sót h1 tiếng Việt ở headings[0] và lặp tiêu đề đã dịch ở headings[1].",
+        "suggestion": "Xóa headings[0] tiếng Việt, chỉ giữ tiêu đề tiếng Hàn ở headings[0]."
       },
       {
         "locale": "ko",
         "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
+        "vi_text": "25 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "26 phần tử: blocks[2] sót h1 tiếng Việt, blocks[4] lặp tiêu đề tiếng Hàn",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (26 vs 25) do blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch.",
+        "suggestion": "Thay blocks[2] bằng tiêu đề tiếng Hàn và xóa blocks[4] bị lặp."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "...là không gian văn hóa - lịch sử tiêu biểu của vùng Đất Tổ.",
+        "target_text": "...땅의 조상 지역을 대표하는 문화·역사 공간이다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch word-by-word 'Đất Tổ' thành '땅의 조상' (tổ tiên của đất), sai nghĩa so với 'vùng Đất Tổ' (vùng đất tổ tiên/cội nguồn).",
+        "suggestion": "Sửa thành '조상의 땅 지역' hoặc '본향(Đất Tổ) 지역'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[24]",
+        "vi_text": "...duy trì trong các làng xã vùng Đất Tổ, tục thờ Vua Hùng dần lan tỏa...",
+        "target_text": "Đất Tổ 지역의 마을과 촌락에서 이어져 온 제사 활동에서 비롯된 Hùng 왕 숭배 신앙은...",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'Đất Tổ' và 'Hùng' giữa câu tiếng Hàn (các đoạn trên dùng 훙왕).",
+        "suggestion": "Thay 'Đất Tổ' bằng '조상의 땅' và 'Hùng 왕' bằng '훙왕'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[25]",
+        "vi_text": "Lễ hội Đền Hùng không chỉ là dịp tưởng nhớ các Vua Hùng...",
+        "target_text": "Đền Hùng 축제는 Hùng 왕들을 추모하는 자리일 뿐만 아니라...",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'Đền Hùng' và 'Hùng' giữa câu tiếng Hàn (các đoạn trên dùng 훙 사당 và 훙왕).",
+        "suggestion": "Thay 'Đền Hùng' bằng '훙 사당' và 'Hùng 왕들' bằng '훙왕들'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Giỗ Tổ Hùng Vương..., [1] 雄王忌日——心向越南民族根源",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do sót h1 tiếng Việt ở headings[0] và lặp tiêu đề đã dịch ở headings[1].",
+        "suggestion": "Xóa headings[0] tiếng Việt, chỉ giữ tiêu đề tiếng Trung ở headings[0]."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[3]",
+        "vi_text": "Những nghi lễ và hoạt động văn hóa đặc sắc trong Lễ hội Đền Hùng",
+        "target_text": "雄王祠节中独特的礼仪与文化 activity",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Anh 'activity' chưa dịch trong tiêu đề tiếng Trung (cũng lặp lại ở blocks[12]).",
+        "suggestion": "Thay 'activity' bằng '活动' (雄王祠节中独特的礼仪与文化活动)."
       },
       {
         "locale": "zh",
         "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
+        "vi_text": "25 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "26 phần tử: blocks[2] sót h1 tiếng Việt, blocks[4] lặp tiêu đề tiếng Trung",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (26 vs 25) do blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch.",
+        "suggestion": "Thay blocks[2] bằng tiêu đề tiếng Trung và xóa blocks[4] bị lặp."
       },
       {
-        "locale": "fr",
-        "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
+        "locale": "zh",
+        "field": "blocks[24]",
+        "vi_text": "Từ hoạt động thờ cúng được duy trì trong các làng xã vùng Đất Tổ...",
+        "target_text": "从Đất Tổ地区各村社延续的祭祀活动开始...",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
-      },
-      {
-        "locale": "de",
-        "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
-      },
-      {
-        "locale": "es",
-        "field": "blocks",
-        "vi_text": "25 items",
-        "target_text": "26 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 26 elements instead of 25.",
-        "suggestion": "Align blocks array length with vi (25)."
+        "error_type": "untranslated_term",
+        "reason": "Sót cụm từ tiếng Việt 'Đất Tổ' giữa câu tiếng Trung, dù ở blocks[7] và blocks[17] đã dịch là 祖地.",
+        "suggestion": "Thay 'Đất Tổ' bằng '祖地'."
       }
     ],
     "van-hoa__giu-lua-lang-nghe-duc-dong-long-thuong": [
       {
         "locale": "en",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
-      },
-      {
-        "locale": "ko",
-        "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
-      },
-      {
-        "locale": "zh",
-        "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Keeping the Fire of..., [1] Keeping the Fire Alive in...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1] với hai biến thể dịch khác nhau.",
+        "suggestion": "Xóa headings[1] bị lặp, chỉ giữ 1 tiêu đề bài ở headings[0]."
       },
       {
         "locale": "en",
         "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
+        "vi_text": "21 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "22 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (22 vs 21) do blocks[4] chèn thêm một bản dịch tiêu đề khác, làm lệch chỉ số các block sau.",
+        "suggestion": "Xóa blocks[4] bị lặp."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "...\"Đồng nát thì về cầu Nôm, con gái nỏ mồm thì về với cha\".",
+        "target_text": "...\"Scrap bronze goes back to Nom Bridge, girls with no mouth go back to their father.\"",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa 'con gái nỏ mồm' (lắm lời, đanh đá) thành 'girls with no mouth' (cô gái không có miệng).",
+        "suggestion": "Sửa thành 'sharp-tongued girls' hoặc 'loud-mouthed girls'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] 로엉트엉 동 주조..., [1] 롱트엉 동 주조...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1], đồng thời phiên âm Lộng Thượng không nhất quán ('로엉트엉' vs '롱트엉').",
+        "suggestion": "Xóa headings[1] bị lặp và thống nhất dùng '롱트엉'."
       },
       {
         "locale": "ko",
         "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
+        "vi_text": "21 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "22 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (22 vs 21) do blocks[4] chèn thêm bản dịch tiêu đề lặp lại.",
+        "suggestion": "Xóa blocks[4] bị lặp và thống nhất phiên âm '롱트엉' ở blocks[2]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "Nếu như trước đây làng chuyên đúc tượng, đỉnh và chuông lớn...",
+        "target_text": "예전에는 마을이 상과 대형 종, 북을 전문으로 주조했다면...",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'đỉnh' (đỉnh đồng/lư hương) thành '북' (cái trống).",
+        "suggestion": "Sửa '북' thành '향로(또는 솥, 정)'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] 守护浪上铜铸村之火, [1] 守护同铸铜村的炉火",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1], đồng thời dịch tên làng Lộng Thượng không nhất quán (浪上, 同铸, 同上, 陇上).",
+        "suggestion": "Xóa headings[1] bị lặp và thống nhất một tên gọi cho Lộng Thượng (như 陇上 hoặc 弄上)."
       },
       {
         "locale": "zh",
         "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "vi_text": "21 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "22 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (22 vs 21) do blocks[4] chèn thêm bản dịch tiêu đề lặp lại.",
+        "suggestion": "Xóa blocks[4] bị lặp."
       },
       {
-        "locale": "fr",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "...thu gom đồng phế liệu ở làng Nôm kề bên...",
+        "target_text": "...与邻近的农村收集废铜活动联系起来...",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
-      },
-      {
-        "locale": "de",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
-      },
-      {
-        "locale": "es",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai tên riêng 'làng Nôm' thành danh từ chung '农村' (nông thôn).",
+        "suggestion": "Sửa '农村' thành '农村（Nôm村）'."
       }
     ],
     "van-hoa__go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac": [
       {
         "locale": "en",
-        "field": "headings",
-        "vi_text": "5 items",
-        "target_text": "4 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift.",
-        "suggestion": "Align headings array length with vi (5)."
+        "field": "blocks[7]",
+        "vi_text": "Các sản phẩm tiêu biểu của làng nghề gồm sập gụ, tủ chè...",
+        "target_text": "Typical products of the craft village include gilded wooden beds, tea cabinets...",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'sập gụ' (sập làm bằng gỗ gụ) thành 'gilded wooden beds' (giường gỗ mạ/thếp vàng), sai chất liệu đặc trưng.",
+        "suggestion": "Sửa thành 'gu wood platform beds' hoặc 'mahogany/sindora wooden platform beds'."
       },
       {
-        "locale": "en",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "20 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 20 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Gỗ mỹ nghệ Đồng Kỵ - tinh hoa chạm khắc từ vùng quê Kinh Bắc - Bắc Ninh",
+        "target_text": "同帰の木彫工芸 - 京北の田園地帯から受け継がれる彫刻の精髄 - バクニン省",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai Hán Việt 'Đồng Kỵ' thành '同帰' (Đồng Quy), đồng thời không nhất quán với 'ドンチー' trong thân bài (vốn cũng phiên âm sai từ Kỵ thành チー).",
+        "suggestion": "Thống nhất dùng phiên âm 'ドンキ' (hoặc Hán tự '同騎') ở title, h1 và toàn bài."
       },
       {
-        "locale": "zh",
-        "field": "headings",
-        "vi_text": "5 items",
-        "target_text": "4 items",
+        "locale": "ko",
+        "field": "title",
+        "vi_text": "Gỗ mỹ nghệ Đồng Kỵ - tinh hoa chạm khắc từ vùng quê Kinh Bắc - Bắc Ninh",
+        "target_text": "동끼 목공예 - 경북 지방에서 전해 내려온 조각의 정수 - 박닌",
         "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift.",
-        "suggestion": "Align headings array length with vi (5)."
+        "error_type": "wrong_place_name",
+        "reason": "Dịch nhầm địa danh 'Kinh Bắc' (vùng Kinh Bắc Việt Nam) thành '경북' (tỉnh Gyeongsangbuk-do của Hàn Quốc) ở title, h1 và headings[0].",
+        "suggestion": "Sửa '경북' thành '낀박(Kinh Bắc)' như trong thân bài."
       },
       {
-        "locale": "zh",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "20 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 20 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
-      },
-      {
-        "locale": "fr",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
-      },
-      {
-        "locale": "de",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
-      },
-      {
-        "locale": "es",
-        "field": "blocks",
-        "vi_text": "21 items",
-        "target_text": "22 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 22 elements instead of 21.",
-        "suggestion": "Align blocks array length with vi (21)."
+        "locale": "ko",
+        "field": "blocks[9]",
+        "vi_text": "Các sản phẩm tiêu biểu của làng nghề gồm sập gụ, tủ chè... hệ thống khung gỗ lim...",
+        "target_text": "마을의 대표 제품으로는 꾸러침대, 차장... 정교하게 새겨진 자단 목재 골조...",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'sập gụ' bị dịch thành từ vô nghĩa '꾸러침대', và 'gỗ lim' (thiết mộc) bị dịch nhầm thành '자단 목재' (gỗ trắc/tử đàn).",
+        "suggestion": "Sửa '꾸러침대' thành '구(Gụ)나무 평상' và '자단 목재' thành '림(Lim)나무/철목'."
       }
     ],
     "van-hoa__gom-bau-truc-net-doc-dao-trong-nghe-thuat-thu-cong-cua-nguoi-cham": [
       {
         "locale": "en",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] Bau Truc Pottery - A Unique Feature in the Craft Art..., [1] ...Handicraft Art...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1] với biến thể 'Craft Art' vs 'Handicraft Art'.",
+        "suggestion": "Xóa headings[1] bị lặp."
       },
       {
         "locale": "en",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "25 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 25 elements instead of 24.",
-        "suggestion": "Align blocks array length with vi (24)."
+        "vi_text": "24 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "25 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (25 vs 24) do blocks[4] chèn thêm bản dịch tiêu đề lặp lại.",
+        "suggestion": "Xóa blocks[4] bị lặp."
       },
       {
         "locale": "ko",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] 바우짝 도자기..., [1] 바우쭉 도자기...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1], đồng thời phiên âm Bàu Trúc không nhất quán ('바우짝' vs '바우쭉').",
+        "suggestion": "Xóa headings[1] bị lặp và thống nhất dùng '바우쭉'."
       },
       {
         "locale": "ko",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "25 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 25 elements instead of 24.",
-        "suggestion": "Align blocks array length with vi (24)."
+        "vi_text": "24 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "25 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (25 vs 24) do blocks[4] chèn thêm bản dịch tiêu đề lặp lại.",
+        "suggestion": "Xóa blocks[4] bị lặp và thống nhất '바우쭉' ở blocks[2]."
       },
       {
         "locale": "zh",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "5 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
-        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề bài + 3 mục H2)",
+        "target_text": "5 phần tử: [0] 婆竹陶器..., [1] 婆竹陶...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (5 vs 4) do lặp tiêu đề bài ở headings[1].",
+        "suggestion": "Xóa headings[1] bị lặp."
       },
       {
         "locale": "zh",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "25 items",
+        "vi_text": "24 phần tử (blocks[2] là tiêu đề bài, blocks[4] là đoạn mở đầu)",
+        "target_text": "25 phần tử: blocks[2] và blocks[4] đều là tiêu đề bài",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (25 vs 24) do blocks[4] chèn thêm bản dịch tiêu đề lặp lại.",
+        "suggestion": "Xóa blocks[4] bị lặp."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[23]",
+        "vi_text": "...tổ chức Lễ hội Gốm Chăm Bàu Trúc lần thứ I... Gốm Bàu Trúc là kết tinh...",
+        "target_text": "...并举办第一届婆诺克占族陶艺节... (blocks[24]: 婆诺克陶艺是占族妇女...)",
         "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 25 elements instead of 24.",
-        "suggestion": "Align blocks array length with vi (24)."
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'Bàu Trúc' thành '婆诺克' (Pó Nư 克?) ở cả blocks[23] và blocks[24], trong khi toàn bài phía trên đều dịch là '婆竹'.",
+        "suggestion": "Thay '婆诺克' bằng '婆竹' ở blocks[23] và blocks[24]."
       },
       {
         "locale": "fr",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "6 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
-        "suggestion": "Remove extra headings so length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề + 3 mục H2)",
+        "target_text": "6 phần tử: thêm [1] Informations và [5] Découvrir davantage à Khanh Hoa",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (6 vs 4) do thêm 2 heading giao diện ('Informations' và 'Découvrir davantage à Khanh Hoa').",
+        "suggestion": "Đồng bộ cấu trúc headings bỏ các heading UI thừa nếu cần khớp schema."
       },
       {
         "locale": "fr",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "20 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
-        "suggestion": "Restore missing blocks so length matches vi (24)."
+        "vi_text": "24 phần tử (gồm 4 chú thích ảnh ở blocks[8,14,16,20], tách riêng blocks[13] và [15])",
+        "target_text": "20 phần tử: thêm Informations, Découvrir davantage...; thiếu 4 chú thích ảnh; gộp đoạn 13+15",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (20 vs 24): thiếu toàn bộ 4 chú thích ảnh (vi blocks[8,14,16,20]), gộp 2 đoạn tạo hình & trang trí vào blocks[12], và thêm 2 block UI.",
+        "suggestion": "Bổ sung 4 chú thích ảnh bị thiếu và tách đoạn cho khớp bản gốc tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Hình thành từ cuối thế kỷ XII tại vùng đất đầy nắng gió, làng nghề lưu giữ...",
+        "target_text": "Née à la fin du XIIe siècle sur une terre baignée de soleil et de vent, ce village artisanal perpétue...",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống ngữ pháp: phân từ 'Née' (giống cái) đi với chủ ngữ 'ce village artisanal' (giống đực).",
+        "suggestion": "Sửa 'Née' thành 'Né' (hoặc dùng 'elle' nếu quy về 'la poterie')."
       },
       {
         "locale": "de",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "6 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
-        "suggestion": "Remove extra headings so length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề + 3 mục H2)",
+        "target_text": "6 phần tử: thêm [1] Informationen và [5] Mehr entdecken in Khanh Hoa",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (6 vs 4) do thêm 2 heading giao diện ('Informationen' và 'Mehr entdecken in Khanh Hoa').",
+        "suggestion": "Đồng bộ cấu trúc headings bỏ các heading UI thừa nếu cần khớp schema."
       },
       {
         "locale": "de",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "20 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
-        "suggestion": "Restore missing blocks so length matches vi (24)."
+        "vi_text": "24 phần tử (gồm 4 chú thích ảnh ở blocks[8,14,16,20], tách riêng blocks[13] và [15])",
+        "target_text": "20 phần tử: thêm Informationen, Mehr entdecken...; thiếu 4 chú thích ảnh; gộp đoạn 13+15",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (20 vs 24): thiếu toàn bộ 4 chú thích ảnh (vi blocks[8,14,16,20]), gộp 2 đoạn tạo hình & trang trí vào blocks[12], và thêm 2 block UI.",
+        "suggestion": "Bổ sung 4 chú thích ảnh bị thiếu và tách đoạn cho khớp bản gốc tiếng Việt."
       },
       {
         "locale": "es",
         "field": "headings",
-        "vi_text": "4 items",
-        "target_text": "6 items",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
-        "suggestion": "Remove extra headings so length matches vi (4)."
+        "vi_text": "4 phần tử (tiêu đề + 3 mục H2)",
+        "target_text": "6 phần tử: thêm [1] Información và [5] Explorar más en Khanh Hoa",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử headings (6 vs 4) do thêm 2 heading giao diện ('Información' và 'Explorar más en Khanh Hoa').",
+        "suggestion": "Đồng bộ cấu trúc headings bỏ các heading UI thừa nếu cần khớp schema."
       },
       {
         "locale": "es",
         "field": "blocks",
-        "vi_text": "24 items",
-        "target_text": "20 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
-        "suggestion": "Restore missing blocks so length matches vi (24)."
+        "vi_text": "24 phần tử (gồm 4 chú thích ảnh ở blocks[8,14,16,20], tách riêng blocks[13] và [15])",
+        "target_text": "20 phần tử: thêm Información, Explorar más...; thiếu 4 chú thích ảnh; gộp đoạn 13+15",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử blocks (20 vs 24): thiếu toàn bộ 4 chú thích ảnh (vi blocks[8,14,16,20]), gộp 2 đoạn tạo hình & trang trí vào blocks[12], và thêm 2 block UI.",
+        "suggestion": "Bổ sung 4 chú thích ảnh bị thiếu và tách đoạn cho khớp bản gốc tiếng Việt."
       }
     ],
     "van-hoa__ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026": [
       {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Nguồn tham khảo",
+        "target_text": "Nguồn tham khảo",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Anh.",
+        "suggestion": "Dịch thành 'References' hoặc 'Sources'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Nguồn tham khảo",
+        "target_text": "Nguồn tham khảo",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Nhật.",
+        "suggestion": "Dịch thành '参考文献' hoặc '出典'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[9]",
+        "vi_text": "Sức hút từ ẩm thực và nhịp sống đường phố",
+        "target_text": "食文化と路上生活のリズムが生む魅力",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'nhịp sống đường phố' thành '路上生活のリズム' ('路上生活' trong tiếng Nhật mang nghĩa sống lang thang/vô gia cư ngoài đường), sai sắc thái văn hóa.",
+        "suggestion": "Sửa thành 'ストリートライフのリズム' hoặc '街の暮らしのリズム'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Nguồn tham khảo",
+        "target_text": "Nguồn tham khảo",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Hàn.",
+        "suggestion": "Dịch thành '참고 자료' hoặc '출처'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Nguồn tham khảo",
+        "target_text": "Nguồn tham khảo",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Trung.",
+        "suggestion": "Dịch thành '参考资料' hoặc '参考来源'."
+      }
+    ],
+    "van-hoa__ha-noi__chua-chu-quyen": [
+      {
+        "locale": "en",
+        "field": "headings[6], blocks[14]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"cổ\" chưa dịch trong cụm tiếng Anh.",
+        "suggestion": "Duong Lam Ancient Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[14]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"cổ\" chưa dịch trong cụm tiếng Nhật.",
+        "suggestion": "ドゥオンラム古村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[12]",
+        "vi_text": "Đền Ngự Dội",
+        "target_text": "응오이 사원",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Phiên âm sai tên địa danh \"Ngự Dội\" thành \"응오이\" (Ngôi).",
+        "suggestion": "응으조이 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[14]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"cổ\" chưa dịch trong cụm tiếng Hàn.",
+        "suggestion": "드엉럼 고촌"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Đình Thổ Tang",
+        "target_text": "土江亭",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Dịch sai chữ Hán-Việt \"Tang\" (桑) thành \"江\" (Giang).",
+        "suggestion": "土桑亭"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[14]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"cổ\" chưa dịch trong cụm tiếng Trung.",
+        "suggestion": "唐林古村"
+      }
+    ],
+    "van-hoa__ha-noi__chua-mot-cot": [
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2], blocks[4..7]",
+        "vi_text": "Chùa Một Cột",
+        "target_text": "못탑사",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Dịch sai \"Một Cột\" thành \"못탑사\" (một tháp?), mất nghĩa \"một cột\" (일주사).",
+        "suggestion": "일주사 (못꼿 사원)"
+      }
+    ],
+    "van-hoa__ha-noi__chua-quan-su": [
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót chữ viết tắt tiếng Việt \"QT\" (Quảng trường) dù đã dịch \"広場\".",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "tọa lạc tại số 73 phố Quán Sứ, phường Cửa Nam, thành phố Hà Nội.",
+        "target_text": "하노이시 꾸아남坊 꽌스 거리 73번지에 자리하고 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán \"坊\" trực tiếp vào giữa câu tiếng Hàn.",
+        "suggestion": "하노이시 꾸아남동 꽌스 거리 73번지에 자리하고 있습니다."
+      },
+      {
         "locale": "fr",
-        "field": "blocks",
-        "vi_text": "26 items",
-        "target_text": "27 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 27 elements instead of 26.",
-        "suggestion": "Align blocks array length with vi (26)."
+        "field": "headings[11], blocks[20]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót chữ viết tắt tiếng Việt \"QT\" (Quảng trường) chưa dịch sang \"Place\".",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
       },
       {
         "locale": "de",
-        "field": "blocks",
-        "vi_text": "26 items",
-        "target_text": "27 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 27 elements instead of 26.",
-        "suggestion": "Align blocks array length with vi (26)."
-      },
-      {
-        "locale": "es",
-        "field": "blocks",
-        "vi_text": "26 items",
-        "target_text": "27 items",
-        "severity": "HIGH",
-        "error_type": "array_length_mismatch",
-        "reason": "blocks array has 27 elements instead of 26.",
-        "suggestion": "Align blocks array length with vi (26)."
+        "field": "headings[11], blocks[20]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót chữ viết tắt tiếng Việt \"QT\" (Quảng trường) chưa dịch sang \"Platz\".",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
       }
     ],
-    "van-hoa__ha-noi__chua-chu-quyen": [],
-    "van-hoa__ha-noi__chua-mot-cot": [],
-    "van-hoa__ha-noi__chua-quan-su": [],
     "van-hoa__ha-noi__chua-tay-phuong": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "thuộc xã Thạch Xá, thành phố Hà Nội.",
+        "target_text": "ハノイ市タイクサ社のカウラウ山の頂に位置しています。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Phiên âm sai tên xã \"Thạch Xá\" thành \"タイクサ\" (giống Tây Xá).",
+        "suggestion": "ハノイ市タックサ社のカウラウ山の頂に位置しています。"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "với kết cấu khung gỗ lim, mái ngói mũi hài nhiều tầng cong vút",
+        "target_text": "자단나무 골조 구조, 여러 층으로 굽이치는 처마의 응와 지붕",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"gỗ lim\" thành \"자단나무\" (gỗ trắc/đàn hương) và phiên âm bừa \"ngói\" thành \"응와\".",
+        "suggestion": "철목(림 나무) 골조 구조, 여러 층으로 굽이치는 기와 지붕"
+      },
       {
         "locale": "ko",
         "field": "blocks[6]",
-        "vi_text": "Ngoài ra, chùa còn lưu giữ...",
-        "target_text": "此外, 사원에는 여러 시대에 걸친...",
-        "severity": "MEDIUM",
+        "vi_text": "Ngoài ra, chùa còn lưu giữ nhiều tượng Phật",
+        "target_text": "此外, 사원에는 여러 시대에 걸친 베트남 불교 예술의 발전을 반영하는",
+        "severity": "HIGH",
         "error_type": "mixed_script",
-        "reason": "Chinese characters 此外 leaked into Korean text.",
-        "suggestion": "Replace 此外 with 또한 or 이 밖에도."
+        "reason": "Trộn chữ Hán \"此外\" (Ngoài ra) vào giữa văn bản tiếng Hàn.",
+        "suggestion": "이 외에도 사원에는"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "동라암 고대 마을",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Phiên âm sai tên địa danh \"Đường Lâm\" thành \"동라암\" (Đông La Am).",
+        "suggestion": "드엉럼 고대 마을"
       }
     ],
-    "van-hoa__ha-noi__chua-thay": [],
-    "van-hoa__ha-noi__den-bach-ma": [],
-    "van-hoa__ha-noi__den-kim-lien": [],
-    "van-hoa__ha-noi__den-quan-thanh": [],
-    "van-hoa__ha-noi__den-voi-phuc": [],
-    "van-hoa__ha-noi__di-tich-thanh-co-loa": [],
-    "van-hoa__ha-noi__dinh-tay-dang": [],
-    "van-hoa__ha-noi__ho-guom-den-ngoc-son": [],
-    "van-hoa__ha-noi__hoang-thanh-thang-long": [],
-    "van-hoa__ha-noi__khu-di-tich-quoc-gia-dac-biet-den-soc": [],
-    "van-hoa__ha-noi__lang-co-duong-lam": []
+    "van-hoa__ha-noi__chua-thay": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"lụa\" chưa dịch trong cụm tiếng Anh.",
+        "suggestion": "Van Phuc Silk Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"lụa\" chưa dịch trong cụm tiếng Nhật.",
+        "suggestion": "ヴァンフック絹織物村"
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2], blocks[4..8]",
+        "vi_text": "Chùa Thầy",
+        "target_text": "사이 사원",
+        "severity": "MEDIUM",
+        "error_type": "mistranslated_proper_noun",
+        "reason": "Dịch/gọi sai tên \"Chùa Thầy\" thành \"사이 사원\" (nhầm với núi Sài Sơn).",
+        "suggestion": "터이 사원 (Chùa Thầy)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "thuộc xã Sài Sơn, thành phố Hà Nội.",
+        "target_text": "하노이시 사이 사온社의 사이 산 기슭에 자리하고 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán \"社\" vào tiếng Hàn và phiên âm sai \"Sài Sơn\" thành \"사이 사온\".",
+        "suggestion": "하노이시 사이선 사(xã)의 사이선 산 기슭에 자리하고 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"lụa\" chưa dịch trong cụm tiếng Hàn.",
+        "suggestion": "반푹 비단 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"lụa\" chưa dịch trong cụm tiếng Trung.",
+        "suggestion": "万福丝绸村"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "Di tích quốc gia đặc biệt năm 2014.",
+        "target_text": "als nationales Sonderdendenkmal eingestuft.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi đánh máy lặp âm tiết trong từ tiếng Đức \"Sonderdendenkmal\".",
+        "suggestion": "als nationales Sonderdenkmal eingestuft."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "không gian văn hóa đặc sắc của vùng xứ Đoài.",
+        "target_text": "creando un espacio cultural único de la región de Xo Doai.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Viết sai chính tả địa danh \"Xứ Đoài\" thành \"Xo Doai\".",
+        "suggestion": "creando un espacio cultural único de la región de Xứ Đoài."
+      }
+    ],
+    "van-hoa__ha-noi__den-bach-ma": [
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺) thay vì phiên âm katakana nhất quán.",
+        "suggestion": "クアンスー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) dù phía sau đã dịch là '広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hangul (사찰).",
+        "suggestion": "꽌스 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[14]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺).",
+        "suggestion": "馆使寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
+    "van-hoa__ha-noi__den-kim-lien": [
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[16]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺).",
+        "suggestion": "クアンスー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) dù phía sau đã dịch là '広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[16]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hangul (사찰).",
+        "suggestion": "꽌스 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Hệ thống cửa võng, hoành phi, câu đối, ngai thờ và đồ thờ cổ",
+        "target_text": "운문, 편액, 주련, 신좌, 고대 제기 등은",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cửa võng' (kiến trúc gỗ chạm khắc treo trước bàn thờ) bị dịch nhầm thành '운문' (họa tiết mây).",
+        "suggestion": "끄어봉(장식 문틀), 편액, 주련, 신좌, 고대 제기 등은"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[16]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺).",
+        "suggestion": "馆使寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9]",
+        "vi_text": "được xếp hạng Di tích quốc gia đặc biệt",
+        "target_text": "als nationales Sondendenkmal eingestuft wurde.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r').",
+        "suggestion": "als nationales Sonderdenkmal eingestuft wurde."
+      }
+    ],
+    "van-hoa__ha-noi__den-quan-thanh": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Đền Quán Thánh (Trấn Vũ Quán) là một trong Thăng Long Tứ Trấn",
+        "target_text": "クアンタイン寺（チャンバオ観）はタンロン四鎮の一つであり",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Sai tên gọi lịch sử: 'Trấn Vũ Quán' bị phiên âm nhầm thành 'チャンバオ観' (Trấn Bảo Quán).",
+        "suggestion": "クアンタイン寺（チャンヴー観）はタンロン四鎮の一つであり"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "bên cửa ngõ phía nam Hồ Tây.",
+        "target_text": "西湖东南门户旁。",
+        "severity": "HIGH",
+        "error_type": "factual_error",
+        "reason": "Dịch sai phương hướng địa lý: 'phía nam' (南) bị dịch thành '东南' (đông nam).",
+        "suggestion": "西湖南门户旁。"
+      }
+    ],
+    "van-hoa__ha-noi__den-voi-phuc": [
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "số 362 phố Kim Mã, phường Giảng Võ, thành phố Hà Nội",
+        "target_text": "하노이시 자잉보坊 낌마 거리 362번지",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn (Hán lẫn Hàn).",
+        "suggestion": "하노이시 자잉보동 낌마 거리 362번지"
+      }
+    ],
+    "van-hoa__ha-noi__di-tich-thanh-co-loa": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[12]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục Village",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Cụm danh từ chung 'rối nước' (water puppetry) bị bỏ sót không dịch giữa cụm tiếng Anh.",
+        "suggestion": "Đào Thục Water Puppetry Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[12]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục村",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村).",
+        "suggestion": "ダオトゥック水上人形劇の村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[13]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (祠).",
+        "suggestion": "クアンタイン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (祠).",
+        "suggestion": "白馬殿"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) dù phía sau đã dịch là '広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[12]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục 마을",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với Hangul.",
+        "suggestion": "다오툭 수상인형극 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[13]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với Hangul (사당).",
+        "suggestion": "꽌타인 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Hangul (사당).",
+        "suggestion": "백마사"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "thuộc xã Đông Anh, thành phố Hà Nội.",
+        "target_text": "하노이시 동아인社에 위치합니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '社' vào giữa câu tiếng Hàn (Hán lẫn Hàn).",
+        "suggestion": "하노이시 동아인면에 위치합니다."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[12]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục村",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村).",
+        "suggestion": "桃熟水上木偶村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[13]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (庙).",
+        "suggestion": "真武观"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙).",
+        "suggestion": "白马祠"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "của thời kỳ tiền – sơ sử Việt Nam.",
+        "target_text": "del período protohistórico y protohistórico de Vietnam.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai và lặp từ: 'tiền – sơ sử' bị dịch thành 'protohistórico y protohistórico' (thiếu 'prehistórico').",
+        "suggestion": "del período prehistórico y protohistórico de Vietnam."
+      }
+    ],
+    "van-hoa__ha-noi__dinh-tay-dang": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm Village",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'cổ' chưa dịch sang tiếng Anh.",
+        "suggestion": "Duong Lam Ancient Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'cổ' chưa dịch sang tiếng Nhật.",
+        "suggestion": "ドゥオンラム古村"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "kiểu nội công ngoại quốc",
+        "target_text": "内功外国的な様式",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa thuật ngữ kiến trúc 'nội công ngoại quốc' (内工外國) thành '内功外国的' (nội công + ngoại quốc).",
+        "suggestion": "「内工外國」様式"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm 마을",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'cổ' chưa dịch sang tiếng Hàn.",
+        "suggestion": "드엉람 고대 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[14]",
+        "vi_text": "Đền Ngự Dội",
+        "target_text": "응오이 사원",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh 'Ngự Dội' bị phiên âm nhầm thành '응오이' (Ngôi).",
+        "suggestion": "응으조이 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "kiểu nội công ngoại quốc",
+        "target_text": "내궁외국 양식",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'nội công' (内工) thành '내궁' (nội cung).",
+        "suggestion": "내공외국(内工外國) 양식"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "bản sắc văn hóa xứ Đoài",
+        "target_text": "서오아이 지역의 문화 정체성",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai địa danh 'xứ Đoài' thành '서오아이'.",
+        "suggestion": "도아이(Xứ Đoài) 지역의 문화 정체성"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "xếp hạng Di tích quốc gia đặc biệt",
+        "target_text": "국가 특별 유적로 지정되었습니다",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai tiểu từ tiếng Hàn: danh từ '유적' có patchim ㄱ phải đi với '으로', không phải '로'.",
+        "suggestion": "국가 특별 유적으로 지정되었습니다"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'cổ' chưa dịch sang tiếng Trung.",
+        "suggestion": "唐林古村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Đình Thổ Tang",
+        "target_text": "土江亭",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh: 'Thổ Tang' bị dịch nhầm 'Tang' thành '江' (Giang).",
+        "suggestion": "土唐亭"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "bản sắc văn hóa xứ Đoài",
+        "target_text": "守护西部地区的文化特色",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Dịch địa danh riêng 'xứ Đoài' thành danh từ chung '西部地区' (khu vực phía tây), làm mất tên vùng văn hóa.",
+        "suggestion": "守护兑地（Xứ Đoài）的文化特色"
+      },
+      {
+        "locale": "fr",
+        "field": "description, blocks[4], blocks[6], blocks[7], blocks[8]",
+        "vi_text": "Đình Tây Đằng",
+        "target_text": "Le Maison communale Tây Đằng",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp: 'Maison' là giống cái, phải dùng 'La' / 'de la', không dùng 'Le' / 'du'.",
+        "suggestion": "La Maison communale Tây Đằng"
+      },
+      {
+        "locale": "de",
+        "field": "description, blocks[4], blocks[6], blocks[7], blocks[8]",
+        "vi_text": "Đình Tây Đằng",
+        "target_text": "Die Tây Đằng-Gemeinschaftshaus",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp: 'Gemeinschaftshaus' là giống trung, phải dùng 'Das' / 'des', không dùng 'Die' / 'der'.",
+        "suggestion": "Das Tây Đằng-Gemeinschaftshaus"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "Di tích quốc gia đặc biệt",
+        "target_text": "nationales Sondendenkmal",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức: viết nhầm 'Sonderdenkmal' thành 'Sondendenkmal'.",
+        "suggestion": "nationales Sonderdenkmal"
+      }
+    ],
+    "van-hoa__ha-noi__ho-guom-den-ngoc-son": [
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[18]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) ngay trước 'バーディン広場' gây lặp nghĩa.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[17]",
+        "vi_text": "Chùa Một Cột",
+        "target_text": "못탑사",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai và trộn từ Việt 'Một' thành '못탑사' (Chùa tháp Một) thay vì tên chuẩn của Chùa Một Cột.",
+        "suggestion": "일주사 (한기둥 사원)"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[11], blocks[18]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[11], blocks[18]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "Hồ Gươm (Hồ Hoàn Kiếm)",
+        "target_text": "El Lago Hoan Kiem (Lago Hoan Kiem)",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Cả 'Hồ Gươm' và 'Hồ Hoàn Kiếm' đều dịch thành 'Lago Hoan Kiem', gây lặp vô nghĩa.",
+        "suggestion": "El Lago Ho Guom (Lago Hoan Kiem)"
+      }
+    ],
+    "van-hoa__ha-noi__hoang-thanh-thang-long": [
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "từ thời Đại La (thế kỷ VII–IX)",
+        "target_text": "다이로 시대(7~9세기)에",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên thời kỳ/địa danh 'Đại La' bị phiên âm thành '다이로' (như Đại Lộ) thay vì '다이라'.",
+        "suggestion": "다이라 시대(7~9세기)에"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Cột cờ Hà Nội",
+        "target_text": "하노이 기둥",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa: '하노이 기둥' nghĩa là 'cột/trụ Hà Nội', bỏ sót yếu tố 'cờ' (Cột cờ).",
+        "suggestion": "하노이 깃대"
+      }
+    ],
+    "van-hoa__ha-noi__khu-di-tich-quoc-gia-dac-biet-den-soc": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục Village",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Anh.",
+        "suggestion": "Dao Thuc Water Puppet Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Nhật.",
+        "suggestion": "ダオトゥック水上人形村"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Đền Trình (Đền Hạ)",
+        "target_text": "ディン寺（下寺）",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên di tích: 'Đền Trình' bị phiên âm nhầm thành 'ディン' (Đình).",
+        "suggestion": "チン祠（下祠）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục 마을",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Hàn.",
+        "suggestion": "다오툭 수상인형극 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[4]",
+        "vi_text": "Thánh Gióng",
+        "target_text": "탄조인 성자 지옹",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai và lặp tên 'Thánh Gióng' thành '탄조인' ngay trước '성자 지옹'.",
+        "suggestion": "성자 지옹(Thánh Gióng)"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Làng rối nước Đào Thục",
+        "target_text": "rối nước Đào Thục村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Trung.",
+        "suggestion": "桃熟水上木偶村"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "chủ yếu dưới các triều Lê và Nguyễn",
+        "target_text": "主要在李朝和阮朝时期",
+        "severity": "HIGH",
+        "error_type": "historical_error",
+        "reason": "Sai triều đại lịch sử: dịch nhầm 'triều Lê' (黎朝) thành '李朝' (triều Lý).",
+        "suggestion": "主要在黎朝和阮朝时期"
+      }
+    ],
+    "van-hoa__ha-noi__lang-co-duong-lam": [
+      {
+        "locale": "ko",
+        "field": "title, h1, blocks[4]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "동라암 고대 마을",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai địa danh 'Đường Lâm' thành '동라암' (giống Đông La Am).",
+        "suggestion": "드엉람 고대 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[13]",
+        "vi_text": "Đền Ngự Dội",
+        "target_text": "응오이 사원",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh 'Ngự Dội' bị phiên âm nhầm thành '응오이' (Ngôi).",
+        "suggestion": "응으조이 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "description, blocks[5]",
+        "vi_text": "xứ Đoài",
+        "target_text": "沱派地区",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Dịch sai địa danh 'xứ Đoài' thành '沱派地区' (không tồn tại).",
+        "suggestion": "兑地（Xứ Đoài）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Đình Thổ Tang",
+        "target_text": "土江亭",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh: 'Thổ Tang' bị dịch nhầm 'Tang' thành '江' (Giang).",
+        "suggestion": "土唐亭"
+      },
+      {
+        "locale": "fr",
+        "field": "description, blocks[5]",
+        "vi_text": "vùng xứ Đoài",
+        "target_text": "la région de Xoai",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh: 'Đoài' bị viết nhầm thành 'Xoai'.",
+        "suggestion": "la région de Đoài"
+      },
+      {
+        "locale": "de",
+        "field": "description, blocks[5]",
+        "vi_text": "vùng xứ Đoài",
+        "target_text": "der Region Xoai",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Sai tên địa danh: 'Đoài' bị viết nhầm thành 'Xoai'.",
+        "suggestion": "der Region Đoài"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "hệ thống di sản vật thể và phi vật thể",
+        "target_text": "System materieller und immaterieller Erbes",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai biến cách tính từ tiếng Đức: danh từ giống trung số ít 'Erbes' phải đi với 'materiellen und immateriellen'.",
+        "suggestion": "System materiellen und immateriellen Erbes"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "cây đa",
+        "target_text": "árboles de higuera",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'Cây đa' là cây đa (baniano), dịch thành 'higuera' (cây sung/cây vả) chưa chính xác về mặt văn hóa.",
+        "suggestion": "árboles banianos"
+      }
+    ]
   }
 }

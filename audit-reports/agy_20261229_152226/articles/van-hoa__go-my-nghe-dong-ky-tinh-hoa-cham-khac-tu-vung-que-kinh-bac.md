@@ -9,22 +9,19 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 2 | 2 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 2 | 2 | 0 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac | 🟢 OK | 0 | 0 | 0 | 0 |
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `blocks` | 21 items | 22 items | `array_length_mismatch` | blocks array has 22 elements instead of 21. **→ Gợi ý:** Align blocks array length with vi (21). |
-| `en` | 🟠 HIGH | `blocks` | 21 items | 20 items | `array_length_mismatch` | blocks array has 20 elements instead of 21. **→ Gợi ý:** Align blocks array length with vi (21). |
-| `en` | 🟠 HIGH | `headings` | 5 items | 4 items | `index_shift` | headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift. **→ Gợi ý:** Align headings array length with vi (5). |
-| `es` | 🟠 HIGH | `blocks` | 21 items | 22 items | `array_length_mismatch` | blocks array has 22 elements instead of 21. **→ Gợi ý:** Align blocks array length with vi (21). |
-| `fr` | 🟠 HIGH | `blocks` | 21 items | 22 items | `array_length_mismatch` | blocks array has 22 elements instead of 21. **→ Gợi ý:** Align blocks array length with vi (21). |
-| `zh` | 🟠 HIGH | `blocks` | 21 items | 20 items | `array_length_mismatch` | blocks array has 20 elements instead of 21. **→ Gợi ý:** Align blocks array length with vi (21). |
-| `zh` | 🟠 HIGH | `headings` | 5 items | 4 items | `index_shift` | headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift. **→ Gợi ý:** Align headings array length with vi (5). |
+| `ko` | 🟠 HIGH | `title` | Gỗ mỹ nghệ Đồng Kỵ - tinh hoa chạm khắc từ vùng quê Kinh Bắc - Bắc Ninh | 동끼 목공예 - 경북 지방에서 전해 내려온 조각의 정수 - 박닌 | `wrong_place_name` | Dịch nhầm địa danh 'Kinh Bắc' (vùng Kinh Bắc Việt Nam) thành '경북' (tỉnh Gyeongsangbuk-do của Hàn Quốc) ở title, h1 và headings[0]. **→ Gợi ý:** Sửa '경북' thành '낀박(Kinh Bắc)' như trong thân bài. |
+| `en` | 🟡 MEDIUM | `blocks[7]` | Các sản phẩm tiêu biểu của làng nghề gồm sập gụ, tủ chè... | Typical products of the craft village include gilded wooden beds, tea cabinets... | `mistranslation` | Dịch 'sập gụ' (sập làm bằng gỗ gụ) thành 'gilded wooden beds' (giường gỗ mạ/thếp vàng), sai chất liệu đặc trưng. **→ Gợi ý:** Sửa thành 'gu wood platform beds' hoặc 'mahogany/sindora wooden platform beds'. |
+| `ja` | 🟡 MEDIUM | `title` | Gỗ mỹ nghệ Đồng Kỵ - tinh hoa chạm khắc từ vùng quê Kinh Bắc - Bắc Ninh | 同帰の木彫工芸 - 京北の田園地帯から受け継がれる彫刻の精髄 - バクニン省 | `wrong_place_name` | Dịch sai Hán Việt 'Đồng Kỵ' thành '同帰' (Đồng Quy), đồng thời không nhất quán với 'ドンチー' trong thân bài (vốn cũng phiên âm sai từ Kỵ thành チー). **→ Gợi ý:** Thống nhất dùng phiên âm 'ドンキ' (hoặc Hán tự '同騎') ở title, h1 và toàn bài. |
+| `ko` | 🟡 MEDIUM | `blocks[9]` | Các sản phẩm tiêu biểu của làng nghề gồm sập gụ, tủ chè... hệ thống khung gỗ lim... | 마을의 대표 제품으로는 꾸러침대, 차장... 정교하게 새겨진 자단 목재 골조... | `mistranslation` | 'sập gụ' bị dịch thành từ vô nghĩa '꾸러침대', và 'gỗ lim' (thiết mộc) bị dịch nhầm thành '자단 목재' (gỗ trắc/tử đàn). **→ Gợi ý:** Sửa '꾸러침대' thành '구(Gụ)나무 평상' và '자단 목재' thành '림(Lim)나무/철목'. |

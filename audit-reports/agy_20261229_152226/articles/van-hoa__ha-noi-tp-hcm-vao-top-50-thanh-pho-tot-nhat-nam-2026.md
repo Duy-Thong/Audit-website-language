@@ -9,18 +9,20 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `blocks` | 26 items | 27 items | `array_length_mismatch` | blocks array has 27 elements instead of 26. **→ Gợi ý:** Align blocks array length with vi (26). |
-| `es` | 🟠 HIGH | `blocks` | 26 items | 27 items | `array_length_mismatch` | blocks array has 27 elements instead of 26. **→ Gợi ý:** Align blocks array length with vi (26). |
-| `fr` | 🟠 HIGH | `blocks` | 26 items | 27 items | `array_length_mismatch` | blocks array has 27 elements instead of 26. **→ Gợi ý:** Align blocks array length with vi (26). |
+| `en` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Anh. **→ Gợi ý:** Dịch thành 'References' hoặc 'Sources'. |
+| `ja` | 🟡 MEDIUM | `blocks[9]` | Sức hút từ ẩm thực và nhịp sống đường phố | 食文化と路上生活のリズムが生む魅力 | `mistranslation` | Dịch 'nhịp sống đường phố' thành '路上生活のリズム' ('路上生活' trong tiếng Nhật mang nghĩa sống lang thang/vô gia cư ngoài đường), sai sắc thái văn hóa. **→ Gợi ý:** Sửa thành 'ストリートライフのリズム' hoặc '街の暮らしのリズム'. |
+| `ja` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Nhật. **→ Gợi ý:** Dịch thành '参考文献' hoặc '出典'. |
+| `ko` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Hàn. **→ Gợi ý:** Dịch thành '참고 자료' hoặc '출처'. |
+| `zh` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Trung. **→ Gợi ý:** Dịch thành '参考资料' hoặc '参考来源'. |
