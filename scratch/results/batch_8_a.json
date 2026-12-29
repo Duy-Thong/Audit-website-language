@@ -1,0 +1,316 @@
+{
+  "batch": 8,
+  "part": "a",
+  "articles": {
+    "van-hoa__dong-nai__chua-tinh-nghiem": [
+      {
+        "locale": "ko",
+        "field": "title, h1",
+        "vi_text": "Chùa Tịnh Nghiêm",
+        "target_text": "뚜이응이엠 사찰",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên chùa: \"Tịnh\" bị phiên âm thành \"뚜이\" (giống Tuy/Tùy) thay vì \"띤\" hoặc Hán-Hàn \"정엄사\".",
+        "suggestion": "띤응이엠 사찰 (hoặc 정엄사)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ヴィエンザック寺 / ダイフオック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác 사찰 / Đại Phước 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "비엔자크 사원 / 다이프억 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "圆觉寺 / 大福寺"
+      }
+    ],
+    "van-hoa__dong-nai__chua-vien-giac": [
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ティンギエム寺 / ダイフオック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm 사찰 / Đại Phước 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "띤응이엠 사찰 / 다이프억 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "净严寺 / 大福寺"
+      }
+    ],
+    "van-hoa__dong-nai__den-tho-nguyen-huu-canh": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "danh tướng thời chúa Nguyễn",
+        "target_text": "他是阮主时期的名称",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa/nhầm chữ Hán: \"danh tướng\" (名将) bị viết nhầm thành \"名称\" (tên gọi).",
+        "suggestion": "他是阮主时期的名将"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "nền lát gạch tàu",
+        "target_text": "床はタウ砖が敷かれ",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán giản thể tiếng Trung \"砖\" lẫn trong câu tiếng Nhật.",
+        "suggestion": "床はタウ煉瓦が敷かれ"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "hoành phi, liễn đối, bao lam và hương án",
+        "target_text": "横額、対聯、 bao lam、香案があります",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót cụm từ tiếng Việt \"bao lam\" giữa câu tiếng Nhật.",
+        "suggestion": "横額、対聯、透かし彫りの欄間（バオラム）、香案があります"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "オング寺 - 七府古廟 / ダイギアック寺 / タインレオン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu 사찰 / Đại Giác 사찰 / Thanh Lương 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "오공사 - 칠부고묘 / 다이각 사원 / 타인르엉 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "翁寺 - 七府古庙 / 大觉寺 / 清凉寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[13]",
+        "vi_text": "học sinh, sinh viên và người dân",
+        "target_text": "d'élèves, d'étudiants et de habitants",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Lỗi ngữ pháp tiếng Pháp: \"de habitants\" phải viết lược âm thành \"d'habitants\".",
+        "suggestion": "d'élèves, d'étudiants et d'habitants"
+      }
+    ],
+    "van-hoa__dong-nai__hien-lam-son-tu": [
+      {
+        "locale": "de",
+        "field": "blocks[7], blocks[8], blocks[12]",
+        "vi_text": "do Thiền sư Huệ Lâm / của vị Thiền sư",
+        "target_text": "von Thiền sư Huệ Lâm / des Thiền sư",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"Thiền sư\" giữa câu tiếng Đức.",
+        "suggestion": "von Zen-Meister Huệ Lâm / des Zen-Meisters"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "タインレオン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "타인르엉 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "清凉寺"
+      }
+    ],
+    "van-hoa__dong-nai__hoang-an-co-tu": [
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh Temple",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" trong tên địa điểm tiếng Anh do tách dịch sai từ \"Đền thờ\".",
+        "suggestion": "Nguyen Huu Canh Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh祠",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hán \"祠\".",
+        "suggestion": "グエン・フー・カイン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh 사당",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hangul \"사당\".",
+        "suggestion": "응우옌 흐우 까인 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh庙",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hán \"庙\".",
+        "suggestion": "阮有镜祠"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "son arbre dầu rái centenaire",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"dầu rái\" (và \"dầu\") giữa câu tiếng Pháp.",
+        "suggestion": "son diptérocarpe centenaire"
+      },
+      {
+        "locale": "de",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "ihren alten dầu rái-Baum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"dầu rái\" (và \"dầu\") giữa câu tiếng Đức.",
+        "suggestion": "ihren alten Dipterocarpus-Baum"
+      },
+      {
+        "locale": "es",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "un antiguo árbol de dầu gigante",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"dầu\" giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "un antiguo árbol dipterocarpo"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "mắc bệnh phong nặng",
+        "target_text": "souffrant d'une grave maladie de peau",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch chưa chính xác: \"bệnh phong\" (lèpre) bị dịch chung chung thành \"maladie de peau\" (bệnh ngoài da).",
+        "suggestion": "souffrant d'une forme grave de lèpre"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "mắc bệnh phong nặng",
+        "target_text": "an einer schweren Hautkrankheit litt",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch chưa chính xác: \"bệnh phong\" (Lepra) bị dịch chung chung thành \"Hautkrankheit\" (bệnh ngoài da).",
+        "suggestion": "an einer schweren Lepra-Erkrankung litt"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác寺 / Ông - Thất Phủ Cổ Miếu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ダイギアック寺 / オング寺 - 七府古廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác 사찰 / Ông - Thất Phủ Cổ Miếu 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "다이각 사원 / 오공사 - 칠부고묘"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác寺 / Ông - Thất Phủ Cổ Miếu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "大觉寺 / 翁寺 - 七府古庙"
+      }
+    ]
+  }
+}

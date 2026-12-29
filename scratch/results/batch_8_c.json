@@ -1,0 +1,175 @@
+{
+  "batch": 8,
+  "part": "c",
+  "articles": {
+    "van-hoa__dong-nai__van-mieu-tran-bien": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Văn Miếu Trấn Biên là văn miếu đầu tiên được xây dựng tại xứ Đàng Trong vào năm 1715.",
+        "target_text": "짜안비엔 문묘는 1715년 당쯔엉(내륙) 지역에 처음 세워진 문묘입니다.",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "'xứ Đàng Trong' (vùng lãnh thổ chúa Nguyễn phía Nam) bị chú thích nhầm thành '내륙' (nội địa/đất liền).",
+        "suggestion": "Sửa thành '당쯔엉(남부 지역)' hoặc bỏ chú thích '(내륙)'."
+      }
+    ],
+    "van-hoa__dong-thap__buu-lam-co-tu": [
+      {
+        "locale": "en",
+        "field": "headings[3]",
+        "vi_text": "Ba long trụ và năm bộ bao lam trong chánh điện",
+        "target_text": "Three long pillars and five sets of bao lam in the main hall",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'long trụ' (cột rồng / 龍柱) bị dịch nhầm chữ Hán-Việt 'long' thành tính từ tiếng Anh 'long' (dài); lỗi lặp lại ở blocks[5], [6], [7], [11].",
+        "suggestion": "Dịch 'long trụ' thành 'dragon pillars' ở cả tiêu đề và các đoạn văn bản liên quan."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "Đáng chú ý nhất là các mảng chạm Cửu long tranh châu và mẫu đơn – chim trĩ",
+        "target_text": "Most notable are the carvings of Cửu long tranh châu and mẫu đơn – chim trĩ",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên cụm từ tiếng Việt 'Cửu long tranh châu' và 'mẫu đơn – chim trĩ' chưa dịch giữa câu tiếng Anh.",
+        "suggestion": "Dịch thành 'Nine Dragons vying for the pearl and peony – pheasant'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "具有独特的“内宫外国”建筑风格。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc chữ 'Nội công ngoại quốc' (內工外國 - trong hình chữ Công 工, ngoài hình chữ Quốc 國) bị viết nhầm thành '内宫外国' (cung điện); lặp lại ở blocks[7].",
+        "suggestion": "Sửa '内宫外国' thành '内工外国'."
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "「内功外郭」様式の独特な建築を有しています。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc 'Nội công ngoại quốc' (內工外國) bị viết nhầm chữ Hán thành '内功外郭'; lặp lại ở blocks[7].",
+        "suggestion": "Sửa '内功外郭' thành '内工外国'."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "'내궁외국' 양식의 독특한 건축으로 유명합니다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc 'Nội công ngoại quốc' (內工外國) bị phiên âm Hán-Hàn nhầm '工' (공) thành '宮' (궁 -> 내궁외국); lặp lại ở blocks[7].",
+        "suggestion": "Sửa '내궁외국' thành '내공외국'."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "weist die besondere Architektur \"Innen geschlossen, außen offen\" auf.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa thuật ngữ kiến trúc 'Nội công ngoại quốc' (hình chữ 工 ở trong, chữ 國 ở ngoài) thành 'Innen geschlossen, außen offen' (trong đóng, ngoài mở); lặp lại ở blocks[7].",
+        "suggestion": "Giữ nguyên thuật ngữ kèm giải thích: '„Nội công ngoại quốc“ (Innenform 工, Außenform 國)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "gồm ba phần chính: tiền đường, chánh điện và hậu tổ.",
+        "target_text": "y consta de tres partes principales: tiền đường, chánh điện y hậu tổ.",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên các từ tiếng Việt 'tiền đường, chánh điện, hậu tổ' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'vestíbulo (tiền đường), sala principal (chánh điện) y sala ancestral (hậu tổ)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "Đáng chú ý nhất là các mảng chạm Cửu long tranh châu và mẫu đơn – chim trĩ",
+        "target_text": "Lo más notable son los paneles tallados de Cửu long tranh châu y mẫu đơn – chim trĩ",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên cụm từ tiếng Việt 'Cửu long tranh châu' và 'mẫu đơn – chim trĩ' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'Nueve Dragones disputándose la perla y peonía – faisán'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-buu-lam-chua-to": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Tổ khai sơn được các tư liệu địa phương xác định là Tánh Nhẫn Thiện Châu",
+        "target_text": "地方文献确定开山祖师为Tánh Nhẫn Thiện Châu",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin tiếng Việt có dấu 'Tánh Nhẫn Thiện Châu' vào giữa câu tiếng Trung; lặp lại ở blocks[7].",
+        "suggestion": "Chuyển sang chữ Hán-Việt là '性忍善珠'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ.",
+        "target_text": "一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin tiếng Việt có dấu 'Hải Huệ' và 'Thiện Châu' vào giữa câu tiếng Trung.",
+        "suggestion": "Chuyển sang chữ Hán là '海慧禅师' và '善珠祖师'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-hoa-long": [],
+    "van-hoa__dong-thap__chua-hung-thien": [
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "while also organizing many activities such as the Celestial Sangha Dharma Assembly",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會 - pháp hội cúng dường/tập hợp một nghìn tăng ni) bị dịch nhầm 'Thiên' thành 'Celestial' (天 - trời).",
+        "suggestion": "Dịch thành 'Thousand-Sangha Dharma Assembly' (hoặc 'Thousand-Monastic Dharma Assembly')."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "y al mismo tiempo organiza diversas actividades como la Ceremonia de los Devas",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị dịch nhầm thành 'Ceremonia de los Devas' (chư thiên).",
+        "suggestion": "Dịch thành 'Asamblea del Dharma de los Mil Monjes'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "同时举办天僧法会、法乐比赛和慈善活动等多项活动。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị viết nhầm chữ '天' (trời) thay vì '千' (nghìn).",
+        "suggestion": "Sửa '天僧法会' thành '千僧法会'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "同時に天僧法会、法楽コンクール、慈善プログラムなど多くの活動を開催します。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị viết nhầm chữ '天' thay vì '千'.",
+        "suggestion": "Sửa '天僧法会' thành '千僧法会'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "동시에 천상 승가 법회, 법락 대회, 자선 프로그램 등 다양한 활동을 조직합니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị dịch nhầm 'Thiên' thành '천상' (天上 - cõi trời) thay vì '천' (千 - nghìn).",
+        "suggestion": "Sửa '천상 승가 법회' thành '천승 법회'."
+      }
+    ]
+  }
+}

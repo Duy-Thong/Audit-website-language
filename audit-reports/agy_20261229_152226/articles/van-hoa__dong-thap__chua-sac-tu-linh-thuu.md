@@ -1,0 +1,29 @@
+# Báo cáo Audit Ngữ Nghĩa Bài Viết — `/van-hoa/dong-thap/chua-sac-tu-linh-thuu`
+
+- **Route:** `/van-hoa/dong-thap/chua-sac-tu-linh-thuu`
+- **URL gốc:** https://v3-deepculture.vercel.app/vi/van-hoa/dong-thap/chua-sac-tu-linh-thuu
+- **Nguồn dữ liệu:** `data/articles/by-slug/van-hoa__dong-thap__chua-sac-tu-linh-thuu.json`
+- **Người đánh giá:** AGY (Giai đoạn 3b — Semantic Review)
+
+## Tổng quan theo ngôn ngữ
+
+| Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
+|---|---|---|---:|---:|---:|---:|
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟢 OK | 0 | 0 | 0 | 0 |
+
+## Chi tiết lỗi ngữ nghĩa & thuật ngữ
+
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
+|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `h1` | Chùa Sắc Tứ Linh Thứu | 삭뜨린흐우 사찰 | `sai tên địa danh` | 'Linh Thứu' bị phiên âm sai thành '린흐우' (Linh Hữu) thay vì '린뜨우'; lặp lại ở title, description, headings và blocks. **→ Gợi ý:** Sửa '삭뜨린흐우' thành '삭뜨린뜨우'. |
+| `de` | 🟡 MEDIUM | `blocks[7]` | dựa trên quan niệm phong thủy về vùng đất có long mạch. | basierend auf der Feng-Shui-Vorstellung eines Landes mit einem long mạch. | `từ tiếng Việt sót` | Thuật ngữ 'long mạch' bị giữ nguyên tiếng Việt giữa câu tiếng Đức. **→ Gợi ý:** Dịch thành 'Drachenader'. |
+| `en` | 🟡 MEDIUM | `blocks[10]` | Quần thể gồm tam quan, chánh điện, nhà Tổ cùng hệ thống cột gỗ lớn | The complex includes a three-entrance gate, the main hall, the Tổ house, and a system of large wooden columns | `từ tiếng Việt sót` | Từ 'Tổ' trong 'nhà Tổ' bị giữ nguyên tiếng Việt giữa câu tiếng Anh. **→ Gợi ý:** Sửa 'the Tổ house' thành 'the Patriarchs' Hall' hoặc 'the Ancestral Hall'. |
+| `fr` | 🟡 MEDIUM | `blocks[7]` | dựa trên quan niệm phong thủy về vùng đất có long mạch. | en se fondant sur la conception feng shui d'une terre dotée d'un long mạch. | `từ tiếng Việt sót` | Thuật ngữ 'long mạch' bị giữ nguyên tiếng Việt giữa câu tiếng Pháp. **→ Gợi ý:** Dịch thành 'veine du dragon'. |
+| `zh` | 🟡 MEDIUM | `blocks[5]` | Chùa Sắc Tứ Linh Thứu tọa lạc tại ấp Chợ, xã Long Hưng, tỉnh Đồng Tháp | 敕赐灵鹫寺坐落于同塔省Long Hưng乡Ấp Chợ | `trộn ký tự lạ` | Tên địa danh 'Long Hưng' và 'Ấp Chợ' giữ nguyên chữ Latin có dấu giữa câu tiếng Trung. **→ Gợi ý:** Chuyển sang chữ Hán hoặc phiên âm tiếng Trung, ví dụ '隆兴社市邑'. |
+| `en` | 🔵 LOW | `headings[3]` | Long Tuyền Tự: ngôi chùa được ban sắc tứ | Long Tuyền Tự: the pagoda that was granted a sắc tứ | `từ tiếng Việt sót` | Thuật ngữ 'sắc tứ' để nguyên tiếng Việt không có chú giải giữa câu tiếng Anh; lặp lại ở blocks[6], blocks[8]. **→ Gợi ý:** Dịch hoặc chú giải thành 'a royal decree (sắc tứ)'. |

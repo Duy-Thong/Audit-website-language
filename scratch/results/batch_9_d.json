@@ -1,0 +1,96 @@
+{
+  "batch": 9,
+  "part": "d",
+  "articles": {
+    "van-hoa__gia-lai__bao-tang-gia-lai": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Quy Nhơn, tỉnh Gia Lai",
+        "target_text": "자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa câu tiếng Hàn (Hán lẫn Hàn) khi dịch 'phường Quy Nhơn'.",
+        "suggestion": "Thay '꾸이년坊' bằng '꾸이년방' (hoặc '꾸이년동')."
+      }
+    ],
+    "van-hoa__gia-lai__bao-tang-quang-trung": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm Quy Nhơn khoảng 45–50km",
+        "target_text": "꾸이년 중심지에서 약 4550km 떨어져 있습니다.",
+        "severity": "HIGH",
+        "error_type": "number_error",
+        "reason": "Mất dấu gạch nối trong khoảng cách '45–50km', biến thành '4550km' (sai số liệu nghiêm trọng).",
+        "suggestion": "Sửa '4550km' thành '45~50km'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11]",
+        "vi_text": "Chùa Tịnh Quang",
+        "target_text": "뚜이프억 사원",
+        "severity": "HIGH",
+        "error_type": "wrong_entity_name",
+        "reason": "Dịch nhầm tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước); lỗi lặp lại ở blocks[19].",
+        "suggestion": "Sửa '뚜이프억 사원' thành '띤꽝 사원'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Được xếp hạng di tích quốc gia đặc biệt vào năm 2014",
+        "target_text": "Seit 2014 als nationales Sondendenkmal eingestuft",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r', đúng là 'Sonderdenkmal').",
+        "suggestion": "Sửa 'Sondendenkmal' thành 'Sonderdenkmal'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-bich-nam": [
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "ngôi chùa là một điểm dừng chân để tìm hiểu thêm về đời sống Phật giáo",
+        "target_text": "이 사원은 불교 생활과 지역의 문화 경관을 더 알아볼 수 있는 들러리입니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'điểm dừng chân' thành '들러리' (nghĩa là phù dâu/người làm nền), làm sai lệch hoàn toàn nghĩa câu.",
+        "suggestion": "Thay '들러리입니다' bằng '들러볼 만한 곳입니다' hoặc '방문지입니다'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "Các khóa tu niệm Phật từng được tổ chức tại đây",
+        "target_text": "Hier wurden bereitsNianfo-Retreats unter der Anleitung von Hòa thượng Thích Nguyên Huệ abgehalten",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Thiếu khoảng trắng giữa 'bereits' và 'Nianfo-Retreats'.",
+        "suggestion": "Sửa 'bereitsNianfo-Retreats' thành 'bereits Nianfo-Retreats'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-giac-hai": [
+      {
+        "locale": "zh",
+        "field": "headings[2]",
+        "vi_text": "Chùa Giác Hải – Không gian Phật giáo giữa làng biển Nhơn Lý",
+        "target_text": "觉海寺——归仁东海渔村中的佛教空间",
+        "severity": "MEDIUM",
+        "error_type": "wrong_entity_name",
+        "reason": "Dịch 'làng biển Nhơn Lý' thành '归仁东海渔村' (làng chài Quy Nhơn Đông) thay vì '仁里渔村'; lỗi lặp lại ở blocks[4].",
+        "suggestion": "Sửa '归仁东海渔村' thành '仁里渔村'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-hien-nam": [
+      {
+        "locale": "ja",
+        "field": "blocks[12]",
+        "vi_text": "với sự phối hợp giữa nhà chùa và nghệ nhân Trần Quốc Ẩn",
+        "target_text": "寺と芸人チャン・クオック・アンの協力によって製作され",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'nghệ nhân' thành '芸人' (nghĩa là nghệ sĩ hài/người làm trò giải trí), sai nghĩa so với nghệ nhân thủ công.",
+        "suggestion": "Thay '芸人' bằng '職人' hoặc '工芸家'."
+      }
+    ]
+  }
+}

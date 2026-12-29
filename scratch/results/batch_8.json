@@ -4,116 +4,881 @@
     "van-hoa__dong-nai__chua-tinh-nghiem": [
       {
         "locale": "ko",
-        "field": "title",
-        "vi_text": "Chùa Tịnh Nghiêm - Đồng Nai | Deep Culture",
-        "target_text": "뚜이응이엠 사찰 - 동나이 | Deep Culture",
-        "severity": "MEDIUM",
-        "error_type": "wrong_proper_name",
-        "reason": "Chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 (giống Tuy Nghiêm) thay vì 띤응이엠.",
-        "suggestion": "띤응이엠 사찰 - 동나이 | Deep Culture"
+        "field": "title, h1",
+        "vi_text": "Chùa Tịnh Nghiêm",
+        "target_text": "뚜이응이엠 사찰",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên chùa: \"Tịnh\" bị phiên âm thành \"뚜이\" (giống Tuy/Tùy) thay vì \"띤\" hoặc Hán-Hàn \"정엄사\".",
+        "suggestion": "띤응이엠 사찰 (hoặc 정엄사)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ヴィエンザック寺 / ダイフオック寺"
       },
       {
         "locale": "ko",
-        "field": "blocks[7]",
-        "vi_text": "Chùa Tịnh Nghiêm được cố Hòa thượng Thích Đắc Lượng khai sơn vào năm 1964.",
-        "target_text": "뚜이응이엠 사찰은 1964년 고(故) 틱 도르엉 화상에 의해 창건되었습니다.",
-        "severity": "MEDIUM",
-        "error_type": "wrong_proper_name",
-        "reason": "Tên chùa Tịnh Nghiêm bị phiên âm sai thành 뚜이응이엠 và Thích Đắc Lượng thành 틱 도르엉.",
-        "suggestion": "띤응이엠 사찰은 1964년 고(故) 틱 닥 르엉 화상에 의해 창건되었습니다."
-      }
-    ],
-    "van-hoa__dong-nai__chua-vien-giac": [],
-    "van-hoa__dong-nai__den-tho-nguyen-huu-canh": [],
-    "van-hoa__dong-nai__hien-lam-son-tu": [],
-    "van-hoa__dong-nai__hoang-an-co-tu": [],
-    "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan": [
-      {
-        "locale": "ko",
-        "field": "blocks[11]",
-        "vi_text": "Tổng thể công trình bố trí theo kiểu chữ Tam với ba không gian chính nối tiếp nhau là tiền đình, chính điện và hậu cung.",
-        "target_text": "전체 건물은 三자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다.",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác 사찰 / Đại Phước 사찰",
         "severity": "LOW",
         "error_type": "mixed_script",
-        "reason": "Chữ Hán 三 đứng trơ trong văn bản tiếng Hàn thay vì viết 삼(三).",
-        "suggestion": "전체 건물은 삼(三)자 구조로 배치되어 전정, 정전, 후궁의 세 주요 공간이 연이어 있습니다."
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "비엔자크 사원 / 다이프억 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Viên Giác / Chùa Đại Phước",
+        "target_text": "Viên Giác寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "圆觉寺 / 大福寺"
+      }
+    ],
+    "van-hoa__dong-nai__chua-vien-giac": [
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ティンギエム寺 / ダイフオック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm 사찰 / Đại Phước 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "띤응이엠 사찰 / 다이프억 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[9]",
+        "vi_text": "Chùa Tịnh Nghiêm / Chùa Đại Phước",
+        "target_text": "Tịnh Nghiêm寺 / Đại Phước寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "净严寺 / 大福寺"
+      }
+    ],
+    "van-hoa__dong-nai__den-tho-nguyen-huu-canh": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "danh tướng thời chúa Nguyễn",
+        "target_text": "他是阮主时期的名称",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa/nhầm chữ Hán: \"danh tướng\" (名将) bị viết nhầm thành \"名称\" (tên gọi).",
+        "suggestion": "他是阮主时期的名将"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "nền lát gạch tàu",
+        "target_text": "床はタウ砖が敷かれ",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán giản thể tiếng Trung \"砖\" lẫn trong câu tiếng Nhật.",
+        "suggestion": "床はタウ煉瓦が敷かれ"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "hoành phi, liễn đối, bao lam và hương án",
+        "target_text": "横額、対聯、 bao lam、香案があります",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót cụm từ tiếng Việt \"bao lam\" giữa câu tiếng Nhật.",
+        "suggestion": "横額、対聯、透かし彫りの欄間（バオラム）、香案があります"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "オング寺 - 七府古廟 / ダイギアック寺 / タインレオン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu 사찰 / Đại Giác 사찰 / Thanh Lương 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "오공사 - 칠부고묘 / 다이각 사원 / 타인르엉 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..9]",
+        "vi_text": "Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương",
+        "target_text": "Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "翁寺 - 七府古庙 / 大觉寺 / 清凉寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[13]",
+        "vi_text": "học sinh, sinh viên và người dân",
+        "target_text": "d'élèves, d'étudiants et de habitants",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Lỗi ngữ pháp tiếng Pháp: \"de habitants\" phải viết lược âm thành \"d'habitants\".",
+        "suggestion": "d'élèves, d'étudiants et d'habitants"
+      }
+    ],
+    "van-hoa__dong-nai__hien-lam-son-tu": [
+      {
+        "locale": "de",
+        "field": "blocks[7], blocks[8], blocks[12]",
+        "vi_text": "do Thiền sư Huệ Lâm / của vị Thiền sư",
+        "target_text": "von Thiền sư Huệ Lâm / des Thiền sư",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"Thiền sư\" giữa câu tiếng Đức.",
+        "suggestion": "von Zen-Meister Huệ Lâm / des Zen-Meisters"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "タインレオン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "타인르엉 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Chùa Thanh Lương",
+        "target_text": "Thanh Lương寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "清凉寺"
+      }
+    ],
+    "van-hoa__dong-nai__hoang-an-co-tu": [
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh Temple",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" trong tên địa điểm tiếng Anh do tách dịch sai từ \"Đền thờ\".",
+        "suggestion": "Nguyen Huu Canh Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh祠",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hán \"祠\".",
+        "suggestion": "グエン・フー・カイン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh 사당",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hangul \"사당\".",
+        "suggestion": "응우옌 흐우 까인 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh庙",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót động từ tiếng Việt \"thờ\" và trộn Latin có dấu với chữ Hán \"庙\".",
+        "suggestion": "阮有镜祠"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "son arbre dầu rái centenaire",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"dầu rái\" (và \"dầu\") giữa câu tiếng Pháp.",
+        "suggestion": "son diptérocarpe centenaire"
+      },
+      {
+        "locale": "de",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "ihren alten dầu rái-Baum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót danh từ tiếng Việt \"dầu rái\" (và \"dầu\") giữa câu tiếng Đức.",
+        "suggestion": "ihren alten Dipterocarpus-Baum"
+      },
+      {
+        "locale": "es",
+        "field": "headings[4], blocks[5], blocks[10], blocks[11]",
+        "vi_text": "cây dầu rái cổ thụ",
+        "target_text": "un antiguo árbol de dầu gigante",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Việt \"dầu\" giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "un antiguo árbol dipterocarpo"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "mắc bệnh phong nặng",
+        "target_text": "souffrant d'une grave maladie de peau",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch chưa chính xác: \"bệnh phong\" (lèpre) bị dịch chung chung thành \"maladie de peau\" (bệnh ngoài da).",
+        "suggestion": "souffrant d'une forme grave de lèpre"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "mắc bệnh phong nặng",
+        "target_text": "an einer schweren Hautkrankheit litt",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch chưa chính xác: \"bệnh phong\" (Lepra) bị dịch chung chung thành \"Hautkrankheit\" (bệnh ngoài da).",
+        "suggestion": "an einer schweren Lepra-Erkrankung litt"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác寺 / Ông - Thất Phủ Cổ Miếu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "ダイギアック寺 / オング寺 - 七府古廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác 사찰 / Ông - Thất Phủ Cổ Miếu 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây.",
+        "suggestion": "다이각 사원 / 오공사 - 칠부고묘"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[8]",
+        "vi_text": "Chùa Đại Giác / Chùa Ông - Thất Phủ Cổ Miếu",
+        "target_text": "Đại Giác寺 / Ông - Thất Phủ Cổ Miếu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây.",
+        "suggestion": "大觉寺 / 翁寺 - 七府古庙"
+      }
+    ],
+    "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan": [
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "xây dựng trên khuôn viên rộng khoảng 3.000 m²",
+        "target_text": "built on a grounds of approximately 3,000 m²",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Lỗi ngữ pháp tiếng Anh: dùng mạo từ số ít 'a' trước danh từ số nhiều 'grounds'.",
+        "suggestion": "built on grounds of approximately 3,000 m²"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "tôn kính ông với tên gọi Đức ông.",
+        "target_text": "l'ont vénéré sous le nom de Monsieur.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Dịch danh xưng tôn kính 'Đức ông' thành 'Monsieur' (ông/ngài thông thường) làm mất sắc thái tôn kính văn hóa; các tiêu đề headings[2], headings[3] cũng dịch 'Đức ông' thành 'Monsieur'.",
+        "suggestion": "l'ont vénéré sous le titre de Đức ông."
       }
     ],
     "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh": [
       {
         "locale": "ko",
         "field": "blocks[5]",
-        "vi_text": "Nhà thờ Giáo xứ Đông Vinh tọa lạc tại khu phố Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai.",
-        "target_text": "동빈 본당 성당은 동나이성 호나이坊 동하이 2 마을에 위치해 있습니다.",
+        "vi_text": "tại ấp Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai.",
+        "target_text": "동나이성 호나이坊 동하이 2 마을에 위치해 있습니다.",
         "severity": "MEDIUM",
         "error_type": "mixed_script",
-        "reason": "Trộn chữ Hán 坊 trực tiếp vào từ tiếng Hàn 호나이坊 thay vì 호나이 동.",
-        "suggestion": "동빈 본당 성당은 동나이성 호나이 동 동하이 2 마을에 위치해 있습니다."
+        "reason": "Trộn chữ Hán '坊' (phường) vào giữa câu tiếng Hàn thay vì viết bằng Hangul.",
+        "suggestion": "동나이성 호나이방 동하이 2 마을에 위치해 있습니다."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "tại Hố Nai, Đồng Nai. (và phường Hố Nai ở blocks[5], [7], [13])",
+        "target_text": "位于同奈省新和... (blocks[5], [7], [13]: 新和坊/新和地区)",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'Hố Nai' thành '新和' (Tân Hòa) ở description và các đoạn blocks[5], blocks[7], blocks[13].",
+        "suggestion": "Dùng phiên âm '胡奈' hoặc giữ nguyên 'Hố Nai' thay cho '新和'."
       }
     ],
-    "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc": [],
-    "van-hoa__dong-nai__tinh-xa-ngoc-dang": [],
-    "van-hoa__dong-nai__to-dinh-long-thien": [],
-    "van-hoa__dong-nai__van-mieu-tran-bien": [],
-    "van-hoa__dong-thap__buu-lam-co-tu": [],
-    "van-hoa__dong-thap__chua-buu-lam-chua-to": [],
-    "van-hoa__dong-thap__chua-hoa-long": [],
-    "van-hoa__dong-thap__chua-hung-thien": [],
-    "van-hoa__dong-thap__chua-huong-sa-dec": [],
-    "van-hoa__dong-thap__chua-lien-hoa": [
+    "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc": [
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "được khởi công xây dựng vào ngày 2/5/2009",
+        "target_text": "Le Thiền viện Trúc Lâm Trí Đức a été inauguré le 2 mai 2009",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa 'khởi công xây dựng' thành 'a été inauguré' (được khánh thành), mâu thuẫn với thông tin khánh thành vào tháng 1/2011 ở cuối cùng đoạn văn.",
+        "suggestion": "La construction du Thiền viện Trúc Lâm Trí Đức a débuté le 2 mai 2009"
+      },
       {
         "locale": "de",
-        "field": "headings",
-        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
-        "target_text": "14 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "field": "blocks[7]",
+        "vi_text": "được khởi công xây dựng vào ngày 2/5/2009",
+        "target_text": "wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar Baubeginn begonnen.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Lỗi ngữ pháp tiếng Đức: lặp cấu trúc 'wurde ... Baubeginn begonnen'.",
+        "suggestion": "Mit dem Bau der Einrichtung wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar begonnen."
+      }
+    ],
+    "van-hoa__dong-nai__tinh-xa-ngoc-dang": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Khởi dựng từ thập niên 1930–1940",
+        "target_text": "19301940년대에 세워졌으며",
+        "severity": "MEDIUM",
+        "error_type": "typo_number",
+        "reason": "Thiếu dấu gạch nối/ngã giữa hai mốc năm 1930 và 1940, ghép liền thành '19301940'.",
+        "suggestion": "1930~1940년대에 세워졌으며"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[9]",
+        "vi_text": "Tên gọi “tịnh xá” cũng là một dấu ấn quen thuộc của Hệ phái Khất sĩ.",
+        "target_text": "El nombre “pagoda” es también una huella familiar de la Orden Khất sĩ.",
         "severity": "HIGH",
-        "error_type": "array_shift",
-        "reason": "Mảng headings của de có 14 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
-        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+        "error_type": "cultural_term",
+        "reason": "Dịch thuật ngữ đặc trưng 'tịnh xá' thành từ chung 'pagoda' ngay trong câu giải thích nguồn gốc tên gọi 'tịnh xá' của Hệ phái Khất sĩ, làm sai lệch hoàn toàn ý nghĩa văn hóa.",
+        "suggestion": "El nombre “tịnh xá” es también una huella familiar de la Orden Khất sĩ."
+      }
+    ],
+    "van-hoa__dong-nai__to-dinh-long-thien": [
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh Temple",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18].",
+        "suggestion": "Nguyen Huu Canh Temple"
       },
       {
         "locale": "ja",
-        "field": "headings",
-        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
-        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh祠",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18].",
+        "suggestion": "グエン・フー・カイン祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh 사당",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18].",
+        "suggestion": "응우옌 흐우 까인 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Nguyễn Hữu Cảnh",
+        "target_text": "thờ Nguyễn Hữu Cảnh庙",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18].",
+        "suggestion": "阮有镜祠"
+      }
+    ],
+    "van-hoa__dong-nai__van-mieu-tran-bien": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Văn Miếu Trấn Biên là văn miếu đầu tiên được xây dựng tại xứ Đàng Trong vào năm 1715.",
+        "target_text": "짜안비엔 문묘는 1715년 당쯔엉(내륙) 지역에 처음 세워진 문묘입니다.",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "'xứ Đàng Trong' (vùng lãnh thổ chúa Nguyễn phía Nam) bị chú thích nhầm thành '내륙' (nội địa/đất liền).",
+        "suggestion": "Sửa thành '당쯔엉(남부 지역)' hoặc bỏ chú thích '(내륙)'."
+      }
+    ],
+    "van-hoa__dong-thap__buu-lam-co-tu": [
+      {
+        "locale": "en",
+        "field": "headings[3]",
+        "vi_text": "Ba long trụ và năm bộ bao lam trong chánh điện",
+        "target_text": "Three long pillars and five sets of bao lam in the main hall",
         "severity": "HIGH",
-        "error_type": "array_shift",
-        "reason": "Mảng headings của ja có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
-        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+        "error_type": "mistranslation",
+        "reason": "'long trụ' (cột rồng / 龍柱) bị dịch nhầm chữ Hán-Việt 'long' thành tính từ tiếng Anh 'long' (dài); lỗi lặp lại ở blocks[5], [6], [7], [11].",
+        "suggestion": "Dịch 'long trụ' thành 'dragon pillars' ở cả tiêu đề và các đoạn văn bản liên quan."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "Đáng chú ý nhất là các mảng chạm Cửu long tranh châu và mẫu đơn – chim trĩ",
+        "target_text": "Most notable are the carvings of Cửu long tranh châu and mẫu đơn – chim trĩ",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên cụm từ tiếng Việt 'Cửu long tranh châu' và 'mẫu đơn – chim trĩ' chưa dịch giữa câu tiếng Anh.",
+        "suggestion": "Dịch thành 'Nine Dragons vying for the pearl and peony – pheasant'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "具有独特的“内宫外国”建筑风格。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc chữ 'Nội công ngoại quốc' (內工外國 - trong hình chữ Công 工, ngoài hình chữ Quốc 國) bị viết nhầm thành '内宫外国' (cung điện); lặp lại ở blocks[7].",
+        "suggestion": "Sửa '内宫外国' thành '内工外国'."
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "「内功外郭」様式の独特な建築を有しています。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc 'Nội công ngoại quốc' (內工外國) bị viết nhầm chữ Hán thành '内功外郭'; lặp lại ở blocks[7].",
+        "suggestion": "Sửa '内功外郭' thành '内工外国'."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "'내궁외국' 양식의 독특한 건축으로 유명합니다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Kiến trúc 'Nội công ngoại quốc' (內工外國) bị phiên âm Hán-Hàn nhầm '工' (공) thành '宮' (궁 -> 내궁외국); lặp lại ở blocks[7].",
+        "suggestion": "Sửa '내궁외국' thành '내공외국'."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "mang kiến trúc \"Nội công ngoại quốc\" đặc sắc.",
+        "target_text": "weist die besondere Architektur \"Innen geschlossen, außen offen\" auf.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa thuật ngữ kiến trúc 'Nội công ngoại quốc' (hình chữ 工 ở trong, chữ 國 ở ngoài) thành 'Innen geschlossen, außen offen' (trong đóng, ngoài mở); lặp lại ở blocks[7].",
+        "suggestion": "Giữ nguyên thuật ngữ kèm giải thích: '„Nội công ngoại quốc“ (Innenform 工, Außenform 國)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "gồm ba phần chính: tiền đường, chánh điện và hậu tổ.",
+        "target_text": "y consta de tres partes principales: tiền đường, chánh điện y hậu tổ.",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên các từ tiếng Việt 'tiền đường, chánh điện, hậu tổ' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'vestíbulo (tiền đường), sala principal (chánh điện) y sala ancestral (hậu tổ)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "Đáng chú ý nhất là các mảng chạm Cửu long tranh châu và mẫu đơn – chim trĩ",
+        "target_text": "Lo más notable son los paneles tallados de Cửu long tranh châu y mẫu đơn – chim trĩ",
+        "severity": "MEDIUM",
+        "error_type": "vi_leftover",
+        "reason": "Sót nguyên cụm từ tiếng Việt 'Cửu long tranh châu' và 'mẫu đơn – chim trĩ' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'Nueve Dragones disputándose la perla y peonía – faisán'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-buu-lam-chua-to": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Tổ khai sơn được các tư liệu địa phương xác định là Tánh Nhẫn Thiện Châu",
+        "target_text": "地方文献确定开山祖师为Tánh Nhẫn Thiện Châu",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin tiếng Việt có dấu 'Tánh Nhẫn Thiện Châu' vào giữa câu tiếng Trung; lặp lại ở blocks[7].",
+        "suggestion": "Chuyển sang chữ Hán-Việt là '性忍善珠'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ.",
+        "target_text": "一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin tiếng Việt có dấu 'Hải Huệ' và 'Thiện Châu' vào giữa câu tiếng Trung.",
+        "suggestion": "Chuyển sang chữ Hán là '海慧禅师' và '善珠祖师'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-hoa-long": [],
+    "van-hoa__dong-thap__chua-hung-thien": [
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "while also organizing many activities such as the Celestial Sangha Dharma Assembly",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會 - pháp hội cúng dường/tập hợp một nghìn tăng ni) bị dịch nhầm 'Thiên' thành 'Celestial' (天 - trời).",
+        "suggestion": "Dịch thành 'Thousand-Sangha Dharma Assembly' (hoặc 'Thousand-Monastic Dharma Assembly')."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "y al mismo tiempo organiza diversas actividades como la Ceremonia de los Devas",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị dịch nhầm thành 'Ceremonia de los Devas' (chư thiên).",
+        "suggestion": "Dịch thành 'Asamblea del Dharma de los Mil Monjes'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "同时举办天僧法会、法乐比赛和慈善活动等多项活动。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị viết nhầm chữ '天' (trời) thay vì '千' (nghìn).",
+        "suggestion": "Sửa '天僧法会' thành '千僧法会'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "同時に天僧法会、法楽コンクール、慈善プログラムなど多くの活動を開催します。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị viết nhầm chữ '天' thay vì '千'.",
+        "suggestion": "Sửa '天僧法会' thành '千僧法会'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "đồng thời tổ chức nhiều hoạt động như Pháp hội Thiên Tăng, hội thi Pháp lạc",
+        "target_text": "동시에 천상 승가 법회, 법락 대회, 자선 프로그램 등 다양한 활동을 조직합니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Pháp hội Thiên Tăng' (千僧法會) bị dịch nhầm 'Thiên' thành '천상' (天上 - cõi trời) thay vì '천' (千 - nghìn).",
+        "suggestion": "Sửa '천상 승가 법회' thành '천승 법회'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-huong-sa-dec": [
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Ngôi chùa được Hòa thượng Thích Minh Phước khai lập vào năm 1838",
+        "target_text": "この寺は1838年、明命帝の治世下で、ティック・ミン・フオン和尚によって開かれました。",
+        "severity": "HIGH",
+        "error_type": "sai tên nhân vật",
+        "reason": "Tên Hòa thượng 'Thích Minh Phước' bị phiên âm sai thành 'ティック・ミン・フオン' (Hương/Phương) thay vì 'フオック' (Phước).",
+        "suggestion": "Sửa thành 'ティック・ミン・フオック和尚' hoặc dùng Hán tự '釈明福和尚' như ở description."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại 461 Hùng Vương, phường Sa Đéc, tỉnh Đồng Tháp.",
+        "target_text": "동탑성 사덱 방 461 Hùng Vương에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Địa chỉ '461 Hùng Vương' bị giữ nguyên tiếng Việt chữ Latin giữa câu tiếng Hàn.",
+        "suggestion": "Phiên âm sang tiếng Hàn, ví dụ: '훙브엉 거리 461번지'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "cùng hệ thống tượng thờ, liễn đối và kinh sách Hán tự có giá trị.",
+        "target_text": "以及具有价值的汉字匾额、对联和经书系统。",
+        "severity": "HIGH",
+        "error_type": "dịch sai nghĩa",
+        "reason": "Bỏ sót 'tượng thờ' (佛像) và dịch thay bằng '匾额' (hoành phi).",
+        "suggestion": "Sửa thành '以及具有价值的佛像、对联和汉字经书系统。'"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[4]",
+        "vi_text": "Chiếc mõ cổ và những bản kinh khắc gỗ năm 1919",
+        "target_text": "Le bol de bois ancien et les planches d'impression de sutras gravées sur bois de 1919",
+        "severity": "HIGH",
+        "error_type": "sai thuật ngữ văn hóa",
+        "reason": "'Chiếc mõ cổ' (nhạc khí gõ bằng gỗ trong chùa) bị dịch nhầm thành 'bol de bois' (cái bát gỗ); lặp lại ở blocks[9], blocks[10].",
+        "suggestion": "Sửa 'bol de bois' thành 'poisson de bois' hoặc 'bloc de bois liturgique'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "cùng hệ thống tượng thờ, liễn đối và kinh sách Hán tự có giá trị.",
+        "target_text": "junto con un sistema de estatuas de culto, biombos y escrituras en caracteres chinos de valor.",
+        "severity": "MEDIUM",
+        "error_type": "sai thuật ngữ văn hóa",
+        "reason": "'liễn đối' (câu đối) bị dịch nhầm thành 'biombos' (bình phong).",
+        "suggestion": "Sửa 'biombos' thành 'pareados' hoặc 'coplas paralelas'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-lien-hoa": [
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "Chùa Liên Hoa | Thông tin | Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo",
+        "target_text": "蓮華寺 | 詳細情報 | 蓮華寺、ヴァムキーホンそばの高さ33mの観世音菩薩像が際立つ | ティエン川に向かう高さ33mの観世音菩薩大像",
+        "severity": "MEDIUM",
+        "error_type": "lệch mảng",
+        "reason": "Mảng headings tiếng Nhật có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]).",
+        "suggestion": "Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Nhật."
       },
       {
         "locale": "ko",
         "field": "headings",
-        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
-        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
-        "severity": "HIGH",
-        "error_type": "array_shift",
-        "reason": "Mảng headings của ko có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
-        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+        "vi_text": "Chùa Liên Hoa | Thông tin | Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo",
+        "target_text": "리엔호아 사원 | 정보 | 전장강을 향해 높이 33m의 관세음보살상을 세운 리엔호아 사원 | 전장강을 향해 서 있는 높이 33m의 관세음보살 대불",
+        "severity": "MEDIUM",
+        "error_type": "lệch mảng",
+        "reason": "Mảng headings tiếng Hàn có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]).",
+        "suggestion": "Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Hàn."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Liên Hoa, nổi bật với tượng Quán Thế Âm cao 33m bên Vàm Kỳ Hôn",
+        "target_text": "전장강을 향해 높이 33m의 관세음보살상을 세운 리엔호아 사원",
+        "severity": "MEDIUM",
+        "error_type": "dịch sai nghĩa",
+        "reason": "Bỏ mất địa danh 'bên Vàm Kỳ Hôn' và đổi thành 'hướng về sông Tiền' (전장강을 향해); lặp lại ở headings[2].",
+        "suggestion": "Sửa thành '끼혼 어귀 옆에 높이 33m의 관세음보살상이 돋보이는 리엔호아 사원'."
       },
       {
         "locale": "zh",
         "field": "headings",
-        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
-        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
+        "vi_text": "Chùa Liên Hoa | Thông tin | Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo",
+        "target_text": "莲华寺 | 详细介绍 | 莲华寺，以位于丐屯河口旁33米高的观世音像而闻名 | 33米高观世音大像面向前江",
+        "severity": "MEDIUM",
+        "error_type": "lệch mảng",
+        "reason": "Mảng headings tiếng Trung có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]).",
+        "suggestion": "Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Trung."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "nơi kênh Chợ Gạo tiếp giáp sông Tiền.",
+        "target_text": "即新市渠与前江交汇处。",
         "severity": "HIGH",
-        "error_type": "array_shift",
-        "reason": "Mảng headings của zh có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
-        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+        "error_type": "sai tên địa danh",
+        "reason": "Địa danh 'Chợ Gạo' bị dịch sai thành '新市' (Chợ Mới); lỗi tương tự ở blocks[11] ('旧新市地区').",
+        "suggestion": "Dùng tên đúng '米市渠' / 'Chợ Gạo渠' và '旧米市地区'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "gần Vàm Kỳ Hôn, nơi kênh Chợ Gạo tiếp giáp sông Tiền.",
+        "target_text": "靠近丐屯河口，即新市渠与前江交汇处。",
+        "severity": "HIGH",
+        "error_type": "sai tên địa danh",
+        "reason": "Địa danh 'Vàm Kỳ Hôn' bị dịch sai thành '丐屯河口' (Vàm Cái Đồn); lặp lại ở headings[2], blocks[4], blocks[7].",
+        "suggestion": "Sửa thành '奇婚河口' hoặc 'Vàm Kỳ Hôn'."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "Chùa Liên Hoa | Thông tin | Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo",
+        "target_text": "Pagode Liên Hoa | Informationen | Die 33 m hohe Großstatue von Quán Thế Âm, ausgerichtet zum Tiền-Fluss",
+        "severity": "MEDIUM",
+        "error_type": "lệch mảng",
+        "reason": "Mảng headings tiếng Đức có 14 phần tử so với 13 của tiếng Việt do thừa 1 tiêu đề phụ ở headings[2] (tương ứng blocks[6]).",
+        "suggestion": "Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Đức."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "trong phẩm Hiện Bửu Tháp của Kinh Diệu Pháp Liên Hoa.",
+        "target_text": "im Kapitel Hiện Bửu Tháp des Lotos-Sutras.",
+        "severity": "MEDIUM",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Tên phẩm kinh 'Hiện Bửu Tháp' bị giữ nguyên tiếng Việt giữa câu tiếng Đức.",
+        "suggestion": "Dịch sang tiếng Đức, ví dụ: 'Erscheinung des Juwelen-Stupa'."
       },
       {
         "locale": "es",
         "field": "headings",
-        "vi_text": "13 phần tử (bắt đầu [2] Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo)",
-        "target_text": "15 phần tử (chèn thêm heading tại [2], gây lệch chỉ số mảng)",
-        "severity": "HIGH",
-        "error_type": "array_shift",
-        "reason": "Mảng headings của es có 15 phần tử so với 13 của vi, làm lệch index từ vị trí [2] trở đi.",
-        "suggestion": "Đồng bộ lại mảng headings đúng 13 phần tử tương ứng với bản vi."
+        "vi_text": "Chùa Liên Hoa | Thông tin | Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo",
+        "target_text": "Pagoda Lien Hoa | Información | Pagoda Lien Hoa, destacada por la estatua de Avalokiteshvara de 33 m de altura junto a Vam Ky Hon",
+        "severity": "MEDIUM",
+        "error_type": "lệch mảng",
+        "reason": "Mảng headings tiếng Tây Ban Nha có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]).",
+        "suggestion": "Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Tây Ban Nha."
       }
     ],
-    "van-hoa__dong-thap__chua-linh-quang": [],
-    "van-hoa__dong-thap__chua-phat-an": [],
-    "van-hoa__dong-thap__chua-sac-tu-linh-thuu": []
+    "van-hoa__dong-thap__chua-linh-quang": [
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "những tên gọi như “Chùa Một Cột miền Tây” hay “Tây Thiên Nhất Trụ”.",
+        "target_text": "「メコンデルタの一柱寺」や「西天一流」などの名前でも言及されています。",
+        "severity": "HIGH",
+        "error_type": "sai thuật ngữ văn hóa",
+        "reason": "'Tây Thiên Nhất Trụ' (西天一柱 - một cột) bị dịch sai chữ Hán thành '西天一流' (Nhất Lưu).",
+        "suggestion": "Sửa '西天一流' thành '西天一柱'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[2]",
+        "vi_text": "Chùa Linh Quang, ngôi chùa Một Cột giữa miền Tây",
+        "target_text": "린광 사원, 미서부의 일주사",
+        "severity": "HIGH",
+        "error_type": "sai tên địa danh",
+        "reason": "'miền Tây' (Tây Nam Bộ) bị dịch thành '미서부' (trong tiếng Hàn '미서부' chỉ miền Tây nước Mỹ - 美西部); lặp lại ở blocks[4], blocks[10].",
+        "suggestion": "Sửa '미서부' thành '메콩 삼각주' hoặc '남부 서부'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "xây theo kiểu nhà rường 5 gian, 2 chái, có 64 cột",
+        "target_text": "5칸 2쪽의 집웅식으로 지어졌고, 64개의 기둥",
+        "severity": "MEDIUM",
+        "error_type": "dịch sai nghĩa",
+        "reason": "'nhà rường' bị dịch thành '집웅식', là từ sai chính tả/không có nghĩa trong tiếng Hàn.",
+        "suggestion": "Sửa thành '전통 목조 가옥(냐르엉) 양식으로'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "xây theo kiểu nhà rường 5 gian, 2 chái, có 64 cột",
+        "target_text": "construido al estilo de casa comunal de 5 compartimentos, 2 alas, con 64 columnas",
+        "severity": "MEDIUM",
+        "error_type": "sai thuật ngữ văn hóa",
+        "reason": "'nhà rường' (kiến trúc nhà gỗ truyền thống) bị dịch nhầm thành 'casa comunal' (đình làng).",
+        "suggestion": "Sửa 'casa comunal' thành 'casa tradicional de madera (nhà rường)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "Kết hợp với Liên Hoa Đài giữa hồ",
+        "target_text": "Combinado con el Loto en el estanque",
+        "severity": "MEDIUM",
+        "error_type": "thiếu ý",
+        "reason": "Dịch thiếu chữ 'Đài' trong 'Liên Hoa Đài', chỉ còn 'el Loto' (hoa sen).",
+        "suggestion": "Sửa thành 'la Plataforma del Loto (Liên Hoa Đài)'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-phat-an": [
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Khởi dựng năm 1950, chùa là trụ sở của Trường Trung cấp Phật...",
+        "target_text": "该寺始建于1950年，是佛学院中级佛学院的所在地",
+        "severity": "MEDIUM",
+        "error_type": "dịch sai nghĩa",
+        "reason": "Lặp cụm từ lỗi '佛学院中级佛学院' (Phật học viện Trung cấp Phật học viện).",
+        "suggestion": "Sửa thành '是中级佛学院的所在地'."
+      }
+    ],
+    "van-hoa__dong-thap__chua-sac-tu-linh-thuu": [
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "Quần thể gồm tam quan, chánh điện, nhà Tổ cùng hệ thống cột gỗ lớn",
+        "target_text": "The complex includes a three-entrance gate, the main hall, the Tổ house, and a system of large wooden columns",
+        "severity": "MEDIUM",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Từ 'Tổ' trong 'nhà Tổ' bị giữ nguyên tiếng Việt giữa câu tiếng Anh.",
+        "suggestion": "Sửa 'the Tổ house' thành 'the Patriarchs' Hall' hoặc 'the Ancestral Hall'."
+      },
+      {
+        "locale": "en",
+        "field": "headings[3]",
+        "vi_text": "Long Tuyền Tự: ngôi chùa được ban sắc tứ",
+        "target_text": "Long Tuyền Tự: the pagoda that was granted a sắc tứ",
+        "severity": "LOW",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Thuật ngữ 'sắc tứ' để nguyên tiếng Việt không có chú giải giữa câu tiếng Anh; lặp lại ở blocks[6], blocks[8].",
+        "suggestion": "Dịch hoặc chú giải thành 'a royal decree (sắc tứ)'."
+      },
+      {
+        "locale": "ko",
+        "field": "h1",
+        "vi_text": "Chùa Sắc Tứ Linh Thứu",
+        "target_text": "삭뜨린흐우 사찰",
+        "severity": "HIGH",
+        "error_type": "sai tên địa danh",
+        "reason": "'Linh Thứu' bị phiên âm sai thành '린흐우' (Linh Hữu) thay vì '린뜨우'; lặp lại ở title, description, headings và blocks.",
+        "suggestion": "Sửa '삭뜨린흐우' thành '삭뜨린뜨우'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Sắc Tứ Linh Thứu tọa lạc tại ấp Chợ, xã Long Hưng, tỉnh Đồng Tháp",
+        "target_text": "敕赐灵鹫寺坐落于同塔省Long Hưng乡Ấp Chợ",
+        "severity": "MEDIUM",
+        "error_type": "trộn ký tự lạ",
+        "reason": "Tên địa danh 'Long Hưng' và 'Ấp Chợ' giữ nguyên chữ Latin có dấu giữa câu tiếng Trung.",
+        "suggestion": "Chuyển sang chữ Hán hoặc phiên âm tiếng Trung, ví dụ '隆兴社市邑'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "dựa trên quan niệm phong thủy về vùng đất có long mạch.",
+        "target_text": "en se fondant sur la conception feng shui d'une terre dotée d'un long mạch.",
+        "severity": "MEDIUM",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Thuật ngữ 'long mạch' bị giữ nguyên tiếng Việt giữa câu tiếng Pháp.",
+        "suggestion": "Dịch thành 'veine du dragon'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "dựa trên quan niệm phong thủy về vùng đất có long mạch.",
+        "target_text": "basierend auf der Feng-Shui-Vorstellung eines Landes mit einem long mạch.",
+        "severity": "MEDIUM",
+        "error_type": "từ tiếng Việt sót",
+        "reason": "Thuật ngữ 'long mạch' bị giữ nguyên tiếng Việt giữa câu tiếng Đức.",
+        "suggestion": "Dịch thành 'Drachenader'."
+      }
+    ]
   }
 }

@@ -1,0 +1,26 @@
+# Báo cáo Audit Ngữ Nghĩa Bài Viết — `/van-hoa/gia-lai/bao-tang-quang-trung`
+
+- **Route:** `/van-hoa/gia-lai/bao-tang-quang-trung`
+- **URL gốc:** https://v3-deepculture.vercel.app/vi/van-hoa/gia-lai/bao-tang-quang-trung
+- **Nguồn dữ liệu:** `data/articles/by-slug/van-hoa__gia-lai__bao-tang-quang-trung.json`
+- **Người đánh giá:** AGY (Giai đoạn 3b — Semantic Review)
+
+## Tổng quan theo ngôn ngữ
+
+| Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
+|---|---|---|---:|---:|---:|---:|
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/bao-tang-quang-trung | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/bao-tang-quang-trung | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/bao-tang-quang-trung | 🟠 HIGH | 2 | 2 | 0 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/bao-tang-quang-trung | 🟢 OK | 0 | 0 | 0 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/bao-tang-quang-trung | 🟢 OK | 0 | 0 | 0 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/bao-tang-quang-trung | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/gia-lai/bao-tang-quang-trung | 🟢 OK | 0 | 0 | 0 | 0 |
+
+## Chi tiết lỗi ngữ nghĩa & thuật ngữ
+
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
+|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `description` | cách trung tâm Quy Nhơn khoảng 45–50km | 꾸이년 중심지에서 약 4550km 떨어져 있습니다. | `number_error` | Mất dấu gạch nối trong khoảng cách '45–50km', biến thành '4550km' (sai số liệu nghiêm trọng). **→ Gợi ý:** Sửa '4550km' thành '45~50km'. |
+| `ko` | 🟠 HIGH | `headings[11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_entity_name` | Dịch nhầm tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước); lỗi lặp lại ở blocks[19]. **→ Gợi ý:** Sửa '뚜이프억 사원' thành '띤꽝 사원'. |
+| `de` | 🔵 LOW | `blocks[7]` | Được xếp hạng di tích quốc gia đặc biệt vào năm 2014 | Seit 2014 als nationales Sondendenkmal eingestuft | `typo` | Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r', đúng là 'Sonderdenkmal'). **→ Gợi ý:** Sửa 'Sondendenkmal' thành 'Sonderdenkmal'. |

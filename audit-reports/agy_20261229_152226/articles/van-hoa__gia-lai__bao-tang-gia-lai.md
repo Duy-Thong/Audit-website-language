@@ -21,4 +21,4 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Gia Lai tọa lạc tại số 26 đường Nguyễn Huệ, phường Quy Nhơn, tỉnh Gia Lai | 자라이 박물관은 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며 | `mixed_script` | Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (꾸이년坊). **→ Gợi ý:** Thay 坊 bằng 동 hoặc 구 (꾸이년 동). |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며 | `mixed_script` | Trộn chữ Hán (坊) vào giữa câu tiếng Hàn (Hán lẫn Hàn) khi dịch 'phường Quy Nhơn'. **→ Gợi ý:** Thay '꾸이년坊' bằng '꾸이년방' (hoặc '꾸이년동'). |

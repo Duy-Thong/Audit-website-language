@@ -1,0 +1,195 @@
+{
+  "batch": 9,
+  "part": "c",
+  "articles": {
+    "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac": [],
+    "van-hoa__dong-thap__to-dinh-phuoc-lam": [
+      {
+        "locale": "zh",
+        "field": "headings[2], blocks[4], blocks[5]",
+        "vi_text": "Tổ đình Phước Lâm, chốn Tổ bên rạch Muồng với hơn hai thế kỷ truyền thừa",
+        "target_text": "福林祖庭，槟榔渠畔的祖庭，两百余年的传承",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'rạch Muồng' thành '槟榔渠' (kênh/rạch Cau; 'cau' mới là 槟榔, còn 'muồng' là tên cây khác).",
+        "suggestion": "Sửa '槟榔渠' thành '芒渠' hoặc giữ nguyên 'Muồng渠'."
+      }
+    ],
+    "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": [
+      {
+        "locale": "en",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; en có 26 blocks so với 27 của vi, nhảy thẳng sang heading 'The story of dù kê...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Anh cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[20]",
+        "vi_text": "Có chuyến, đoàn sang tận Campuchia, Lào.",
+        "target_text": "On some trips, the troupe travels as far as Campuchia and Lào.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên quốc gia tiếng Việt 'Campuchia' và 'Lào' giữa câu tiếng Anh.",
+        "suggestion": "Sửa thành 'Cambodia and Laos'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; ja có 26 blocks so với 27 của vi, nhảy thẳng sang 'ドゥケの物語はバサック地方から始まる')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Nhật cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; ko có 26 blocks so với 27 của vi, nhảy thẳng sang '두께 이야기는 바삭 지역에서 시작되었다')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Hàn cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; zh có 26 blocks so với 27 của vi, nhảy thẳng sang '杜克故事始于巴萨克地区')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Trung cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; fr có 26 blocks so với 27 của vi, nhảy thẳng sang 'L'histoire du dù kê commence...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Pháp cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; de có 26 blocks so với 27 của vi, nhảy thẳng sang 'Die Geschichte des Dù kê beginnt...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Đức cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; es có 26 blocks so với 27 của vi, nhảy thẳng sang 'La historia del dù kê comienza...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Tây Ban Nha cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "headings[3], blocks[19], blocks[20], blocks[21], blocks[25]",
+        "vi_text": "những đêm dù kê ở sân chùa / các chùa Khmer",
+        "target_text": "en los patios de los chùa / los chùa jemeres / un chùa jemer",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót danh từ chung tiếng Việt 'chùa' giữa các câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch 'chùa' thành 'pagoda' hoặc 'templo' (vd: 'las pagodas jemeres')."
+      }
+    ],
+    "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": [
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Tượng đài Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "target_text": "国 công 節制興道大王チャン・クオック・トゥアンの記念像",
+        "severity": "HIGH",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Sót chữ tiếng Việt 'công' lẫn giữa cụm Hán tự '国 công 節制' trong bản tiếng Nhật.",
+        "suggestion": "Sửa '国 công 節制' thành '国公節制'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "hiện tọa lạc tại xã Ý Yên, tỉnh Ninh Bình",
+        "target_text": "现位于宁平省意安县",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'xã Ý Yên' thành '意安县' (huyện Ý Yên), sai cấp hành chính sau sáp nhập 2025 và mâu thuẫn với '意安乡' ở blocks[18].",
+        "suggestion": "Sửa '意安县' thành '意安乡'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[14]",
+        "vi_text": "trộn kỹ với trấu và giấy dó",
+        "target_text": "与稻壳和竹纸仔细混合",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dịch 'giấy dó' thành '竹纸' (giấy tre), sai chất liệu truyền thống của giấy dó (làm từ vỏ cây dó).",
+        "suggestion": "Sửa '竹纸' thành '构皮纸' hoặc 'dó纸'."
+      }
+    ],
+    "van-hoa__gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh": [
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[5], blocks[14]",
+        "vi_text": "Bánh cuốn chả Phủ Lý",
+        "target_text": "フーリーの生春巻きと揚げ肉巻き",
+        "severity": "HIGH",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dịch sai món ăn: 'bánh cuốn chả' (bánh tráng hấp ăn kèm chả nướng) bị dịch thành '生春巻きと揚げ肉巻き' (gỏi cuốn và nem rán).",
+        "suggestion": "Sửa thành 'フーリーのバインクオンと炭火焼き豚肉' (hoặc '蒸し米皮巻きと焼き肉')."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "bánh cuốn chả đã trở thành món ăn quen thuộc",
+        "target_text": "반쯤 익힌 쌀 피(반꾸온)와 구운 고기(짜)는 일상의 리듬에 깊이 배어든 익숙한 음식이다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'bánh cuốn' thành '반쯤 익힌 쌀 피' (vỏ bánh chín một nửa), sai bản chất món bánh cuốn được hấp chín hoàn toàn.",
+        "suggestion": "Sửa '반쯤 익힌 쌀 피(반꾸온)' thành '얇게 찐 쌀 피(반꾸온)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[21]",
+        "vi_text": "Bánh cuốn chả Phủ Lý quyện hương bếp than",
+        "target_text": "Phủ Lý의 반꾸온 찌어는 숯불 향과 만드는 이의 솜씨가 어우러진다.",
+        "severity": "MEDIUM",
+        "error_type": "typo_transliteration",
+        "reason": "Phiên âm sai từ 'chả' thành '찌어' (các đoạn trước dùng '짜').",
+        "suggestion": "Sửa '반꾸온 찌어' thành '반꾸온 짜'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Gặp gỡ ba miền hương vị trong hành trình khám phá văn hoá ẩm thực Ninh Bình",
+        "target_text": "(zh có 6 headings vs 7 của vi; 21 blocks vs 22 của vi do bỏ tiêu đề bài lặp lại ở headings[1] và blocks[4])",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Bản vi lặp lại tiêu đề bài ở headings[1] và blocks[4], còn bản zh lược bỏ phần lặp này nên thiếu 1 phần tử ở cả hai mảng.",
+        "suggestion": "Đồng bộ cấu trúc mảng headings và blocks giữa zh và vi."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[3], blocks[4]",
+        "vi_text": "Bánh cuốn chả Phủ Lý",
+        "target_text": "Phủ Lý卷粉配肉丸",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'chả' thành '肉丸' (thịt viên), mâu thuẫn với mô tả ở blocks[14] là thịt lợn thái miếng nướng than hoa ('切成片...烤').",
+        "suggestion": "Sửa '卷粉配肉丸' thành '卷粉配烤肉' để thống nhất với blocks[14] và blocks[15]."
+      }
+    ]
+  }
+}

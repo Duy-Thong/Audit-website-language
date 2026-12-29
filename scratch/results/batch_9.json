@@ -1,222 +1,674 @@
 {
   "batch": 9,
   "articles": {
-    "van-hoa__dong-thap__chua-sac-tu-long-an": [],
-    "van-hoa__dong-thap__chua-thanh-luong": [],
+    "van-hoa__dong-thap__chua-sac-tu-long-an": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "kiến trúc gỗ căm xe đồ sộ",
+        "target_text": "堂々たるカム xe 材の木造建築",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn Katakana (カム), chữ Latin (xe) và Kanji (材) trong tên loại gỗ.",
+        "suggestion": "Sửa thành `カムセ材` hoặc `カム・セ材`."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "cùng một cấp bằng sắc tứ",
+        "target_text": "勅額の位牌を下賜しました",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `bằng sắc tứ` (văn bằng sắc phong của vua) thành `位牌` (bài vị thờ cúng).",
+        "suggestion": "Sửa thành `勅賜の辞令書` hoặc `勅賜の免状`."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5], blocks[8]",
+        "vi_text": "bên rạch Tràm",
+        "target_text": "在檳（Tràm）河畔 / 檳河畔",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm `Tràm` (cây tràm) thành chữ Hán `檳` (cây cau/binh lang).",
+        "suggestion": "Phiên âm hoặc dịch đúng nghĩa cây tràm (ví dụ `梣河` hoặc `茶姆河`)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "các bao lam, liễn đối, hoành phi và đại tự",
+        "target_text": "die Bao Lam, Liễn Đối, Hoành Phi und Đại Tự",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Đức mà không dịch nghĩa.",
+        "suggestion": "Dịch nghĩa các thuật ngữ kiến trúc như `Schnitzbögen, Spruchpaare, Horizontaltafeln und Großzeichen`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "các bao lam, liễn đối, hoành phi và đại tự",
+        "target_text": "los bao lam, los liễn đối, los hoành phi y los đại tự",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Tây Ban Nha mà không dịch nghĩa.",
+        "suggestion": "Dịch nghĩa như `dinteles tallados, pareados, paneles horizontales y grandes caracteres`."
+      }
+    ],
+    "van-hoa__dong-thap__chua-thanh-luong": [
+      {
+        "locale": "zh",
+        "field": "title, h1, headings, blocks",
+        "vi_text": "Chùa Thanh Lương - Đồng Tháp",
+        "target_text": "清涼寺 / 十八世紀末 ... 详细介绍 / 附近地点",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn lẫn chữ Hán Phồn thể ở phần nội dung bài với chữ Giản thể ở các nhãn giao diện.",
+        "suggestion": "Thống nhất dùng một hệ chữ Hán (Giản thể hoặc Phồn thể) xuyên suốt trang."
+      }
+    ],
     "van-hoa__dong-thap__chua-vinh-trang": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "featuring the Quốc script style",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc `kiểu chữ Quốc` (mặt bằng hình chữ 國) thành phong cách chữ viết Quốc ngữ.",
+        "suggestion": "Sửa thành `built in the shape of the character \"Quốc\" (國)`."
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "国字のスタイルを持っています",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (bố cục hình chữ 國) thành `国字` (chữ Hán do Nhật tạo / quốc tự).",
+        "suggestion": "Sửa thành `「國」の字型の伽藍配置を持つ`."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "꾸옥(Quốc) 서체를 사용합니다",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (bố cục kiến trúc hình chữ 國) thành `서체` (kiểu chữ viết/phông chữ).",
+        "suggestion": "Sửa thành `‘國(국)’자 형태의 건축 배치를 갖추고 있습니다`."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "带有国语字风格",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (mặt bằng hình chữ 國) thành `国语字` (chữ Quốc ngữ).",
+        "suggestion": "Sửa thành `呈“國”字形布局`."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "avec des caractères Quốc...",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (kiến trúc hình chữ 國) thành `caractères Quốc` (ký tự chữ Quốc).",
+        "suggestion": "Sửa thành `selon un plan en forme du caractère « Quốc » (國)`."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "con estilo de escritura Quoc",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (kiến trúc hình chữ 國) thành `estilo de escritura Quoc` (phong cách chữ viết).",
+        "suggestion": "Sửa thành `con una disposición en forma del carácter «Quốc» (國)`."
+      },
       {
         "locale": "ko",
         "field": "blocks[5]",
-        "vi_text": "Chùa Vĩnh Tràng tọa lạc tại đường Nguyễn Trung Trực, phường Mỹ Phong, tỉnh Đồng Tháp",
-        "target_text": "빈짱 사원은 동탑성 미퐁坊 응우옌쭝쯕 거리에 위치하며",
-        "severity": "MEDIUM",
+        "vi_text": "phường Mỹ Phong, tỉnh Đồng Tháp",
+        "target_text": "동탑성 미퐁坊",
+        "severity": "HIGH",
         "error_type": "mixed_script",
-        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (미퐁坊).",
-        "suggestion": "Thay 坊 bằng 동 hoặc 구 (미퐁 동)."
+        "reason": "Chèn chữ Hán (`坊`) trực tiếp vào giữa câu tiếng Hàn thay vì dùng chữ Hangul.",
+        "suggestion": "Sửa thành `동탑성 미퐁 방` hoặc `동탑성 미퐁 동`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "bộ tượng Tam Tôn cổ bằng đồng",
+        "target_text": "el conjunto de estatuas Tam Ton de bronce",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt `Tam Ton` không dịch hoặc giải thích trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành `las estatuas de los Tres Venerables (Tam Tôn)`."
       }
     ],
-    "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut": [],
-    "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac": [],
-    "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac": [],
-    "van-hoa__dong-thap__kien-an-cung": [],
-    "van-hoa__dong-thap__linh-son-co-tu": [],
-    "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi": [
+    "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "người anh hùng áo vải Nguyễn Huệ",
+        "target_text": "the hero in cloth armor Nguyen Hue",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch `áo vải` (áo vải bình dân) thành `cloth armor` (áo giáp bằng vải), sai nghĩa lịch sử/văn hóa.",
+        "suggestion": "Sửa thành `the peasant-clad hero` hoặc `the plain-clothed hero`."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "48 cột gỗ căm xe",
+        "target_text": "48本のカム xe 木材の柱",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn Katakana (カム), chữ Latin (xe) và Kanji (木材), để sót chữ `xe` chưa phiên âm.",
+        "suggestion": "Sửa thành `48本のカムセ材の柱`."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "48 cột gỗ căm xe",
+        "target_text": "48개의 검은 목재 기둥",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `gỗ căm xe` thành `검은 목재` (gỗ đen/gỗ mun), sai tên loại gỗ.",
+        "suggestion": "Sửa thành `48개의 깜쎄 목재 기둥`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "mái lợp ngói âm dương",
+        "target_text": "techo de tejas âm dương",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt `âm dương` chưa dịch trong tiếng Tây Ban Nha.",
+        "suggestion": "Sửa thành `techo de tejas yin-yang`."
+      }
+    ],
+    "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac": [
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "phong trào “Thi đua Ấp Bắc, giết giặc lập công”",
+        "target_text": "“ thi đua Ấp Bắc，杀敌立功”运动",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Để sót cụm tiếng Việt `thi đua Ấp Bắc` giữa câu tiếng Trung kèm khoảng trắng thừa.",
+        "suggestion": "Sửa thành `“学习Ấp Bắc，杀敌立功”竞赛运动`."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[6], blocks[7]",
+        "vi_text": "Khoảng 200 tay súng",
+        "target_text": "約200人の銃士",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dùng từ `銃士` (ngự lâm quân/musketeer) để dịch `tay súng` trong bối cảnh chiến tranh 1963.",
+        "suggestion": "Sửa thành `約200人の兵士` hoặc `約200人の戦闘員`."
+      }
+    ],
+    "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac": [
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "xay lúa, giã gạo, nghề rèn hay đờn ca tài tử.",
+        "target_text": "籾摺り、餅つき、鍛冶、あるいは素人音楽演奏などの活動が見られます。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'giã gạo' (pounding/husking rice) is mistranslated as '餅つき' (mochi pounding, making rice cakes).",
+        "suggestion": "Replace '餅つき' with '精米' or '米つき'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "Khu di tích Nguyễn Sinh Sắc hiện là một trong những “địa chỉ đỏ” tiêu biểu của Đồng Tháp.",
+        "target_text": "グエン・シン・サック遺跡は、現在ドンタップを代表する「赤い地址」の一つとなっています。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'地址' is a Chinese word/calque for 'địa chỉ', unnatural in Japanese; 'địa chỉ đỏ' means a revolutionary/patriotic landmark.",
+        "suggestion": "Replace '「赤い地址」' with '「革命ゆかりの地」' or '「歴史的聖地」'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[12]",
+        "vi_text": "Chùa Bửu Lâm - Chùa Tổ",
+        "target_text": "Pagode Bửu Lâm - Pagode Tổ",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "'Tổ' in 'Chùa Tổ' (Ancestral Pagoda) is left untranslated in French.",
+        "suggestion": "Translate as 'Pagode Bửu Lâm - Pagode des Patriarches' or 'Pagode ancestrale'."
+      },
       {
         "locale": "de",
+        "field": "blocks[5]",
+        "vi_text": "được xếp hạng Di tích quốc gia đặc biệt",
+        "target_text": "als nationales Sondendenkmal eingestuft",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Spelling error in German compound noun: 'Sondendenkmal' instead of 'Sonderdenkmal'.",
+        "suggestion": "Change 'Sondendenkmal' to 'Sonderdenkmal'."
+      }
+    ],
+    "van-hoa__dong-thap__kien-an-cung": [
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "Công trình được cộng đồng người Hoa gốc Phúc Kiến xây dựng",
+        "target_text": "L'édifice a été construit par la communauté chinoise d'origine Phúc Kiến",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Uses Vietnamese exonym 'Phúc Kiến' instead of standard French 'Fujian' (also in blocks[10]).",
+        "suggestion": "Replace 'Phúc Kiến' with 'du Fujian'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "các đòn tay được ráp mộng rồi truyền lực xuống những cột gỗ tròn.",
+        "target_text": "les pannes sont assemblées à tenons et mortaises puis transmises aux colonnes en bois rond.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Missing subject/noun for 'transmises': grammatically says purlins are transmitted to columns rather than loads/forces.",
+        "suggestion": "Use 'et transmettent la charge aux colonnes en bois rond'."
+      }
+    ],
+    "van-hoa__dong-thap__linh-son-co-tu": [
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "gắn với hoạt động dạy học của cụ tại Nam Bộ.",
+        "target_text": "associated with his teaching activities in Nam Bộ.",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "'Nam Bộ' is left untranslated in English instead of 'Southern Vietnam'.",
+        "suggestion": "Replace 'Nam Bộ' with 'Southern Vietnam'."
+      },
+      {
+        "locale": "ko",
         "field": "description",
-        "vi_text": "Khởi dựng từ năm 1906, ngôi thánh đường cổ kính nổi bật với kiến trúc Gothic - Phục Hưng",
-        "target_text": "Die Kathedrale Unserer Lieben Frau von der Unbefleckten Empfängnis ist das pastorale Zentrum...",
+        "vi_text": "từng in dấu chân hoạt động của Cụ Phó...",
+        "target_text": "응우옌 신 삭 부방(부방 출신 응우옌 신 삭)의 활동 흔적과",
         "severity": "MEDIUM",
-        "error_type": "omission",
-        "reason": "Thiếu thông tin năm khởi dựng 1906 trong bản dịch tiếng Đức.",
-        "suggestion": "Bổ sung năm 1906 (1906 erbaut) vào phần mô tả."
+        "error_type": "mistranslation",
+        "reason": "'부방 출신' means 'from/born in Phó bảng', mistaking the imperial exam title 'Phó bảng' for a hometown.",
+        "suggestion": "Remove '(부방 출신 응우옌 신 삭)' or explain as '(과거 시험 급제 칭호)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "Linh Sơn Cổ Tự còn gắn với Hòa thượng Thích Bửu Đạt... lễ tưởng niệm Hòa thượng Thích Bửu Đạt",
+        "target_text": "린선 고사는 또한... 팜 부우 닷 스님과도 연결되어 있습니다... 팜 부우 닷 스님을 추모하는 법회를",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Monastic name 'Thích Bửu Đạt' is mistranslated twice as '팜 부우 닷' (Phạm Bửu Đạt), changing 'Thích' to 'Phạm'.",
+        "suggestion": "Replace '팜 부우 닷 스님' with '틱 부우 닷 스님'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "gắn chặt với lịch sử Linh Sơn Cổ Tự",
+        "target_text": "eng mit der Geschichte von Alte Pagode Linh Sơn verbunden ist",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Uninflected 'von Alte Pagode' (also in blocks[9], blocks[11]) instead of proper German case/article.",
+        "suggestion": "Use 'der Alten Pagode Linh Sơn' / 'Die Alte Pagode Linh Sơn'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "hoạt động dạy học của cụ tại Nam Bộ.",
+        "target_text": "seiner Lehrtätigkeit in Nam Bộ verbunden sind.",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "'Nam Bộ' is left untranslated in German instead of 'Südvietnam'.",
+        "suggestion": "Replace 'Nam Bộ' with 'Südvietnam'."
+      }
+    ],
+    "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi": [
+      {
+        "locale": "ko",
+        "field": "headings[13]",
+        "vi_text": "Chùa Sắc Tứ Linh Thứu",
+        "target_text": "삭뜨린흐우 사찰",
+        "severity": "LOW",
+        "error_type": "wrong_name",
+        "reason": "'Thứu' in 'Chùa Sắc Tứ Linh Thứu' is mistransliterated as '흐우' (Hữu) instead of '트우' (also in blocks[20]).",
+        "suggestion": "Change '삭뜨린흐우 사찰' to '삭뜨린트우 사찰'."
       }
     ],
     "van-hoa__dong-thap__phap-bao-tu-theravada": [
       {
-        "locale": "ko",
+        "locale": "ja",
         "field": "blocks[5]",
-        "vi_text": "Chùa Pháp Bảo tọa lạc tại số 44/448 Lý Thường Kiệt, phường Đạo Thạnh, tỉnh Đồng Tháp",
-        "target_text": "법보사는 동탑성 다오타인坊 리트엉끼엣 거리 44/448번지에 위치한",
+        "vi_text": "tọa lạc tại 44/448 đường Lý Thường Kiệt",
+        "target_text": "リートゥオンドゥオンキエット通り44/448に位置し",
         "severity": "MEDIUM",
-        "error_type": "mixed_script",
-        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (다오타인坊).",
-        "suggestion": "Thay 坊 bằng 동 hoặc 구 (다오타인 동)."
-      }
-    ],
-    "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac": [],
-    "van-hoa__dong-thap__to-dinh-phuoc-lam": [],
-    "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": [
-      {
-        "locale": "en",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(en blocks length = 26 vs vi = 27; index shifted from blocks[22])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "error_type": "wrong_name",
+        "reason": "'Lý Thường Kiệt' is garbled as 'リートゥオンドゥオンキエット' (inserted 'ドゥオン' = đường into the person's name).",
+        "suggestion": "Change to 'リー・トゥオン・キエット通り44/448'."
       },
       {
         "locale": "ja",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(ja blocks length = 26 vs vi = 27; index shifted from blocks[22])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "field": "blocks[11]",
+        "vi_text": "đón đoàn lãnh đạo tôn giáo và chư tăng Sri Lanka",
+        "target_text": "スリランカの宗教指導者と僧侶の代表团を迎え",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Simplified Chinese character '团' used in Japanese instead of standard Japanese kanji '団' (代表団).",
+        "suggestion": "Change '代表团' to '代表団'."
       },
       {
         "locale": "ko",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(ko blocks length = 26 vs vi = 27; index shifted from blocks[22])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "field": "description",
+        "vi_text": "(truncated vi) ...cùng chánh điện tôn nghiêm thờ xá lợi Phật...",
+        "target_text": "청정한 공간과 함께 사리불을 모신 엄숙한 대웅전",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'xá lợi Phật' (Buddha relics / 仏舎利 / 佛舍利) is mistranslated as '사리불' (Śāriputra, a disciple).",
+        "suggestion": "Replace '사리불을' with '부처님 진신사리를' or '부처 사리를'."
       },
       {
-        "locale": "zh",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(zh blocks length = 26 vs vi = 27; index shifted from blocks[22])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
-      },
-      {
-        "locale": "fr",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(fr blocks length = 26 vs vi = 27; index shifted from blocks[22])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Đạo Thạnh, tỉnh Đồng Tháp",
+        "target_text": "동탑성 다오타인坊 리트엉끼엣 거리 44/448번지",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Hanja character '坊' is mixed directly into Korean Hangul text.",
+        "suggestion": "Replace '다오타인坊' with '다오타인 동' or '다오타인 프엉'."
       },
       {
         "locale": "de",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(de blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "field": "blocks[10]",
+        "vi_text": "các bộ Tam tạng bằng tiếng Thái Lan, Campuchia và tiếng Anh",
+        "target_text": "Sammlungen des Tripitaka in thailändischer, khmerer und englischer Sprache",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "'khmerer' is not a valid German adjective.",
+        "suggestion": "Change to 'in thailändischer, kambodschanischer und englischer Sprache' or 'in Thai, Khmer und Englisch'."
+      }
+    ],
+    "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac": [],
+    "van-hoa__dong-thap__to-dinh-phuoc-lam": [
+      {
+        "locale": "zh",
+        "field": "headings[2], blocks[4], blocks[5]",
+        "vi_text": "Tổ đình Phước Lâm, chốn Tổ bên rạch Muồng với hơn hai thế kỷ truyền thừa",
+        "target_text": "福林祖庭，槟榔渠畔的祖庭，两百余年的传承",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'rạch Muồng' thành '槟榔渠' (kênh/rạch Cau; 'cau' mới là 槟榔, còn 'muồng' là tên cây khác).",
+        "suggestion": "Sửa '槟榔渠' thành '芒渠' hoặc giữ nguyên 'Muồng渠'."
+      }
+    ],
+    "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": [
+      {
+        "locale": "en",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; en có 26 blocks so với 27 của vi, nhảy thẳng sang heading 'The story of dù kê...')",
         "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Anh cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[20]",
+        "vi_text": "Có chuyến, đoàn sang tận Campuchia, Lào.",
+        "target_text": "On some trips, the troupe travels as far as Campuchia and Lào.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên quốc gia tiếng Việt 'Campuchia' và 'Lào' giữa câu tiếng Anh.",
+        "suggestion": "Sửa thành 'Cambodia and Laos'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; ja có 26 blocks so với 27 của vi, nhảy thẳng sang 'ドゥケの物語はバサック地方から始まる')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Nhật cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; ko có 26 blocks so với 27 của vi, nhảy thẳng sang '두께 이야기는 바삭 지역에서 시작되었다')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Hàn cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; zh có 26 blocks so với 27 của vi, nhảy thẳng sang '杜克故事始于巴萨克地区')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Trung cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; fr có 26 blocks so với 27 của vi, nhảy thẳng sang 'L'histoire du dù kê commence...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Pháp cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; de có 26 blocks so với 27 của vi, nhảy thẳng sang 'Die Geschichte des Dù kê beginnt...')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Đức cho đoạn mở đầu ở blocks[4]."
       },
       {
         "locale": "es",
-        "field": "blocks[22]",
-        "vi_text": "Tiền thân của đoàn ra đời tháng 4/1963. Đêm ra mắt năm ấy có...",
-        "target_text": "(es blocks length = 26 vs vi = 27; index shifted from blocks[22])",
+        "field": "blocks[4]",
+        "vi_text": "Dù kê là loại hình sân khấu kịch hát của người Khmer Nam Bộ, phát triển từ đầu thế kỷ XX...",
+        "target_text": "(Thiếu đoạn mở đầu blocks[4]; es có 26 blocks so với 27 của vi, nhảy thẳng sang 'La historia del dù kê comienza...')",
         "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu phần tử blocks[22] so với bản tiếng Việt, gây lệch chỉ số mảng từ blocks[22] trở đi.",
-        "suggestion": "Bổ sung bản dịch cho blocks[22] để khớp 27 phần tử với bản tiếng Việt."
+        "error_type": "array_mismatch",
+        "reason": "Thiếu hoàn toàn đoạn dẫn mở đầu ở blocks[4] của bản vi, khiến mảng blocks chỉ còn 26 phần tử thay vì 27.",
+        "suggestion": "Bổ sung bản dịch tiếng Tây Ban Nha cho đoạn mở đầu ở blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "headings[3], blocks[19], blocks[20], blocks[21], blocks[25]",
+        "vi_text": "những đêm dù kê ở sân chùa / các chùa Khmer",
+        "target_text": "en los patios de los chùa / los chùa jemeres / un chùa jemer",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót danh từ chung tiếng Việt 'chùa' giữa các câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch 'chùa' thành 'pagoda' hoặc 'templo' (vd: 'las pagodas jemeres')."
       }
     ],
     "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": [
       {
-        "locale": "fr",
-        "field": "blocks[19..23]",
-        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
-        "target_text": "(fr blocks length = 24 vs vi = 23; index shifted from blocks[20])",
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Tượng đài Quốc công Tiết chế Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "target_text": "国 công 節制興道大王チャン・クオック・トゥアンの記念像",
         "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+        "error_type": "mixed_script_untranslated",
+        "reason": "Sót chữ tiếng Việt 'công' lẫn giữa cụm Hán tự '国 công 節制' trong bản tiếng Nhật.",
+        "suggestion": "Sửa '国 công 節制' thành '国公節制'."
       },
       {
-        "locale": "de",
-        "field": "blocks[19..23]",
-        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
-        "target_text": "(de blocks length = 24 vs vi = 23; index shifted from blocks[20])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "hiện tọa lạc tại xã Ý Yên, tỉnh Ninh Bình",
+        "target_text": "现位于宁平省意安县",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'xã Ý Yên' thành '意安县' (huyện Ý Yên), sai cấp hành chính sau sáp nhập 2025 và mâu thuẫn với '意安乡' ở blocks[18].",
+        "suggestion": "Sửa '意安县' thành '意安乡'."
       },
       {
-        "locale": "es",
-        "field": "blocks[19..23]",
-        "vi_text": "Làng nghề đúc đồng Vạn Điểm tiếp tục duy trì và phát triển",
-        "target_text": "(es blocks length = 24 vs vi = 23; index shifted from blocks[20])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (24 so với 23 của tiếng Việt), gây lệch chỉ số từ blocks[20] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 23 phần tử với bản tiếng Việt."
+        "locale": "zh",
+        "field": "blocks[14]",
+        "vi_text": "trộn kỹ với trấu và giấy dó",
+        "target_text": "与稻壳和竹纸仔细混合",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dịch 'giấy dó' thành '竹纸' (giấy tre), sai chất liệu truyền thống của giấy dó (làm từ vỏ cây dó).",
+        "suggestion": "Sửa '竹纸' thành '构皮纸' hoặc 'dó纸'."
       }
     ],
     "van-hoa__gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh": [
       {
-        "locale": "zh",
-        "field": "headings",
-        "vi_text": "(vi headings length = 7)",
-        "target_text": "(zh headings length = 6)",
+        "locale": "ja",
+        "field": "headings[4], blocks[5], blocks[14]",
+        "vi_text": "Bánh cuốn chả Phủ Lý",
+        "target_text": "フーリーの生春巻きと揚げ肉巻き",
         "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu 1 tiêu đề trong mảng headings (6 so với 7 của tiếng Việt).",
-        "suggestion": "Bổ sung tiêu đề còn thiếu để khớp 7 phần tử với bản tiếng Việt."
+        "error_type": "wrong_cultural_term",
+        "reason": "Dịch sai món ăn: 'bánh cuốn chả' (bánh tráng hấp ăn kèm chả nướng) bị dịch thành '生春巻きと揚げ肉巻き' (gỏi cuốn và nem rán).",
+        "suggestion": "Sửa thành 'フーリーのバインクオンと炭火焼き豚肉' (hoặc '蒸し米皮巻きと焼き肉')."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "bánh cuốn chả đã trở thành món ăn quen thuộc",
+        "target_text": "반쯤 익힌 쌀 피(반꾸온)와 구운 고기(짜)는 일상의 리듬에 깊이 배어든 익숙한 음식이다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'bánh cuốn' thành '반쯤 익힌 쌀 피' (vỏ bánh chín một nửa), sai bản chất món bánh cuốn được hấp chín hoàn toàn.",
+        "suggestion": "Sửa '반쯤 익힌 쌀 피(반꾸온)' thành '얇게 찐 쌀 피(반꾸온)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[21]",
+        "vi_text": "Bánh cuốn chả Phủ Lý quyện hương bếp than",
+        "target_text": "Phủ Lý의 반꾸온 찌어는 숯불 향과 만드는 이의 솜씨가 어우러진다.",
+        "severity": "MEDIUM",
+        "error_type": "typo_transliteration",
+        "reason": "Phiên âm sai từ 'chả' thành '찌어' (các đoạn trước dùng '짜').",
+        "suggestion": "Sửa '반꾸온 찌어' thành '반꾸온 짜'."
       },
       {
         "locale": "zh",
-        "field": "blocks[18]",
-        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
-        "target_text": "昔日Nam Định粉 (zh blocks length = 21 vs vi = 22)",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Thiếu 1 phần tử trong mảng blocks (21 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
-        "suggestion": "Bổ sung đoạn dịch còn thiếu để khớp 22 phần tử với bản tiếng Việt."
+        "field": "headings, blocks",
+        "vi_text": "Gặp gỡ ba miền hương vị trong hành trình khám phá văn hoá ẩm thực Ninh Bình",
+        "target_text": "(zh có 6 headings vs 7 của vi; 21 blocks vs 22 của vi do bỏ tiêu đề bài lặp lại ở headings[1] và blocks[4])",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Bản vi lặp lại tiêu đề bài ở headings[1] và blocks[4], còn bản zh lược bỏ phần lặp này nên thiếu 1 phần tử ở cả hai mảng.",
+        "suggestion": "Đồng bộ cấu trúc mảng headings và blocks giữa zh và vi."
       },
       {
-        "locale": "fr",
-        "field": "blocks[18..22]",
-        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
-        "target_text": "(fr blocks length = 23 vs vi = 22; index shifted from blocks[18])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
-      },
-      {
-        "locale": "de",
-        "field": "blocks[18..22]",
-        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
-        "target_text": "(de blocks length = 23 vs vi = 22; index shifted from blocks[18])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
-      },
-      {
-        "locale": "es",
-        "field": "blocks[18..22]",
-        "vi_text": "Nhắc đến Nam Định, nhiều người sẽ nghĩ ngay đến phở bò.",
-        "target_text": "(es blocks length = 23 vs vi = 22; index shifted from blocks[18])",
-        "severity": "HIGH",
-        "error_type": "index_shift",
-        "reason": "Dư 1 phần tử trong mảng blocks (23 so với 22 của tiếng Việt), gây lệch chỉ số từ blocks[18] trở đi.",
-        "suggestion": "Kiểm tra và gộp/xóa phần tử dư để khớp 22 phần tử với bản tiếng Việt."
+        "locale": "zh",
+        "field": "headings[3], blocks[4]",
+        "vi_text": "Bánh cuốn chả Phủ Lý",
+        "target_text": "Phủ Lý卷粉配肉丸",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'chả' thành '肉丸' (thịt viên), mâu thuẫn với mô tả ở blocks[14] là thịt lợn thái miếng nướng than hoa ('切成片...烤').",
+        "suggestion": "Sửa '卷粉配肉丸' thành '卷粉配烤肉' để thống nhất với blocks[14] và blocks[15]."
       }
     ],
     "van-hoa__gia-lai__bao-tang-gia-lai": [
       {
         "locale": "ko",
         "field": "blocks[5]",
-        "vi_text": "Bảo tàng Gia Lai tọa lạc tại số 26 đường Nguyễn Huệ, phường Quy Nhơn, tỉnh Gia Lai",
-        "target_text": "자라이 박물관은 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며",
+        "vi_text": "phường Quy Nhơn, tỉnh Gia Lai",
+        "target_text": "자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며",
         "severity": "MEDIUM",
         "error_type": "mixed_script",
-        "reason": "Trộn chữ Hán (坊) vào giữa từ tiếng Hàn (꾸이년坊).",
-        "suggestion": "Thay 坊 bằng 동 hoặc 구 (꾸이년 동)."
+        "reason": "Trộn chữ Hán (坊) vào giữa câu tiếng Hàn (Hán lẫn Hàn) khi dịch 'phường Quy Nhơn'.",
+        "suggestion": "Thay '꾸이년坊' bằng '꾸이년방' (hoặc '꾸이년동')."
       }
     ],
-    "van-hoa__gia-lai__bao-tang-quang-trung": [],
-    "van-hoa__gia-lai__chua-bich-nam": [],
-    "van-hoa__gia-lai__chua-giac-hai": [],
-    "van-hoa__gia-lai__chua-hien-nam": []
+    "van-hoa__gia-lai__bao-tang-quang-trung": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm Quy Nhơn khoảng 45–50km",
+        "target_text": "꾸이년 중심지에서 약 4550km 떨어져 있습니다.",
+        "severity": "HIGH",
+        "error_type": "number_error",
+        "reason": "Mất dấu gạch nối trong khoảng cách '45–50km', biến thành '4550km' (sai số liệu nghiêm trọng).",
+        "suggestion": "Sửa '4550km' thành '45~50km'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11]",
+        "vi_text": "Chùa Tịnh Quang",
+        "target_text": "뚜이프억 사원",
+        "severity": "HIGH",
+        "error_type": "wrong_entity_name",
+        "reason": "Dịch nhầm tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước); lỗi lặp lại ở blocks[19].",
+        "suggestion": "Sửa '뚜이프억 사원' thành '띤꽝 사원'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Được xếp hạng di tích quốc gia đặc biệt vào năm 2014",
+        "target_text": "Seit 2014 als nationales Sondendenkmal eingestuft",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r', đúng là 'Sonderdenkmal').",
+        "suggestion": "Sửa 'Sondendenkmal' thành 'Sonderdenkmal'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-bich-nam": [
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "ngôi chùa là một điểm dừng chân để tìm hiểu thêm về đời sống Phật giáo",
+        "target_text": "이 사원은 불교 생활과 지역의 문화 경관을 더 알아볼 수 있는 들러리입니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'điểm dừng chân' thành '들러리' (nghĩa là phù dâu/người làm nền), làm sai lệch hoàn toàn nghĩa câu.",
+        "suggestion": "Thay '들러리입니다' bằng '들러볼 만한 곳입니다' hoặc '방문지입니다'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "Các khóa tu niệm Phật từng được tổ chức tại đây",
+        "target_text": "Hier wurden bereitsNianfo-Retreats unter der Anleitung von Hòa thượng Thích Nguyên Huệ abgehalten",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Thiếu khoảng trắng giữa 'bereits' và 'Nianfo-Retreats'.",
+        "suggestion": "Sửa 'bereitsNianfo-Retreats' thành 'bereits Nianfo-Retreats'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-giac-hai": [
+      {
+        "locale": "zh",
+        "field": "headings[2]",
+        "vi_text": "Chùa Giác Hải – Không gian Phật giáo giữa làng biển Nhơn Lý",
+        "target_text": "觉海寺——归仁东海渔村中的佛教空间",
+        "severity": "MEDIUM",
+        "error_type": "wrong_entity_name",
+        "reason": "Dịch 'làng biển Nhơn Lý' thành '归仁东海渔村' (làng chài Quy Nhơn Đông) thay vì '仁里渔村'; lỗi lặp lại ở blocks[4].",
+        "suggestion": "Sửa '归仁东海渔村' thành '仁里渔村'."
+      }
+    ],
+    "van-hoa__gia-lai__chua-hien-nam": [
+      {
+        "locale": "ja",
+        "field": "blocks[12]",
+        "vi_text": "với sự phối hợp giữa nhà chùa và nghệ nhân Trần Quốc Ẩn",
+        "target_text": "寺と芸人チャン・クオック・アンの協力によって製作され",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'nghệ nhân' thành '芸人' (nghĩa là nghệ sĩ hài/người làm trò giải trí), sai nghĩa so với nghệ nhân thủ công.",
+        "suggestion": "Thay '芸人' bằng '職人' hoặc '工芸家'."
+      }
+    ]
   }
 }

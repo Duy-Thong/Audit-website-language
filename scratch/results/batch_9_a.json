@@ -1,0 +1,216 @@
+{
+  "batch": 9,
+  "part": "a",
+  "articles": {
+    "van-hoa__dong-thap__chua-sac-tu-long-an": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "kiến trúc gỗ căm xe đồ sộ",
+        "target_text": "堂々たるカム xe 材の木造建築",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn Katakana (カム), chữ Latin (xe) và Kanji (材) trong tên loại gỗ.",
+        "suggestion": "Sửa thành `カムセ材` hoặc `カム・セ材`."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "cùng một cấp bằng sắc tứ",
+        "target_text": "勅額の位牌を下賜しました",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `bằng sắc tứ` (văn bằng sắc phong của vua) thành `位牌` (bài vị thờ cúng).",
+        "suggestion": "Sửa thành `勅賜の辞令書` hoặc `勅賜の免状`."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5], blocks[8]",
+        "vi_text": "bên rạch Tràm",
+        "target_text": "在檳（Tràm）河畔 / 檳河畔",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm `Tràm` (cây tràm) thành chữ Hán `檳` (cây cau/binh lang).",
+        "suggestion": "Phiên âm hoặc dịch đúng nghĩa cây tràm (ví dụ `梣河` hoặc `茶姆河`)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "các bao lam, liễn đối, hoành phi và đại tự",
+        "target_text": "die Bao Lam, Liễn Đối, Hoành Phi und Đại Tự",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Đức mà không dịch nghĩa.",
+        "suggestion": "Dịch nghĩa các thuật ngữ kiến trúc như `Schnitzbögen, Spruchpaare, Horizontaltafeln und Großzeichen`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "các bao lam, liễn đối, hoành phi và đại tự",
+        "target_text": "los bao lam, los liễn đối, los hoành phi y los đại tự",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Tây Ban Nha mà không dịch nghĩa.",
+        "suggestion": "Dịch nghĩa như `dinteles tallados, pareados, paneles horizontales y grandes caracteres`."
+      }
+    ],
+    "van-hoa__dong-thap__chua-thanh-luong": [
+      {
+        "locale": "zh",
+        "field": "title, h1, headings, blocks",
+        "vi_text": "Chùa Thanh Lương - Đồng Tháp",
+        "target_text": "清涼寺 / 十八世紀末 ... 详细介绍 / 附近地点",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn lẫn chữ Hán Phồn thể ở phần nội dung bài với chữ Giản thể ở các nhãn giao diện.",
+        "suggestion": "Thống nhất dùng một hệ chữ Hán (Giản thể hoặc Phồn thể) xuyên suốt trang."
+      }
+    ],
+    "van-hoa__dong-thap__chua-vinh-trang": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "featuring the Quốc script style",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc `kiểu chữ Quốc` (mặt bằng hình chữ 國) thành phong cách chữ viết Quốc ngữ.",
+        "suggestion": "Sửa thành `built in the shape of the character \"Quốc\" (國)`."
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "国字のスタイルを持っています",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (bố cục hình chữ 國) thành `国字` (chữ Hán do Nhật tạo / quốc tự).",
+        "suggestion": "Sửa thành `「國」の字型の伽藍配置を持つ`."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "꾸옥(Quốc) 서체를 사용합니다",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (bố cục kiến trúc hình chữ 國) thành `서체` (kiểu chữ viết/phông chữ).",
+        "suggestion": "Sửa thành `‘國(국)’자 형태의 건축 배치를 갖추고 있습니다`."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "带有国语字风格",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (mặt bằng hình chữ 國) thành `国语字` (chữ Quốc ngữ).",
+        "suggestion": "Sửa thành `呈“國”字形布局`."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "avec des caractères Quốc...",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (kiến trúc hình chữ 國) thành `caractères Quốc` (ký tự chữ Quốc).",
+        "suggestion": "Sửa thành `selon un plan en forme du caractère « Quốc » (國)`."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "mang kiểu chữ Quốc",
+        "target_text": "con estilo de escritura Quoc",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `kiểu chữ Quốc` (kiến trúc hình chữ 國) thành `estilo de escritura Quoc` (phong cách chữ viết).",
+        "suggestion": "Sửa thành `con una disposición en forma del carácter «Quốc» (國)`."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Mỹ Phong, tỉnh Đồng Tháp",
+        "target_text": "동탑성 미퐁坊",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Chèn chữ Hán (`坊`) trực tiếp vào giữa câu tiếng Hàn thay vì dùng chữ Hangul.",
+        "suggestion": "Sửa thành `동탑성 미퐁 방` hoặc `동탑성 미퐁 동`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "bộ tượng Tam Tôn cổ bằng đồng",
+        "target_text": "el conjunto de estatuas Tam Ton de bronce",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt `Tam Ton` không dịch hoặc giải thích trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành `las estatuas de los Tres Venerables (Tam Tôn)`."
+      }
+    ],
+    "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "người anh hùng áo vải Nguyễn Huệ",
+        "target_text": "the hero in cloth armor Nguyen Hue",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch `áo vải` (áo vải bình dân) thành `cloth armor` (áo giáp bằng vải), sai nghĩa lịch sử/văn hóa.",
+        "suggestion": "Sửa thành `the peasant-clad hero` hoặc `the plain-clothed hero`."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "48 cột gỗ căm xe",
+        "target_text": "48本のカム xe 木材の柱",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn Katakana (カム), chữ Latin (xe) và Kanji (木材), để sót chữ `xe` chưa phiên âm.",
+        "suggestion": "Sửa thành `48本のカムセ材の柱`."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "48 cột gỗ căm xe",
+        "target_text": "48개의 검은 목재 기둥",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai `gỗ căm xe` thành `검은 목재` (gỗ đen/gỗ mun), sai tên loại gỗ.",
+        "suggestion": "Sửa thành `48개의 깜쎄 목재 기둥`."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "mái lợp ngói âm dương",
+        "target_text": "techo de tejas âm dương",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt `âm dương` chưa dịch trong tiếng Tây Ban Nha.",
+        "suggestion": "Sửa thành `techo de tejas yin-yang`."
+      }
+    ],
+    "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac": [
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "phong trào “Thi đua Ấp Bắc, giết giặc lập công”",
+        "target_text": "“ thi đua Ấp Bắc，杀敌立功”运动",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "Để sót cụm tiếng Việt `thi đua Ấp Bắc` giữa câu tiếng Trung kèm khoảng trắng thừa.",
+        "suggestion": "Sửa thành `“学习Ấp Bắc，杀敌立功”竞赛运动`."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[6], blocks[7]",
+        "vi_text": "Khoảng 200 tay súng",
+        "target_text": "約200人の銃士",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dùng từ `銃士` (ngự lâm quân/musketeer) để dịch `tay súng` trong bối cảnh chiến tranh 1963.",
+        "suggestion": "Sửa thành `約200人の兵士` hoặc `約200人の戦闘員`."
+      }
+    ]
+  }
+}
