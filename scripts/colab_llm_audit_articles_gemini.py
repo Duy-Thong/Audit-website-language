@@ -201,7 +201,7 @@ def sync_repo(
     auth_url = build_github_auth_url(repo_url, github_token)
     secrets = [github_token] if github_token else []
     clean_root = reports_root.strip("/")
-    sparse_dirs = ["data/i18n", "data/hardcoded", "data/functional/by-slug", "data/articles/by-slug"]
+    sparse_dirs = ["data/i18n", "data/functional/by-slug", "data/articles/by-slug"]
     if clean_root:
         sparse_dirs.append(clean_root)
 
@@ -1013,102 +1013,8 @@ def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> s
     return "\n".join(lines)
 
 
-def audit_hardcoded_js(
-    chunks: list[dict[str, Any]],
-    auditor: GeminiAuditorClient,
-) -> dict[str, Any]:
-    """Dùng Gemini lọc nhiễu & phân loại chuỗi tiếng Việt hardcode thật sự cần đưa vào i18n."""
-    app_chunks = [c for c in chunks if c.get("is_app_chunk") and c.get("vietnamese_hardcoded")]
-    payload = [
-        {
-            "route_hint": c.get("route_hint", ""),
-            "chunk": c.get("chunk", ""),
-            "strings": c.get("vietnamese_hardcoded", []),
-        }
-        for c in app_chunks
-    ]
-    total_candidates = sum(len(x["strings"]) for x in payload)
-    system_instruction = (
-        "Bạn là chuyên gia QA bản địa hóa (i18n QA) cho website Next.js Deep Culture (8 ngôn ngữ: vi, en, ja, ko, zh, fr, de, es). "
-        "Bạn sẽ nhận danh sách chuỗi tiếng Việt trích xuất từ JS chunks phía client (`is_app_chunk=true`) không đi qua file `messages` i18n.\n\n"
-        "Nhiệm vụ: Lọc nhiễu và CHỈ báo cáo vào mảng `issues` những chuỗi UI/nội dung THỰC SỰ bị hardcode tiếng Việt "
-        "(khi đổi sang 7 ngôn ngữ khác sẽ hiển thị tiếng Việt sai lệch).\n\n"
-        "Quy tắc lọc nhiễu (RẤT QUAN TRỌNG):\n"
-        "- BỎ QUA danh sách tên tỉnh/thành phố Việt Nam đơn lẻ (vd: 'Bình Dương', 'Bà Rịa - Vũng Tàu'), "
-        "tên ngôn ngữ trong bộ chọn ngôn ngữ ('Tiếng Việt', 'Tiếng Anh', 'Tiếng Hàn'...), hoặc mảnh chuỗi kỹ thuật không hiển thị trực tiếp.\n"
-        "- BÁO CÁO (severity `CRITICAL` hoặc `HIGH`, error_type `untranslated`): tiêu đề, nút bấm, thông báo toast/lỗi, lời chào chatbot, "
-        "nhãn phân trang, mô tả tính năng, nội dung trang 404 bị hardcode tiếng Việt.\n"
-        "- Ghi `locale` = `all`, `field` = `<route_hint>` (vd: `/cong-dong`, `/dong-chay-thoi-gian`), "
-        "`vi_text` = nguyên văn chuỗi hardcode, `target_text` = `(Hardcode trong JS chunk)`, "
-        "`reason` = giải thích ngắn bằng Tiếng Việt, `suggestion` = tên key i18n đề xuất (vd: `congDong.playNow`).\n"
-        "- Trả về JSON đúng schema."
-    )
-    user_content = f"Dữ liệu JS chunks cần lọc hardcode:\n{json.dumps(payload, ensure_ascii=False)}"
-    res, used_model = auditor._call_with_fallback("hardcoded:js", system_instruction, user_content, ["all"])
-
-    formatted: list[dict[str, str]] = []
-    seen: set[tuple[str, str]] = set()
-    for iss in res.get("issues", []):
-        fld = normalize_text(iss.get("field", ""))
-        vi_txt = normalize_text(iss.get("vi_text", ""))
-        if not vi_txt or (fld, vi_txt) in seen:
-            continue
-        seen.add((fld, vi_txt))
-        sev = iss.get("severity", "HIGH").upper()
-        if sev not in ("CRITICAL", "HIGH", "MEDIUM", "LOW"):
-            sev = "HIGH"
-        formatted.append(
-            {
-                "locale": "all",
-                "field": fld,
-                "vi_text": vi_txt,
-                "target_text": normalize_text(iss.get("target_text", "")) or "(Hardcode trong JS chunk)",
-                "severity": sev,
-                "error_type": iss.get("error_type", "untranslated"),
-                "reason": iss.get("reason", ""),
-                "suggestion": iss.get("suggestion", ""),
-            }
-        )
-    formatted.sort(key=lambda x: (SEVERITY_RANK.get(x["severity"], 9), x["field"], x["vi_text"]))
-    return {
-        "total_chunks": len(app_chunks),
-        "total_candidates": total_candidates,
-        "model": used_model,
-        "audited_at": now_vn().strftime("%Y-%m-%d %H:%M:%S +07"),
-        "issues": formatted,
-    }
-
-
-def render_hardcoded_markdown(report: dict[str, Any]) -> str:
-    lines: list[str] = [
-        "# Báo cáo Chuỗi Tiếng Việt Hardcode trong JS Chunks (Client-side)",
-        "",
-        f"- **Số app chunks kiểm tra**: `{report['total_chunks']}` (`{report['total_candidates']}` chuỗi ứng viên)",
-        f"- **Nguồn dữ liệu**: `data/hardcoded/js_hardcoded.json`",
-        f"- **Model lọc & đánh giá**: `{report['model']}`",
-        f"- **Thời gian kiểm tra**: {report['audited_at']}",
-        f"- **Số chuỗi hardcode thật sự cần đưa vào i18n**: `{len(report['issues'])}`",
-        "",
-    ]
-    if not report["issues"]:
-        lines.append("✅ Không phát hiện chuỗi UI hardcode tiếng Việt đáng kể nào.")
-    else:
-        lines.append("| Route / Chunk | Chuỗi hardcode (VI) | Mức độ | Lý do & Key i18n đề xuất |")
-        lines.append("| :--- | :--- | :---: | :--- |")
-        for iss in report["issues"]:
-            badge = SEVERITY_BADGE.get(iss["severity"], iss["severity"])
-            fix_col = escape_md_cell(iss["reason"], 180)
-            if iss["suggestion"]:
-                fix_col += f" **→ Key đề xuất:** `{escape_md_cell(iss['suggestion'], 120)}`"
-            lines.append(
-                f"| `{escape_md_cell(iss['field'], 45)}` | {escape_md_cell(iss['vi_text'], 240)} | {badge} | {fix_col} |"
-            )
-    lines.append("")
-    return "\n".join(lines)
-
-
 def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], models: list[str]) -> None:
-    cat_order = {"i18n": 0, "hardcoded": 1, "functional": 2, "articles": 3}
+    cat_order = {"i18n": 0, "functional": 1, "articles": 2}
     index_rows.sort(
         key=lambda r: (
             cat_order.get(r.get("category", "articles"), 9),
@@ -1132,7 +1038,6 @@ def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], mod
         f"- **Cập nhật lúc**: {now_vn().strftime('%Y-%m-%d %H:%M:%S +07')}",
         f"- **Tổng số mục đã kiểm tra**: `{len(index_rows)}` "
         f"(UI i18n: `{counts_by_cat.get('i18n', 0)}` nhóm / `{issues_by_cat.get('i18n', 0)}` lỗi | "
-        f"JS Hardcode: `{counts_by_cat.get('hardcoded', 0)}` báo cáo / `{issues_by_cat.get('hardcoded', 0)}` chuỗi | "
         f"Trang chức năng: `{counts_by_cat.get('functional', 0)}` trang / `{issues_by_cat.get('functional', 0)}` lỗi | "
         f"Bài viết: `{counts_by_cat.get('articles', 0)}` bài / `{issues_by_cat.get('articles', 0)}` lỗi)",
         "",
@@ -1154,9 +1059,9 @@ def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], mod
 def parse_scopes(scope_str: str) -> list[str]:
     raw = [s.strip().lower() for s in scope_str.split(",") if s.strip()]
     if not raw or "all" in raw:
-        return ["i18n", "hardcoded", "functional", "articles"]
-    valid = [s for s in ("i18n", "hardcoded", "functional", "articles") if s in raw]
-    return valid or ["i18n", "hardcoded", "functional", "articles"]
+        return ["i18n", "functional", "articles"]
+    valid = [s for s in ("i18n", "functional", "articles") if s in raw]
+    return valid or ["i18n", "functional", "articles"]
 
 
 def parse_args() -> argparse.Namespace:
@@ -1347,13 +1252,6 @@ def main() -> int:
             for sec in i18n_vi_data.keys():
                 tasks.append({"category": "i18n", "key": sec, "rel_md": f"i18n/{sec}.md"})
 
-    if "hardcoded" in scopes:
-        hc_path = repo_dir / "data" / "hardcoded" / "js_hardcoded.json"
-        if not hc_path.exists():
-            hc_path = repo_dir / "data" / "hardcoded_js_strings.json"
-        if hc_path.exists():
-            tasks.append({"category": "hardcoded", "path": hc_path, "key": "js_hardcoded", "rel_md": "hardcoded/js_hardcoded.md"})
-
     if "functional" in scopes:
         func_dir = repo_dir / "data" / "functional" / "by-slug"
         if func_dir.exists():
@@ -1428,12 +1326,6 @@ def main() -> int:
                 md_path.write_text(render_i18n_markdown(report, target_locales), encoding="utf-8")
                 route_label = f"i18n:{sec}"
                 title_label = f"UI i18n `{sec}` ({len(vi_flat)} keys)"
-            elif cat == "hardcoded":
-                hc_chunks = json.loads(task["path"].read_text(encoding="utf-8"))
-                report = audit_hardcoded_js(hc_chunks, auditor)
-                md_path.write_text(render_hardcoded_markdown(report), encoding="utf-8")
-                route_label = "hardcoded:js"
-                title_label = f"JS Hardcode ({report['total_chunks']} app chunks)"
             else:
                 fpath: Path = task["path"]
                 article_data = json.loads(fpath.read_text(encoding="utf-8"))
