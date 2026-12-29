@@ -40,3 +40,13 @@
 1. **Chưa dịch nội dung SSR trên 5 trang chức năng (`CRITICAL`):** `/cong-dong`, `/cong-dong/khoanh-khac`, `/hoc-tieng-viet`, `/tet-viet-2027`, các tiêu đề bài viết trên `/ke-chuyen`, và các thẻ Tết / Kể chuyện ở nửa dưới trang chủ `/` vẫn hiển thị nguyên tiếng Việt ở cả 7 ngôn ngữ ngoại.
 2. **Fallback sai ngôn ngữ ở `/cong-dong` (`fr`, `de`, `es`):** 3 thẻ Tết (`Tết Nhà Mèo`, `Tết Nhà Bà`, `Sắc Việt`) bị rơi về tiếng Anh thay vì Pháp/Đức/Tây Ban Nha.
 3. **Lỗi thuật ngữ cũ ở `fr`, `de`, `es` (`HIGH`):** Trang `/dong-chay-thoi-gian`, `/chat`, và `/` vẫn giữ từ ngữ cũ (*Restauration / Restaurierung / Restauración* — "phục dựng 3D/AI") thay vì **Dòng chảy thời gian / Ảnh xưa - nay**.
+
+---
+
+## Giai đoạn 3a: Quét Lọc Cứng 668 Bài Viết (`articles` × 7 ngôn ngữ)
+
+- **Báo cáo chi tiết:** [articles_hard_check.md](articles_hard_check.md)
+- **Thiếu trang dịch (`307` redirect / `0` blocks):** `1` bài
+- **Chưa dịch thân bài (>= 5 đoạn hoặc >= 50%):** `72` bài
+- **Sót `h1` / `title` / `description`:** `78` bài
+- **Sót 1–4 đoạn nội dung:** `51` bài
