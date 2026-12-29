@@ -1,0 +1,235 @@
+{
+  "batch": 17,
+  "part": "c",
+  "articles": {
+    "van-hoa__hung-yen__chua-huong-lang": [],
+    "van-hoa__hung-yen__chua-keo-thai-binh": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "kiệt tác kiến trúc nghệ thuật \"Nội công ngoại quốc\"",
+        "target_text": "in the 'domestic work, foreign style' design",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai hoàn toàn thuật ngữ kiến trúc truyền thống \"Nội công ngoại quốc\" (bên trong hình chữ Công 工, bên ngoài hình chữ Quốc 國) thành 'domestic work, foreign style' (công việc nội địa, phong cách nước ngoài).",
+        "suggestion": "in the 'Noi Cong Ngoai Quoc' (inner Gong, outer Guo) architectural layout"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "bố cục theo kiểu \"Nội công ngoại quốc\"",
+        "target_text": "laid out in the 'domestic work, foreign style' design",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc \"Nội công ngoại quốc\" (chữ Công bên trong, chữ Quốc bên ngoài) thành 'domestic work, foreign style'.",
+        "suggestion": "laid out in the 'Noi Cong Ngoai Quoc' (inner Gong, outer Guo) style"
+      },
+      {
+        "locale": "en",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm Craft Village",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch (\"chạm Bạc Đồng Xâm và Đền Đồng Xâm\") xen lẫn với từ tiếng Anh \"Craft Village\".",
+        "suggestion": "Dong Xam Silver Engraving Craft Village and Dong Xam Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[6]",
+        "vi_text": "\"Nội công ngoại quốc\"",
+        "target_text": "「内功外国」様式",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Dùng sai chữ Hán: \"Nội công ngoại quốc\" trong kiến trúc là 內工外國 (chữ Công 工), không phải 内功 (nội công).",
+        "suggestion": "「内工外国」様式"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm伝統工芸村",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Nhật \"伝統工芸村\".",
+        "suggestion": "銅森銀彫刻工芸村と銅森神社"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "dựng nên Chùa Keo Dưới (Keo Hạ), nửa lập làng Dũng Nhuệ dựng nên Chùa Keo Trên (Keo Thượng) vào năm 1632.",
+        "target_text": "1632年に下ケオ寺（ケオ・ハ）を建立し、もう一方はズン・ニュエ村を築き、上ケオ寺（ケオ・トゥオン）を建立した。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Gắn mốc thời gian năm 1632 cho Chùa Keo Dưới (Keo Hạ) thay vì Chùa Keo Trên (Keo Thượng) như bản gốc tiếng Việt.",
+        "suggestion": "下ケオ寺（ケオ・ハ）を建立し、もう一方はズン・ニュエ村を築き、1632年に上ケオ寺（ケオ・トゥオン）を建立した。"
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[6]",
+        "vi_text": "\"Nội công ngoại quốc\"",
+        "target_text": "'내궁외국'",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Dịch sai âm Hán-Hàn thuật ngữ \"Nội công ngoại quốc\" (內工外國 -> 내공외국) thành '내궁외국' (Nội cung ngoại quốc).",
+        "suggestion": "'내공외국'"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm 공예 마을",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Hàn \"공예 마을\".",
+        "suggestion": "동쌈 은조각 공예마을과 동쌈 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm工艺村",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Trung \"工艺村\".",
+        "suggestion": "同沁银雕工艺村与同沁祠"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "dựng nên Chùa Keo Dưới (Keo Hạ)... dựng nên Chùa Keo Trên (Keo Thượng)",
+        "target_text": "érigea le Pagode Keo d'en bas (Keo Hạ)... érigea le Pagode Keo d'en haut (Keo Thượng)",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Pháp: \"pagode\" là giống cái (la pagode), nhưng bản dịch dùng mạo từ giống đực \"le Pagode\".",
+        "suggestion": "érigea la Pagode Keo d'en bas (Keo Hạ)... érigea la Pagode Keo d'en haut (Keo Thượng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "Chùa Keo giữ được cái hồn nguyên thủy",
+        "target_text": "bewahrt Keo-Pagode seine ursprüngliche Seele",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Đức: \"Pagode\" là giống cái (die Pagode), phải dùng đại từ sở hữu \"ihre\", không phải \"seine\".",
+        "suggestion": "bewahrt die Keo-Pagode ihre ursprüngliche Seele"
+      }
+    ],
+    "van-hoa__hung-yen__chua-nom": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "cây cầu đá 9 nhịp vắt ngang sông Nguyệt Đức",
+        "target_text": "グエンデュック川に架かる9スパンの石橋",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "Phiên âm sai tên sông Nguyệt Đức thành \"グエンデュック\" (Nguyễn Đức) thay vì \"グエットドゥック\".",
+        "suggestion": "グエットドゥック川に架かる9スパンの石橋"
+      }
+    ],
+    "van-hoa__hung-yen__chua-thai-lac-chua-phap-van": [
+      {
+        "locale": "ja",
+        "field": "blocks[6]",
+        "vi_text": "Mặt bằng tổng thể của chùa được thiết kế theo kiểu \"Nội công ngoại quốc\"",
+        "target_text": "寺の全体配置は「内 công 外 quốc」様式で設計され",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Trộn chữ tiếng Việt có dấu (\"công\", \"quốc\") vào giữa cụm Hán tự tiếng Nhật.",
+        "suggestion": "寺の全体配置は「内工外国」様式で設計され"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "một vị thần có nguồn gốc từ vùng Dâu (Bắc Ninh)",
+        "target_text": "마을(북닌) 지역에서 유래한 구름의 여신 파프반(法雲)을",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai địa danh \"vùng Dâu\" (trung tâm Phật giáo cổ ở Bắc Ninh) thành \"마을\" (làng).",
+        "suggestion": "저우(Dâu, 박닌) 지역에서 유래한 구름의 여신 파프반(法雲)을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "꼰, 독, 반브엉에",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Chỉ phiên âm cơ học các thuật ngữ kiến trúc gỗ Việt Nam (cốn, đố, ván bưng) sang Hangul (\"đố\" còn bị phiên âm sai thành \"독\"), không dịch nghĩa.",
+        "suggestion": "건축 목부재인 꼰(cốn), 도(đố), 판벽(ván bưng)에"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "mang đậm hào khí Đông A",
+        "target_text": "동아(東亞)의 기상을 담아",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Nhầm chữ Hán \"Đông A\" (東阿 - chỉ nhà Trần) thành \"東亞\" (Đông Á).",
+        "suggestion": "동아(東阿, 쩐 왕조)의 기상을 담아"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "Sur les cốn, đố et ván bưng",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Giữ nguyên thuật ngữ kiến trúc tiếng Việt (cốn, đố, ván bưng) giữa câu tiếng Pháp mà không dịch hoặc giải thích.",
+        "suggestion": "Sur les consoles (cốn), traverses (đố) et panneaux de bois (ván bưng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "Auf den cốn, đố und ván bưng",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Giữ nguyên thuật ngữ kiến trúc tiếng Việt (cốn, đố, ván bưng) giữa câu tiếng Đức mà không dịch hoặc giải thích.",
+        "suggestion": "Auf den Konsolen (cốn), Querriegeln (đố) und Holzpaneelen (ván bưng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "03 tấm bia đá cổ",
+        "target_text": "03 alte Steinstele",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai số ít/số nhiều tiếng Đức: với số lượng 03 phải dùng số nhiều \"Steinstelen\" thay vì \"Steinstele\".",
+        "suggestion": "3 alte Steinstelen"
+      }
+    ],
+    "van-hoa__hung-yen__den-a-sao": [
+      {
+        "locale": "en",
+        "field": "blocks[5]",
+        "vi_text": "sửa chữa lại khu công phủ",
+        "target_text": "repair the công phủ area",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót từ tiếng Việt có dấu \"công phủ\" chưa dịch trong câu tiếng Anh.",
+        "suggestion": "convert the administrative headquarters (công phủ) area"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "khi đóng quân ở Hương A Cảo",
+        "target_text": "후에 아까오 향에 주둔할 때",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Thêm sai địa danh \"후에\" (Huế) không có trong bản gốc tiếng Việt \"ở Hương A Cảo\".",
+        "suggestion": "아까오 향(Hương A Cảo)에 주둔할 때"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "hệ thống mái ngói mũi hài",
+        "target_text": "우아하게 휘어진 무궁화 모양 기와 지붕부터",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"ngói mũi hài\" (ngói có đầu vát cong như mũi hài/giày cổ) thành \"무궁화 모양\" (hình hoa dâm bụt/hoa mộc cận).",
+        "suggestion": "우아하게 휘어진 전통 뾰족코 기와(무이하이) 지붕부터"
+      }
+    ]
+  }
+}

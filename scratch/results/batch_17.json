@@ -1,0 +1,1284 @@
+{
+  "batch": 17,
+  "articles": {
+    "van-hoa__hue__lang-gia-long": [
+      {
+        "locale": "ja",
+        "field": "blocks[4], blocks[17]",
+        "vi_text": "Nằm giữa vùng đồi núi rộng lớn... giữa thiên nhiên rộng lớn của vùng đất Huế.",
+        "target_text": "「フエ市キムロン坊ディンモン村の広大な丘陵地帯に...痕跡を残した方法でもあります。」",
+        "severity": "LOW",
+        "error_type": "formatting_artifact",
+        "reason": "Toàn bộ 14 đoạn thân bài tiếng Nhật bị bọc trong cặp dấu ngoặc kép thừa 「...」 (mở ở blocks[4] và đóng ở blocks[17]).",
+        "suggestion": "Xóa dấu 「 ở đầu blocks[4] và dấu 」 ở cuối blocks[17]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "với trung tâm là điện Minh Thành, nơi thờ vua Gia Long và Thừa Thiên Cao Hoàng hậu.",
+        "target_text": "con el centro en el điện Minh Thành, lugar de culto al rey Gia Long y a la emperatriz Thừa Thiên Cao Hoàng hậu.",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Từ tiếng Việt 'điện' (với chữ đ) bị sót lại nguyên văn trong câu tiếng Tây Ban Nha.",
+        "suggestion": "con el centro en el Palacio Minh Thành (o Templo Minh Thành)..."
+      }
+    ],
+    "van-hoa__hue__lang-hoa-giay-thanh-tien": [
+      {
+        "locale": "en",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình Museum",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Cụm từ tiếng Việt 'Cổ vật Cung đình' (có dấu) bị sót chưa dịch trong tên địa điểm tiếng Anh.",
+        "suggestion": "Museum of Royal Antiquities"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[16]",
+        "vi_text": "Làng Sình",
+        "target_text": "Sình村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Sình' với chữ Hán '村' trong tiếng Nhật.",
+        "suggestion": "シン村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu 'Cổ vật Cung đình' với chữ Hán '博物館' trong tiếng Nhật.",
+        "suggestion": "宮廷古物博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[4], blocks[13]",
+        "vi_text": "Nằm bên bờ hạ lưu sông Hương... vẻ đẹp văn hóa của Cố đô.",
+        "target_text": "「フオン川下流のほとりに位置する...示唆に富むイメージとなっています。」",
+        "severity": "LOW",
+        "error_type": "formatting_artifact",
+        "reason": "Toàn bộ thân bài tiếng Nhật bị bọc trong cặp dấu ngoặc kép thừa 「...」 ở blocks[4] và blocks[13].",
+        "suggestion": "Xóa dấu 「 ở đầu blocks[4] và dấu 」 ở cuối blocks[13]."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[16]",
+        "vi_text": "Làng Sình",
+        "target_text": "Sình 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ tiếng Việt có dấu 'Sình' trước từ tiếng Hàn '마을'.",
+        "suggestion": "싱 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót cụm từ tiếng Việt có dấu 'Cổ vật Cung đình' trước từ tiếng Hàn '박물관'.",
+        "suggestion": "황실 고물 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "nay thuộc phường Dương Nỗ, thành phố Huế",
+        "target_text": "현재 후에시 즈엉노坊에 속하며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "현재 후에시 즈엉노방에 속하며"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "tại Hồ Tịnh Tâm",
+        "target_text": "띠엔떰 호수에서",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Phiên âm sai địa danh 'Hồ Tịnh Tâm' thành '띠엔떰' (giống Tiên Tâm).",
+        "suggestion": "띤떰 호수에서"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "công nhận Điểm du lịch Làng nghề truyền thống Hoa giấy Thanh Tiên – Tranh dân gian làng Sình.",
+        "target_text": "타인티엔 전통 종이꽃 공예 마을 – 싱 마을 민화 관광지를 관광지로 인정했습니다.",
+        "severity": "LOW",
+        "error_type": "redundancy",
+        "reason": "Lặp từ '관광지를 관광지로' (công nhận điểm du lịch ... là điểm du lịch).",
+        "suggestion": "타인티엔 전통 종이꽃 공예 마을 – 싱 마을 민화를 관광지로 지정했습니다."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[16]",
+        "vi_text": "Làng Sình",
+        "target_text": "Sình村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Sình' với chữ Hán '村'.",
+        "suggestion": "仕村（或辛村）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu 'Cổ vật Cung đình' với chữ Hán '博物馆'.",
+        "suggestion": "宫廷古物博物馆"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9], blocks[12]",
+        "vi_text": "Đằng sau mỗi cành hoa / những cành hoa giấy",
+        "target_text": "Hinter jedem Blumen zweig / diese Papierblumen zweige",
+        "severity": "LOW",
+        "error_type": "spelling_grammar",
+        "reason": "Tách sai khoảng trắng giữa từ ghép tiếng Đức ('Blumen zweig', 'Papierblumen zweige').",
+        "suggestion": "Blumenzweig / Papierblumenzweige"
+      }
+    ],
+    "van-hoa__hue__lang-huong-thuy-xuan": [
+      {
+        "locale": "ja",
+        "field": "blocks[4], blocks[13]",
+        "vi_text": "Nằm trên đường Huyền Trân Công Chúa... khám phá Cố đô hôm nay.",
+        "target_text": "「フエ市トゥイスアン街区のフエン・チャン・コン・チュア通り...架け橋となっています。」",
+        "severity": "LOW",
+        "error_type": "formatting_artifact",
+        "reason": "Toàn bộ thân bài tiếng Nhật bị bọc trong cặp dấu ngoặc kép thừa 「...」 ở blocks[4] và blocks[13].",
+        "suggestion": "Xóa dấu 「 ở đầu blocks[4] và dấu 」 ở cuối blocks[13]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "kết nối hành trình với đồi Vọng Cảnh",
+        "target_text": "관광객들은 보응깐 언덕",
+        "severity": "LOW",
+        "error_type": "proper_noun_error",
+        "reason": "Phiên âm 'Vọng Cảnh' thành '보응깐' không tự nhiên và sai âm 'Vọng' (nên là 봉깐).",
+        "suggestion": "봉깐 언덕"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "được UBND tỉnh Thừa Thiên Huế công nhận là nghề truyền thống",
+        "target_text": "티엔후에성 인민위원회로부터 전통 직업으로 인정받았습니다.",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Thiếu chữ 'Thừa' (트어) trong tên tỉnh 'Thừa Thiên Huế', viết thành '티엔후에성'.",
+        "suggestion": "트어티엔후에성 인민위원회로부터"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[13]",
+        "vi_text": "Thủy Xuân đem đến một góc Huế vừa truyền thống, vừa sống động",
+        "target_text": "bietet Thủy Xuân einen Eck von Huế, der zugleich traditionell und lebendig ist",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Đức: 'Eck' không dùng mạo từ giống đực 'einen' (phải là 'eine Ecke von Huế, die...').",
+        "suggestion": "bietet Thủy Xuân eine Ecke von Huế, die zugleich traditionell und lebendig ist"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "nhang vòng, nụ trầm và nhiều sản phẩm khác",
+        "target_text": "incienso en espiral, varillas de agar y otros productos",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'nụ trầm' (hương nụ hình nón) thành 'varillas de agar' (nhang que).",
+        "suggestion": "incienso en espiral, conos de agar y otros productos"
+      }
+    ],
+    "van-hoa__hue__lang-khai-dinh": [
+      {
+        "locale": "ja",
+        "field": "blocks[4], blocks[16]",
+        "vi_text": "Nằm trên triền núi Châu Chữ... di sản Cố đô Huế.",
+        "target_text": "「チュウチュウ山の斜面...芸術的痕跡の一つを生み出しています。」",
+        "severity": "LOW",
+        "error_type": "formatting_artifact",
+        "reason": "Toàn bộ thân bài tiếng Nhật bị bọc trong cặp dấu ngoặc kép thừa 「...」 ở blocks[4] và blocks[16].",
+        "suggestion": "Xóa dấu 「 ở đầu blocks[4] và dấu 」 ở cuối blocks[16]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "nay thuộc phường Thủy Xuân, thành phố Huế",
+        "target_text": "현재 후에시 투이쑤언坊에 위치한",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "현재 후에시 투이쑤언방에 위치한"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "Bên dưới Bửu án là mộ phần của vua Khải Định",
+        "target_text": "보개 아래에는 카이딘 황제의 묘소가 있어",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Nhầm 'Bửu án' (보안) thành '보개' (Bửu tán).",
+        "suggestion": "보안 아래에는 카이딘 황제의 묘소가 있어"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[9]",
+        "vi_text": "bát bửu và nhiều mô típ truyền thống",
+        "target_text": "de fleurs et de feuilles, de bát bửu et de nombreux motifs traditionnels.",
+        "severity": "LOW",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót thuật ngữ tiếng Việt 'bát bửu' chưa dịch trong câu tiếng Pháp.",
+        "suggestion": "des huit trésors (bát bửu)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9]",
+        "vi_text": "bát bửu und vielen traditionellen Motiven",
+        "target_text": "Blumen und Blättern, bát bửu und vielen traditionellen Motiven.",
+        "severity": "LOW",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót thuật ngữ tiếng Việt 'bát bửu' chưa dịch trong câu tiếng Đức.",
+        "suggestion": "den Acht Kostbarkeiten (bát bửu)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[9]",
+        "vi_text": "bát bửu y muchos otros motivos tradicionales",
+        "target_text": "flores, hojas, bat buu y muchos otros motivos tradicionales.",
+        "severity": "LOW",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót thuật ngữ tiếng Việt 'bat buu' chưa dịch trong câu tiếng Tây Ban Nha.",
+        "suggestion": "los ocho tesoros (bát bửu)"
+      }
+    ],
+    "van-hoa__hue__lang-minh-mang": [
+      {
+        "locale": "ja",
+        "field": "blocks[4], blocks[15]",
+        "vi_text": "Nằm trên vùng núi Cẩm Khê... rất riêng của Huế.",
+        "target_text": "「カムケー山脈...美しさが依然として存在しているのです。」",
+        "severity": "LOW",
+        "error_type": "formatting_artifact",
+        "reason": "Toàn bộ thân bài tiếng Nhật bị bọc trong cặp dấu ngoặc kép thừa 「...」 ở blocks[4] và blocks[15].",
+        "suggestion": "Xóa dấu 「 ở đầu blocks[4] và dấu 」 ở cuối blocks[15]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "các lớp không gian nối tiếp nhau qua sân chầu, nhà bia, tẩm điện",
+        "target_text": "여러 공간 층이 사죠(뜰), 비정, 침전, 호수",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Phiên âm sai/khó hiểu 'sân chầu' thành '사죠(뜰)'.",
+        "suggestion": "여러 공간 층이 조정 뜰(또는 배정), 비정, 침전"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "nơi đặt bia Thánh Đức Thần Công",
+        "target_text": "지은 비인 탄득턴꽁 비석이 있는 비정이 나온다.",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Thừa/sai từ '비인' trước tên bia và phiên âm thiếu '타인득턴꽁' (viết thành '탄득턴꽁').",
+        "suggestion": "지은 타인득턴꽁(성덕신공) 비석이 있는 비정이 나온다."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6], blocks[7]",
+        "vi_text": "Từ Đại Hồng Môn ở phía trước... Mở đầu hành trình là Đại Hồng Môn",
+        "target_text": "从前方的太红门... 行程的起点是太红门",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Dịch sai tên cổng 'Đại Hồng Môn' (大红门) thành '太红门' (Thái Hồng Môn) 3 lần trong blocks[6] và blocks[7].",
+        "suggestion": "大红门"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "nối tiếp nhau qua sân chầu, nhà bia, tẩm điện",
+        "target_text": "se suceden a través del patio chầu, la casa de la estela, el tẩm điện",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt có dấu 'chầu' và 'tẩm điện' giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "el patio de audiencias, el pabellón de la estela, la zona de templos"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "Qua khu tẩm điện là điện Sùng Ân",
+        "target_text": "Pasando el área del tẩm điện está el điện Sùng Ân",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'tẩm điện' và 'điện' trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Pasando el área de templos está el Palacio Sùng Ân"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[12]",
+        "vi_text": "Những mái ngói lưu ly, cấu kiện gỗ",
+        "target_text": "Los techos de tejas lưu ly, los elementos de madera",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese",
+        "reason": "Sót từ tiếng Việt 'lưu ly' chưa dịch trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Los techos de tejas vidriadas (lưu ly)"
+      }
+    ],
+    "van-hoa__hue__lang-sinh": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Làng hoa giấy Thanh Tiên",
+        "target_text": "hoa giấy Thanh Tiên Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"hoa giấy\" bị sót chưa dịch sang tiếng Anh (tương tự ở blocks[20]).",
+        "suggestion": "Thanh Tiên Paper Flower Village"
+      },
+      {
+        "locale": "en",
+        "field": "headings[6]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Anh (tương tự ở blocks[22]).",
+        "suggestion": "Museum of Royal Antiquities"
+      },
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Làng Sình - Huế | Deep Culture",
+        "target_text": "ラム・シン村 - フエ | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Dịch sai tên địa danh \"Làng Sình\" thành \"ラム・シン村\" (làng Lam Sình), lặp lại xuyên suốt h1, description, headings và blocks.",
+        "suggestion": "シン村 - フエ | Deep Culture"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Làng hoa giấy Thanh Tiên",
+        "target_text": "hoa giấy Thanh Tiên村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"hoa giấy\" bị sót chưa dịch sang tiếng Nhật và ghép trực tiếp với chữ Hán \"村\" (tương tự ở blocks[20]).",
+        "suggestion": "タインティエン紙花村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Nhật và ghép với \"博物館\" (tương tự ở blocks[22]).",
+        "suggestion": "宮廷古物博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Làng hoa giấy Thanh Tiên",
+        "target_text": "hoa giấy Thanh Tiên 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"hoa giấy\" bị sót chưa dịch sang tiếng Hàn (tương tự ở blocks[20]).",
+        "suggestion": "타인티엔 종이꽃 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Hàn (tương tự ở blocks[22]).",
+        "suggestion": "황실 고물 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "nay thuộc phường Dương Nỗ, thành phố Huế",
+        "target_text": "현재 후에시 즈엉노坊에 속해 있는",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán \"坊\" vào giữa câu tiếng Hàn.",
+        "suggestion": "현재 후에시 즈엉노방에 속해 있는"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Làng hoa giấy Thanh Tiên",
+        "target_text": "hoa giấy Thanh Tiên村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"hoa giấy\" bị sót chưa dịch sang tiếng Trung và ghép với \"村\" (tương tự ở blocks[20]).",
+        "suggestion": "清仙纸花村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Trung và ghép với \"博物馆\" (tương tự ở blocks[22]).",
+        "suggestion": "宫廷古物博物馆"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "Những gam màu xanh, vàng, đỏ, đen hay lục được phối hợp mạnh mẽ",
+        "target_text": "Les gammes de couleurs vertes, jaunes, rouges, noires ou vertes sont combinées avec force",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Cả \"xanh\" và \"lục\" đều bị dịch thành \"vertes\", gây lặp từ vô nghĩa.",
+        "suggestion": "Les gammes de couleurs bleues, jaunes, rouges, noires ou vertes sont combinées avec force"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Những gam màu xanh, vàng, đỏ, đen hay lục được phối hợp mạnh mẽ",
+        "target_text": "Die Farbtöne Grün, Gelb, Rot, Schwarz oder Grün werden kraftvoll kombiniert",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Cả \"xanh\" và \"lục\" đều bị dịch thành \"Grün\", gây lặp từ vô nghĩa.",
+        "suggestion": "Die Farbtöne Blau, Gelb, Rot, Schwarz oder Grün werden kraftvoll kombiniert"
+      }
+    ],
+    "van-hoa__hue__lang-tu-duc": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Làng hương Thủy Xuân",
+        "target_text": "hương Thủy Xuân Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt \"hương\" bị sót chưa dịch sang tiếng Anh (tương tự ở blocks[18]).",
+        "suggestion": "Thủy Xuân Incense Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Làng hương Thủy Xuân",
+        "target_text": "hương Thủy Xuân村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt \"hương\" bị sót chưa dịch sang tiếng Nhật và ghép với \"村\" (tương tự ở blocks[18]).",
+        "suggestion": "トゥイスアン線香村"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "Núi Giáng Khiêm giữ vai trò tiền án",
+        "target_text": "嘉謙山が前案",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Dịch sai Hán tự tên núi \"Giáng Khiêm\" thành \"嘉謙\" (Gia Khiêm) thay vì \"降謙\".",
+        "suggestion": "降謙山が前案"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Làng hương Thủy Xuân",
+        "target_text": "hương Thủy Xuân 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt \"hương\" bị sót chưa dịch sang tiếng Hàn (tương tự ở blocks[18]).",
+        "suggestion": "투이쑤언 향촌"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Làng hương Thủy Xuân",
+        "target_text": "hương Thủy Xuân村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt \"hương\" bị sót chưa dịch sang tiếng Trung và ghép với \"村\" (tương tự ở blocks[18]).",
+        "suggestion": "水春香村"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "Nhà vua thường đến đây nghỉ ngơi, đọc sách",
+        "target_text": "Le roi venait souvent y se reposer, lire",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai trật tự đại từ phản thân và trạng từ trong tiếng Pháp (\"y se reposer\" thay vì \"s'y reposer\").",
+        "suggestion": "Le roi venait souvent s'y reposer, lire"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "Toàn bộ khu lăng rộng khoảng 13 ha",
+        "target_text": "Todo el recinto del mausoleo abarca unos 13 hectáreas",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai giống từ chỉ số lượng: \"hectáreas\" là danh từ giống cái, phải dùng \"unas\" thay vì \"unos\".",
+        "suggestion": "Todo el recinto del mausoleo abarca unas 13 hectáreas"
+      }
+    ],
+    "van-hoa__hue__nha-luu-niem-thoi-nien-thieu-cua-chu-tich-ho-chi-minh-tai-duong-mai-thuc-loan": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Anh (tương tự ở blocks[17]).",
+        "suggestion": "Museum of Royal Antiquities"
+      },
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Nhà lưu niệm thời niên thiếu của Chủ tịch Hồ Chí Minh tại đường Mai Thúc Loan - Huế",
+        "target_text": "マイルアン・トゥック・ロアン通りにあるホー・チ・ミン主席の少年時代の記念館 - フエ",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên đường \"Mai Thúc Loan\" thành \"マイルアン・トゥック・ロアン\" (thừa âm \"ルアン\"), lặp lại ở description, h1, headings[0] và các blocks.",
+        "suggestion": "マイ・トゥック・ロアン通りにあるホー・チ・ミン主席の少年時代の記念館 - フエ"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Nhật (tương tự ở blocks[17]).",
+        "suggestion": "宮廷古物博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Hàn (tương tự ở blocks[17]).",
+        "suggestion": "황실 고물 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "phường Phú Xuân, thành phố Huế",
+        "target_text": "후에시 푸쑤언坊",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán \"坊\" vào giữa câu tiếng Hàn.",
+        "suggestion": "후에시 푸쑤언방"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Bảo tàng Cổ vật Cung đình",
+        "target_text": "Cổ vật Cung đình博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt \"Cổ vật Cung đình\" bị sót chưa dịch sang tiếng Trung (tương tự ở blocks[17]).",
+        "suggestion": "宫廷古物博物馆"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "trở thành một phần quan trọng trong ký ức thời niên thiếu của Người.",
+        "target_text": "sont devenues une partie importante des souvenirs de jeunesse de l'homme.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy đại từ tôn kính \"Người\" (chỉ Chủ tịch Hồ Chí Minh) thành \"l'homme\" (người đàn ông), tương tự ở blocks[11].",
+        "suggestion": "sont devenues une partie importante de ses souvenirs de jeunesse."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "trở thành một phần quan trọng trong ký ức thời niên thiếu của Người.",
+        "target_text": "wurden ein wichtiger Teil der Jugenderinnerungen des Menschen.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy đại từ tôn kính \"Người\" (chỉ Chủ tịch Hồ Chí Minh) thành \"des Menschen\" (của con người), tương tự ở blocks[11].",
+        "suggestion": "wurden ein wichtiger Teil seiner Jugenderinnerungen."
+      }
+    ],
+    "van-hoa__hue__truong-quoc-hoc-hue": [
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Nhà lưu niệm thời niên thiếu của Chủ tịch Hồ Chí Minh tại đường Mai Thúc Loan",
+        "target_text": "マイルアン・トゥック・ロアン通りにあるホー・チ・ミン主席の少年時代の記念館",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên đường \"Mai Thúc Loan\" thành \"マイルアン・トゥック・ロアン\" (thừa âm \"ルアン\"), tương tự ở blocks[21].",
+        "suggestion": "マイ・トゥック・ロアン通りにあるホー・チ・ミン主席の少年時代の記念館"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "với những khối nhà đỏ sẫm, cửa cao, hành lang dài",
+        "target_text": "짙은 붉은색 건물, 높은 창, 긴 복도",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"cửa cao\" (cửa đi cao) thành \"높은 창\" (cửa sổ cao).",
+        "suggestion": "짙은 붉은색 건물, 높은 문, 긴 복도"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "đây là một trường Pháp – Việt quan trọng ở Trung Kỳ",
+        "target_text": "il s'agissait d'une importante école franco-vietnamienne en Annam centrale",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai giống tính từ: \"Annam\" là danh từ giống đực, phải dùng \"central\" thay vì \"centrale\" (tương tự ở blocks[8]).",
+        "suggestion": "en Annam central"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "với những khối nhà đỏ sẫm, cửa cao, hành lang dài",
+        "target_text": "avec ses blocs de bâtiments rouge foncé, ses hautes fenêtres, ses longs couloirs",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"cửa cao\" (cửa đi) thành \"hautes fenêtres\" (cửa sổ cao).",
+        "suggestion": "avec ses blocs de bâtiments rouge foncé, ses hautes portes, ses longs couloirs"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "với những khối nhà đỏ sẫm, cửa cao, hành lang dài",
+        "target_text": "mit seinen dunkelroten Gebäudeblöcken, hohen Fenstern, langen Korridoren",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"cửa cao\" (cửa đi) thành \"hohen Fenstern\" (cửa sổ cao).",
+        "suggestion": "mit seinen dunkelroten Gebäudeblöcken, hohen Türen, langen Korridoren"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "chủ yếu là những dãy nhà tranh được cải tạo từ doanh trại cũ.",
+        "target_text": "principalmente casas de bambú reformadas de antiguos cuarteles.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"nhà tranh\" (nhà lợp tranh) thành \"casas de bambú\" (nhà tre).",
+        "suggestion": "principalmente pabellones con techo de paja reformados de antiguos cuarteles."
+      }
+    ],
+    "van-hoa__hung-yen__chua-chuong": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "Chùa Chuông mang nét đẹp cổ kính với kiến trúc \"Nội công ngoại quốc\".",
+        "target_text": "Chuong Pagoda has an ancient beauty with 'inner public, outer private' architecture.",
+        "severity": "HIGH",
+        "error_type": "cultural_term",
+        "reason": "Dịch sai nghiêm trọng thuật ngữ kiến trúc \"Nội công ngoại quốc\" (chữ Công 工 ở trong, chữ Quốc 国 ở ngoài) thành \"inner public, outer private\" (tương tự ở blocks[6]).",
+        "suggestion": "Chuong Pagoda has an ancient beauty with the \"Noi cong ngoai quoc\" architectural layout."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "dẫn thẳng tới nhà Tiền đường, Thiêu hương, Thượng điện, Nhà Tổ, Nhà Mẫu, lầu chuông, lầu khánh",
+        "target_text": "leading directly to the Tien Duong, Thieu Huong, Thuong Dien, Nha To, Nha Mau, bell tower, khánh tower",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt \"khánh\" chưa dịch sang tiếng Anh (\"stone chime\" / \"khanh gong\").",
+        "suggestion": "bell tower, stone chime tower"
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "với kiến trúc \"Nội công ngoại quốc\"",
+        "target_text": "avec une architecture « intérieure publique...",
+        "severity": "HIGH",
+        "error_type": "cultural_term",
+        "reason": "Dịch sai thuật ngữ kiến trúc \"Nội công ngoại quốc\" thành \"intérieure publique, extérieur national\" (tương tự ở blocks[6]).",
+        "suggestion": "avec une architecture de type « Nội công ngoại quốc »"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "lầu chuông, lầu khánh",
+        "target_text": "au pavillon de la cloche, au pavillon du khánh",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt \"khánh\" chưa dịch hoặc giải thích (\"gong de pierre\").",
+        "suggestion": "au pavillon de la cloche, au pavillon du gong de pierre"
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "với kiến trúc \"Nội công ngoại quốc\"",
+        "target_text": "mit der Architektur „innen öffentlich...",
+        "severity": "HIGH",
+        "error_type": "cultural_term",
+        "reason": "Dịch sai thuật ngữ kiến trúc \"Nội công ngoại quốc\" thành \"innen öffentlich, außen national\" (tương tự ở blocks[6]).",
+        "suggestion": "mit der Architektur im Stil „Nội công ngoại quốc“"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "lầu chuông, lầu khánh",
+        "target_text": "Glockenturm, Khánh-Pavillon",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt \"Khánh\" chưa dịch sang tiếng Đức (\"Klangstein\").",
+        "suggestion": "Glockenturm, Klangstein-Pavillon"
+      }
+    ],
+    "van-hoa__hung-yen__chua-huong-lang": [],
+    "van-hoa__hung-yen__chua-keo-thai-binh": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "kiệt tác kiến trúc nghệ thuật \"Nội công ngoại quốc\"",
+        "target_text": "in the 'domestic work, foreign style' design",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai hoàn toàn thuật ngữ kiến trúc truyền thống \"Nội công ngoại quốc\" (bên trong hình chữ Công 工, bên ngoài hình chữ Quốc 國) thành 'domestic work, foreign style' (công việc nội địa, phong cách nước ngoài).",
+        "suggestion": "in the 'Noi Cong Ngoai Quoc' (inner Gong, outer Guo) architectural layout"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "bố cục theo kiểu \"Nội công ngoại quốc\"",
+        "target_text": "laid out in the 'domestic work, foreign style' design",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc \"Nội công ngoại quốc\" (chữ Công bên trong, chữ Quốc bên ngoài) thành 'domestic work, foreign style'.",
+        "suggestion": "laid out in the 'Noi Cong Ngoai Quoc' (inner Gong, outer Guo) style"
+      },
+      {
+        "locale": "en",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm Craft Village",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch (\"chạm Bạc Đồng Xâm và Đền Đồng Xâm\") xen lẫn với từ tiếng Anh \"Craft Village\".",
+        "suggestion": "Dong Xam Silver Engraving Craft Village and Dong Xam Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[6]",
+        "vi_text": "\"Nội công ngoại quốc\"",
+        "target_text": "「内功外国」様式",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Dùng sai chữ Hán: \"Nội công ngoại quốc\" trong kiến trúc là 內工外國 (chữ Công 工), không phải 内功 (nội công).",
+        "suggestion": "「内工外国」様式"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm伝統工芸村",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Nhật \"伝統工芸村\".",
+        "suggestion": "銅森銀彫刻工芸村と銅森神社"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "dựng nên Chùa Keo Dưới (Keo Hạ), nửa lập làng Dũng Nhuệ dựng nên Chùa Keo Trên (Keo Thượng) vào năm 1632.",
+        "target_text": "1632年に下ケオ寺（ケオ・ハ）を建立し、もう一方はズン・ニュエ村を築き、上ケオ寺（ケオ・トゥオン）を建立した。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Gắn mốc thời gian năm 1632 cho Chùa Keo Dưới (Keo Hạ) thay vì Chùa Keo Trên (Keo Thượng) như bản gốc tiếng Việt.",
+        "suggestion": "下ケオ寺（ケオ・ハ）を建立し、もう一方はズン・ニュエ村を築き、1632年に上ケオ寺（ケオ・トゥオン）を建立した。"
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[6]",
+        "vi_text": "\"Nội công ngoại quốc\"",
+        "target_text": "'내궁외국'",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Dịch sai âm Hán-Hàn thuật ngữ \"Nội công ngoại quốc\" (內工外國 -> 내공외국) thành '내궁외국' (Nội cung ngoại quốc).",
+        "suggestion": "'내공외국'"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm 공예 마을",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Hàn \"공예 마을\".",
+        "suggestion": "동쌈 은조각 공예마을과 동쌈 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm工艺村",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót cụm từ tiếng Việt chưa dịch xen lẫn với tiếng Trung \"工艺村\".",
+        "suggestion": "同沁银雕工艺村与同沁祠"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "dựng nên Chùa Keo Dưới (Keo Hạ)... dựng nên Chùa Keo Trên (Keo Thượng)",
+        "target_text": "érigea le Pagode Keo d'en bas (Keo Hạ)... érigea le Pagode Keo d'en haut (Keo Thượng)",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Pháp: \"pagode\" là giống cái (la pagode), nhưng bản dịch dùng mạo từ giống đực \"le Pagode\".",
+        "suggestion": "érigea la Pagode Keo d'en bas (Keo Hạ)... érigea la Pagode Keo d'en haut (Keo Thượng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "Chùa Keo giữ được cái hồn nguyên thủy",
+        "target_text": "bewahrt Keo-Pagode seine ursprüngliche Seele",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Đức: \"Pagode\" là giống cái (die Pagode), phải dùng đại từ sở hữu \"ihre\", không phải \"seine\".",
+        "suggestion": "bewahrt die Keo-Pagode ihre ursprüngliche Seele"
+      }
+    ],
+    "van-hoa__hung-yen__chua-nom": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "cây cầu đá 9 nhịp vắt ngang sông Nguyệt Đức",
+        "target_text": "グエンデュック川に架かる9スパンの石橋",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "Phiên âm sai tên sông Nguyệt Đức thành \"グエンデュック\" (Nguyễn Đức) thay vì \"グエットドゥック\".",
+        "suggestion": "グエットドゥック川に架かる9スパンの石橋"
+      }
+    ],
+    "van-hoa__hung-yen__chua-thai-lac-chua-phap-van": [
+      {
+        "locale": "ja",
+        "field": "blocks[6]",
+        "vi_text": "Mặt bằng tổng thể của chùa được thiết kế theo kiểu \"Nội công ngoại quốc\"",
+        "target_text": "寺の全体配置は「内 công 外 quốc」様式で設計され",
+        "severity": "HIGH",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Trộn chữ tiếng Việt có dấu (\"công\", \"quốc\") vào giữa cụm Hán tự tiếng Nhật.",
+        "suggestion": "寺の全体配置は「内工外国」様式で設計され"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "một vị thần có nguồn gốc từ vùng Dâu (Bắc Ninh)",
+        "target_text": "마을(북닌) 지역에서 유래한 구름의 여신 파프반(法雲)을",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai địa danh \"vùng Dâu\" (trung tâm Phật giáo cổ ở Bắc Ninh) thành \"마을\" (làng).",
+        "suggestion": "저우(Dâu, 박닌) 지역에서 유래한 구름의 여신 파프반(法雲)을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "꼰, 독, 반브엉에",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Chỉ phiên âm cơ học các thuật ngữ kiến trúc gỗ Việt Nam (cốn, đố, ván bưng) sang Hangul (\"đố\" còn bị phiên âm sai thành \"독\"), không dịch nghĩa.",
+        "suggestion": "건축 목부재인 꼰(cốn), 도(đố), 판벽(ván bưng)에"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "mang đậm hào khí Đông A",
+        "target_text": "동아(東亞)의 기상을 담아",
+        "severity": "MEDIUM",
+        "error_type": "terminology",
+        "reason": "Nhầm chữ Hán \"Đông A\" (東阿 - chỉ nhà Trần) thành \"東亞\" (Đông Á).",
+        "suggestion": "동아(東阿, 쩐 왕조)의 기상을 담아"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "Sur les cốn, đố et ván bưng",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Giữ nguyên thuật ngữ kiến trúc tiếng Việt (cốn, đố, ván bưng) giữa câu tiếng Pháp mà không dịch hoặc giải thích.",
+        "suggestion": "Sur les consoles (cốn), traverses (đố) et panneaux de bois (ván bưng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "Trên các cốn, đố và ván bưng",
+        "target_text": "Auf den cốn, đố und ván bưng",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Giữ nguyên thuật ngữ kiến trúc tiếng Việt (cốn, đố, ván bưng) giữa câu tiếng Đức mà không dịch hoặc giải thích.",
+        "suggestion": "Auf den Konsolen (cốn), Querriegeln (đố) und Holzpaneelen (ván bưng)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "03 tấm bia đá cổ",
+        "target_text": "03 alte Steinstele",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai số ít/số nhiều tiếng Đức: với số lượng 03 phải dùng số nhiều \"Steinstelen\" thay vì \"Steinstele\".",
+        "suggestion": "3 alte Steinstelen"
+      }
+    ],
+    "van-hoa__hung-yen__den-a-sao": [
+      {
+        "locale": "en",
+        "field": "blocks[5]",
+        "vi_text": "sửa chữa lại khu công phủ",
+        "target_text": "repair the công phủ area",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vi_fragment",
+        "reason": "Sót từ tiếng Việt có dấu \"công phủ\" chưa dịch trong câu tiếng Anh.",
+        "suggestion": "convert the administrative headquarters (công phủ) area"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "khi đóng quân ở Hương A Cảo",
+        "target_text": "후에 아까오 향에 주둔할 때",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Thêm sai địa danh \"후에\" (Huế) không có trong bản gốc tiếng Việt \"ở Hương A Cảo\".",
+        "suggestion": "아까오 향(Hương A Cảo)에 주둔할 때"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "hệ thống mái ngói mũi hài",
+        "target_text": "우아하게 휘어진 무궁화 모양 기와 지붕부터",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"ngói mũi hài\" (ngói có đầu vát cong như mũi hài/giày cổ) thành \"무궁화 모양\" (hình hoa dâm bụt/hoa mộc cận).",
+        "suggestion": "우아하게 휘어진 전통 뾰족코 기와(무이하이) 지붕부터"
+      }
+    ],
+    "van-hoa__hung-yen__den-an-xa-den-dau-an": [
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "đều được làm bằng gỗ tứ thiết vững chãi",
+        "target_text": "are all made of sturdy four-iron wood",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Literal calque of 'gỗ tứ thiết' (the four traditional precious ironwoods: đinh, lim, sến, táu); 'four-iron wood' is not a valid English term.",
+        "suggestion": "precious ironwood (tứ thiết) / four traditional hardwoods"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "the folk verse \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the English sentence.",
+        "suggestion": "Translate the folk verse into English (with optional Vietnamese original in parentheses)."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "thế kỷ XVI–XVII",
+        "target_text": "1617세기",
+        "severity": "HIGH",
+        "error_type": "number_date_error",
+        "reason": "Missing range separator between 16 and 17, making it read as the 1617th century instead of 16th–17th centuries.",
+        "suggestion": "16~17세기"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "đều được làm bằng gỗ tứ thiết vững chãi",
+        "target_text": "모두 견고한 사철나무로 만들어졌지만",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'사철나무' is Euonymus japonicus (evergreen spindle tree), whereas 'gỗ tứ thiết' refers to the four precious ironwoods (đinh, lim, sến, táu).",
+        "suggestion": "견고한 사철목(四鐵木, 4대 귀목)으로"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An",
+        "target_text": "“南定省最热闹的是府邸/热闹虽热闹不及豆安”",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "The proper place name 'phủ Giầy' (Phủ Dầy in Nam Định) is mistranslated as generic '府邸' (mansion/official residence).",
+        "suggestion": "“南定省最热闹的是府鞋（Phủ Giầy）/热闹虽热闹不及豆安”"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "le dicton « Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An »",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the French sentence.",
+        "suggestion": "Translate the folk verse into French."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "dem Sprichwort „Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An“",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the German sentence.",
+        "suggestion": "Translate the folk verse into German."
+      }
+    ],
+    "van-hoa__hung-yen__den-da-trach-den-hoa": [
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Thủ tướng Chính phủ ban hành Quyết định số 1473/QĐ-TTg",
+        "target_text": "총리는 결정 제1473/QĐ-TTg호를颁布하여",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Simplified Chinese characters '颁布' are mixed into the Korean sentence instead of Korean.",
+        "suggestion": "총리는 결정 제1473/QĐ-TTg호를 반포하여 (or 발표하여)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "tín ngưỡng thờ Tứ bất tử",
+        "target_text": "de la creencia en el culto a los Tu Bat Tu",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Cultural term 'Tứ bất tử' (Four Immortals) is left untranslated in Spanish without explanation.",
+        "suggestion": "culto a los Cuatro Inmortales (Tứ Bất Tử)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "tượng thờ, sắc phong và đồ thờ tự",
+        "target_text": "estatuas de culto, sac phong y utensilios rituales",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese term 'sắc phong' (royal decrees/edicts) is left untranslated in Spanish without explanation.",
+        "suggestion": "decretos reales (sắc phong)"
+      }
+    ],
+    "van-hoa__hung-yen__den-dong-bang": [
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Đền Đồng Bằng - Hưng Yên | Deep Culture",
+        "target_text": "ドンベン寺 - フンイエン省 | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "'Đồng Bằng' is mis-transliterated as 'ドンベン' (Dong Ben) instead of 'ドンバン' (Dong Bang) across title, h1, headings[0], and blocks.",
+        "suggestion": "ドンバン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "thực hành nghi lễ hầu đồng",
+        "target_text": "ホンダオ儀式",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'hầu đồng' is mis-transliterated as 'ホンダオ' (hon dao) instead of 'ハウドン'.",
+        "suggestion": "ハウドン儀式"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "hàng vạn thanh đồng, đạo quan",
+        "target_text": "何万人ものタイン・ドン、道観",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'đạo quan' (道官, ritual master/priest) is mistranslated as '道観' (a Taoist temple building).",
+        "suggestion": "タイン・ドン、道官（儀礼師）"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "các quan lớn thuộc Thoải Phủ",
+        "target_text": "탈부에 속한 대관들을",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'Thoải Phủ' (Water Palace, 수부/토아이부) is mistranslated/corrupted as meaningless '탈부'.",
+        "suggestion": "토아이부(水府)에 속한 대관들을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "hoành phi, cửa võng",
+        "target_text": "횡편, 문 커튼 시스템은",
+        "severity": "LOW",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'cửa võng' is a traditional carved wooden temple archway/valance, not a 'door curtain' (문 커튼).",
+        "suggestion": "투각 목조 아치(끄어봉)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "hàng vạn thanh đồng, đạo quan",
+        "target_text": "成千上万的童身、道观",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'đạo quan' (道官, ritual master/priest) is mistranslated as '道观' (a Taoist temple building).",
+        "suggestion": "童身、道官"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "hoành phi, cửa võng",
+        "target_text": "tablillas y cortinas de puertas",
+        "severity": "LOW",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'cửa võng' is a carved wooden archway/valance, not 'door curtains' (cortinas de puertas).",
+        "suggestion": "arcos de madera tallados (cửa võng)"
+      }
+    ],
+    "van-hoa__hung-yen__den-het": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm Craft Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the nearby places heading (also in blocks[12]).",
+        "suggestion": "Dong Xam Silver Engraving Craft Village and Dong Xam Temple"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "a ball made from a 8–10kg hột chuối tuber",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "'củ chuối hột' is left partially untranslated with inverted word order ('hột chuối tuber').",
+        "suggestion": "an 8–10kg seeded wild banana tuber (củ chuối hột)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm伝統工芸村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "ドンサム銀彫金伝統工芸村とドンサム祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "cửa biển Đại Toàn",
+        "target_text": "大全体",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "'cửa biển' (estuary) is omitted and 'Đại Toàn' is literally rendered as '大全体' (great whole).",
+        "suggestion": "ダイトアン河口"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "重さ8～10kgのホウレンソウの実で作られた玉",
+        "severity": "HIGH",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' (seeded banana corm/tuber) is mistranslated as 'ホウレンソウの実' (spinach fruit/seed).",
+        "suggestion": "重さ8～10kgのタネバナナの根塊（チューオイホットの球根）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm 공예 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "동쌈 은세공 공예 마을 및 동쌈 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "8~10kg 무게의 쭈오이 홋 열매로 만든 공",
+        "severity": "MEDIUM",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' is a banana tuber/corm ('구근/뿌리'), not a fruit ('열매'), and '쭈오이 홋' is untranslated.",
+        "suggestion": "8~10kg 무게의 씨바나나(쭈오이 홋) 뿌리로 만든 공"
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Nằm bên bờ biển Diêm Điền xưa",
+        "target_text": "赫寺坐落于昔日沿海的沿海地带",
+        "severity": "HIGH",
+        "error_type": "place_name_mistranslation",
+        "reason": "Proper place name 'Diêm Điền' is mistranslated as '沿海' (coastal), producing the nonsensical '昔日沿海的沿海地带'.",
+        "suggestion": "赫寺坐落于昔日盐田（Diêm Điền）海滨"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tức cửa Diêm Điền ngày nay",
+        "target_text": "即今日的沿海海口",
+        "severity": "HIGH",
+        "error_type": "place_name_mistranslation",
+        "reason": "Proper place name 'Diêm Điền' is mistranslated as '沿海' (coastal).",
+        "suggestion": "即今日的盐田（Diêm Điền）海口"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm工艺村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "同沁银雕工艺村与同沁祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "一个8-10公斤重的薏苡薯制成的球",
+        "severity": "MEDIUM",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' (seeded banana tuber/corm) is mistranslated as '薏苡薯' (Job's tears yam).",
+        "suggestion": "一个8-10公斤重的籽蕉块茎制成的球"
+      }
+    ],
+    "van-hoa__hung-yen__den-mau": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "của tỉnh Hưng Yên",
+        "target_text": "ハンイエン省で",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "Typo in province name: 'ハンイエン省' instead of 'フンイエン省' (Hưng Yên).",
+        "suggestion": "フンイエン省で"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "chiếc kiệu Bát Cống tinh xảo",
+        "target_text": "la palanquin Bát Cống raffinée",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "'palanquin' is masculine in French, so 'la ... raffinée' is grammatically incorrect.",
+        "suggestion": "le palanquin Bát Cống raffiné"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "làm lễ mộc dục rất độc đáo",
+        "target_text": "para la ceremonia de mộc dục",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese ritual term 'mộc dục' (ritual bathing) is left untranslated in Spanish without explanation.",
+        "suggestion": "para la ceremonia de baño ritual (mộc dục)"
+      }
+    ]
+  }
+}

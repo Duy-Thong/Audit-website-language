@@ -1,0 +1,326 @@
+{
+  "batch": 17,
+  "part": "d",
+  "articles": {
+    "van-hoa__hung-yen__den-an-xa-den-dau-an": [
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "đều được làm bằng gỗ tứ thiết vững chãi",
+        "target_text": "are all made of sturdy four-iron wood",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Literal calque of 'gỗ tứ thiết' (the four traditional precious ironwoods: đinh, lim, sến, táu); 'four-iron wood' is not a valid English term.",
+        "suggestion": "precious ironwood (tứ thiết) / four traditional hardwoods"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "the folk verse \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the English sentence.",
+        "suggestion": "Translate the folk verse into English (with optional Vietnamese original in parentheses)."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "thế kỷ XVI–XVII",
+        "target_text": "1617세기",
+        "severity": "HIGH",
+        "error_type": "number_date_error",
+        "reason": "Missing range separator between 16 and 17, making it read as the 1617th century instead of 16th–17th centuries.",
+        "suggestion": "16~17세기"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "đều được làm bằng gỗ tứ thiết vững chãi",
+        "target_text": "모두 견고한 사철나무로 만들어졌지만",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'사철나무' is Euonymus japonicus (evergreen spindle tree), whereas 'gỗ tứ thiết' refers to the four precious ironwoods (đinh, lim, sến, táu).",
+        "suggestion": "견고한 사철목(四鐵木, 4대 귀목)으로"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An",
+        "target_text": "“南定省最热闹的是府邸/热闹虽热闹不及豆安”",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "The proper place name 'phủ Giầy' (Phủ Dầy in Nam Định) is mistranslated as generic '府邸' (mansion/official residence).",
+        "suggestion": "“南定省最热闹的是府鞋（Phủ Giầy）/热闹虽热闹不及豆安”"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "le dicton « Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An »",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the French sentence.",
+        "suggestion": "Translate the folk verse into French."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "câu ca \"Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An\"",
+        "target_text": "dem Sprichwort „Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An“",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "The quoted Vietnamese folk verse is left completely untranslated inside the German sentence.",
+        "suggestion": "Translate the folk verse into German."
+      }
+    ],
+    "van-hoa__hung-yen__den-da-trach-den-hoa": [
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Thủ tướng Chính phủ ban hành Quyết định số 1473/QĐ-TTg",
+        "target_text": "총리는 결정 제1473/QĐ-TTg호를颁布하여",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Simplified Chinese characters '颁布' are mixed into the Korean sentence instead of Korean.",
+        "suggestion": "총리는 결정 제1473/QĐ-TTg호를 반포하여 (or 발표하여)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "tín ngưỡng thờ Tứ bất tử",
+        "target_text": "de la creencia en el culto a los Tu Bat Tu",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Cultural term 'Tứ bất tử' (Four Immortals) is left untranslated in Spanish without explanation.",
+        "suggestion": "culto a los Cuatro Inmortales (Tứ Bất Tử)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "tượng thờ, sắc phong và đồ thờ tự",
+        "target_text": "estatuas de culto, sac phong y utensilios rituales",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese term 'sắc phong' (royal decrees/edicts) is left untranslated in Spanish without explanation.",
+        "suggestion": "decretos reales (sắc phong)"
+      }
+    ],
+    "van-hoa__hung-yen__den-dong-bang": [
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Đền Đồng Bằng - Hưng Yên | Deep Culture",
+        "target_text": "ドンベン寺 - フンイエン省 | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "'Đồng Bằng' is mis-transliterated as 'ドンベン' (Dong Ben) instead of 'ドンバン' (Dong Bang) across title, h1, headings[0], and blocks.",
+        "suggestion": "ドンバン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "thực hành nghi lễ hầu đồng",
+        "target_text": "ホンダオ儀式",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'hầu đồng' is mis-transliterated as 'ホンダオ' (hon dao) instead of 'ハウドン'.",
+        "suggestion": "ハウドン儀式"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "hàng vạn thanh đồng, đạo quan",
+        "target_text": "何万人ものタイン・ドン、道観",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'đạo quan' (道官, ritual master/priest) is mistranslated as '道観' (a Taoist temple building).",
+        "suggestion": "タイン・ドン、道官（儀礼師）"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "các quan lớn thuộc Thoải Phủ",
+        "target_text": "탈부에 속한 대관들을",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'Thoải Phủ' (Water Palace, 수부/토아이부) is mistranslated/corrupted as meaningless '탈부'.",
+        "suggestion": "토아이부(水府)에 속한 대관들을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "hoành phi, cửa võng",
+        "target_text": "횡편, 문 커튼 시스템은",
+        "severity": "LOW",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'cửa võng' is a traditional carved wooden temple archway/valance, not a 'door curtain' (문 커튼).",
+        "suggestion": "투각 목조 아치(끄어봉)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "hàng vạn thanh đồng, đạo quan",
+        "target_text": "成千上万的童身、道观",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'đạo quan' (道官, ritual master/priest) is mistranslated as '道观' (a Taoist temple building).",
+        "suggestion": "童身、道官"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "hoành phi, cửa võng",
+        "target_text": "tablillas y cortinas de puertas",
+        "severity": "LOW",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'cửa võng' is a carved wooden archway/valance, not 'door curtains' (cortinas de puertas).",
+        "suggestion": "arcos de madera tallados (cửa võng)"
+      }
+    ],
+    "van-hoa__hung-yen__den-het": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm Craft Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the nearby places heading (also in blocks[12]).",
+        "suggestion": "Dong Xam Silver Engraving Craft Village and Dong Xam Temple"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "a ball made from a 8–10kg hột chuối tuber",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "'củ chuối hột' is left partially untranslated with inverted word order ('hột chuối tuber').",
+        "suggestion": "an 8–10kg seeded wild banana tuber (củ chuối hột)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm伝統工芸村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "ドンサム銀彫金伝統工芸村とドンサム祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "cửa biển Đại Toàn",
+        "target_text": "大全体",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "'cửa biển' (estuary) is omitted and 'Đại Toàn' is literally rendered as '大全体' (great whole).",
+        "suggestion": "ダイトアン河口"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "重さ8～10kgのホウレンソウの実で作られた玉",
+        "severity": "HIGH",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' (seeded banana corm/tuber) is mistranslated as 'ホウレンソウの実' (spinach fruit/seed).",
+        "suggestion": "重さ8～10kgのタネバナナの根塊（チューオイホットの球根）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm 공예 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "동쌈 은세공 공예 마을 및 동쌈 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "8~10kg 무게의 쭈오이 홋 열매로 만든 공",
+        "severity": "MEDIUM",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' is a banana tuber/corm ('구근/뿌리'), not a fruit ('열매'), and '쭈오이 홋' is untranslated.",
+        "suggestion": "8~10kg 무게의 씨바나나(쭈오이 홋) 뿌리로 만든 공"
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Nằm bên bờ biển Diêm Điền xưa",
+        "target_text": "赫寺坐落于昔日沿海的沿海地带",
+        "severity": "HIGH",
+        "error_type": "place_name_mistranslation",
+        "reason": "Proper place name 'Diêm Điền' is mistranslated as '沿海' (coastal), producing the nonsensical '昔日沿海的沿海地带'.",
+        "suggestion": "赫寺坐落于昔日盐田（Diêm Điền）海滨"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tức cửa Diêm Điền ngày nay",
+        "target_text": "即今日的沿海海口",
+        "severity": "HIGH",
+        "error_type": "place_name_mistranslation",
+        "reason": "Proper place name 'Diêm Điền' is mistranslated as '沿海' (coastal).",
+        "suggestion": "即今日的盐田（Diêm Điền）海口"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Làng nghề chạm Bạc Đồng Xâm và Đền Đồng Xâm",
+        "target_text": "chạm Bạc Đồng Xâm và Đền Đồng Xâm工艺村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese phrase 'chạm Bạc Đồng Xâm và Đền Đồng Xâm' is left untranslated in the heading (also in blocks[12]).",
+        "suggestion": "同沁银雕工艺村与同沁祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "quả cầu làm từ củ chuối hột nặng 8 – 10kg",
+        "target_text": "一个8-10公斤重的薏苡薯制成的球",
+        "severity": "MEDIUM",
+        "error_type": "semantic_mistranslation",
+        "reason": "'củ chuối hột' (seeded banana tuber/corm) is mistranslated as '薏苡薯' (Job's tears yam).",
+        "suggestion": "一个8-10公斤重的籽蕉块茎制成的球"
+      }
+    ],
+    "van-hoa__hung-yen__den-mau": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "của tỉnh Hưng Yên",
+        "target_text": "ハンイエン省で",
+        "severity": "MEDIUM",
+        "error_type": "place_name_mistranslation",
+        "reason": "Typo in province name: 'ハンイエン省' instead of 'フンイエン省' (Hưng Yên).",
+        "suggestion": "フンイエン省で"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "chiếc kiệu Bát Cống tinh xảo",
+        "target_text": "la palanquin Bát Cống raffinée",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "'palanquin' is masculine in French, so 'la ... raffinée' is grammatically incorrect.",
+        "suggestion": "le palanquin Bát Cống raffiné"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "làm lễ mộc dục rất độc đáo",
+        "target_text": "para la ceremonia de mộc dục",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_text",
+        "reason": "Vietnamese ritual term 'mộc dục' (ritual bathing) is left untranslated in Spanish without explanation.",
+        "suggestion": "para la ceremonia de baño ritual (mộc dục)"
+      }
+    ]
+  }
+}

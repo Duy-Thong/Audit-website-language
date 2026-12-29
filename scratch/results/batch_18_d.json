@@ -1,0 +1,366 @@
+{
+  "batch": 18,
+  "part": "d",
+  "articles": {
+    "van-hoa__lai-chau__ban-tham": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm thành phố Lai Châu khoảng 14-15 km",
+        "target_text": "라이쩌우시 중심에서 남동쪽으로 약 1415km",
+        "severity": "HIGH",
+        "error_type": "mistranslation_number",
+        "reason": "Mất dấu gạch ngang giữa 14 và 15 khiến khoảng cách bị biến thành 1415km.",
+        "suggestion": "약 14~15km"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Bản Hon",
+        "target_text": "Hon村",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dịch nửa vời, để lại chữ Latin 'Hon' ghép với Hán tự '村'.",
+        "suggestion": "バン・ホン"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Bản Hon",
+        "target_text": "Hon 마을",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dịch nửa vời, để lại chữ Latin 'Hon' ghép với Hangul '마을'.",
+        "suggestion": "반혼 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Bản Hon",
+        "target_text": "Hon村",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dịch nửa vời, để lại chữ Latin 'Hon' ghép với Hán tự '村'.",
+        "suggestion": "班浑村"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "xôi ngũ sắc",
+        "target_text": "fünfarbigen Klebreis",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Sai chính tả tiếng Đức, thiếu một chữ 'f' trong 'fünffarbigen'.",
+        "suggestion": "fünffarbigen Klebreis"
+      }
+    ],
+    "van-hoa__lai-chau__ban-then": [
+      {
+        "locale": "zh",
+        "field": "headings[2..4], blocks[5,7,8,10,11]",
+        "vi_text": "người Giáy",
+        "target_text": "岱依人 / 岱依族",
+        "severity": "HIGH",
+        "error_type": "cultural_term_error",
+        "reason": "Dịch nhầm dân tộc Giáy thành '岱依族' (dân tộc Tày). Tên đúng trong tiếng Trung là 热依族.",
+        "suggestion": "热依族 / 热依人"
+      },
+      {
+        "locale": "en",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi Temple",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành 'Temple', sót nguyên cụm tiếng Việt 'thờ Vua Lê Lợi' viết thường.",
+        "suggestion": "King Le Loi Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi祠",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '祠'.",
+        "suggestion": "黎利王祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[12], blocks[21]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hán tự '寺'.",
+        "suggestion": "リンソン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi 사당",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hangul '사당'.",
+        "suggestion": "레러이 왕 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12], blocks[21]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hangul '사찰'.",
+        "suggestion": "린선 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi庙",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '庙'.",
+        "suggestion": "黎利王庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[12], blocks[21]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hán tự '寺'.",
+        "suggestion": "灵山寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "Gắn với kiến trúc nhà ở là nghề mộc truyền thống của người dân địa phương.",
+        "target_text": "Lié à l'architecture de l'habitat, le métier traditionnel de menuisier des habitants locaux.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Câu thiếu động từ chính (câu cụt).",
+        "suggestion": "À l'architecture de l'habitat est lié le métier traditionnel de menuisier des habitants locaux."
+      }
+    ],
+    "van-hoa__lai-chau__bao-tang-tinh-lai-chau": [
+      {
+        "locale": "en",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi Temple",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành 'Temple', sót cụm tiếng Việt 'thờ Vua Lê Lợi'.",
+        "suggestion": "King Le Loi Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hán tự '寺'.",
+        "suggestion": "リンソン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi祠",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '祠'.",
+        "suggestion": "黎利王祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn 사찰",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hangul '사찰'.",
+        "suggestion": "린선 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi 사당",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hangul '사당'.",
+        "suggestion": "레러이 왕 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[17]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Linh Sơn' với Hán tự '寺'.",
+        "suggestion": "灵山寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi庙",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '庙'.",
+        "suggestion": "黎利王庙"
+      }
+    ],
+    "van-hoa__lai-chau__cau-kinh": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Nằm gần Cổng Trời",
+        "target_text": "천문대 근처",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Cổng Trời' (địa danh/cảnh quan) bị dịch nhầm thành '천문대' (đài thiên văn).",
+        "suggestion": "천문(Cổng Trời) 근처"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[17], blocks[26]",
+        "vi_text": "Đền Hàng Phố",
+        "target_text": "하방포 사당",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_name",
+        "reason": "Phiên âm sai tên 'Hàng Phố' thành '하방포' (Ha Bang Pho).",
+        "suggestion": "항포 사당"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền Quan Hoàng Bảy",
+        "target_text": "Quan Hoàng Bảy祠",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Quan Hoàng Bảy' với Hán tự '祠'.",
+        "suggestion": "クアン・ホアン・バイ祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền Quan Hoàng Bảy",
+        "target_text": "Quan Hoàng Bảy 사당",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Quan Hoàng Bảy' với Hangul '사당'.",
+        "suggestion": "꽌 호앙 바이 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Đền Quan Hoàng Bảy",
+        "target_text": "Quan Hoàng Bảy庙",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Quốc ngữ có dấu 'Quan Hoàng Bảy' với Hán tự '庙'.",
+        "suggestion": "关皇七庙"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9]",
+        "vi_text": "mặt cầu rộng khoảng 5m",
+        "target_text": "mit einer etwa 5 m breiten Fahrbahn",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Cầu kính đi bộ nhưng dịch 'mặt cầu' là 'Fahrbahn' (làn đường xe chạy).",
+        "suggestion": "mit einem etwa 5 m breiten Brückendeck"
+      }
+    ],
+    "van-hoa__lai-chau__chua-linh-son": [
+      {
+        "locale": "en",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi Temple",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành 'Temple', sót cụm tiếng Việt 'thờ Vua Lê Lợi'.",
+        "suggestion": "King Le Loi Temple"
+      },
+      {
+        "locale": "en",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Bảo tàng' thành 'Museum', sót cụm tiếng Việt 'tỉnh Lai Châu'.",
+        "suggestion": "Lai Chau Provincial Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi祠",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '祠'.",
+        "suggestion": "黎利王祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lai Châu' ghép với Hán tự '博物館'.",
+        "suggestion": "ライチャウ省博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi 사당",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hangul '사당'.",
+        "suggestion": "레러이 왕 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lai Châu' ghép với Hangul '박물관'.",
+        "suggestion": "라이쩌우성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[16]",
+        "vi_text": "Đền thờ Vua Lê Lợi",
+        "target_text": "thờ Vua Lê Lợi庙",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Lê Lợi' ghép với Hán tự '庙'.",
+        "suggestion": "黎利王庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'tỉnh Lai Châu' ghép với Hán tự '博物馆'.",
+        "suggestion": "莱州省博物馆"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "batch": 18,
+  "part": "c",
+  "articles": {
+    "van-hoa__lai-chau__ban-gia-khau-1": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm thành phố Lai Châu khoảng 5–10 km...",
+        "target_text": "라이쩌우시 중심에서 서쪽으로 약 510km 떨어진 작은 계곡에 위치한",
+        "severity": "HIGH",
+        "error_type": "number_error",
+        "reason": "Mất dấu gạch nối trong khoảng cách '5–10 km', làm sai lệch nghiêm trọng thành '510km'.",
+        "suggestion": "약 5~10km 떨어진"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], headings[12], headings[13] / blocks[19], blocks[20], blocks[21]",
+        "vi_text": "Bản Thèn / Động Thiên Môn / Động Thiên Đường",
+        "target_text": "Thèn村 / Thiên Môn洞窟 / Thiên Đường洞窟",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán/Nhật (CJK) trong tên địa danh lân cận.",
+        "suggestion": "テン村 / ティエンモン洞窟 / ティエンドゥオン洞窟"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], headings[12], headings[13] / blocks[19], blocks[20], blocks[21]",
+        "vi_text": "Bản Thèn / Động Thiên Môn / Động Thiên Đường",
+        "target_text": "Thèn村 / Thiên Môn洞 / Thiên Đường洞",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (CJK) trong tên địa danh lân cận.",
+        "suggestion": "滕村 / 天门洞 / 天堂洞"
+      }
+    ],
+    "van-hoa__lai-chau__ban-hon": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "nằm cách trung tâm thành phố Lai Châu khoảng 12–15 km.",
+        "target_text": "라이쩌우 시 중심에서 약 1215km 떨어져 있습니다.",
+        "severity": "HIGH",
+        "error_type": "number_error",
+        "reason": "Mất dấu gạch nối trong khoảng cách '12–15 km', làm sai lệch nghiêm trọng thành '1215km'.",
+        "suggestion": "라이쩌우 시 중심에서 약 12~15km 떨어져 있습니다."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9]",
+        "vi_text": "rau rừng và măng theo mùa.",
+        "target_text": "Wildgemüse und saisonalen Bambussprossen genießen.",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Sai biến cách tính từ tiếng Đức ở cách 4 (Akkusativ) số nhiều không có mạo từ: dùng 'saisonalen' thay vì 'saisonale'.",
+        "suggestion": "Wildgemüse und saisonale Bambussprossen genießen."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], headings[13] / blocks[19], blocks[21]",
+        "vi_text": "Bản Thẳm / Bản San Thàng",
+        "target_text": "Thẳm村 / San Thàng村",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán/Nhật (CJK) trong tên địa danh lân cận.",
+        "suggestion": "タム村 / サンタン村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], headings[13] / blocks[19], blocks[21]",
+        "vi_text": "Bản Thẳm / Bản San Thàng",
+        "target_text": "Thẳm村 / San Thàng村",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (CJK) trong tên địa danh lân cận.",
+        "suggestion": "坦村 / 三塘村"
+      }
+    ],
+    "van-hoa__lai-chau__ban-lao-chai-1": [
+      {
+        "locale": "ja",
+        "field": "headings[7], headings[9] / blocks[15], blocks[17]",
+        "vi_text": "Bản Thẳm / Động Tiên Sơn",
+        "target_text": "Thẳm村 / Tiên Sơn洞窟",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán/Nhật (CJK) trong tên địa danh lân cận.",
+        "suggestion": "タム村 / ティエンソン洞窟"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], headings[9] / blocks[15], blocks[17]",
+        "vi_text": "Bản Thẳm / Động Tiên Sơn",
+        "target_text": "Thẳm村 / Tiên Sơn洞",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (CJK) trong tên địa danh lân cận.",
+        "suggestion": "坦村 / 仙山洞"
+      }
+    ],
+    "van-hoa__lai-chau__ban-lao-ty-phung": [
+      {
+        "locale": "en",
+        "field": "headings[12] / blocks[20]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch giữa cụm tiếng Anh.",
+        "suggestion": "Lai Chau Provincial Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[12] / blocks[20]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch và trộn chữ Latin có dấu với chữ Hán/Nhật (CJK).",
+        "suggestion": "ライチャウ省博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11] / blocks[19]",
+        "vi_text": "Chùa Linh Ứng Lai Châu",
+        "target_text": "Linh Ứng Lai Châu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán/Nhật (CJK).",
+        "suggestion": "ライチャウ・リンウン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Bản Lao Tỷ Phùng thuộc phường Tân Phong, tỉnh Lai Châu",
+        "target_text": "반 라오 티 풍은 라이쩌우성 떤퐁坊에 속해 있으며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn.",
+        "suggestion": "반 라오 티 풍은 라이쩌우성 떤퐁 프엉에 속해 있으며"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Bản Lao Tỷ Phùng nằm tại phường Tân Phong, tỉnh Lai Châu",
+        "target_text": "반 라오 티 풍은 라이쩌우성 떤퐁坊에 위치하며",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn.",
+        "suggestion": "반 라오 티 풍은 라이쩌우성 떤퐁 프엉에 위치하며"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12] / blocks[20]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch giữa cụm tiếng Hàn.",
+        "suggestion": "라이쩌우성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[12] / blocks[20]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch và trộn chữ Latin có dấu với chữ Hán (CJK).",
+        "suggestion": "莱州省博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11] / blocks[19]",
+        "vi_text": "Chùa Linh Ứng Lai Châu",
+        "target_text": "Linh Ứng Lai Châu寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "莱州灵应寺"
+      }
+    ],
+    "van-hoa__lai-chau__ban-san-thang": [
+      {
+        "locale": "en",
+        "field": "headings[8] / blocks[16]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch giữa cụm tiếng Anh.",
+        "suggestion": "Lai Chau Provincial Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[16]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch và trộn chữ Latin có dấu với chữ Hán/Nhật (CJK).",
+        "suggestion": "ライチャウ省博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[17]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán/Nhật (CJK).",
+        "suggestion": "リンソン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[16]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch giữa cụm tiếng Hàn.",
+        "suggestion": "라이쩌우성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "description, headings[2..4], blocks[4..13]",
+        "vi_text": "người Giáy / văn hóa Giáy / Phở Giáy",
+        "target_text": "岱依族 / 岱依文化 / 岱依米粉",
+        "severity": "HIGH",
+        "error_type": "cultural_error",
+        "reason": "Dịch sai tên dân tộc 'Giáy' thành '岱依族' (dân tộc Tày) xuyên suốt toàn bài.",
+        "suggestion": "热的族 (hoặc 热依族) / 热的文化 / 热的米粉"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[16]",
+        "vi_text": "Bảo tàng tỉnh Lai Châu",
+        "target_text": "tỉnh Lai Châu博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'tỉnh' chưa dịch và trộn chữ Latin có dấu với chữ Hán (CJK).",
+        "suggestion": "莱州省博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[17]",
+        "vi_text": "Chùa Linh Sơn",
+        "target_text": "Linh Sơn寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "灵山寺"
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "batch": 18,
+  "part": "a",
+  "articles": {
+    "van-hoa__hung-yen__den-phu-ung": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "Là quần thể di tích hoành tráng thờ Điện súy Thượng tướng quân Phạm Ngũ Lão...",
+        "target_text": "It is a grand complex of relics dedicated to Điện súy Thượng tướng quân Phạm Ngũ Lão...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Danh hiệu tiếng Việt 'Điện súy Thượng tướng quân' bị để nguyên giữa câu tiếng Anh.",
+        "suggestion": "Dịch sang tiếng Anh, ví dụ 'Commander-in-Chief Grand General Phạm Ngũ Lão'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[4]",
+        "vi_text": "Thượng tướng quân Phạm Ngũ Lão (1255 – 1320)... kháng chiến chống quân Nguyên – Mông thế kỷ XIII",
+        "target_text": "Thượng tướng quân Phạm Ngũ Lão (1255 – 1320)... resistance war against the Nguyên – Mông invaders",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Chức danh 'Thượng tướng quân' và tên lịch sử 'Nguyên – Mông' bị sót nguyên tiếng Việt.",
+        "suggestion": "Dịch thành 'Grand General Phạm Ngũ Lão' và 'Yuan-Mongol invaders'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[6]",
+        "vi_text": "5 gian Tiền tế rộng rãi và tòa Hậu cung được làm theo kiểu \"chồng diêm hai tầng tám mái\".",
+        "target_text": "spacious 5-bay Tiền tế and a Hậu cung built in the \"chồng diêm two-story eight-roof\" style.",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Các thuật ngữ kiến trúc 'Tiền tế', 'Hậu cung', 'chồng diêm' để nguyên tiếng Việt không kèm giải thích.",
+        "suggestion": "Dịch hoặc chú thích rõ: 'Front Ceremonial Hall (Tiền tế)', 'Rear Sanctuary (Hậu cung)', 'tiered'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "nhiều nghi thức cổ như: tế đại quan, rước kiệu... trò chơi dân gian... như vật cù, múa rồng...",
+        "target_text": "many ancient rituals such as: tế đại quan... folk games... such as vật cù, dragon dance...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ nghi lễ 'tế đại quan' và trò chơi 'vật cù' bị bỏ nguyên tiếng Việt giữa câu tiếng Anh.",
+        "suggestion": "Dịch hoặc giải thích ngắn gọn (ví dụ 'grand mandarin ritual', 'traditional ball-wrestling game (vật cù)')."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "các trò chơi dân gian mang đậm tinh thần thượng võ... như vật cù, múa rồng...",
+        "target_text": "尚武精神を色濃く持つ民俗ゲーム（玉蹴り、龍舞など）が行われます。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_mistranslation",
+        "reason": "'vật cù' là trò chơi vật/cướp cầu gỗ truyền thống, dịch thành '玉蹴り' (đá bóng) là sai bản chất.",
+        "suggestion": "Dịch sát nghĩa là '球奪い相撲（ヴァット・クー）' hoặc giải thích là trò chơi vật cầu truyền thống."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "thờ Điện súy Thượng tướng quân Phạm Ngũ Lão",
+        "target_text": "전위상장군 팜응우라오를 모시는 웅장한 유적군으로",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Điện súy' (殿帥) bị dịch nhầm thành '전위' (tiền vệ / 前衛). Lỗi tương tự lặp lại ở blocks[4].",
+        "suggestion": "Sửa '전위상장군' thành '전수상장군' (殿帥上將軍)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "như vật cù, múa rồng...",
+        "target_text": "민속 놀이인 쭈 꾸(공 차기), 용춤 등이 펼쳐집니다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_mistranslation",
+        "reason": "'vật cù' bị phiên âm sai thành '쭈 꾸' và chú thích sai là '공 차기' (đá bóng).",
+        "suggestion": "Sửa thành '벗 꾸(전통 공 쟁탈 씨름)' cho đúng tinh thần thượng võ của trò chơi."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "thôn Phù Ủng (nay thuộc xã Phạm Ngũ Lão, huyện Ân Thi).",
+        "target_text": "扶拥村（今属恩施县范文老社）的神圣土地上。",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Tên xã 'Phạm Ngũ Lão' bị dịch sai thành '范文老社' (Phạm Văn Lão).",
+        "suggestion": "Sửa thành '范五老社'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "và lăng Quốc công Vũ Hồng Lượng được tạc hoàn toàn bằng đá xanh nguyên khối",
+        "target_text": "和国公武红利陵，后者完全由整块青石雕刻而成",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Tên nhân vật lịch sử 'Vũ Hồng Lượng' bị dịch sai thành '武红利' (Vũ Hồng Lợi).",
+        "suggestion": "Sửa thành '武红亮陵'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "như vật cù, múa rồng...",
+        "target_text": "民间游戏，如：推球、舞龙等。",
+        "severity": "MEDIUM",
+        "error_type": "cultural_mistranslation",
+        "reason": "'vật cù' là trò chơi vật/cướp cầu gỗ, dịch là '推球' (đẩy bóng) không đúng nghĩa.",
+        "suggestion": "Dịch thành '抢球' hoặc '传统摔跤抢球'."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "thờ Điện súy Thượng tướng quân Phạm Ngũ Lão",
+        "target_text": "dédié au général Điện súy Thượng tướng quân Phạm Ngũ Lão",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Danh hiệu tiếng Việt 'Điện súy Thượng tướng quân' bị giữ nguyên giữa câu tiếng Pháp.",
+        "suggestion": "Dịch sang tiếng Pháp, ví dụ 'au grand général Phạm Ngũ Lão'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Thượng tướng quân Phạm Ngũ Lão... chống quân Nguyên – Mông thế kỷ XIII",
+        "target_text": "le Thượng tướng quân Phạm Ngũ Lão... contre les armées Nguyên – Mông au XIIIe siècle",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Chức danh 'Thượng tướng quân' và tên 'Nguyên – Mông' bị để nguyên tiếng Việt.",
+        "suggestion": "Dịch thành 'grand général Phạm Ngũ Lão' và 'armées Yuan-Mongoles'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "tế đại quan, rước kiệu Công chúa Tĩnh Huệ... như vật cù, múa rồng...",
+        "target_text": "le tế đại quan, la procession de la palanquin de la princesse Tĩnh Huệ... comme le vật cù",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Pháp ('palanquin' là giống đực, dùng 'la palanquin' là sai); đồng thời sót 'tế đại quan', 'vật cù'.",
+        "suggestion": "Sửa thành 'du palanquin' và dịch/giải thích 'tế đại quan', 'vật cù'."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "thờ Điện súy Thượng tướng quân Phạm Ngũ Lão",
+        "target_text": "der dem General Điện súy Thượng tướng quân Phạm Ngũ Lão gewidmet ist",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Danh hiệu 'Điện súy Thượng tướng quân' bị để nguyên tiếng Việt giữa câu tiếng Đức.",
+        "suggestion": "Dịch sang tiếng Đức, ví dụ 'dem Oberbefehlshaber General Phạm Ngũ Lão'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "Thượng tướng quân Phạm Ngũ Lão... chống quân Nguyên – Mông thế kỷ XIII",
+        "target_text": "dem Thượng tướng quân Phạm Ngũ Lão... gegen die Nguyên-Mông-Armeen im 13. Jahrhundert",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Chức danh 'Thượng tướng quân' và tên 'Nguyên-Mông' bị để nguyên tiếng Việt.",
+        "suggestion": "Dịch thành 'Großgeneral Phạm Ngũ Lão' và 'Yuan-Mongolen-Armeen'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "như: tế đại quan... như vật cù, múa rồng...",
+        "target_text": "wie: tế đại quan... wie vật cù, Drachentanz...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ 'tế đại quan' và 'vật cù' bị để nguyên tiếng Việt không giải thích.",
+        "suggestion": "Dịch hoặc chú thích nghĩa tiếng Đức cho 'tế đại quan' và 'vật cù'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "như: tế đại quan... như vật cù, múa rồng...",
+        "target_text": "como: la ceremonia de tế đại quan... como el vật cù, la danza del dragón...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ 'tế đại quan' và 'vật cù' bị để nguyên tiếng Việt không giải thích.",
+        "suggestion": "Dịch hoặc chú thích ngắn gọn sang tiếng Tây Ban Nha."
+      }
+    ],
+    "van-hoa__hung-yen__den-thien-hau": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "phụng thờ Bà Lâm Tức Mặc (Thần Biển).",
+        "target_text": "바람직묵(림묵낭, 해신)을 모시고 있습니다.",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Tên 'Bà Lâm Tức Mặc' bị dịch/phiên âm lỗi thành '바람직묵' ('바람' nghĩa là gió).",
+        "suggestion": "Sửa thành '임묵낭(림묵낭, 해신)' hoặc '임즉묵 여사(해신)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "Trước cửa đền là đôi nghê đá hoa cương cổ kính",
+        "target_text": "사원 앞에는 고대 화강암 석조 네오가 삼관문 양쪽을 지키고 서 있으며",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'nghê đá' bị phiên âm sai thành '네오' (Neo).",
+        "suggestion": "Dịch là '석조 응에(전설의 사자상)' hoặc '화강암 사자상'."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "phụng thờ Bà Lâm Tức Mặc (Thần Biển).",
+        "target_text": "dedicado a Ba Lam Tuc Mac (la Diosa del Mar).",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Danh xưng 'Bà' bị để nguyên thành 'Ba' trước tên riêng trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'la Dama Lam Tuc Mac' hoặc 'la Señora Lam Tuc Mac'."
+      }
+    ],
+    "van-hoa__hung-yen__den-tien-la": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "đánh đuổi quân Đông Hán do Thái thú Tô Định cầm đầu.",
+        "target_text": "太守ス・ディンを首領とする東漢軍を撃退する功績を挙げました。",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Tên Thái thú Tô Định bị phiên âm sai thành 'ス・ディン' (Su Định).",
+        "suggestion": "Sửa thành '蘇定（ト・ディン）'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "tứ linh (Long - Lân - Quy - Phượng) đan xen với tứ quý (Tùng - Trúc - Cúc - Mai)",
+        "target_text": "사룡(용-린-귀-봉)과 사계(송-죽-국-매)가 조화롭게 얽힌 부조 주제로",
+        "severity": "MEDIUM",
+        "error_type": "cultural_mistranslation",
+        "reason": "'tứ linh' (四靈) bị dịch nhầm thành '사룡' (Tứ Long / 四龍).",
+        "suggestion": "Sửa '사룡' thành '사령(四靈)'."
+      },
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "đền Tiên La thờ Đông Nhung Đại Tướng Quân Vũ Thị Thục.",
+        "target_text": "le temple de Tiên La est dédié au Đông Nhung Đại Tướng Quân Vũ Thị Thục.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Danh hiệu tiếng Việt 'Đông Nhung Đại Tướng Quân' bị để nguyên giữa câu tiếng Pháp; lỗi tương tự ở blocks[4] với 'Bát Nạn Tướng Quân'.",
+        "suggestion": "Dịch sang tiếng Pháp (ví dụ 'à la Grande Générale Đông Nhung Vũ Thị Thục')."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "kiểu \"Tiền nhất – Hậu đinh\"... Tam quan ngoại, Tam quan nội, Tiền tế, Trung tế và Hậu cung.",
+        "target_text": "modèle « Tiền nhất – Hậu đinh »... Tam quan ngoại, Tam quan nội, Tiền tế, Trung tế et Hậu cung.",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Hàng loạt thuật ngữ kiến trúc để nguyên tiếng Việt không chú thích trong blocks[5] và blocks[6].",
+        "suggestion": "Bổ sung giải thích tiếng Pháp cho các hạng mục kiến trúc."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "đền Tiên La thờ Đông Nhung Đại Tướng Quân Vũ Thị Thục.",
+        "target_text": "ist der Tiên La-Tempel dem Đông Nhung Đại Tướng Quân Vũ Thị Thục gewidmet.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Danh hiệu 'Đông Nhung Đại Tướng Quân' (và 'Bát Nạn Tướng Quân' ở blocks[4], blocks[6]) bị để nguyên tiếng Việt.",
+        "suggestion": "Dịch danh hiệu sang tiếng Đức kèm chú thích nếu cần."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "kiến trúc \"Tiền nhất – Hậu đinh\"",
+        "target_text": "destaca por su arquitectura \"Tien nhat – Hau...\"",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ kiến trúc 'Tiền nhất – Hậu đinh' bị để nguyên tiếng Việt không dịch ở description và blocks[5].",
+        "suggestion": "Dịch hoặc giải thích ngắn gọn (ví dụ 'Pabellón frontal en Nhất – Santuario en Đinh')."
+      }
+    ],
+    "van-hoa__hung-yen__dinh-nom": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Nơi đây nổi bật với kiến trúc chữ Quốc bề thế",
+        "target_text": "웅장한 国자형 건축, 정교한 철목 조각 예술",
+        "severity": "MEDIUM",
+        "error_type": "mixed_characters",
+        "reason": "Trộn chữ Hán giản thể '国' trực tiếp vào câu tiếng Hàn không có Hangul.",
+        "suggestion": "Sửa thành '국(国)자형 건축' hoặc '국자형 건축'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Đình Nôm là nơi tôn thờ Đức Thánh Tam Giang.",
+        "target_text": "딘놈은 딱타인땀장을 모시는 곳입니다.",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "'Đức Thánh Tam Giang' bị phiên âm sai thành '딱타인땀장' ('딱' không khớp 'Đức'; lặp lại ở description và blocks[5]).",
+        "suggestion": "Sửa thành '득타인땀장(땀장 성인)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "các bộ vì kèo \"chồng rường giá chiêng\", bức cốn, đầu dư",
+        "target_text": "\"총르엉자찌엉\" 구조의 트러스, 꼰, 다우 등은 옛 장인들이 수작업으로",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "'đầu dư' bị cắt mất chữ 'dư' thành '다우' và để nguyên phiên âm không giải thích.",
+        "suggestion": "Dịch nghĩa các bộ phận kiến trúc gỗ sang tiếng Hàn."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Đình Nôm (tên gọi chính thức là Đình Đại Đồng hay Đình Tam Giang)...",
+        "target_text": "Le Maison communale Nôm (officiellement appelé Đình Đại Đồng ou Đình Tam Giang)...",
+        "severity": "HIGH",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Pháp: 'Maison' là giống cái, không thể dùng 'Le Maison communale Nôm' (lỗi lặp lại 7 lần từ blocks[4] đến blocks[8]).",
+        "suggestion": "Sửa tất cả 'Le Maison communale Nôm' thành 'La Maison communale Nôm' (và 'appelée', 'située')."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "Đình Nôm (tên gọi chính thức là Đình Đại Đồng hay Đình Tam Giang)...",
+        "target_text": "El Casa comunal Nôm (cuyo nombre oficial es Đình Đại Đồng o Đình Tam Giang)...",
+        "severity": "HIGH",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Tây Ban Nha: 'Casa' là giống cái, không thể dùng 'El Casa comunal Nôm' (lỗi lặp lại 7 lần từ blocks[4] đến blocks[8]).",
+        "suggestion": "Sửa tất cả 'El Casa comunal Nôm' thành 'La Casa comunal Nôm'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "ngói mũi hài... bức cốn, đầu dư... cung cấm... hoành phi, câu đối",
+        "target_text": "tejas mũi hài... los paneles cốn y los extremos dư... cung cấm... los paneles hoành phi, los câu đối",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Nhiều từ tiếng Việt bị để nguyên giữa câu tiếng Tây Ban Nha không có giải thích (cùng 'giải vũ' ở blocks[6]).",
+        "suggestion": "Dịch sang tiếng Tây Ban Nha (như 'galerías laterales', 'cámara sagrada', 'tablillas horizontales y pareados')."
+      }
+    ],
+    "van-hoa__hung-yen__ho-ban-nguyet": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "như Văn Miếu Xích Đằng, Đền Mẫu, Chùa Hiến, Đền Thiên Hậu",
+        "target_text": "반미에우 식당, 덴 마우, 쭈아 히엔, 덴 티엔 허우 등 유명한 역사·문화 유적",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Xích Đằng' bị phiên âm thành '식당' — trong tiếng Hàn '식당' có nghĩa là 'nhà hàng / quán ăn', gây hiểu nhầm nghiêm trọng.",
+        "suggestion": "Sửa thành '씩당 문묘' (như ở headings) hoặc '반미에우 씩당'."
+      }
+    ]
+  }
+}
