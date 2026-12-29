@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | số 362 phố Kim Mã, phường Giảng Võ, thành phố Hà Nội | 하노이시 자잉보坊 낌마 거리 362번지 | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn (Hán lẫn Hàn). **→ Gợi ý:** 하노이시 자잉보동 낌마 거리 362번지 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[4]` | số 362 phố Kim Mã, phường Giảng Võ, thành phố Hà Nội | 하노이시 자잉보坊 낌마 거리 362번지 | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn (Hán lẫn Hàn). | 하노이시 자잉보동 낌마 거리 362번지 |

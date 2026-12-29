@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `blocks[7]` | Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy. | The predecessor of the War Remnants Museum was the House for Display of American-Ngụy Crimes. | `untranslated_term` | Sót từ tiếng Việt có dấu 'Ngụy' giữa câu tiếng Anh, gây khó hiểu cho người đọc quốc tế. **→ Gợi ý:** The predecessor of the War Remnants Museum was the Exhibition House of US and Puppet Regime Crimes. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | số 28 Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh. | 호치민시 쑤언호아동 보반떤街 28번지에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '街' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn. **→ Gợi ý:** 호치민시 쑤언호아동 보반떤 거리 28번지에 위치해 있습니다. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `blocks[7]` | Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy. | The predecessor of the War Remnants Museum was the House for Display of American-Ngụy Crimes. | `untranslated_term` | Sót từ tiếng Việt có dấu 'Ngụy' giữa câu tiếng Anh, gây khó hiểu cho người đọc quốc tế. | The predecessor of the War Remnants Museum was the Exhibition House of US and Puppet Regime Crimes. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | số 28 Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh. | 호치민시 쑤언호아동 보반떤街 28번지에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '街' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn. | 호치민시 쑤언호아동 보반떤 거리 28번지에 위치해 있습니다. |

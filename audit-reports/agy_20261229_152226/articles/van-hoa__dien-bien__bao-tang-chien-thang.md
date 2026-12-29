@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[7]` | chiếc mũ lưới ngụy trang của người chiến sĩ Điện Biên | ディエンビエンの兵士の camouflage net 帽子 | `untranslated_fragment` | Để sót cụm tiếng Anh 'camouflage net' chưa dịch trong câu tiếng Nhật. **→ Gợi ý:** ディエンビエンの兵士の迷彩ネット付き帽子 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[7]` | chiếc mũ lưới ngụy trang của người chiến sĩ Điện Biên | ディエンビエンの兵士の camouflage net 帽子 | `untranslated_fragment` | Để sót cụm tiếng Anh 'camouflage net' chưa dịch trong câu tiếng Nhật. | ディエンビエンの兵士の迷彩ネット付き帽子 |

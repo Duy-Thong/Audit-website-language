@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[11]` | không gian tu học được duy trì qua nhiều thế hệ | 以及历经多代 maintained 的修行空间 | `unnatural_phrasing` | Sót từ tiếng Anh 'maintained' trong câu tiếng Trung. **→ Gợi ý:** 以及历经多代延续至今的修行空间 |
-| `de` | 🟡 MEDIUM | `description` | Tịnh xá Ngọc Giang là chốn tu học an yên | ist die Buddhistisches Kloster Ngọc Giang ein friedlicher Ort | `unnatural_phrasing` | Sai giống ngữ pháp tiếng Đức: 'die Buddhistisches Kloster'. **→ Gợi ý:** ist das Buddhistische Kloster Ngọc Giang ein friedlicher Ort |
-| `ko` | 🟡 MEDIUM | `blocks[7]` | do Nhị Tổ Giác Chánh và Trưởng lão Giác Như dẫn đoàn | 이조 각찐과 장로 각니가 이끄는 유랑 승단이 | `mistranslated` | Phiên âm sai pháp danh Giác Chánh (각찐) và Giác Như (각니). **→ Gợi ý:** 이조 각짜인(Giác Chánh)과 장로 각녀(Giác Như)가 이끄는 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[11]` | không gian tu học được duy trì qua nhiều thế hệ | 以及历经多代 maintained 的修行空间 | `unnatural_phrasing` | Sót từ tiếng Anh 'maintained' trong câu tiếng Trung. | 以及历经多代延续至今的修行空间 |
+| `de` | 🟡 MEDIUM | `description` | Tịnh xá Ngọc Giang là chốn tu học an yên | ist die Buddhistisches Kloster Ngọc Giang ein friedlicher Ort | `unnatural_phrasing` | Sai giống ngữ pháp tiếng Đức: 'die Buddhistisches Kloster'. | ist das Buddhistische Kloster Ngọc Giang ein friedlicher Ort |
+| `ko` | 🟡 MEDIUM | `blocks[7]` | do Nhị Tổ Giác Chánh và Trưởng lão Giác Như dẫn đoàn | 이조 각찐과 장로 각니가 이끄는 유랑 승단이 | `mistranslated` | Phiên âm sai pháp danh Giác Chánh (각찐) và Giác Như (각니). | 이조 각짜인(Giác Chánh)과 장로 각녀(Giác Như)가 이끄는 |

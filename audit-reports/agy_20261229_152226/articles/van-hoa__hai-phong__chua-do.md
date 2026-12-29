@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[8]` | lập thêm hai ngôi miếu bên cạnh chùa để thờ Ngài cùng các vị tướng lĩnh | ont construit deux temples supplémentaires à côté de la pagode pour vénérer Lui et ses généraux | `grammar_error` | Sai ngữ pháp tiếng Pháp khi đặt đại từ 'Lui' sau động từ 'vénérer'; phải dùng đại từ tân ngữ trực tiếp trước động từ. **→ Gợi ý:** pour le vénérer ainsi que ses généraux fidèles |
-| `fr` | 🟡 MEDIUM | `description` | Chùa Đỏ là điểm du lịch tâm linh nổi tiếng tại Hải Phòng | Le Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng | `grammar_error` | Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), dùng mạo từ 'Le' là sai ngữ pháp. **→ Gợi ý:** La Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng |
-| `ko` | 🔵 LOW | `headings[12]` | Chùa Dư Hàng | 즈하당 사원 | `wrong_proper_name` | Lỗi chính tả phiên âm tên riêng 'Dư Hàng' thành '즈하당' (thừa âm '다'). **→ Gợi ý:** 즈항 사원 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[8]` | lập thêm hai ngôi miếu bên cạnh chùa để thờ Ngài cùng các vị tướng lĩnh | ont construit deux temples supplémentaires à côté de la pagode pour vénérer Lui et ses généraux | `grammar_error` | Sai ngữ pháp tiếng Pháp khi đặt đại từ 'Lui' sau động từ 'vénérer'; phải dùng đại từ tân ngữ trực tiếp trước động từ. | pour le vénérer ainsi que ses généraux fidèles |
+| `fr` | 🟡 MEDIUM | `description` | Chùa Đỏ là điểm du lịch tâm linh nổi tiếng tại Hải Phòng | Le Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng | `grammar_error` | Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), dùng mạo từ 'Le' là sai ngữ pháp. | La Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng |
+| `ko` | 🔵 LOW | `headings[12]` | Chùa Dư Hàng | 즈하당 사원 | `wrong_proper_name` | Lỗi chính tả phiên âm tên riêng 'Dư Hàng' thành '즈하당' (thừa âm '다'). | 즈항 사원 |

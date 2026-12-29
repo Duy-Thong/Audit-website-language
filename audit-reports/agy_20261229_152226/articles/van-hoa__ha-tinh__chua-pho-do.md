@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title, h1, headings[0], blocks` | Chùa Phổ Độ | 포득사 | `wrong_name` | Dịch sai âm Hán-Hàn tên chùa: '포득사' nghĩa là Phổ Đức Tự, trong khi 'Phổ Độ' là '포도사'. **→ Gợi ý:** Sửa '포득사' thành '포도사' trên toàn bài. |
-| `ja` | 🟡 MEDIUM | `headings[11], blocks[21]` | Chùa Thanh Quang | タインヴァン寺 | `wrong_name` | Phiên âm sai 'Thanh Quang' thành 'タインヴァン' (Thanh Vân). **→ Gợi ý:** Sửa thành 'タインクアン寺' hoặc '清光寺'. |
-| `ja` | 🟡 MEDIUM | `headings[13], blocks[23]` | Chùa Kim Quang | 金光学寺 | `wrong_name` | Thêm thừa chữ '学' vào tên chùa 'Kim Quang'. **→ Gợi ý:** Sửa thành '金光寺'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title, h1, headings[0], blocks` | Chùa Phổ Độ | 포득사 | `wrong_name` | Dịch sai âm Hán-Hàn tên chùa: '포득사' nghĩa là Phổ Đức Tự, trong khi 'Phổ Độ' là '포도사'. | Sửa '포득사' thành '포도사' trên toàn bài. |
+| `ja` | 🟡 MEDIUM | `headings[11], blocks[21]` | Chùa Thanh Quang | タインヴァン寺 | `wrong_name` | Phiên âm sai 'Thanh Quang' thành 'タインヴァン' (Thanh Vân). | Sửa thành 'タインクアン寺' hoặc '清光寺'. |
+| `ja` | 🟡 MEDIUM | `headings[13], blocks[23]` | Chùa Kim Quang | 金光学寺 | `wrong_name` | Thêm thừa chữ '学' vào tên chùa 'Kim Quang'. | Sửa thành '金光寺'. |

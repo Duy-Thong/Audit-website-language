@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `headings[14]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `wrong_name` | 'Tịnh Nghiêm' was mistransliterated as '뚜이응이엠' (Tuy Nghiem) instead of '정엄' or '띤응이엠' (also in blocks[21]). **→ Gợi ý:** 정엄 사찰 (또는 띤응이엠 사찰) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `headings[14]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `wrong_name` | 'Tịnh Nghiêm' was mistransliterated as '뚜이응이엠' (Tuy Nghiem) instead of '정엄' or '띤응이엠' (also in blocks[21]). | 정엄 사찰 (또는 띤응이엠 사찰) |

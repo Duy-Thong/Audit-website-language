@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🔵 LOW | `blocks[12]` | Bản Lồng được chính quyền nhân dân định hướng là điểm đến chiến lược của du lịch Điện Biên | バン・ロンは、2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ | `omission` | Bỏ sót chủ thể 'chính quyền nhân dân' (人民政府/地元当局) trong câu bị động. **→ Gợi ý:** バン・ロンは、地元当局によって2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🔵 LOW | `blocks[12]` | Bản Lồng được chính quyền nhân dân định hướng là điểm đến chiến lược của du lịch Điện Biên | バン・ロンは、2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ | `omission` | Bỏ sót chủ thể 'chính quyền nhân dân' (人民政府/地元当局) trong câu bị động. | バン・ロンは、地元当局によって2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ |

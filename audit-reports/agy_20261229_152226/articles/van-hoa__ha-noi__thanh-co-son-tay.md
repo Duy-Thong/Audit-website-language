@@ -19,11 +19,11 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `headings[9], blocks[17]` | Đình Thổ Tang | 土江亭 | `wrong_proper_name` | Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang). **→ Gợi ý:** Đổi thành '土唐亭' hoặc 'Thổ Tang亭'. |
-| `en` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm Village | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Anh 'cổ Đường Lâm Village'. **→ Gợi ý:** Đổi thành 'Đường Lâm Ancient Village'. |
-| `ja` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép trực tiếp với hậu tố tiếng Nhật '村'. **→ Gợi ý:** Đổi thành 'ドゥオンラム古村' hoặc 'Đường Lâm古村'. |
-| `ko` | 🟡 MEDIUM | `blocks[4]` | phường Sơn Tây, thành phố Hà Nội | 하노이시 선떠이坊에 위치해 있습니다. | `mixed_script` | Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul). **→ Gợi ý:** Thay '선떠이坊' bằng '선떠이방' hoặc '선떠이동'. |
-| `ko` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm 마을 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Hàn. **→ Gợi ý:** Đổi thành '드엉럼 고대 마을' hoặc 'Đường Lâm 고대 마을'. |
-| `zh` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép với chữ Hán '村'. **→ Gợi ý:** Đổi thành '唐林古村'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `headings[9], blocks[17]` | Đình Thổ Tang | 土江亭 | `wrong_proper_name` | Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang). | Đổi thành '土唐亭' hoặc 'Thổ Tang亭'. |
+| `en` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm Village | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Anh 'cổ Đường Lâm Village'. | Đổi thành 'Đường Lâm Ancient Village'. |
+| `ja` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép trực tiếp với hậu tố tiếng Nhật '村'. | Đổi thành 'ドゥオンラム古村' hoặc 'Đường Lâm古村'. |
+| `ko` | 🟡 MEDIUM | `blocks[4]` | phường Sơn Tây, thành phố Hà Nội | 하노이시 선떠이坊에 위치해 있습니다. | `mixed_script` | Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul). | Thay '선떠이坊' bằng '선떠이방' hoặc '선떠이동'. |
+| `ko` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm 마을 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Hàn. | Đổi thành '드엉럼 고대 마을' hoặc 'Đường Lâm 고대 마을'. |
+| `zh` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép với chữ Hán '村'. | Đổi thành '唐林古村'. |

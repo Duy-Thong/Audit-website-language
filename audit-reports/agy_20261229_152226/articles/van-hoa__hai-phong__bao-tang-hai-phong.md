@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[13]` | Đây là một trong những điểm đến văn hóa, lịch sử đáng chú ý | ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的 destinations の一つです。 | `untranslated_word` | Sót từ tiếng Anh 'destinations' chưa dịch trong câu tiếng Nhật. **→ Gợi ý:** ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的観光地の一つです。 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[13]` | Đây là một trong những điểm đến văn hóa, lịch sử đáng chú ý | ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的 destinations の一つです。 | `untranslated_word` | Sót từ tiếng Anh 'destinations' chưa dịch trong câu tiếng Nhật. | ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的観光地の一つです。 |

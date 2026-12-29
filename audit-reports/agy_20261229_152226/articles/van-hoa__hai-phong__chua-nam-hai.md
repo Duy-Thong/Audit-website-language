@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5],blocks[13]` | phường Lê Chân | 레쩐 프엉 | `untranslated_word_in_sentence` | Đơn vị hành chính 'phường' bị phiên âm nguyên văn thành '프엉' trong câu tiếng Hàn thay vì dịch nghĩa. **→ Gợi ý:** Đổi '레쩐 프엉' thành '레쩐구' hoặc '레쩐 방'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5],blocks[13]` | phường Lê Chân | 레쩐 프엉 | `untranslated_word_in_sentence` | Đơn vị hành chính 'phường' bị phiên âm nguyên văn thành '프엉' trong câu tiếng Hàn thay vì dịch nghĩa. | Đổi '레쩐 프엉' thành '레쩐구' hoặc '레쩐 방'. |

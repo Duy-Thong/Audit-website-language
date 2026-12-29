@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `description` | Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV) | 多くの歴史資料によると、寺は世紀初頭頃に建てられました... | `omission` | Bị sót số thế kỷ '15' trong cụm '世紀初頭頃に' (chỉ ghi 'đầu thế kỷ'). **→ Gợi ý:** Bổ sung số 15 thành '15世紀初頭頃に'. |
-| `ja` | 🟠 HIGH | `headings[3], blocks[5], blocks[6], blocks[7], blocks[8], blocks[11]` | Hoàng hậu Bạch Ngọc | 白玉石皇后 | `wrong_person_name` | Dịch sai danh xưng 'Hoàng hậu Bạch Ngọc' thành '白玉石皇后' (thêm chữ '石' - đá). **→ Gợi ý:** Đổi thành '白玉皇后'. |
-| `zh` | 🟠 HIGH | `description` | Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV) | 据多种史料记载，该寺建于大约世纪初…… | `omission` | Bị sót số thế kỷ '15' trong cụm '大约世纪初'. **→ Gợi ý:** Bổ sung số 15 thành '大约15世纪初'. |
-| `zh` | 🟠 HIGH | `headings[14], blocks[22]` | Chùa Hang | 香寺 | `wrong_proper_name` | Dịch nhầm 'Chùa Hang' thành '香寺' (Chùa Hương). **→ Gợi ý:** Đổi thành '洞寺' hoặc '岩寺'. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | với khoảng 60 cột gỗ mít | 약 60개의 미티 나무 기둥 | `mistranslation` | Chuyển âm từ tiếng Việt 'mít' thành '미티' không có nghĩa trong tiếng Hàn. **→ Gợi ý:** Dịch thành '잭프루트 나무 기둥' hoặc '바라밀 나무 기둥'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `description` | Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV) | 多くの歴史資料によると、寺は世紀初頭頃に建てられました... | `omission` | Bị sót số thế kỷ '15' trong cụm '世紀初頭頃に' (chỉ ghi 'đầu thế kỷ'). | Bổ sung số 15 thành '15世紀初頭頃に'. |
+| `ja` | 🟠 HIGH | `headings[3], blocks[5], blocks[6], blocks[7], blocks[8], blocks[11]` | Hoàng hậu Bạch Ngọc | 白玉石皇后 | `wrong_person_name` | Dịch sai danh xưng 'Hoàng hậu Bạch Ngọc' thành '白玉石皇后' (thêm chữ '石' - đá). | Đổi thành '白玉皇后'. |
+| `zh` | 🟠 HIGH | `description` | Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV) | 据多种史料记载，该寺建于大约世纪初…… | `omission` | Bị sót số thế kỷ '15' trong cụm '大约世纪初'. | Bổ sung số 15 thành '大约15世纪初'. |
+| `zh` | 🟠 HIGH | `headings[14], blocks[22]` | Chùa Hang | 香寺 | `wrong_proper_name` | Dịch nhầm 'Chùa Hang' thành '香寺' (Chùa Hương). | Đổi thành '洞寺' hoặc '岩寺'. |
+| `ko` | 🟡 MEDIUM | `blocks[10]` | với khoảng 60 cột gỗ mít | 약 60개의 미티 나무 기둥 | `mistranslation` | Chuyển âm từ tiếng Việt 'mít' thành '미티' không có nghĩa trong tiếng Hàn. | Dịch thành '잭프루트 나무 기둥' hoặc '바라밀 나무 기둥'. |

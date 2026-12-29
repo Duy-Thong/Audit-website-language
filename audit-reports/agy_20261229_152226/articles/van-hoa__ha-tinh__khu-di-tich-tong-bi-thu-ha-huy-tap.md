@@ -19,11 +19,11 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[10]` | Chùa Cảm Sơn | 感応寺 | `wrong_proper_name` | Tên chùa 'Cảm Sơn' bị dịch nhầm thành '感応寺' (Cảm Ứng Tự) thay vì '感山寺'. **→ Gợi ý:** 感山寺 |
-| `ja` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 潮山寺 | `wrong_proper_name` | Chữ 'Triệu' (趙) bị dịch nhầm thành '潮' (Triều). **→ Gợi ý:** 趙山寺 |
-| `ko` | 🟡 MEDIUM | `headings[10]` | Chùa Cảm Sơn | 참선사 | `wrong_proper_name` | Tên 'Cảm Sơn' bị phiên âm/dịch sai thành '참선사' (Tham Thiền Tự). **→ Gợi ý:** 감산사 |
-| `ko` | 🟡 MEDIUM | `headings[11]` | Chùa Phổ Độ | 포득사 | `wrong_proper_name` | Tên 'Phổ Độ' bị dịch sai thành '포득사' (Phổ Đức Tự). **→ Gợi ý:** 포도사 |
-| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 사오 찌에우선 | `wrong_proper_name` | Từ '사오' đứng trước '찌에우선' vô nghĩa, sai tên chùa. **→ Gợi ý:** 찌에우선 사찰 |
-| `zh` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 潮山寺 | `wrong_proper_name` | Chữ 'Triệu' (赵) bị dịch nhầm thành '潮' (Triều). **→ Gợi ý:** 赵山寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[10]` | Chùa Cảm Sơn | 感応寺 | `wrong_proper_name` | Tên chùa 'Cảm Sơn' bị dịch nhầm thành '感応寺' (Cảm Ứng Tự) thay vì '感山寺'. | 感山寺 |
+| `ja` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 潮山寺 | `wrong_proper_name` | Chữ 'Triệu' (趙) bị dịch nhầm thành '潮' (Triều). | 趙山寺 |
+| `ko` | 🟡 MEDIUM | `headings[10]` | Chùa Cảm Sơn | 참선사 | `wrong_proper_name` | Tên 'Cảm Sơn' bị phiên âm/dịch sai thành '참선사' (Tham Thiền Tự). | 감산사 |
+| `ko` | 🟡 MEDIUM | `headings[11]` | Chùa Phổ Độ | 포득사 | `wrong_proper_name` | Tên 'Phổ Độ' bị dịch sai thành '포득사' (Phổ Đức Tự). | 포도사 |
+| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 사오 찌에우선 | `wrong_proper_name` | Từ '사오' đứng trước '찌에우선' vô nghĩa, sai tên chùa. | 찌에우선 사찰 |
+| `zh` | 🟡 MEDIUM | `headings[12]` | Chùa Triệu Sơn | 潮山寺 | `wrong_proper_name` | Chữ 'Triệu' (赵) bị dịch nhầm thành '潮' (Triều). | 赵山寺 |

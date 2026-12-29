@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title` | Đền Mẫu Ngọc Thanh - Cao Bằng \| Deep Culture | 응우옌 타인 모 사원 - 까오방 \| Deep Culture | `wrong_name` | Dịch sai tên riêng 'Ngọc Thanh' thành '응우옌 타인' (Nguyễn Thanh). **→ Gợi ý:** 응옥 타인 성모 사원 - 까오방 \| Deep Culture |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title` | Đền Mẫu Ngọc Thanh - Cao Bằng \| Deep Culture | 응우옌 타인 모 사원 - 까오방 \| Deep Culture | `wrong_name` | Dịch sai tên riêng 'Ngọc Thanh' thành '응우옌 타인' (Nguyễn Thanh). | 응옥 타인 성모 사원 - 까오방 \| Deep Culture |

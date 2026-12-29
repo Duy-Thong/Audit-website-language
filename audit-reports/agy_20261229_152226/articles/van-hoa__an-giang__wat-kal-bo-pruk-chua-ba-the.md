@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `blocks[7]` | chỉ là một công trình đơn sơ với mái lá và vách tranh | nur ein einfaches Bauwerk mit Blätterdach und Wänden aus bemalter Leinwand | `mistranslated` | Dịch nhầm 'vách tranh' (cỏ tranh) thành tường bằng vải vẽ tranh. **→ Gợi ý:** mit Blätterdach und Stroh-/Bambuswänden |
-| `fr` | 🟡 MEDIUM | `blocks[7]` | chỉ là một công trình đơn sơ với mái lá và vách tranh | un édifice simple avec un toit de chaume et des cloisons en toile | `mistranslated` | Dịch nhầm 'vách tranh' thành 'cloisons en toile' (vách vải). **→ Gợi ý:** un toit de chaume et des cloisons en torchis ou en bambou |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟠 HIGH | `blocks[7]` | chỉ là một công trình đơn sơ với mái lá và vách tranh | nur ein einfaches Bauwerk mit Blätterdach und Wänden aus bemalter Leinwand | `mistranslated` | Dịch nhầm 'vách tranh' (cỏ tranh) thành tường bằng vải vẽ tranh. | mit Blätterdach und Stroh-/Bambuswänden |
+| `fr` | 🟡 MEDIUM | `blocks[7]` | chỉ là một công trình đơn sơ với mái lá và vách tranh | un édifice simple avec un toit de chaume et des cloisons en toile | `mistranslated` | Dịch nhầm 'vách tranh' thành 'cloisons en toile' (vách vải). | un toit de chaume et des cloisons en torchis ou en bambou |

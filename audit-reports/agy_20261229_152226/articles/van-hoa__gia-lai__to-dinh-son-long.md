@@ -19,13 +19,13 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi Tower | `untranslated_word` | Dịch sót chữ 'đôi' trong 'Tháp đôi', tạo thành tên lai ghép lỗi 'đôi Tower'. **→ Gợi ý:** Twin Towers |
-| `ja` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi塔 | `mixed_script` | Dịch sót chữ 'đôi' viết thường bằng chữ Latin ghép với chữ Hán '塔'. **→ Gợi ý:** 双塔 |
-| `ko` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi 탑 | `mixed_script` | Dịch sót chữ 'đôi' bằng chữ Latin có dấu ghép với Hangul '탑'. **→ Gợi ý:** 쌍탑 |
-| `zh` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi塔 | `mixed_script` | Dịch sót chữ 'đôi' bằng chữ Latin có dấu ghép với chữ Hán '塔'. **→ Gợi ý:** 双塔 |
-| `en` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông Cathedral | `mistranslation` | 'Nhà thờ Lòng Sông' là nhà thờ / tiểu chủng viện, không phải nhà thờ chính tòa (Cathedral). **→ Gợi ý:** Lòng Sông Church |
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông大聖堂 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch nâng cấp sai thành '大聖堂' (nhà thờ chính tòa). **→ Gợi ý:** ロンソン教会 |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông 대성당 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch sai thành '대성당' (nhà thờ chính tòa). **→ Gợi ý:** 롱송 성당 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông大教堂 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch sai thành '大教堂' (nhà thờ chính tòa / đại giáo đường). **→ Gợi ý:** 泷江教堂 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi Tower | `untranslated_word` | Dịch sót chữ 'đôi' trong 'Tháp đôi', tạo thành tên lai ghép lỗi 'đôi Tower'. | Twin Towers |
+| `ja` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi塔 | `mixed_script` | Dịch sót chữ 'đôi' viết thường bằng chữ Latin ghép với chữ Hán '塔'. | 双塔 |
+| `ko` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi 탑 | `mixed_script` | Dịch sót chữ 'đôi' bằng chữ Latin có dấu ghép với Hangul '탑'. | 쌍탑 |
+| `zh` | 🟠 HIGH | `headings[9], blocks[16]` | Tháp đôi | đôi塔 | `mixed_script` | Dịch sót chữ 'đôi' bằng chữ Latin có dấu ghép với chữ Hán '塔'. | 双塔 |
+| `en` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông Cathedral | `mistranslation` | 'Nhà thờ Lòng Sông' là nhà thờ / tiểu chủng viện, không phải nhà thờ chính tòa (Cathedral). | Lòng Sông Church |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông大聖堂 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch nâng cấp sai thành '大聖堂' (nhà thờ chính tòa). | ロンソン教会 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông 대성당 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch sai thành '대성당' (nhà thờ chính tòa). | 롱송 성당 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Nhà thờ Lòng Sông | Lòng Sông大教堂 | `mistranslation` | 'Nhà thờ Lòng Sông' bị dịch sai thành '大教堂' (nhà thờ chính tòa / đại giáo đường). | 泷江教堂 |

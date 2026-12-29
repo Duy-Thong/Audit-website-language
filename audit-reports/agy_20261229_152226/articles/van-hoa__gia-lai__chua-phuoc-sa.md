@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🔵 LOW | `blocks[4]` | ngôi chùa Phật Lồi bên biển Nhơn Lý | 년리 바다 옆 프억사, 불이(佛露) 사원 | `typo_transliteration` | Chuyển âm "Phật Lồi" bị thiếu âm tiết "로" thành "불이" (không khớp với "불로이" ở thân bài). **→ Gợi ý:** 년리 바다 옆 프억사, 불로이(佛露) 사원 |
-| `ko` | 🔵 LOW | `headings[2]` | ngôi chùa Phật Lồi bên biển Nhơn Lý | 년리 바다 옆 프억사, 불이(佛露) 사원 | `typo_transliteration` | Chuyển âm "Phật Lồi" bị thiếu âm tiết "로" thành "불이" (không khớp với "불로이" ở thân bài). **→ Gợi ý:** 년리 바다 옆 프억사, 불로이(佛露) 사원 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🔵 LOW | `blocks[4]` | ngôi chùa Phật Lồi bên biển Nhơn Lý | 년리 바다 옆 프억사, 불이(佛露) 사원 | `typo_transliteration` | Chuyển âm "Phật Lồi" bị thiếu âm tiết "로" thành "불이" (không khớp với "불로이" ở thân bài). | 년리 바다 옆 프억사, 불로이(佛露) 사원 |
+| `ko` | 🔵 LOW | `headings[2]` | ngôi chùa Phật Lồi bên biển Nhơn Lý | 년리 바다 옆 프억사, 불이(佛露) 사원 | `typo_transliteration` | Chuyển âm "Phật Lồi" bị thiếu âm tiết "로" thành "불이" (không khớp với "불로이" ở thân bài). | 년리 바다 옆 프억사, 불로이(佛露) 사원 |

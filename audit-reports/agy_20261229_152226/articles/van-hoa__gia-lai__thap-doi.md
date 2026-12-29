@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 | `mixed_script` | Lẫn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì viết Hangul '방'. **→ Gợi ý:** 자라이성 꾸이년방 |
-| `ko` | 🔵 LOW | `headings[13], blocks[19]` | Chùa Ông Nhiêu | 오 니에우 사원 | `wrong_place_name` | Từ 'Ông' bị phiên âm sai thành '오' (Ô/O) thay vì '옹' (Ông). **→ Gợi ý:** 옹니에우 사원 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 | `mixed_script` | Lẫn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì viết Hangul '방'. | 자라이성 꾸이년방 |
+| `ko` | 🔵 LOW | `headings[13], blocks[19]` | Chùa Ông Nhiêu | 오 니에우 사원 | `wrong_place_name` | Từ 'Ông' bị phiên âm sai thành '오' (Ô/O) thay vì '옹' (Ông). | 옹니에우 사원 |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🔵 LOW | `headings[13]` | Chùa Sắc Tứ Linh Thứu | 삭뜨린흐우 사찰 | `wrong_name` | 'Thứu' in 'Chùa Sắc Tứ Linh Thứu' is mistransliterated as '흐우' (Hữu) instead of '트우' (also in blocks[20]). **→ Gợi ý:** Change '삭뜨린흐우 사찰' to '삭뜨린트우 사찰'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🔵 LOW | `headings[13]` | Chùa Sắc Tứ Linh Thứu | 삭뜨린흐우 사찰 | `wrong_name` | 'Thứu' in 'Chùa Sắc Tứ Linh Thứu' is mistransliterated as '흐우' (Hữu) instead of '트우' (also in blocks[20]). | Change '삭뜨린흐우 사찰' to '삭뜨린트우 사찰'. |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[14]` | ngôi chùa là một điểm dừng chân để tìm hiểu thêm về đời sống Phật giáo | 이 사원은 불교 생활과 지역의 문화 경관을 더 알아볼 수 있는 들러리입니다. | `mistranslation` | Dịch 'điểm dừng chân' thành '들러리' (nghĩa là phù dâu/người làm nền), làm sai lệch hoàn toàn nghĩa câu. **→ Gợi ý:** Thay '들러리입니다' bằng '들러볼 만한 곳입니다' hoặc '방문지입니다'. |
-| `de` | 🔵 LOW | `blocks[11]` | Các khóa tu niệm Phật từng được tổ chức tại đây | Hier wurden bereitsNianfo-Retreats unter der Anleitung von Hòa thượng Thích Nguyên Huệ abgehalten | `typo` | Thiếu khoảng trắng giữa 'bereits' và 'Nianfo-Retreats'. **→ Gợi ý:** Sửa 'bereitsNianfo-Retreats' thành 'bereits Nianfo-Retreats'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[14]` | ngôi chùa là một điểm dừng chân để tìm hiểu thêm về đời sống Phật giáo | 이 사원은 불교 생활과 지역의 문화 경관을 더 알아볼 수 있는 들러리입니다. | `mistranslation` | Dịch 'điểm dừng chân' thành '들러리' (nghĩa là phù dâu/người làm nền), làm sai lệch hoàn toàn nghĩa câu. | Thay '들러리입니다' bằng '들러볼 만한 곳입니다' hoặc '방문지입니다'. |
+| `de` | 🔵 LOW | `blocks[11]` | Các khóa tu niệm Phật từng được tổ chức tại đây | Hier wurden bereitsNianfo-Retreats unter der Anleitung von Hòa thượng Thích Nguyên Huệ abgehalten | `typo` | Thiếu khoảng trắng giữa 'bereits' và 'Nianfo-Retreats'. | Sửa 'bereitsNianfo-Retreats' thành 'bereits Nianfo-Retreats'. |

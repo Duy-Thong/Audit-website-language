@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[8]` | xôi nếp nương, pa pỉnh tộp, thịt trâu gác bếp | 山地のもち米、パピンtộp、乾燥させた水牛肉 | `mixed_script` | Sót chữ tiếng Việt có dấu 'tộp' ghép trực tiếp vào katakana 'パピンtộp'. **→ Gợi ý:** 山地のもち米、パ・ピン・トップ、燻製の水牛肉 |
-| `fr` | 🔵 LOW | `headings[17], blocks[22]` | Tượng đài Kéo Pháo | Monument du Traction de Canon | `grammar` | Danh từ 'Traction' trong tiếng Pháp là giống cái (la traction), dùng 'du' là sai ngữ pháp. **→ Gợi ý:** Monument de la Traction de Canon |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[8]` | xôi nếp nương, pa pỉnh tộp, thịt trâu gác bếp | 山地のもち米、パピンtộp、乾燥させた水牛肉 | `mixed_script` | Sót chữ tiếng Việt có dấu 'tộp' ghép trực tiếp vào katakana 'パピンtộp'. | 山地のもち米、パ・ピン・トップ、燻製の水牛肉 |
+| `fr` | 🔵 LOW | `headings[17], blocks[22]` | Tượng đài Kéo Pháo | Monument du Traction de Canon | `grammar` | Danh từ 'Traction' trong tiếng Pháp là giống cái (la traction), dùng 'du' là sai ngữ pháp. | Monument de la Traction de Canon |

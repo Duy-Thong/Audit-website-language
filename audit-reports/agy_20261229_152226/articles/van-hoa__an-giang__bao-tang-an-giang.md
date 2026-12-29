@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[8]` | đáp ứng tốt nhu cầu nghiên cứu và học tập trực quan. | 연구와 시각적 학습的수요를 잘 충족시킵니다. | `unnatural_phrasing` | Lẫn ký tự chữ Hán '的' vào giữa câu tiếng Hàn. **→ Gợi ý:** 연구와 시각적 학습의 수요를 잘 충족시킵니다. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | giá trị lịch sử và nghệ thuật chế tác độc bản của quốc gia cổ Phù Nam. | 이들은 푸남 고국의 독창적인 역사적, 예술적 가치를 지닌 원형 유물입니다. | `mistranslated` | '푸남 고국' mang nghĩa 'quê hương Phù Nam' thay vì 'quốc gia cổ đại Phù Nam'. **→ Gợi ý:** 고대 국가 푸남의 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[8]` | đáp ứng tốt nhu cầu nghiên cứu và học tập trực quan. | 연구와 시각적 학습的수요를 잘 충족시킵니다. | `unnatural_phrasing` | Lẫn ký tự chữ Hán '的' vào giữa câu tiếng Hàn. | 연구와 시각적 학습의 수요를 잘 충족시킵니다. |
+| `ko` | 🟡 MEDIUM | `blocks[10]` | giá trị lịch sử và nghệ thuật chế tác độc bản của quốc gia cổ Phù Nam. | 이들은 푸남 고국의 독창적인 역사적, 예술적 가치를 지닌 원형 유물입니다. | `mistranslated` | '푸남 고국' mang nghĩa 'quê hương Phù Nam' thay vì 'quốc gia cổ đại Phù Nam'. | 고대 국가 푸남의 |

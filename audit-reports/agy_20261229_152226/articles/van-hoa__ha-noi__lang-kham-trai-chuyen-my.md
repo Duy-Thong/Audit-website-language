@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc Village | `untranslated_fragment` | Từ tiếng Việt 'lụa' (silk, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh. **→ Gợi ý:** Van Phuc Silk Village |
-| `ja` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc村 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. **→ Gợi ý:** ヴァンフック絹織物村 |
-| `ko` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc 마을 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trong tiêu đề tiếng Hàn. **→ Gợi ý:** 반푹 비단 마을 |
-| `zh` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc村 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. **→ Gợi ý:** 万福丝绸村 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc Village | `untranslated_fragment` | Từ tiếng Việt 'lụa' (silk, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh. | Van Phuc Silk Village |
+| `ja` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc村 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. | ヴァンフック絹織物村 |
+| `ko` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc 마을 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trong tiêu đề tiếng Hàn. | 반푹 비단 마을 |
+| `zh` | 🟡 MEDIUM | `headings[7], blocks[13]` | Làng lụa Vạn Phúc | lụa Vạn Phúc村 | `untranslated_fragment` | Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. | 万福丝绸村 |

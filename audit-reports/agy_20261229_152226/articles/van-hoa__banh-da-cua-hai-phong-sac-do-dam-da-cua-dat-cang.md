@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[15]` | rủ đi ăn bánh đa cua cùng nem cua bể | 게 국수와 바다게 완자를 함께 먹으러 데려가 | `cultural_term_error` | Dịch nhầm 'nem cua bể' thành '바다게 완자' (thịt viên cua biển). **→ Gợi ý:** 게 국수와 바다게 튀김만두(넴 꾸어 베)를 함께 먹으러 |
-| `ko` | 🟡 MEDIUM | `headings[4]` | Ký ức đô thị, kỷ lục và hành trình giữ nghề | 도시의 기억, 기록, 그리고 직업을 지키는 여정 | `unnatural_phrasing` | Dịch 'nghề' (nghề truyền thống) thành '직업' (việc làm). **→ Gợi ý:** 도시의 기억, 기록, 그리고 전통을 지키는 여정 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[15]` | rủ đi ăn bánh đa cua cùng nem cua bể | 게 국수와 바다게 완자를 함께 먹으러 데려가 | `cultural_term_error` | Dịch nhầm 'nem cua bể' thành '바다게 완자' (thịt viên cua biển). | 게 국수와 바다게 튀김만두(넴 꾸어 베)를 함께 먹으러 |
+| `ko` | 🟡 MEDIUM | `headings[4]` | Ký ức đô thị, kỷ lục và hành trình giữ nghề | 도시의 기억, 기록, 그리고 직업을 지키는 여정 | `unnatural_phrasing` | Dịch 'nghề' (nghề truyền thống) thành '직업' (việc làm). | 도시의 기억, 기록, 그리고 전통을 지키는 여정 |

@@ -19,13 +19,13 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[7]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅寺' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Sửa thành '竹林智徳禅院' hoặc 'チュックラム・チードゥック禅院'. |
-| `ja` | 🟡 MEDIUM | `headings[8]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[18]). **→ Gợi ý:** Sửa thành 'コーダム寺' hoặc '瞿曇寺'. |
-| `ja` | 🟡 MEDIUM | `headings[9]` | Chùa Pháp Hoa Long Thành | Pháp Hoa Long Thành寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[19]). **→ Gợi ý:** Sửa thành 'ロンタイン・ファップホア寺'. |
-| `ko` | 🟡 MEDIUM | `headings[14]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `mistranslation` | Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[24]). **→ Gợi ý:** Sửa thành '띤응이엠 사찰' hoặc '정엄사'. |
-| `zh` | 🟡 MEDIUM | `headings[7]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅院 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅院' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Dịch sang Hán tự '竹林智德禅院'. |
-| `zh` | 🟡 MEDIUM | `headings[8]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[18]). **→ Gợi ý:** Dịch sang Hán tự '瞿昙寺'. |
-| `zh` | 🟡 MEDIUM | `headings[9]` | Chùa Pháp Hoa Long Thành | Pháp Hoa Long Thành寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[19]). **→ Gợi ý:** Dịch sang Hán tự '法华龙城寺'. |
-| `zh` | 🔵 LOW | `blocks[5]` | Chùa Quốc Ân Khải Tường nằm tại khu vực ấp Đất Mới, xã Long Phước, tỉnh Đồng Nai . | 国恩启祥寺位于 同奈省隆福乡 新土村区域。 | `mistranslation` | Dịch nghĩa đen địa danh riêng 'ấp Đất Mới' thành '新土村' thay vì phiên âm, và thừa khoảng trắng. **→ Gợi ý:** Sửa thành '位于同奈省隆福乡达梅邑（Đất Mới）区域'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[7]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅寺' (cũng lặp lại ở blocks[17]). | Sửa thành '竹林智徳禅院' hoặc 'チュックラム・チードゥック禅院'. |
+| `ja` | 🟡 MEDIUM | `headings[8]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[18]). | Sửa thành 'コーダム寺' hoặc '瞿曇寺'. |
+| `ja` | 🟡 MEDIUM | `headings[9]` | Chùa Pháp Hoa Long Thành | Pháp Hoa Long Thành寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[19]). | Sửa thành 'ロンタイン・ファップホア寺'. |
+| `ko` | 🟡 MEDIUM | `headings[14]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `mistranslation` | Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[24]). | Sửa thành '띤응이엠 사찰' hoặc '정엄사'. |
+| `zh` | 🟡 MEDIUM | `headings[7]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅院 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅院' (cũng lặp lại ở blocks[17]). | Dịch sang Hán tự '竹林智德禅院'. |
+| `zh` | 🟡 MEDIUM | `headings[8]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[18]). | Dịch sang Hán tự '瞿昙寺'. |
+| `zh` | 🟡 MEDIUM | `headings[9]` | Chùa Pháp Hoa Long Thành | Pháp Hoa Long Thành寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[19]). | Dịch sang Hán tự '法华龙城寺'. |
+| `zh` | 🔵 LOW | `blocks[5]` | Chùa Quốc Ân Khải Tường nằm tại khu vực ấp Đất Mới, xã Long Phước, tỉnh Đồng Nai . | 国恩启祥寺位于 同奈省隆福乡 新土村区域。 | `mistranslation` | Dịch nghĩa đen địa danh riêng 'ấp Đất Mới' thành '新土村' thay vì phiên âm, và thừa khoảng trắng. | Sửa thành '位于同奈省隆福乡达梅邑（Đất Mới）区域'. |

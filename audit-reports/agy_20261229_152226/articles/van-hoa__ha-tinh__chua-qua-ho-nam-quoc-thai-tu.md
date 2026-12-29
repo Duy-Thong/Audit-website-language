@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `description, blocks[5]` | xã Đức Thọ, tỉnh Hà Tĩnh | 하띤성 득터社에 있으며 | `mixed_script` | Trộn chữ Hán '社' vào giữa văn bản tiếng Hàn (Hangul). **→ Gợi ý:** Sửa '득터社' thành '득터사' hoặc '득터면'. |
-| `zh` | 🟡 MEDIUM | `headings[12], blocks[22]` | Chùa Hang | 香寺 | `wrong_name` | Nhầm 'Chùa Hang' (洞寺) với 'Chùa Hương' (香寺). **→ Gợi ý:** Sửa thành '洞寺'. |
-| `ja` | 🔵 LOW | `headings[14], blocks[24]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Dùng '寺' (chùa Phật giáo) cho 'Đền' thay vì '廟' hoặc '祠'. **→ Gợi ý:** Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `description, blocks[5]` | xã Đức Thọ, tỉnh Hà Tĩnh | 하띤성 득터社에 있으며 | `mixed_script` | Trộn chữ Hán '社' vào giữa văn bản tiếng Hàn (Hangul). | Sửa '득터社' thành '득터사' hoặc '득터면'. |
+| `zh` | 🟡 MEDIUM | `headings[12], blocks[22]` | Chùa Hang | 香寺 | `wrong_name` | Nhầm 'Chùa Hang' (洞寺) với 'Chùa Hương' (香寺). | Sửa thành '洞寺'. |
+| `ja` | 🔵 LOW | `headings[14], blocks[24]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Dùng '寺' (chùa Phật giáo) cho 'Đền' thay vì '廟' hoặc '祠'. | Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'. |

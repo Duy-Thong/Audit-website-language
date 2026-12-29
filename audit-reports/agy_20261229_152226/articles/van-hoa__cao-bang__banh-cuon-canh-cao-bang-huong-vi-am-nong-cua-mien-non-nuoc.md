@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `headings[6]` | Bảo tồn bánh cuốn canh Cao Bằng | Cao Bằng 반쭈언까인 보존 | `mistranslated` | Lỗi chính tả tên món ăn: '반쭈언까인' thay vì '반꾸온까인'. **→ Gợi ý:** 까오방 반꾸온까인 보존 |
-| `zh` | 🔵 LOW | `headings[6]` | Bảo tồn bánh cuốn canh Cao Bằng | 保护高平汤粉卷 | `unnatural_phrasing` | Không nhất quán tên gọi món ăn trong bài. **→ Gợi ý:** 保护高平卷粉汤 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `headings[6]` | Bảo tồn bánh cuốn canh Cao Bằng | Cao Bằng 반쭈언까인 보존 | `mistranslated` | Lỗi chính tả tên món ăn: '반쭈언까인' thay vì '반꾸온까인'. | 까오방 반꾸온까인 보존 |
+| `zh` | 🔵 LOW | `headings[6]` | Bảo tồn bánh cuốn canh Cao Bằng | 保护高平汤粉卷 | `unnatural_phrasing` | Không nhất quán tên gọi món ăn trong bài. | 保护高平卷粉汤 |

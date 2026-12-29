@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng Museum | `partial_translation` | Chỉ dịch 'Bảo tàng' sang 'Museum', để sót danh từ chung 'Chiến thắng' chưa dịch. **→ Gợi ý:** Victory Museum |
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng博物館 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '博物館', để sót 'Chiến thắng' chưa dịch. **→ Gợi ý:** 戦勝博物館 |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng 박물관 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '박물관', để sót 'Chiến thắng' chưa dịch. **→ Gợi ý:** 전승 박물관 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng博物馆 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '博物馆', để sót 'Chiến thắng' chưa dịch. **→ Gợi ý:** 胜利博物馆 |
-| `ko` | 🔵 LOW | `blocks[5]` | thuộc phường Điện Biên Phủ, tỉnh Điện Biên | 디엔비엔 성 디엔비엔푸 시에 속한 | `wrong_place_name` | Dịch nhầm cấp hành chính 'phường Điện Biên Phủ' thành '디엔비엔푸 시' (thành phố Điện Biên Phủ). **→ Gợi ý:** 디엔비엔성 디엔비엔푸방에 속한 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng Museum | `partial_translation` | Chỉ dịch 'Bảo tàng' sang 'Museum', để sót danh từ chung 'Chiến thắng' chưa dịch. | Victory Museum |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng博物館 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '博物館', để sót 'Chiến thắng' chưa dịch. | 戦勝博物館 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng 박물관 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '박물관', để sót 'Chiến thắng' chưa dịch. | 전승 박물관 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng博物馆 | `partial_translation` | Chỉ dịch 'Bảo tàng' sang '博物馆', để sót 'Chiến thắng' chưa dịch. | 胜利博物馆 |
+| `ko` | 🔵 LOW | `blocks[5]` | thuộc phường Điện Biên Phủ, tỉnh Điện Biên | 디엔비엔 성 디엔비엔푸 시에 속한 | `wrong_place_name` | Dịch nhầm cấp hành chính 'phường Điện Biên Phủ' thành '디엔비엔푸 시' (thành phố Điện Biên Phủ). | 디엔비엔성 디엔비엔푸방에 속한 |

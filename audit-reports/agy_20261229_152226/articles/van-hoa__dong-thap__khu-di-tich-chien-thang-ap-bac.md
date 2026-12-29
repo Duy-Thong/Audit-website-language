@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[8]` | phong trào “Thi đua Ấp Bắc, giết giặc lập công” | “ thi đua Ấp Bắc，杀敌立功”运动 | `untranslated_term` | Để sót cụm tiếng Việt `thi đua Ấp Bắc` giữa câu tiếng Trung kèm khoảng trắng thừa. **→ Gợi ý:** Sửa thành `“学习Ấp Bắc，杀敌立功”竞赛运动`. |
-| `ja` | 🔵 LOW | `headings[3], blocks[6], blocks[7]` | Khoảng 200 tay súng | 約200人の銃士 | `mistranslation` | Dùng từ `銃士` (ngự lâm quân/musketeer) để dịch `tay súng` trong bối cảnh chiến tranh 1963. **→ Gợi ý:** Sửa thành `約200人の兵士` hoặc `約200人の戦闘員`. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[8]` | phong trào “Thi đua Ấp Bắc, giết giặc lập công” | “ thi đua Ấp Bắc，杀敌立功”运动 | `untranslated_term` | Để sót cụm tiếng Việt `thi đua Ấp Bắc` giữa câu tiếng Trung kèm khoảng trắng thừa. | Sửa thành `“学习Ấp Bắc，杀敌立功”竞赛运动`. |
+| `ja` | 🔵 LOW | `headings[3], blocks[6], blocks[7]` | Khoảng 200 tay súng | 約200人の銃士 | `mistranslation` | Dùng từ `銃士` (ngự lâm quân/musketeer) để dịch `tay súng` trong bối cảnh chiến tranh 1963. | Sửa thành `約200人の兵士` hoặc `約200人の戦闘員`. |

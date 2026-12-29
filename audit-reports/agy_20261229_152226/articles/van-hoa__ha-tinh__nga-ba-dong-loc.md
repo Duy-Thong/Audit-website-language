@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 第552大隊第4小隊の10人の女性青年突撃隊員の命が奪われました。 | `mistranslation` | 'Đại đội 552' (Company) bị dịch nhầm thành '第552大隊' (Tiểu đoàn 552). **→ Gợi ý:** 第552中隊第4小隊 |
-| `ko` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 552대대 4소대 소속 10명의 여성 청년돌격대원이 목숨을 잃었습니다. | `mistranslation` | 'Đại đội 552' (중대) bị dịch nhầm thành '552대대' (Tiểu đoàn 552). **→ Gợi ý:** 552중대 4소대 |
-| `zh` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 猛烈的轰炸夺去了552大队4小队10名女青年突击队员的生命。 | `mistranslation` | 'Đại đội 552' (连/中队) bị dịch nhầm thành '552大队' (Tiểu đoàn 552). **→ Gợi ý:** 552连4小队 |
-| `zh` | 🟠 HIGH | `headings[10]` | Chùa Hang | 香寺 | `wrong_proper_name` | 'Chùa Hang' bị dịch nhầm thành '香寺' (Chùa Hương). **→ Gợi ý:** 岩寺 |
-| `ja` | 🟡 MEDIUM | `blocks[5]` | là địa chỉ đỏ để tưởng niệm, giáo dục truyền thống | 民族の忘れられない年月について学ぶための赤い地址となっています。 | `foreign_word_leakage` | Dùng từ tiếng Trung '地址' (địa chỉ) không tự nhiên trong câu tiếng Nhật. **→ Gợi ý:** 民族の忘れられない年月について学ぶための赤い聖地となっています。 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 第552大隊第4小隊の10人の女性青年突撃隊員の命が奪われました。 | `mistranslation` | 'Đại đội 552' (Company) bị dịch nhầm thành '第552大隊' (Tiểu đoàn 552). | 第552中隊第4小隊 |
+| `ko` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 552대대 4소대 소속 10명의 여성 청년돌격대원이 목숨을 잃었습니다. | `mistranslation` | 'Đại đội 552' (중대) bị dịch nhầm thành '552대대' (Tiểu đoàn 552). | 552중대 4소대 |
+| `zh` | 🟠 HIGH | `blocks[11]` | 10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552. | 猛烈的轰炸夺去了552大队4小队10名女青年突击队员的生命。 | `mistranslation` | 'Đại đội 552' (连/中队) bị dịch nhầm thành '552大队' (Tiểu đoàn 552). | 552连4小队 |
+| `zh` | 🟠 HIGH | `headings[10]` | Chùa Hang | 香寺 | `wrong_proper_name` | 'Chùa Hang' bị dịch nhầm thành '香寺' (Chùa Hương). | 岩寺 |
+| `ja` | 🟡 MEDIUM | `blocks[5]` | là địa chỉ đỏ để tưởng niệm, giáo dục truyền thống | 民族の忘れられない年月について学ぶための赤い地址となっています。 | `foreign_word_leakage` | Dùng từ tiếng Trung '地址' (địa chỉ) không tự nhiên trong câu tiếng Nhật. | 民族の忘れられない年月について学ぶための赤い聖地となっています。 |

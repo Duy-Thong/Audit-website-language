@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[5]` | thuộc phường Đồ Sơn, thành phố Hải Phòng | 하이퐁시 도선坊에 속한 롱선산 정상에 자리하고 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn '도선坊에'. **→ Gợi ý:** 하이퐁시 도선동에 속한 롱선산 정상에 자리하고 있습니다. |
-| `en` | 🔵 LOW | `blocks[11]` | còn có nhà che hố khảo cổ và Chùa Tháp được xây dựng khang trang | includes a shelter for the archaeological pit and a spaciously built Chua Thap. | `untranslated_term` | Để sót 'Chua Thap' không dịch hoặc giải thích giữa câu tiếng Anh. **→ Gợi ý:** includes a shelter for the archaeological pit and a spaciously built Tower Pagoda (Chua Thap). |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[5]` | thuộc phường Đồ Sơn, thành phố Hải Phòng | 하이퐁시 도선坊에 속한 롱선산 정상에 자리하고 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn '도선坊에'. | 하이퐁시 도선동에 속한 롱선산 정상에 자리하고 있습니다. |
+| `en` | 🔵 LOW | `blocks[11]` | còn có nhà che hố khảo cổ và Chùa Tháp được xây dựng khang trang | includes a shelter for the archaeological pit and a spaciously built Chua Thap. | `untranslated_term` | Để sót 'Chua Thap' không dịch hoặc giải thích giữa câu tiếng Anh. | includes a shelter for the archaeological pit and a spaciously built Tower Pagoda (Chua Thap). |

@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title, h1` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `wrong_name` | Phiên âm sai tên chùa: "Tịnh" bị phiên âm thành "뚜이" (giống Tuy/Tùy) thay vì "띤" hoặc Hán-Hàn "정엄사". **→ Gợi ý:** 띤응이엠 사찰 (hoặc 정엄사) |
-| `ja` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** ヴィエンザック寺 / ダイフオック寺 |
-| `ko` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác 사찰 / Đại Phước 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. **→ Gợi ý:** 비엔자크 사원 / 다이프억 사원 |
-| `zh` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** 圆觉寺 / 大福寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title, h1` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `wrong_name` | Phiên âm sai tên chùa: "Tịnh" bị phiên âm thành "뚜이" (giống Tuy/Tùy) thay vì "띤" hoặc Hán-Hàn "정엄사". | 띤응이엠 사찰 (hoặc 정엄사) |
+| `ja` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | ヴィエンザック寺 / ダイフオック寺 |
+| `ko` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác 사찰 / Đại Phước 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. | 비엔자크 사원 / 다이프억 사원 |
+| `zh` | 🔵 LOW | `headings[7], headings[9]` | Chùa Viên Giác / Chùa Đại Phước | Viên Giác寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | 圆觉寺 / 大福寺 |

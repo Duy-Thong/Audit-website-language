@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `headings[5]` | Bảo Tàng Tỉnh Cao Bằng | Tỉnh Cao Bằng博物馆 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt chưa dịch ('Tỉnh Cao Bằng') với chữ Hán. **→ Gợi ý:** 高平省博物馆 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `headings[5]` | Bảo Tàng Tỉnh Cao Bằng | Tỉnh Cao Bằng博物馆 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt chưa dịch ('Tỉnh Cao Bằng') với chữ Hán. | 高平省博物馆 |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `headings[5]` | Đền Mẫu Ngọc Thanh | Mẫu Ngọc Thanh庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 玉清圣母祠 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `headings[5]` | Đền Mẫu Ngọc Thanh | Mẫu Ngọc Thanh庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 玉清圣母祠 |

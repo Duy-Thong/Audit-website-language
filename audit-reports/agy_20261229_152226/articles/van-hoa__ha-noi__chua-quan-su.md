@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | tọa lạc tại số 73 phố Quán Sứ, phường Cửa Nam, thành phố Hà Nội. | 하노이시 꾸아남坊 꽌스 거리 73번지에 자리하고 있습니다. | `mixed_script` | Trộn chữ Hán "坊" trực tiếp vào giữa câu tiếng Hàn. **→ Gợi ý:** 하노이시 꾸아남동 꽌스 거리 73번지에 자리하고 있습니다. |
-| `de` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) chưa dịch sang "Platz". **→ Gợi ý:** Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
-| `fr` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) chưa dịch sang "Place". **→ Gợi ý:** Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô |
-| `ja` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) dù đã dịch "広場". **→ Gợi ý:** バーディン広場 - 主席府 - ホー・チ・ミン廟 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[4]` | tọa lạc tại số 73 phố Quán Sứ, phường Cửa Nam, thành phố Hà Nội. | 하노이시 꾸아남坊 꽌스 거리 73번지에 자리하고 있습니다. | `mixed_script` | Trộn chữ Hán "坊" trực tiếp vào giữa câu tiếng Hàn. | 하노이시 꾸아남동 꽌스 거리 73번지에 자리하고 있습니다. |
+| `de` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) chưa dịch sang "Platz". | Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
+| `fr` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) chưa dịch sang "Place". | Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô |
+| `ja` | 🔵 LOW | `headings[11], blocks[20]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_word` | Sót chữ viết tắt tiếng Việt "QT" (Quảng trường) dù đã dịch "広場". | バーディン広場 - 主席府 - ホー・チ・ミン廟 |

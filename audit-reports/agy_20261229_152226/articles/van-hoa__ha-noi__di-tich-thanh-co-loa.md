@@ -19,19 +19,19 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục Village | `untranslated_term` | Cụm danh từ chung 'rối nước' (water puppetry) bị bỏ sót không dịch giữa cụm tiếng Anh. **→ Gợi ý:** Đào Thục Water Puppetry Village |
-| `es` | 🟠 HIGH | `blocks[4]` | của thời kỳ tiền – sơ sử Việt Nam. | del período protohistórico y protohistórico de Vietnam. | `mistranslation` | Dịch sai và lặp từ: 'tiền – sơ sử' bị dịch thành 'protohistórico y protohistórico' (thiếu 'prehistórico'). **→ Gợi ý:** del período prehistórico y protohistórico de Vietnam. |
-| `ja` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村). **→ Gợi ý:** ダオトゥック水上人形劇の村 |
-| `ko` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục 마을 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với Hangul. **→ Gợi ý:** 다오툭 수상인형극 마을 |
-| `zh` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村). **→ Gợi ý:** 桃熟水上木偶村 |
-| `de` | 🟡 MEDIUM | `headings[9], blocks[16]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức. **→ Gợi ý:** Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
-| `ja` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh祠 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (祠). **→ Gợi ý:** クアンタイン寺 |
-| `ja` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã祠 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (祠). **→ Gợi ý:** 白馬殿 |
-| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) dù phía sau đã dịch là '広場'. **→ Gợi ý:** バーディン広場 - 主席府 - ホー・チ・ミン廟 |
-| `ko` | 🟡 MEDIUM | `blocks[4]` | thuộc xã Đông Anh, thành phố Hà Nội. | 하노이시 동아인社에 위치합니다. | `mixed_script` | Trộn chữ Hán '社' vào giữa câu tiếng Hàn (Hán lẫn Hàn). **→ Gợi ý:** 하노이시 동아인면에 위치합니다. |
-| `ko` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh 사당 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với Hangul (사당). **→ Gợi ý:** 꽌타인 사원 |
-| `ko` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã 사당 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Hangul (사당). **→ Gợi ý:** 백마사 |
-| `zh` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (庙). **→ Gợi ý:** 真武观 |
-| `zh` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙). **→ Gợi ý:** 白马祠 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục Village | `untranslated_term` | Cụm danh từ chung 'rối nước' (water puppetry) bị bỏ sót không dịch giữa cụm tiếng Anh. | Đào Thục Water Puppetry Village |
+| `es` | 🟠 HIGH | `blocks[4]` | của thời kỳ tiền – sơ sử Việt Nam. | del período protohistórico y protohistórico de Vietnam. | `mistranslation` | Dịch sai và lặp từ: 'tiền – sơ sử' bị dịch thành 'protohistórico y protohistórico' (thiếu 'prehistórico'). | del período prehistórico y protohistórico de Vietnam. |
+| `ja` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村). | ダオトゥック水上人形劇の村 |
+| `ko` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục 마을 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với Hangul. | 다오툭 수상인형극 마을 |
+| `zh` | 🟠 HIGH | `headings[5], blocks[12]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `untranslated_term` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch và trộn chữ Latin có dấu với chữ Hán (村). | 桃熟水上木偶村 |
+| `de` | 🟡 MEDIUM | `headings[9], blocks[16]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) chưa dịch sang tiếng Đức. | Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
+| `ja` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh祠 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (祠). | クアンタイン寺 |
+| `ja` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã祠 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (祠). | 白馬殿 |
+| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) dù phía sau đã dịch là '広場'. | バーディン広場 - 主席府 - ホー・チ・ミン廟 |
+| `ko` | 🟡 MEDIUM | `blocks[4]` | thuộc xã Đông Anh, thành phố Hà Nội. | 하노이시 동아인社에 위치합니다. | `mixed_script` | Trộn chữ Hán '社' vào giữa câu tiếng Hàn (Hán lẫn Hàn). | 하노이시 동아인면에 위치합니다. |
+| `ko` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh 사당 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với Hangul (사당). | 꽌타인 사원 |
+| `ko` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã 사당 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Hangul (사당). | 백마사 |
+| `zh` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (庙). | 真武观 |
+| `zh` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙). | 白马祠 |

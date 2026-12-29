@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[5]` | khu vực xã An Thạnh Trung, huyện Chợ Mới cũ | 原新安市社安盛中社、新市县委地区 | `mistranslated` | Bịa thêm thông tin sai sự thật '新安市社' và '新市县委' không có trong bản gốc. **→ Gợi ý:** 原Chợ Mới县安盛中社地区 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[5]` | khu vực xã An Thạnh Trung, huyện Chợ Mới cũ | 原新安市社安盛中社、新市县委地区 | `mistranslated` | Bịa thêm thông tin sai sự thật '新安市社' và '新市县委' không có trong bản gốc. | 原Chợ Mới县安盛中社地区 |

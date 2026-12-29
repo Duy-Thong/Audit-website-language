@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[12]` | một điểm dừng chân để tìm hiểu thêm về sự giao thoa | 교차를 더 알아볼 수 있는 들러리입니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). **→ Gợi ý:** 교차를 더 알아볼 수 있는 방문지입니다. |
-| `ko` | 🟠 HIGH | `headings[13], blocks[22]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_place_name` | "Chùa Tịnh Quang" bị dịch nhầm thành "뚜이프억 사원" (Chùa Tuy Phước). **→ Gợi ý:** 정광 사원 (hoặc 띤꽝 사원) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[12]` | một điểm dừng chân để tìm hiểu thêm về sự giao thoa | 교차를 더 알아볼 수 있는 들러리입니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). | 교차를 더 알아볼 수 있는 방문지입니다. |
+| `ko` | 🟠 HIGH | `headings[13], blocks[22]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_place_name` | "Chùa Tịnh Quang" bị dịch nhầm thành "뚜이프억 사원" (Chùa Tuy Phước). | 정광 사원 (hoặc 띤꽝 사원) |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `blocks[16]` | Nếu xưa kia, tiếng đàn lời ca thường vang lên trong những không gian thính phòng ấm cúng | erklangen Saitenspiel und Gesang einst in den behaglichen Räumen der Kammermusik | `unnatural_phrasing` | Thiếu liên từ đầu câu ('Wenn/Während'). **→ Gợi ý:** Während Saitenspiel und Gesang einst in den behaglichen Räumen... |
-| `ko` | 🔵 LOW | `blocks[11]` | Ca sĩ đang trình bày làn điệu Ca Huế | Ca Huế 가락을 연주하는 가수와 함께 | `unnatural_phrasing` | Dùng động từ '연주하는' (chơi nhạc cụ) cho ca sĩ hát. **→ Gợi ý:** Ca Huế 가락을 부르는 가수와 함께 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `blocks[16]` | Nếu xưa kia, tiếng đàn lời ca thường vang lên trong những không gian thính phòng ấm cúng | erklangen Saitenspiel und Gesang einst in den behaglichen Räumen der Kammermusik | `unnatural_phrasing` | Thiếu liên từ đầu câu ('Wenn/Während'). | Während Saitenspiel und Gesang einst in den behaglichen Räumen... |
+| `ko` | 🔵 LOW | `blocks[11]` | Ca sĩ đang trình bày làn điệu Ca Huế | Ca Huế 가락을 연주하는 가수와 함께 | `unnatural_phrasing` | Dùng động từ '연주하는' (chơi nhạc cụ) cho ca sĩ hát. | Ca Huế 가락을 부르는 가수와 함께 |

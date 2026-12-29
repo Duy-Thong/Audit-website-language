@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `blocks[7], blocks[8], blocks[12]` | do Thiền sư Huệ Lâm / của vị Thiền sư | von Thiền sư Huệ Lâm / des Thiền sư | `untranslated_word` | Sót danh từ tiếng Việt "Thiền sư" giữa câu tiếng Đức. **→ Gợi ý:** von Zen-Meister Huệ Lâm / des Zen-Meisters |
-| `ja` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** タインレオン寺 |
-| `ko` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. **→ Gợi ý:** 타인르엉 사원 |
-| `zh` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** 清凉寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `blocks[7], blocks[8], blocks[12]` | do Thiền sư Huệ Lâm / của vị Thiền sư | von Thiền sư Huệ Lâm / des Thiền sư | `untranslated_word` | Sót danh từ tiếng Việt "Thiền sư" giữa câu tiếng Đức. | von Zen-Meister Huệ Lâm / des Zen-Meisters |
+| `ja` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | タインレオン寺 |
+| `ko` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. | 타인르엉 사원 |
+| `zh` | 🔵 LOW | `headings[9]` | Chùa Thanh Lương | Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | 清凉寺 |

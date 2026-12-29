@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh Temple | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. **→ Gợi ý:** Nguyen Huu Canh Temple |
-| `ja` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh祠 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. **→ Gợi ý:** グエン・フー・カイン祠 |
-| `ko` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh 사당 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. **→ Gợi ý:** 응우옌 흐우 까인 사당 |
-| `zh` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh庙 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. **→ Gợi ý:** 阮有镜祠 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh Temple | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. | Nguyen Huu Canh Temple |
+| `ja` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh祠 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. | グエン・フー・カイン祠 |
+| `ko` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh 사당 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. | 응우옌 흐우 까인 사당 |
+| `zh` | 🟡 MEDIUM | `headings[9]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh庙 | `untranslated_fragment` | Sót động từ tiếng Việt 'thờ' trước tên riêng ở headings[9] và blocks[18]. | 阮有镜祠 |

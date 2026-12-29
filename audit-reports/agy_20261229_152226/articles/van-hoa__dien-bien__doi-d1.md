@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành 'Temple' ở cuối, để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** Martyrs' Temple at Dien Bien Phu Battlefield |
-| `ja` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '祠', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** ディエンビエンフー戦場烈士寺院 |
-| `ko` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '사당', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** 디엔비엔푸 전장 열사 사당 |
-| `zh` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '庙', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** 奠边府战场烈士祠 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành 'Temple' ở cuối, để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. | Martyrs' Temple at Dien Bien Phu Battlefield |
+| `ja` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '祠', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. | ディエンビエンフー戦場烈士寺院 |
+| `ko` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '사당', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. | 디엔비엔푸 전장 열사 사당 |
+| `zh` | 🟠 HIGH | `headings[7], blocks[13]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '庙', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. | 奠边府战场烈士祠 |

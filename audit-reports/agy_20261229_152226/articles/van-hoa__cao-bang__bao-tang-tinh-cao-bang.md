@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | Bảo tàng tỉnh Cao Bằng nằm tại Khu hành chính tỉnh, phường Thục Phán, tỉnh Cao Bằng. | 까오방성 박물관은 까오방성 툭판坊 성 행정 중심지구에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. **→ Gợi ý:** Thay '툭판坊' bằng '툭판동'. |
-| `zh` | 🟡 MEDIUM | `headings[5]` | Đền Kỳ Sầm | Kỳ Sầm庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Kỳ Sầm' với chữ Hán '庙'. **→ Gợi ý:** 奇琛祠 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[4]` | Bảo tàng tỉnh Cao Bằng nằm tại Khu hành chính tỉnh, phường Thục Phán, tỉnh Cao Bằng. | 까오방성 박물관은 까오방성 툭판坊 성 행정 중심지구에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. | Thay '툭판坊' bằng '툭판동'. |
+| `zh` | 🟡 MEDIUM | `headings[5]` | Đền Kỳ Sầm | Kỳ Sầm庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Kỳ Sầm' với chữ Hán '庙'. | 奇琛祠 |

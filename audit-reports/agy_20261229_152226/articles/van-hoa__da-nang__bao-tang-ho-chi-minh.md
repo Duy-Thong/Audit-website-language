@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Hồ Chí Minh – Chi nhánh Quân khu 5 tọa lạc tại số 1 đường Duy Tân, phường Hòa Cường, thành phố Đà Nẵng | 호찌민 박물관 – 제5군구 지부는 다낭시 호아끄엉坊 즈이떤 거리 1번지에 위치하며... | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. **→ Gợi ý:** Thay '호아끄엉坊' bằng '호아끄엉동'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Hồ Chí Minh – Chi nhánh Quân khu 5 tọa lạc tại số 1 đường Duy Tân, phường Hòa Cường, thành phố Đà Nẵng | 호찌민 박물관 – 제5군구 지부는 다낭시 호아끄엉坊 즈이떤 거리 1번지에 위치하며... | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. | Thay '호아끄엉坊' bằng '호아끄엉동'. |

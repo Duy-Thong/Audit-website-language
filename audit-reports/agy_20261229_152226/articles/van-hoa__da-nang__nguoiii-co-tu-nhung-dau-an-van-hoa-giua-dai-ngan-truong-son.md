@@ -19,12 +19,12 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của de có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và de. |
-| `en` | 🟠 HIGH | `blocks` | 45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam) | 46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối) | `array_mismatch` | Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en. |
-| `es` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của es có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và es. |
-| `fr` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của fr có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và fr. |
-| `ja` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của ja có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ja. |
-| `ko` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của ko có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ko. |
-| `zh` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của zh có 46 phần tử trong khi vi chỉ có 45 phần tử. **→ Gợi ý:** Đồng bộ lại số lượng phần tử mảng blocks giữa vi và zh. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của de có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và de. |
+| `en` | 🟠 HIGH | `blocks` | 45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam) | 46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối) | `array_mismatch` | Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en. |
+| `es` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của es có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và es. |
+| `fr` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của fr có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và fr. |
+| `ja` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của ja có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ja. |
+| `ko` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của ko có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và ko. |
+| `zh` | 🟠 HIGH | `blocks` | 45 phần tử | 46 phần tử | `array_mismatch` | Mảng blocks của zh có 46 phần tử trong khi vi chỉ có 45 phần tử. | Đồng bộ lại số lượng phần tử mảng blocks giữa vi và zh. |

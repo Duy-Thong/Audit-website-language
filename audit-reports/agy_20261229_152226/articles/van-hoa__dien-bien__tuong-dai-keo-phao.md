@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `title` | Tượng đài Kéo Pháo - Điện Biên \| Deep Culture | Monument du Traction de Canon - Dien Bien \| Deep Culture | `grammar` | Sai giống ngữ pháp tiếng Pháp: 'traction' là danh từ giống cái nên 'du Traction' sai ngữ pháp (lặp lại ở h1, headings, blocks). **→ Gợi ý:** Monument de la Traction de Canon - Dien Bien \| Deep Culture |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `title` | Tượng đài Kéo Pháo - Điện Biên \| Deep Culture | Monument du Traction de Canon - Dien Bien \| Deep Culture | `grammar` | Sai giống ngữ pháp tiếng Pháp: 'traction' là danh từ giống cái nên 'du Traction' sai ngữ pháp (lặp lại ở h1, headings, blocks). | Monument de la Traction de Canon - Dien Bien \| Deep Culture |

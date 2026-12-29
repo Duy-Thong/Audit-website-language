@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title, h1, headings, blocks` | Chùa Đá (Thạch Động Tự) | 석굴사 (석동사) | `mistranslation` | Dịch sai "Chùa Đá" (Đá = stone/돌) thành "석굴사" (Chùa Hang/Động đá), gây nhầm lẫn với Chùa Hang. **→ Gợi ý:** 석사 (석동사) |
-| `fr` | 🟡 MEDIUM | `blocks[7]` | làm nền đặt bàn thờ Phật. | qui aurait servi de base pour le autel du Bouddha. | `grammar_error` | Sai ngữ pháp tiếng Pháp: danh từ "autel" bắt đầu bằng nguyên âm nên phải dùng lược âm "l'autel", không dùng "le autel". **→ Gợi ý:** pour l'autel du Bouddha |
-| `ja` | 🔵 LOW | `headings[8], blocks[18]` | Chùa Đại Hùng | Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt ("Đại Hùng") với chữ Hán ("寺"), không nhất quán với "大雄寺". **→ Gợi ý:** 大雄寺 |
-| `zh` | 🔵 LOW | `headings[8], blocks[18]` | Chùa Đại Hùng | Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt ("Đại Hùng") với chữ Hán ("寺"), không nhất quán với "大雄寺". **→ Gợi ý:** 大雄寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title, h1, headings, blocks` | Chùa Đá (Thạch Động Tự) | 석굴사 (석동사) | `mistranslation` | Dịch sai "Chùa Đá" (Đá = stone/돌) thành "석굴사" (Chùa Hang/Động đá), gây nhầm lẫn với Chùa Hang. | 석사 (석동사) |
+| `fr` | 🟡 MEDIUM | `blocks[7]` | làm nền đặt bàn thờ Phật. | qui aurait servi de base pour le autel du Bouddha. | `grammar_error` | Sai ngữ pháp tiếng Pháp: danh từ "autel" bắt đầu bằng nguyên âm nên phải dùng lược âm "l'autel", không dùng "le autel". | pour l'autel du Bouddha |
+| `ja` | 🔵 LOW | `headings[8], blocks[18]` | Chùa Đại Hùng | Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt ("Đại Hùng") với chữ Hán ("寺"), không nhất quán với "大雄寺". | 大雄寺 |
+| `zh` | 🔵 LOW | `headings[8], blocks[18]` | Chùa Đại Hùng | Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt ("Đại Hùng") với chữ Hán ("寺"), không nhất quán với "大雄寺". | 大雄寺 |

@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm tại số 2 Nguyễn Bỉnh Khiêm, phường Sài Gòn, Thành phố Hồ Chí Minh. | 호찌민시 사이공坊 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn. **→ Gợi ý:** 호찌민시 사이공 동 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다. |
-| `ko` | 🟡 MEDIUM | `headings[9], blocks[15]` | Lăng Ông Bà Chiểu | 바찌에우 사당 | `mistranslation` | Dịch thiếu 'Ông' (Lê Văn Duyệt), biến tên di tích thành 'Đền Bà Chiểu' dễ gây nhầm lẫn nhân vật lịch sử được thờ. **→ Gợi ý:** 랑옹바찌에우 (레반주옛 묘) |
-| `zh` | 🔵 LOW | `blocks[7]` | công trình đã được công nhận là Di tích kiến trúc nghệ thuật cấp Quốc gia. | 2012年，该建筑被认定为国家級艺术建筑遗迹。 | `mixed_script` | Dùng chữ Hán Phồn thể '級' lẫn trong văn bản tiếng Trung Giản thể. **→ Gợi ý:** 2012年，该建筑被认定为国家级艺术建筑遗迹。 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm tại số 2 Nguyễn Bỉnh Khiêm, phường Sài Gòn, Thành phố Hồ Chí Minh. | 호찌민시 사이공坊 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn. | 호찌민시 사이공 동 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다. |
+| `ko` | 🟡 MEDIUM | `headings[9], blocks[15]` | Lăng Ông Bà Chiểu | 바찌에우 사당 | `mistranslation` | Dịch thiếu 'Ông' (Lê Văn Duyệt), biến tên di tích thành 'Đền Bà Chiểu' dễ gây nhầm lẫn nhân vật lịch sử được thờ. | 랑옹바찌에우 (레반주옛 묘) |
+| `zh` | 🔵 LOW | `blocks[7]` | công trình đã được công nhận là Di tích kiến trúc nghệ thuật cấp Quốc gia. | 2012年，该建筑被认定为国家級艺术建筑遗迹。 | `mixed_script` | Dùng chữ Hán Phồn thể '級' lẫn trong văn bản tiếng Trung Giản thể. | 2012年，该建筑被认定为国家级艺术建筑遗迹。 |

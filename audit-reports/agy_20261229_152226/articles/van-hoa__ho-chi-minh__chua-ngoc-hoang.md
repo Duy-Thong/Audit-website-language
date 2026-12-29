@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là シャー・ロイ寺. **→ Gợi ý:** シャー・ロイ寺 |
-| `zh` | 🟡 MEDIUM | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺); các bài khác dịch là 舍利寺. **→ Gợi ý:** 舍利寺 |
-| `ko` | 🔵 LOW | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi 사찰 | `untranslated_fragment` | Sót tên tiếng Việt có dấu (Xá Lợi) trước danh từ tiếng Hàn (사찰); các bài khác dịch là 사리사. **→ Gợi ý:** 사리사 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là シャー・ロイ寺. | シャー・ロイ寺 |
+| `zh` | 🟡 MEDIUM | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺); các bài khác dịch là 舍利寺. | 舍利寺 |
+| `ko` | 🔵 LOW | `headings[7], blocks[14]` | Chùa Xá Lợi | Xá Lợi 사찰 | `untranslated_fragment` | Sót tên tiếng Việt có dấu (Xá Lợi) trước danh từ tiếng Hàn (사찰); các bài khác dịch là 사리사. | 사리사 |

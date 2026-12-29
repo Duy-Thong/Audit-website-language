@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | Quan Am Cave is a magnificent karst cave located within Kim Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm phát hiện 1956 (Discovered in 1956...) vào description. |
-| `es` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | La Cueva de Quan Am es una cueva kárstica majestuosa situada en el corazón del monte Kim Son... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm phát hiện 1956 (Descubierta en 1956...) vào description. |
-| `fr` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | La Grotte de Quan Âm est une grotte karstique majestueuse située au cœur du mont Kim Sơn... | `omission` | Bản dịch tiếng Pháp bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm phát hiện 1956 (Découverte en 1956...) vào description. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | Quan Am Cave is a magnificent karst cave located within Kim Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. | Bổ sung thông tin năm phát hiện 1956 (Discovered in 1956...) vào description. |
+| `es` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | La Cueva de Quan Am es una cueva kárstica majestuosa situada en el corazón del monte Kim Son... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. | Bổ sung thông tin năm phát hiện 1956 (Descubierta en 1956...) vào description. |
+| `fr` | 🟡 MEDIUM | `description` | Được phát hiện năm 1956, nơi đây... | La Grotte de Quan Âm est une grotte karstique majestueuse située au cœur du mont Kim Sơn... | `omission` | Bản dịch tiếng Pháp bỏ sót năm phát hiện 1956 có trong bản tiếng Việt. | Bổ sung thông tin năm phát hiện 1956 (Découverte en 1956...) vào description. |

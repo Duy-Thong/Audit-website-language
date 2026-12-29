@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[8]` | công trình Bát Vạn Lộc với hình dáng chiếc bình bát có kích thước lớn. | l'ouvrage Bát Vạn Lộc, en forme de grande bol d'aumône. | `grammar` | Sai giống danh từ tiếng Pháp: 'bol' là giống đực (masculin) nhưng lại dùng tính từ giống cái 'grande'. **→ Gợi ý:** en forme de grand bol d'aumône |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[8]` | công trình Bát Vạn Lộc với hình dáng chiếc bình bát có kích thước lớn. | l'ouvrage Bát Vạn Lộc, en forme de grande bol d'aumône. | `grammar` | Sai giống danh từ tiếng Pháp: 'bol' là giống đực (masculin) nhưng lại dùng tính từ giống cái 'grande'. | en forme de grand bol d'aumône |

@@ -19,11 +19,11 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[11]` | ...với các không gian chính gồm tiền điện, chánh điện và hậu Tổ. | ...avec les espaces principaux comprenant le tiền điện, le chánh điện et le hậu Tổ. | `untranslated_term` | Để sót các từ tiếng Việt 'tiền điện', 'chánh điện', 'hậu Tổ' trong câu tiếng Pháp mà không dịch. **→ Gợi ý:** Dịch sang tiếng Pháp: 'le vestibule (tiền điện), le sanctuaire principal (chánh điện) et la salle des patriarches (hậu Tổ)'. |
-| `ja` | 🟡 MEDIUM | `headings[7]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Phiên âm sang katakana 'コーダム寺' hoặc dùng tên Hán-Việt '瞿曇寺'. |
-| `ja` | 🟡 MEDIUM | `headings[8]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅寺' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Sửa thành '竹林智徳禅院' hoặc 'チュックラム・チードゥック禅院'. |
-| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `mistranslation` | Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[21]). **→ Gợi ý:** Sửa '뚜이응이엠 사찰' thành '띤응이엠 사찰' hoặc '정엄사'. |
-| `zh` | 🟡 MEDIUM | `headings[7]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Dịch sang Hán tự '瞿昙寺'. |
-| `zh` | 🟡 MEDIUM | `headings[8]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅院 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅院' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Dịch sang Hán tự '竹林智德禅院'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[11]` | ...với các không gian chính gồm tiền điện, chánh điện và hậu Tổ. | ...avec les espaces principaux comprenant le tiền điện, le chánh điện et le hậu Tổ. | `untranslated_term` | Để sót các từ tiếng Việt 'tiền điện', 'chánh điện', 'hậu Tổ' trong câu tiếng Pháp mà không dịch. | Dịch sang tiếng Pháp: 'le vestibule (tiền điện), le sanctuaire principal (chánh điện) et la salle des patriarches (hậu Tổ)'. |
+| `ja` | 🟡 MEDIUM | `headings[7]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). | Phiên âm sang katakana 'コーダム寺' hoặc dùng tên Hán-Việt '瞿曇寺'. |
+| `ja` | 🟡 MEDIUM | `headings[8]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅寺' (cũng lặp lại ở blocks[17]). | Sửa thành '竹林智徳禅院' hoặc 'チュックラム・チードゥック禅院'. |
+| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `mistranslation` | Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[21]). | Sửa '뚜이응이엠 사찰' thành '띤응이엠 사찰' hoặc '정엄사'. |
+| `zh` | 🟡 MEDIUM | `headings[7]` | Chùa Cồ Đàm | Cồ Đàm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). | Dịch sang Hán tự '瞿昙寺'. |
+| `zh` | 🟡 MEDIUM | `headings[8]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức禅院 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '禅院' (cũng lặp lại ở blocks[17]). | Dịch sang Hán tự '竹林智德禅院'. |

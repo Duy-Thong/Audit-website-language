@@ -19,12 +19,12 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[5]` | chủ yếu dưới các triều Lê và Nguyễn | 主要在李朝和阮朝时期 | `historical_error` | Sai triều đại lịch sử: dịch nhầm 'triều Lê' (黎朝) thành '李朝' (triều Lý). **→ Gợi ý:** 主要在黎朝和阮朝时期 |
-| `en` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục Village | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Anh. **→ Gợi ý:** Dao Thuc Water Puppet Village |
-| `ja` | 🟡 MEDIUM | `blocks[5]` | Đền Trình (Đền Hạ) | ディン寺（下寺） | `wrong_name` | Sai tên di tích: 'Đền Trình' bị phiên âm nhầm thành 'ディン' (Đình). **→ Gợi ý:** チン祠（下祠） |
-| `ja` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Nhật. **→ Gợi ý:** ダオトゥック水上人形村 |
-| `ko` | 🟡 MEDIUM | `description, blocks[4]` | Thánh Gióng | 탄조인 성자 지옹 | `wrong_name` | Phiên âm sai và lặp tên 'Thánh Gióng' thành '탄조인' ngay trước '성자 지옹'. **→ Gợi ý:** 성자 지옹(Thánh Gióng) |
-| `ko` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục 마을 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Hàn. **→ Gợi ý:** 다오툭 수상인형극 마을 |
-| `zh` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Trung. **→ Gợi ý:** 桃熟水上木偶村 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[5]` | chủ yếu dưới các triều Lê và Nguyễn | 主要在李朝和阮朝时期 | `historical_error` | Sai triều đại lịch sử: dịch nhầm 'triều Lê' (黎朝) thành '李朝' (triều Lý). | 主要在黎朝和阮朝时期 |
+| `en` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục Village | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Anh. | Dao Thuc Water Puppet Village |
+| `ja` | 🟡 MEDIUM | `blocks[5]` | Đền Trình (Đền Hạ) | ディン寺（下寺） | `wrong_name` | Sai tên di tích: 'Đền Trình' bị phiên âm nhầm thành 'ディン' (Đình). | チン祠（下祠） |
+| `ja` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Nhật. | ダオトゥック水上人形村 |
+| `ko` | 🟡 MEDIUM | `description, blocks[4]` | Thánh Gióng | 탄조인 성자 지옹 | `wrong_name` | Phiên âm sai và lặp tên 'Thánh Gióng' thành '탄조인' ngay trước '성자 지옹'. | 성자 지옹(Thánh Gióng) |
+| `ko` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục 마을 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Hàn. | 다오툭 수상인형극 마을 |
+| `zh` | 🟡 MEDIUM | `headings[4], blocks[11]` | Làng rối nước Đào Thục | rối nước Đào Thục村 | `leftover_vietnamese` | Sót cụm từ tiếng Việt 'rối nước' chưa dịch sang tiếng Trung. | 桃熟水上木偶村 |

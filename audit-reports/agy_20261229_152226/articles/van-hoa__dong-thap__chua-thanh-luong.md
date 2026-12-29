@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🔵 LOW | `title, h1, headings, blocks` | Chùa Thanh Lương - Đồng Tháp | 清涼寺 / 十八世紀末 ... 详细介绍 / 附近地点 | `mixed_script` | Trộn lẫn chữ Hán Phồn thể ở phần nội dung bài với chữ Giản thể ở các nhãn giao diện. **→ Gợi ý:** Thống nhất dùng một hệ chữ Hán (Giản thể hoặc Phồn thể) xuyên suốt trang. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🔵 LOW | `title, h1, headings, blocks` | Chùa Thanh Lương - Đồng Tháp | 清涼寺 / 十八世紀末 ... 详细介绍 / 附近地点 | `mixed_script` | Trộn lẫn chữ Hán Phồn thể ở phần nội dung bài với chữ Giản thể ở các nhãn giao diện. | Thống nhất dùng một hệ chữ Hán (Giản thể hoặc Phồn thể) xuyên suốt trang. |

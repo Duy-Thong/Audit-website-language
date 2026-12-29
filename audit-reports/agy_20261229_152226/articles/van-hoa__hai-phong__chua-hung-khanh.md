@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[5]` | Chùa Hưng Khánh, còn được quen gọi là Chùa Trung Hành | 興慶寺は中和寺としても親しまれ | `wrong_proper_name` | Tên gọi 'Chùa Trung Hành' (中行) bị dịch sai Hán tự thành '中和寺' (Trung Hòa). **→ Gợi ý:** Đổi '中和寺' thành '中行寺' hoặc 'チュンハイン寺'. |
-| `ko` | 🟠 HIGH | `headings[13],blocks[23]` | Chùa Dư Hàng | 즈하당 사원 | `wrong_proper_name` | Tên riêng 'Dư Hàng' bị phiên âm sai thành '즈하당' ở mục địa điểm gần đây. **→ Gợi ý:** Đổi thành '즈항 사원'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[5]` | Chùa Hưng Khánh, còn được quen gọi là Chùa Trung Hành | 興慶寺は中和寺としても親しまれ | `wrong_proper_name` | Tên gọi 'Chùa Trung Hành' (中行) bị dịch sai Hán tự thành '中和寺' (Trung Hòa). | Đổi '中和寺' thành '中行寺' hoặc 'チュンハイン寺'. |
+| `ko` | 🟠 HIGH | `headings[13],blocks[23]` | Chùa Dư Hàng | 즈하당 사원 | `wrong_proper_name` | Tên riêng 'Dư Hàng' bị phiên âm sai thành '즈하당' ở mục địa điểm gần đây. | Đổi thành '즈항 사원'. |

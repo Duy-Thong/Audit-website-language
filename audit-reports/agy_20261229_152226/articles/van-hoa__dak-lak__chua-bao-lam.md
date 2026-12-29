@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Tọa lạc tại phường Bình Kiến, tỉnh Đắk Lắk, chùa Bảo Lâm, còn được biết đến với tên gọi Tổ đình Bảo Lâm, là ngôi chùa có | 닥락성 빈키엔坊에 위치한 바오럼 사원은 바오럼 조정(祖庭)이라는 이름으로도 알려져 있으며, 오랜 역사를 지니고 지역 주민들의 문화와 신앙 생활과 깊이 연결된 사찰이다. 여러 차례 이전과 중수, 보수를 거쳐 오늘날의 | `MIXED_SCRIPT` | Chữ Hán "坊" lẫn trong văn bản tiếng Hàn (빈키엔坊). **→ Gợi ý:** Thay "빈키엔坊" bằng "빈키엔방" hoặc "빈키엔동". |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Tọa lạc tại phường Bình Kiến, tỉnh Đắk Lắk, chùa Bảo Lâm, còn được biết đến với tên gọi Tổ đình Bảo Lâm, là ngôi chùa có | 닥락성 빈키엔坊에 위치한 바오럼 사원은 바오럼 조정(祖庭)이라는 이름으로도 알려져 있으며, 오랜 역사를 지니고 지역 주민들의 문화와 신앙 생활과 깊이 연결된 사찰이다. 여러 차례 이전과 중수, 보수를 거쳐 오늘날의 | `MIXED_SCRIPT` | Chữ Hán "坊" lẫn trong văn bản tiếng Hàn (빈키엔坊). | Thay "빈키엔坊" bằng "빈키엔방" hoặc "빈키엔동". |

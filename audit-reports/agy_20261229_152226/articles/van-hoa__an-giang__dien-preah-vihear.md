@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `headings[11]` | Miếu Bà Chúa Xứ Núi Sam | 사미산 바쭈아쓰 사당 | `mistranslated` | Phiên âm sai tên Núi Sam thành '사미산' (Sami). **→ Gợi ý:** 삼산 바쭈아쓰 사당 |
-| `zh` | 🟠 HIGH | `headings[10]` | Chùa Ông Bắc (Bắc Đế Miếu) | 北帝庙（关帝庙） | `cultural_term_error` | Nhầm lẫn đối tượng thờ tự: Bắc Đế Miếu bị chú thích thành 关帝庙 (Quan Đế Miếu). **→ Gợi ý:** 北帝庙（翁北寺） |
-| `ja` | 🟡 MEDIUM | `description` | người dân vùng Bảy Núi tìm đến chiêm bái | ここはバインヌイ山地域の人々が巡礼や参拝 | `mistranslated` | Phiên âm sai địa danh Bảy Núi thành バインヌイ. **→ Gợi ý:** ここはバイヌイ（七山）地域の人々が |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm trong khuôn viên chùa Serey Meang Kolsakor | 쩌우 세레이 미앙 꼴사꼬 사찰 경내에 있으며 | `mistranslated` | Từ 'chùa' bị phiên âm sai thành '쩌우' (Châu) và lặp thêm '사찰'. **→ Gợi ý:** 세레이 메앙 콜사코르 사찰 경내에 있으며 |
-| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Hang | 축항 사원 | `mistranslated` | Phiên âm sai 'Chùa Hang' thành '축항 사원'. **→ Gợi ý:** 항 사원 (동굴 사찰) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `headings[11]` | Miếu Bà Chúa Xứ Núi Sam | 사미산 바쭈아쓰 사당 | `mistranslated` | Phiên âm sai tên Núi Sam thành '사미산' (Sami). | 삼산 바쭈아쓰 사당 |
+| `zh` | 🟠 HIGH | `headings[10]` | Chùa Ông Bắc (Bắc Đế Miếu) | 北帝庙（关帝庙） | `cultural_term_error` | Nhầm lẫn đối tượng thờ tự: Bắc Đế Miếu bị chú thích thành 关帝庙 (Quan Đế Miếu). | 北帝庙（翁北寺） |
+| `ja` | 🟡 MEDIUM | `description` | người dân vùng Bảy Núi tìm đến chiêm bái | ここはバインヌイ山地域の人々が巡礼や参拝 | `mistranslated` | Phiên âm sai địa danh Bảy Núi thành バインヌイ. | ここはバイヌイ（七山）地域の人々が |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm trong khuôn viên chùa Serey Meang Kolsakor | 쩌우 세레이 미앙 꼴사꼬 사찰 경내에 있으며 | `mistranslated` | Từ 'chùa' bị phiên âm sai thành '쩌우' (Châu) và lặp thêm '사찰'. | 세레이 메앙 콜사코르 사찰 경내에 있으며 |
+| `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Hang | 축항 사원 | `mistranslated` | Phiên âm sai 'Chùa Hang' thành '축항 사원'. | 항 사원 (동굴 사찰) |

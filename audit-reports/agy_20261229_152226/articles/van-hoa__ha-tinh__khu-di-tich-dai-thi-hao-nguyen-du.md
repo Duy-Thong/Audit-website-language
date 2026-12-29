@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🔵 LOW | `headings[11]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Trong tiếng Nhật, 'Đền' (miếu/đền thờ) được dịch thành '寺' (chùa Phật giáo) thay vì '廟' hoặc '祠'. **→ Gợi ý:** ホンソン廟 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🔵 LOW | `headings[11]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Trong tiếng Nhật, 'Đền' (miếu/đền thờ) được dịch thành '寺' (chùa Phật giáo) thay vì '廟' hoặc '祠'. | ホンソン廟 |

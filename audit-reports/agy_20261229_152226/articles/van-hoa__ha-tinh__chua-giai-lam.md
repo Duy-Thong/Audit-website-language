@@ -19,12 +19,12 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `headings[11], blocks[19]` | Chùa Phổ Độ | 포득사 | `wrong_name` | Sai tên chùa: "Phổ Độ" (普度) bị dịch thành "포득사" (Phổ Đức tự), đúng phải là "포도사". **→ Gợi ý:** 포도사 |
-| `de` | 🟡 MEDIUM | `blocks[10]` | “Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi” | „Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi“ | `untranslated_term` | Để nguyên cả câu thơ tiếng Việt trong bản tiếng Đức mà không dịch nghĩa. **→ Gợi ý:** „Giai-Pagode, kühler Wind, klarer Mond / Wer dorthin geht, fühlt sich unbeschwert“ |
-| `fr` | 🟡 MEDIUM | `blocks[10]` | “Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi” | « Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi » | `untranslated_term` | Để nguyên cả câu thơ tiếng Việt trong bản tiếng Pháp mà không dịch nghĩa. **→ Gợi ý:** « Pagode Giai, vent frais, lune claire / Quiconque s'y rend se sent apaisé » |
-| `ko` | 🟡 MEDIUM | `description, blocks[5]` | phường Hà Huy Tập | 하후이떱坊 | `mixed_script` | Trộn chữ Hán ("坊") vào giữa câu tiếng Hàn ("하후이떱坊"). **→ Gợi ý:** 하후이떱 방 |
-| `ko` | 🟡 MEDIUM | `headings[12], blocks[20]` | Chùa Triệu Sơn | 사오 찌에우선 | `mistranslation` | Sai từ loại: "Chùa" bị dịch nhầm thành "사오", đúng phải là "찌에우선 사찰" hoặc "조산사". **→ Gợi ý:** 찌에우선 사찰 |
-| `ja` | 🔵 LOW | `headings[7..9], blocks[15..17]` | Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang | Cảm Sơn寺, Thanh Quang寺, Kim Quang寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). **→ Gợi ý:** 感山寺、清光寺、金光寺 |
-| `zh` | 🔵 LOW | `headings[7..9], blocks[15..17]` | Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang | Cảm Sơn寺, Thanh Quang寺, Kim Quang寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). **→ Gợi ý:** 感山寺、清光寺、金光寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `headings[11], blocks[19]` | Chùa Phổ Độ | 포득사 | `wrong_name` | Sai tên chùa: "Phổ Độ" (普度) bị dịch thành "포득사" (Phổ Đức tự), đúng phải là "포도사". | 포도사 |
+| `de` | 🟡 MEDIUM | `blocks[10]` | “Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi” | „Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi“ | `untranslated_term` | Để nguyên cả câu thơ tiếng Việt trong bản tiếng Đức mà không dịch nghĩa. | „Giai-Pagode, kühler Wind, klarer Mond / Wer dorthin geht, fühlt sich unbeschwert“ |
+| `fr` | 🟡 MEDIUM | `blocks[10]` | “Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi” | « Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi » | `untranslated_term` | Để nguyên cả câu thơ tiếng Việt trong bản tiếng Pháp mà không dịch nghĩa. | « Pagode Giai, vent frais, lune claire / Quiconque s'y rend se sent apaisé » |
+| `ko` | 🟡 MEDIUM | `description, blocks[5]` | phường Hà Huy Tập | 하후이떱坊 | `mixed_script` | Trộn chữ Hán ("坊") vào giữa câu tiếng Hàn ("하후이떱坊"). | 하후이떱 방 |
+| `ko` | 🟡 MEDIUM | `headings[12], blocks[20]` | Chùa Triệu Sơn | 사오 찌에우선 | `mistranslation` | Sai từ loại: "Chùa" bị dịch nhầm thành "사오", đúng phải là "찌에우선 사찰" hoặc "조산사". | 찌에우선 사찰 |
+| `ja` | 🔵 LOW | `headings[7..9], blocks[15..17]` | Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang | Cảm Sơn寺, Thanh Quang寺, Kim Quang寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). | 感山寺、清光寺、金光寺 |
+| `zh` | 🔵 LOW | `headings[7..9], blocks[15..17]` | Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang | Cảm Sơn寺, Thanh Quang寺, Kim Quang寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). | 感山寺、清光寺、金光寺 |

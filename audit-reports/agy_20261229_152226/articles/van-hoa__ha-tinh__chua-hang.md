@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[11]` | lễ hội khai hạ đầu xuân | 下田节 | `mistranslation` | Dịch sai thuật ngữ văn hóa: "lễ hội khai hạ" bị dịch nhầm thành "下田节" (lễ hội xuống đồng). **→ Gợi ý:** 开贺节 |
-| `zh` | 🟠 HIGH | `title, h1, headings, blocks` | Chùa Hang | 香寺 | `mistranslation` | Dịch sai hoàn toàn tên chùa: "Chùa Hang" (Hang = động đá) bị dịch thành "香寺" (Chùa Hương), gây nhầm lẫn. **→ Gợi ý:** 洞寺 |
-| `ja` | 🔵 LOW | `headings[7..8], blocks[15..16]` | Chùa Đá (Thạch Động Tự), Chùa Đại Hùng | Đá寺, Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). **→ Gợi ý:** 石寺（石洞寺）、大雄寺 |
-| `zh` | 🔵 LOW | `headings[7..8], blocks[15..16]` | Chùa Đá (Thạch Động Tự), Chùa Đại Hùng | Đá寺, Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). **→ Gợi ý:** 石寺（石洞寺）、大雄寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[11]` | lễ hội khai hạ đầu xuân | 下田节 | `mistranslation` | Dịch sai thuật ngữ văn hóa: "lễ hội khai hạ" bị dịch nhầm thành "下田节" (lễ hội xuống đồng). | 开贺节 |
+| `zh` | 🟠 HIGH | `title, h1, headings, blocks` | Chùa Hang | 香寺 | `mistranslation` | Dịch sai hoàn toàn tên chùa: "Chùa Hang" (Hang = động đá) bị dịch thành "香寺" (Chùa Hương), gây nhầm lẫn. | 洞寺 |
+| `ja` | 🔵 LOW | `headings[7..8], blocks[15..16]` | Chùa Đá (Thạch Động Tự), Chùa Đại Hùng | Đá寺, Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). | 石寺（石洞寺）、大雄寺 |
+| `zh` | 🔵 LOW | `headings[7..8], blocks[15..16]` | Chùa Đá (Thạch Động Tự), Chùa Đại Hùng | Đá寺, Đại Hùng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán ("寺"). | 石寺（石洞寺）、大雄寺 |

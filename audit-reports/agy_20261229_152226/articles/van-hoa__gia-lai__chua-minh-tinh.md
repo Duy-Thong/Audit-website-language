@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[5]` | tọa lạc tại số 35 đường Hàm Nghi, phường Quy Nhơn Nam, tỉnh Gia Lai. | 잘라이성 꾸이년남방 껌응이 거리 35번지에 자리 잡고 있습니다. | `wrong_place_name` | Tên đường "Hàm Nghi" bị phiên âm sai thành "껌응이" (trong khi description và blocks[8] viết đúng là "함응이"). **→ Gợi ý:** 잘라이성 꾸이년남 방 함응이 거리 35번지에 자리 잡고 있습니다. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[5]` | tọa lạc tại số 35 đường Hàm Nghi, phường Quy Nhơn Nam, tỉnh Gia Lai. | 잘라이성 꾸이년남방 껌응이 거리 35번지에 자리 잡고 있습니다. | `wrong_place_name` | Tên đường "Hàm Nghi" bị phiên âm sai thành "껌응이" (trong khi description và blocks[8] viết đúng là "함응이"). | 잘라이성 꾸이년남 방 함응이 거리 35번지에 자리 잡고 있습니다. |

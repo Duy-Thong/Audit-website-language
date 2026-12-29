@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Huỳnh Đạo tọa lạc tại phường Vĩnh Tế, tỉnh An Giang | 후인다오 사원은 안장성 빈테坊, 삼산 기슭에 자리하고 있습니다. | `unnatural_phrasing` | Lẫn chữ Hán '坊' vào văn bản tiếng Hàn. **→ Gợi ý:** 안장성 빈테 방 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Huỳnh Đạo tọa lạc tại phường Vĩnh Tế, tỉnh An Giang | 후인다오 사원은 안장성 빈테坊, 삼산 기슭에 자리하고 있습니다. | `unnatural_phrasing` | Lẫn chữ Hán '坊' vào văn bản tiếng Hàn. | 안장성 빈테 방 |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[7]` | thuộc Giáo xứ Năng Gù, địa phận Nam Vang | 남방 교구 소속 나응구 교구의 | `mistranslated` | Dịch nhầm địa danh Nam Vang (Phnom Penh) thành '남방' (phương Nam). **→ Gợi ý:** 프놈펜(남방) 교구 소속 나응구 교구의 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[7]` | thuộc Giáo xứ Năng Gù, địa phận Nam Vang | 남방 교구 소속 나응구 교구의 | `mistranslated` | Dịch nhầm địa danh Nam Vang (Phnom Penh) thành '남방' (phương Nam). | 프놈펜(남방) 교구 소속 나응구 교구의 |

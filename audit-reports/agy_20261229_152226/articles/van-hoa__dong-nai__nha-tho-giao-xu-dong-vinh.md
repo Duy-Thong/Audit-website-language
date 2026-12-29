@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `description` | tại Hố Nai, Đồng Nai. (và phường Hố Nai ở blocks[5], [7], [13]) | 位于同奈省新和... (blocks[5], [7], [13]: 新和坊/新和地区) | `wrong_place_name` | Dịch sai địa danh 'Hố Nai' thành '新和' (Tân Hòa) ở description và các đoạn blocks[5], blocks[7], blocks[13]. **→ Gợi ý:** Dùng phiên âm '胡奈' hoặc giữ nguyên 'Hố Nai' thay cho '新和'. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | tại ấp Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai. | 동나이성 호나이坊 동하이 2 마을에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' (phường) vào giữa câu tiếng Hàn thay vì viết bằng Hangul. **→ Gợi ý:** 동나이성 호나이방 동하이 2 마을에 위치해 있습니다. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `description` | tại Hố Nai, Đồng Nai. (và phường Hố Nai ở blocks[5], [7], [13]) | 位于同奈省新和... (blocks[5], [7], [13]: 新和坊/新和地区) | `wrong_place_name` | Dịch sai địa danh 'Hố Nai' thành '新和' (Tân Hòa) ở description và các đoạn blocks[5], blocks[7], blocks[13]. | Dùng phiên âm '胡奈' hoặc giữ nguyên 'Hố Nai' thay cho '新和'. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | tại ấp Đông Hải 2, phường Hố Nai, tỉnh Đồng Nai. | 동나이성 호나이坊 동하이 2 마을에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán '坊' (phường) vào giữa câu tiếng Hàn thay vì viết bằng Hangul. | 동나이성 호나이방 동하이 2 마을에 위치해 있습니다. |

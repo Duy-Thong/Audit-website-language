@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[12]` | Chùa Kim Quang | 金光学寺 | `wrong_proper_noun` | Dư chữ Hán '学' trong tên 'Chùa Kim Quang' (xuất hiện ở headings[12] và blocks[21]). **→ Gợi ý:** Sửa thành '金光寺'. |
-| `ko` | 🟡 MEDIUM | `title` | Chùa Triệu Sơn - Hà Tĩnh \| Deep Culture | 사오 찌에우선 - 하띤 \| Deep Culture | `mistranslation` | Từ 'Chùa' bị dịch sai thành '사오' ở title, h1, headings[0] và blocks[2]. **→ Gợi ý:** Sửa thành '찌에우선 사원'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[12]` | Chùa Kim Quang | 金光学寺 | `wrong_proper_noun` | Dư chữ Hán '学' trong tên 'Chùa Kim Quang' (xuất hiện ở headings[12] và blocks[21]). | Sửa thành '金光寺'. |
+| `ko` | 🟡 MEDIUM | `title` | Chùa Triệu Sơn - Hà Tĩnh \| Deep Culture | 사오 찌에우선 - 하띤 \| Deep Culture | `mistranslation` | Từ 'Chùa' bị dịch sai thành '사오' ở title, h1, headings[0] và blocks[2]. | Sửa thành '찌에우선 사원'. |

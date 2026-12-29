@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | Địa điểm tưởng niệm Tổng Chúp nằm ở khu vực Đống Chúp, phường Thục Phán, tỉnh Cao Bằng (trước đây thuộc xã Hưng Đạo) | 똥쭙 추모 공간은 까오방성 투억판坊 동쭙 지역에 위치하며, 과거에는 까오방시 흥다오社에 속했습니다. | `mixed_script` | Trộn chữ Hán '坊' và '社' vào văn bản tiếng Hàn. **→ Gợi ý:** Thay '투억판坊' thành '투억판동', '흥다오社' thành '흥다오사'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[4]` | Địa điểm tưởng niệm Tổng Chúp nằm ở khu vực Đống Chúp, phường Thục Phán, tỉnh Cao Bằng (trước đây thuộc xã Hưng Đạo) | 똥쭙 추모 공간은 까오방성 투억판坊 동쭙 지역에 위치하며, 과거에는 까오방시 흥다오社에 속했습니다. | `mixed_script` | Trộn chữ Hán '坊' và '社' vào văn bản tiếng Hàn. | Thay '투억판坊' thành '투억판동', '흥다오社' thành '흥다오사'. |

@@ -81,13 +81,12 @@ def render_all(results_by_slug: dict[str, list[dict]], reviewed_count: int, wave
             "",
             "## Chi tiết lỗi ngữ nghĩa & thuật ngữ",
             "",
-            "| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |",
-            "|---|---|---|---|---|---|---|",
+            "| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |",
+            "|---|---|---|---|---|---|---|---|",
         ])
         for it in items_sorted:
-            fix = f"{esc(it['reason'], 180)} **→ Gợi ý:** {esc(it['suggestion'], 220)}"
             lines.append(
-                f"| `{it['locale']}` | {SEV_BADGE[it['severity']]} | `{it['field']}` | {esc(it['vi_text'])} | {esc(it['target_text'])} | `{it['error_type']}` | {fix} |"
+                f"| `{it['locale']}` | {SEV_BADGE[it['severity']]} | `{it['field']}` | {esc(it['vi_text'])} | {esc(it['target_text'])} | `{it['error_type']}` | {esc(it['reason'], 220)} | {esc(it['suggestion'], 220)} |"
             )
         (ART_DIR / f"{slug}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

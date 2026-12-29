@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `es` | 🟡 MEDIUM | `description` | Khởi dựng năm 1697 theo bố cục chữ Tam... | La Casa de Asamblea de Fujian es un monumento arquitectónico y artístico representativo... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1697 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung năm khởi dựng 1697 (Fundada en 1697...) vào description. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `es` | 🟡 MEDIUM | `description` | Khởi dựng năm 1697 theo bố cục chữ Tam... | La Casa de Asamblea de Fujian es un monumento arquitectónico y artístico representativo... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1697 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1697 (Fundada en 1697...) vào description. |

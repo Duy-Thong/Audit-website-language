@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[9]` | bánh được mang ra bán ở tiệm tạp hóa, quán nước, chợ quê | 이후 과자는 잡화점, 물집, 시골 시장에서 팔리게 되었다 | `mistranslated` | Dịch máy 'quán nước' thành '물집' (mụn nước). **→ Gợi ý:** 이후 과자는 잡화점, 찻집, 시골 시장에서 팔리게 되었다 |
-| `zh` | 🟠 HIGH | `description` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Sóc Trăng 潮州月饼：湄公河三角洲的甜蜜情缘 | `cultural_term_error` | Nhầm bánh pía thành '潮州月饼' (bánh trung thu Triều Châu). **→ Gợi ý:** 朔庄皮亚饼：湄公河三角洲的潮州甜蜜情缘 |
-| `de` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng: Das Bündnis von Triều Châu in der Süße des Mekong-Deltas | `mistranslated` | Dịch nhầm 'gói duyên' thành 'Bündnis' (liên minh). **→ Gợi ý:** Bánh pía Sóc Trăng: Der Charme von Triều Châu in der Süße des Mekong-Deltas |
-| `fr` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng : Un gage d'amour Triều Châu dans la douceur de l'Ouest | `mistranslated` | Dịch nhầm 'gói duyên' thành 'gage d'amour' (tín vật tình yêu). **→ Gợi ý:** Bánh pía Sóc Trăng : Le charme Triều Châu dans la douceur du Delta |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[9]` | bánh được mang ra bán ở tiệm tạp hóa, quán nước, chợ quê | 이후 과자는 잡화점, 물집, 시골 시장에서 팔리게 되었다 | `mistranslated` | Dịch máy 'quán nước' thành '물집' (mụn nước). | 이후 과자는 잡화점, 찻집, 시골 시장에서 팔리게 되었다 |
+| `zh` | 🟠 HIGH | `description` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Sóc Trăng 潮州月饼：湄公河三角洲的甜蜜情缘 | `cultural_term_error` | Nhầm bánh pía thành '潮州月饼' (bánh trung thu Triều Châu). | 朔庄皮亚饼：湄公河三角洲的潮州甜蜜情缘 |
+| `de` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng: Das Bündnis von Triều Châu in der Süße des Mekong-Deltas | `mistranslated` | Dịch nhầm 'gói duyên' thành 'Bündnis' (liên minh). | Bánh pía Sóc Trăng: Der Charme von Triều Châu in der Süße des Mekong-Deltas |
+| `fr` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng : Un gage d'amour Triều Châu dans la douceur de l'Ouest | `mistranslated` | Dịch nhầm 'gói duyên' thành 'gage d'amour' (tín vật tình yêu). | Bánh pía Sóc Trăng : Le charme Triều Châu dans la douceur du Delta |

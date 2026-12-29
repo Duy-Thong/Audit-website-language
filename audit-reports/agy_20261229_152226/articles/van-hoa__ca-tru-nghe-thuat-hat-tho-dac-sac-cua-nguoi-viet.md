@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[10]` | người sử dụng đàn đáy để đệm cho giọng hát | 껩 단으로, 단 바우를 사용해 노래에 반주한다 | `cultural_term_error` | Nhầm nhạc cụ: dịch 'đàn đáy' thành '단 바우' (đàn bầu). **→ Gợi ý:** 껩 단으로, 단 다이(đàn đáy)를 사용해 노래에 반주한다 |
-| `ko` | 🟠 HIGH | `blocks[11]` | thể hiện sự tán thưởng đối với người diễn | 연주자에 대한赞赏을 표현하는 역할을 맡는다 | `unnatural_phrasing` | Lẫn chữ Hán giản thể '赞赏' vào văn bản tiếng Hàn. **→ Gợi ý:** 연주자에 대한 찬사를 표현하는 역할을 맡는다 |
-| `fr` | 🟡 MEDIUM | `blocks[10]` | tạo nên đặc trưng âm nhạc của ca trù.để đệ | confère au ca trù sa caractéristique musicale.để đệ | `unnatural_phrasing` | Sót mảnh ký tự lỗi 'để đệ' từ bản gốc. **→ Gợi ý:** confère au ca trù sa caractéristique musicale. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[10]` | người sử dụng đàn đáy để đệm cho giọng hát | 껩 단으로, 단 바우를 사용해 노래에 반주한다 | `cultural_term_error` | Nhầm nhạc cụ: dịch 'đàn đáy' thành '단 바우' (đàn bầu). | 껩 단으로, 단 다이(đàn đáy)를 사용해 노래에 반주한다 |
+| `ko` | 🟠 HIGH | `blocks[11]` | thể hiện sự tán thưởng đối với người diễn | 연주자에 대한赞赏을 표현하는 역할을 맡는다 | `unnatural_phrasing` | Lẫn chữ Hán giản thể '赞赏' vào văn bản tiếng Hàn. | 연주자에 대한 찬사를 표현하는 역할을 맡는다 |
+| `fr` | 🟡 MEDIUM | `blocks[10]` | tạo nên đặc trưng âm nhạc của ca trù.để đệ | confère au ca trù sa caractéristique musicale.để đệ | `unnatural_phrasing` | Sót mảnh ký tự lỗi 'để đệ' từ bản gốc. | confère au ca trù sa caractéristique musicale. |

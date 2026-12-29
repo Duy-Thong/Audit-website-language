@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `headings[10], blocks[20]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_name` | Dịch sai tên chùa: 'Chùa Tịnh Quang' bị dịch thành '뚜이프억 사원' (Chùa Tuy Phước). **→ Gợi ý:** Sửa thành '띤꽝 사원' hoặc '정광사(Chùa Tịnh Quang)'. |
-| `de` | 🟡 MEDIUM | `blocks[9]` | ban biển ngạch đề “Thập Tháp Di Đà Tự” cùng câu đối cho chùa | verlieh der Pagode eine Plakette mit der Aufschrift „Thập Tháp Di Đà Tự“ sowie ein Gegensatzpaar | `mistranslation` | 'câu đối' bị dịch sai thành 'Gegensatzpaar' (cặp từ trái nghĩa) thay vì câu đối thơ/liễn đối. **→ Gợi ý:** Sửa thành 'ein Spruchpaar' hoặc 'ein Paar paralleler Verse'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `headings[10], blocks[20]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_name` | Dịch sai tên chùa: 'Chùa Tịnh Quang' bị dịch thành '뚜이프억 사원' (Chùa Tuy Phước). | Sửa thành '띤꽝 사원' hoặc '정광사(Chùa Tịnh Quang)'. |
+| `de` | 🟡 MEDIUM | `blocks[9]` | ban biển ngạch đề “Thập Tháp Di Đà Tự” cùng câu đối cho chùa | verlieh der Pagode eine Plakette mit der Aufschrift „Thập Tháp Di Đà Tự“ sowie ein Gegensatzpaar | `mistranslation` | 'câu đối' bị dịch sai thành 'Gegensatzpaar' (cặp từ trái nghĩa) thay vì câu đối thơ/liễn đối. | Sửa thành 'ein Spruchpaar' hoặc 'ein Paar paralleler Verse'. |

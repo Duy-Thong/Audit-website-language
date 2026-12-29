@@ -19,12 +19,12 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[5]` | danh tướng thời chúa Nguyễn | 他是阮主时期的名称 | `mistranslation` | Dịch sai nghĩa/nhầm chữ Hán: "danh tướng" (名将) bị viết nhầm thành "名称" (tên gọi). **→ Gợi ý:** 他是阮主时期的名将 |
-| `ja` | 🟡 MEDIUM | `blocks[8]` | nền lát gạch tàu | 床はタウ砖が敷かれ | `mixed_script` | Dùng chữ Hán giản thể tiếng Trung "砖" lẫn trong câu tiếng Nhật. **→ Gợi ý:** 床はタウ煉瓦が敷かれ |
-| `ja` | 🟡 MEDIUM | `blocks[8]` | hoành phi, liễn đối, bao lam và hương án | 横額、対聯、 bao lam、香案があります | `untranslated_word` | Sót cụm từ tiếng Việt "bao lam" giữa câu tiếng Nhật. **→ Gợi ý:** 横額、対聯、透かし彫りの欄間（バオラム）、香案があります |
-| `fr` | 🔵 LOW | `blocks[13]` | học sinh, sinh viên và người dân | d'élèves, d'étudiants et de habitants | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: "de habitants" phải viết lược âm thành "d'habitants". **→ Gợi ý:** d'élèves, d'étudiants et d'habitants |
-| `ja` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** オング寺 - 七府古廟 / ダイギアック寺 / タインレオン寺 |
-| `ko` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu 사찰 / Đại Giác 사찰 / Thanh Lương 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. **→ Gợi ý:** 오공사 - 칠부고묘 / 다이각 사원 / 타인르엉 사원 |
-| `zh` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** 翁寺 - 七府古庙 / 大觉寺 / 清凉寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[5]` | danh tướng thời chúa Nguyễn | 他是阮主时期的名称 | `mistranslation` | Dịch sai nghĩa/nhầm chữ Hán: "danh tướng" (名将) bị viết nhầm thành "名称" (tên gọi). | 他是阮主时期的名将 |
+| `ja` | 🟡 MEDIUM | `blocks[8]` | nền lát gạch tàu | 床はタウ砖が敷かれ | `mixed_script` | Dùng chữ Hán giản thể tiếng Trung "砖" lẫn trong câu tiếng Nhật. | 床はタウ煉瓦が敷かれ |
+| `ja` | 🟡 MEDIUM | `blocks[8]` | hoành phi, liễn đối, bao lam và hương án | 横額、対聯、 bao lam、香案があります | `untranslated_word` | Sót cụm từ tiếng Việt "bao lam" giữa câu tiếng Nhật. | 横額、対聯、透かし彫りの欄間（バオラム）、香案があります |
+| `fr` | 🔵 LOW | `blocks[13]` | học sinh, sinh viên và người dân | d'élèves, d'étudiants et de habitants | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: "de habitants" phải viết lược âm thành "d'habitants". | d'élèves, d'étudiants et d'habitants |
+| `ja` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | オング寺 - 七府古廟 / ダイギアック寺 / タインレオン寺 |
+| `ko` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu 사찰 / Đại Giác 사찰 / Thanh Lương 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. | 오공사 - 칠부고묘 / 다이각 사원 / 타인르엉 사원 |
+| `zh` | 🔵 LOW | `headings[7..9]` | Chùa Ông... / Chùa Đại Giác / Chùa Thanh Lương | Ông - Thất Phủ Cổ Miếu寺 / Đại Giác寺 / Thanh Lương寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | 翁寺 - 七府古庙 / 大觉寺 / 清凉寺 |

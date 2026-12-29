@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `blocks[5]` | quá trình phát triển của Giáo phận Đông Đàng Trong | 東インドシナ教区の発展過程 | `mistranslation` | 'Đông Đàng Trong' (Đàng Trong / Cochinchina) bị dịch nhầm thành '東インドシナ' (Đông Ấn Độ Chi Na / Đông Dương). **→ Gợi ý:** 東コーチシナ教区（または東ダンチョン教区）の発展過程 |
-| `zh` | 🟡 MEDIUM | `blocks[5]` | quá trình phát triển của Giáo phận Đông Đàng Trong | 东印度支那教区的发展历程 | `mistranslation` | 'Đông Đàng Trong' (Đàng Trong / Cochinchina) bị dịch nhầm thành '东印度支那' (Đông Ấn Độ Chi Na / Đông Dương). **→ Gợi ý:** 东交趾支那教区（或东内路教区）的发展历程 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `blocks[5]` | quá trình phát triển của Giáo phận Đông Đàng Trong | 東インドシナ教区の発展過程 | `mistranslation` | 'Đông Đàng Trong' (Đàng Trong / Cochinchina) bị dịch nhầm thành '東インドシナ' (Đông Ấn Độ Chi Na / Đông Dương). | 東コーチシナ教区（または東ダンチョン教区）の発展過程 |
+| `zh` | 🟡 MEDIUM | `blocks[5]` | quá trình phát triển của Giáo phận Đông Đàng Trong | 东印度支那教区的发展历程 | `mistranslation` | 'Đông Đàng Trong' (Đàng Trong / Cochinchina) bị dịch nhầm thành '东印度支那' (Đông Ấn Độ Chi Na / Đông Dương). | 东交趾支那教区（或东内路教区）的发展历程 |

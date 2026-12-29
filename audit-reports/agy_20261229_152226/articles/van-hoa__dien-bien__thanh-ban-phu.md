@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `description` | Thành Bản Phủ (còn gọi là Thành Chiềng Lề) nằm tại xã Noong Hẹt, tỉnh Điện Biên | 班府城（又称 Chiềng Lề 城）位于奠边省清安县（原属奠边县） | `wrong_place_name` | Dịch sai tên địa danh 'xã Noong Hẹt' thành '清安县' (Thanh An) và dùng sai cấp hành chính '县' (huyện) thay vì '社' (xã). **→ Gợi ý:** 班府城（又称 Chiềng Lề 城）位于奠边省农赫社（原属奠边县） |
-| `zh` | 🔵 LOW | `blocks[5]` | nằm tại thôn Tân Lập, xã Thanh An, tỉnh Điện Biên | 位于奠边省清安县新立村 | `wrong_terminology` | Dịch cấp hành chính 'xã Thanh An' thành '清安县' (huyện Thanh An) gây nhầm lẫn cấp xã và cấp huyện. **→ Gợi ý:** 位于奠边省清安社新立村 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `description` | Thành Bản Phủ (còn gọi là Thành Chiềng Lề) nằm tại xã Noong Hẹt, tỉnh Điện Biên | 班府城（又称 Chiềng Lề 城）位于奠边省清安县（原属奠边县） | `wrong_place_name` | Dịch sai tên địa danh 'xã Noong Hẹt' thành '清安县' (Thanh An) và dùng sai cấp hành chính '县' (huyện) thay vì '社' (xã). | 班府城（又称 Chiềng Lề 城）位于奠边省农赫社（原属奠边县） |
+| `zh` | 🔵 LOW | `blocks[5]` | nằm tại thôn Tân Lập, xã Thanh An, tỉnh Điện Biên | 位于奠边省清安县新立村 | `wrong_terminology` | Dịch cấp hành chính 'xã Thanh An' thành '清安县' (huyện Thanh An) gây nhầm lẫn cấp xã và cấp huyện. | 位于奠边省清安社新立村 |

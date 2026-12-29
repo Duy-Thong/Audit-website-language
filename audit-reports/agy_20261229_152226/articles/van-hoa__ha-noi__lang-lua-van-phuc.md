@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức. **→ Gợi ý:** Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
-| `fr` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp. **→ Gợi ý:** Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô |
-| `ja` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場'. **→ Gợi ý:** バーディン広場 - 主席府 - ホー・チ・ミン廟 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức. | Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô |
+| `fr` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp. | Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô |
+| `ja` | 🟡 MEDIUM | `headings[11], blocks[17]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_fragment` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場'. | バーディン広場 - 主席府 - ホー・チ・ミン廟 |

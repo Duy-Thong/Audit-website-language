@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `headings[1]` | Cải lương thuở ban đầu | 개량(깨량) 초창기 | `unnatural_phrasing` | Dịch 'Cải lương' thành '개량' (cải tiến). **→ Gợi ý:** 까이르엉(Cải lương) 초창기 |
-| `ko` | 🟡 MEDIUM | `headings[2]` | Câu vọng cổ và nỗi lòng của nhân vật | 꼬 봉 꼬와 인물의 마음 | `unnatural_phrasing` | Phiên âm sai từ 'câu' thành '꼬'. **→ Gợi ý:** 봉꼬 가락과 인물의 마음 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `headings[1]` | Cải lương thuở ban đầu | 개량(깨량) 초창기 | `unnatural_phrasing` | Dịch 'Cải lương' thành '개량' (cải tiến). | 까이르엉(Cải lương) 초창기 |
+| `ko` | 🟡 MEDIUM | `headings[2]` | Câu vọng cổ và nỗi lòng của nhân vật | 꼬 봉 꼬와 인물의 마음 | `unnatural_phrasing` | Phiên âm sai từ 'câu' thành '꼬'. | 봉꼬 가락과 인물의 마음 |

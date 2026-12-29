@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[16]` | Thách thức của nghề là cạnh tranh với nhiều loại bánh kẹo mới | 이 직업의 도전은 여러 새로운 과자류와의 경쟁 | `unnatural_phrasing` | Dịch 'nghề' thành '직업' (công việc cá nhân). **→ Gợi ý:** 이 전통 업종의 과제는 여러 새로운 과자류와의 경쟁 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[16]` | Thách thức của nghề là cạnh tranh với nhiều loại bánh kẹo mới | 이 직업의 도전은 여러 새로운 과자류와의 경쟁 | `unnatural_phrasing` | Dịch 'nghề' thành '직업' (công việc cá nhân). | 이 전통 업종의 과제는 여러 새로운 과자류와의 경쟁 |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `blocks[10]` | theo bố cục hình chữ Công truyền thống | nach der traditionellen Công-đường-Anordnung errichtet | `wrong_cultural_term` | Bố cục kiến trúc 'hình chữ Công' (chữ 工) bị dịch nhầm thành 'Công-đường' (nhà công đường/cơ quan). **→ Gợi ý:** Đổi thành 'nach der traditionellen Grundrissform des Schriftzeichens Công (工)'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟠 HIGH | `blocks[10]` | theo bố cục hình chữ Công truyền thống | nach der traditionellen Công-đường-Anordnung errichtet | `wrong_cultural_term` | Bố cục kiến trúc 'hình chữ Công' (chữ 工) bị dịch nhầm thành 'Công-đường' (nhà công đường/cơ quan). | Đổi thành 'nach der traditionellen Grundrissform des Schriftzeichens Công (工)'. |

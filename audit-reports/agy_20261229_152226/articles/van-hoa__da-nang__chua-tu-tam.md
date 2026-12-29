@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟠 HIGH | `blocks` | Chùa Từ Tâm / ngôi chùa | Le pagode / un pagode / au pagode / du pagode (13 lần) | `grammar` | Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), nhưng bản dịch dùng mạo từ/giới từ giống đực (le, un, au, du). **→ Gợi ý:** Đổi thành 'la pagode', 'une pagode', 'à la pagode', 'de la pagode'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟠 HIGH | `blocks` | Chùa Từ Tâm / ngôi chùa | Le pagode / un pagode / au pagode / du pagode (13 lần) | `grammar` | Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), nhưng bản dịch dùng mạo từ/giới từ giống đực (le, un, au, du). | Đổi thành 'la pagode', 'une pagode', 'à la pagode', 'de la pagode'. |

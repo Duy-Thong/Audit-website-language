@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `description` | (Tham khảo) Cổ tự hơn 300 năm tuổi ngay trung tâm thành phố Quy Nhơn, chốn tâm linh bề thế. | （参考）クイニョン市中心部にある樹齢300年以上の古刹、壮大な聖地。 | `mistranslation` | Dùng "樹齢" (tuổi của cây) để chỉ tuổi của ngôi chùa ("Cổ tự hơn 300 năm tuổi"). **→ Gợi ý:** （参考）クイニョン市中心部にある300年以上の歴史を持つ古刹、壮大な聖地。 |
-| `ko` | 🟠 HIGH | `blocks[13]` | vừa là một điểm dừng chân để tìm hiểu lịch sử Phật giáo địa phương. | 지역 불교 역사를 알아볼 수 있는 들러리 장소이기도 합니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). **→ Gợi ý:** 지역 불교 역사를 알아볼 수 있는 방문지이기도 합니다. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai. | 자라이성 꾸이년坊에 위치해 있습니다. | `mixed_characters` | Trộn chữ Hán "坊" trực tiếp vào sau Hangul "꾸이년" thay vì viết bằng Hangul. **→ Gợi ý:** 자라이성 꾸이년 방에 위치해 있습니다. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `description` | (Tham khảo) Cổ tự hơn 300 năm tuổi ngay trung tâm thành phố Quy Nhơn, chốn tâm linh bề thế. | （参考）クイニョン市中心部にある樹齢300年以上の古刹、壮大な聖地。 | `mistranslation` | Dùng "樹齢" (tuổi của cây) để chỉ tuổi của ngôi chùa ("Cổ tự hơn 300 năm tuổi"). | （参考）クイニョン市中心部にある300年以上の歴史を持つ古刹、壮大な聖地。 |
+| `ko` | 🟠 HIGH | `blocks[13]` | vừa là một điểm dừng chân để tìm hiểu lịch sử Phật giáo địa phương. | 지역 불교 역사를 알아볼 수 있는 들러리 장소이기도 합니다. | `mistranslation` | Dịch nhầm "điểm dừng chân" (nơi ghé thăm) thành "들러리" (người làm nền / phù dâu, phù rể). | 지역 불교 역사를 알아볼 수 있는 방문지이기도 합니다. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại phường Quy Nhơn, tỉnh Gia Lai. | 자라이성 꾸이년坊에 위치해 있습니다. | `mixed_characters` | Trộn chữ Hán "坊" trực tiếp vào sau Hangul "꾸이년" thay vì viết bằng Hangul. | 자라이성 꾸이년 방에 위치해 있습니다. |

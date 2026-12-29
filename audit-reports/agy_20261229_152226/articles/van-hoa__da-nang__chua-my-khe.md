@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `headings[7]` | Bảo tàng Mỹ thuật Đà Nẵng | Mỹ thuật Đà Nẵng博物馆 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt chưa dịch với chữ Hán. **→ Gợi ý:** 岘港美术博物馆 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `headings[7]` | Bảo tàng Mỹ thuật Đà Nẵng | Mỹ thuật Đà Nẵng博物馆 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt chưa dịch với chữ Hán. | 岘港美术博物馆 |

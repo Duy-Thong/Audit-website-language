@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🔵 LOW | `blocks[5]` | quá trình phát triển của Hệ phái Khất sĩ | 与乞士派的發展历程 | `mixed_script` | Lẫn chữ Hán phồn thể '發展' trong văn bản tiếng Trung giản thể. **→ Gợi ý:** 与乞士派的发展历程 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🔵 LOW | `blocks[5]` | quá trình phát triển của Hệ phái Khất sĩ | 与乞士派的發展历程 | `mixed_script` | Lẫn chữ Hán phồn thể '發展' trong văn bản tiếng Trung giản thể. | 与乞士派的发展历程 |

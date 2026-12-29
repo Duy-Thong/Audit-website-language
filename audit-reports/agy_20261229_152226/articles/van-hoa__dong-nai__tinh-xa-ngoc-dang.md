@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `es` | 🟠 HIGH | `blocks[9]` | Tên gọi “tịnh xá” cũng là một dấu ấn quen thuộc của Hệ phái Khất sĩ. | El nombre “pagoda” es también una huella familiar de la Orden Khất sĩ. | `cultural_term` | Dịch thuật ngữ đặc trưng 'tịnh xá' thành từ chung 'pagoda' ngay trong câu giải thích nguồn gốc tên gọi 'tịnh xá' của Hệ phái Khất sĩ, làm sai lệch hoàn toàn ý nghĩa văn hóa. **→ Gợi ý:** El nombre “tịnh xá” es también una huella familiar de la Orden Khất sĩ. |
-| `ko` | 🟡 MEDIUM | `description` | Khởi dựng từ thập niên 1930–1940 | 19301940년대에 세워졌으며 | `typo_number` | Thiếu dấu gạch nối/ngã giữa hai mốc năm 1930 và 1940, ghép liền thành '19301940'. **→ Gợi ý:** 1930~1940년대에 세워졌으며 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `es` | 🟠 HIGH | `blocks[9]` | Tên gọi “tịnh xá” cũng là một dấu ấn quen thuộc của Hệ phái Khất sĩ. | El nombre “pagoda” es también una huella familiar de la Orden Khất sĩ. | `cultural_term` | Dịch thuật ngữ đặc trưng 'tịnh xá' thành từ chung 'pagoda' ngay trong câu giải thích nguồn gốc tên gọi 'tịnh xá' của Hệ phái Khất sĩ, làm sai lệch hoàn toàn ý nghĩa văn hóa. | El nombre “tịnh xá” es también una huella familiar de la Orden Khất sĩ. |
+| `ko` | 🟡 MEDIUM | `description` | Khởi dựng từ thập niên 1930–1940 | 19301940년대에 세워졌으며 | `typo_number` | Thiếu dấu gạch nối/ngã giữa hai mốc năm 1930 và 1940, ghép liền thành '19301940'. | 1930~1940년대에 세워졌으며 |

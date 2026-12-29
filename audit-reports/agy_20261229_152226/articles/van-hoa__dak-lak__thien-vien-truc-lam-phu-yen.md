@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[5]` | điểm tựa tinh thần cho cộng đồng nhân dân sinh sống trên vùng đất xứ Nẫu. | 쩌우 지역 주민들의 정신적 지주 역할도 하고 있습니다. | `wrong_place_name` | Dịch sai tên vùng 'xứ Nẫu' thành '쩌우 지역' (Châu). **→ Gợi ý:** Sửa thành '너우(Xứ Nẫu) 지역 주민들의...'. |
-| `zh` | 🟠 HIGH | `blocks[5]` | điểm tựa tinh thần cho cộng đồng nhân dân sinh sống trên vùng đất xứ Nẫu. | 更是生活在乂安故地民众的精神依托。 | `wrong_place_name` | Dịch sai địa danh 'xứ Nẫu' (Phú Yên/Bình Định) thành '乂安' (Nghệ An). **→ Gợi ý:** Sửa '乂安故地' thành '富安（Xứ Nẫu）地区' hoặc '“闹地”（Xứ Nẫu）'. |
-| `zh` | 🟠 HIGH | `blocks[7]` | du khách và Phật tử có thể phóng tầm mắt về phía núi Chóp Chài, đồng bằng Tuy Hòa và biển Đông. | 游客与佛子可远眺蕉山、绥和平原与东海。 | `wrong_place_name` | Dịch sai tên núi 'Chóp Chài' thành '蕉山' (núi chuối). **→ Gợi ý:** Sửa '蕉山' thành 'Chóp Chài山' hoặc '卓柴山'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[5]` | điểm tựa tinh thần cho cộng đồng nhân dân sinh sống trên vùng đất xứ Nẫu. | 쩌우 지역 주민들의 정신적 지주 역할도 하고 있습니다. | `wrong_place_name` | Dịch sai tên vùng 'xứ Nẫu' thành '쩌우 지역' (Châu). | Sửa thành '너우(Xứ Nẫu) 지역 주민들의...'. |
+| `zh` | 🟠 HIGH | `blocks[5]` | điểm tựa tinh thần cho cộng đồng nhân dân sinh sống trên vùng đất xứ Nẫu. | 更是生活在乂安故地民众的精神依托。 | `wrong_place_name` | Dịch sai địa danh 'xứ Nẫu' (Phú Yên/Bình Định) thành '乂安' (Nghệ An). | Sửa '乂安故地' thành '富安（Xứ Nẫu）地区' hoặc '“闹地”（Xứ Nẫu）'. |
+| `zh` | 🟠 HIGH | `blocks[7]` | du khách và Phật tử có thể phóng tầm mắt về phía núi Chóp Chài, đồng bằng Tuy Hòa và biển Đông. | 游客与佛子可远眺蕉山、绥和平原与东海。 | `wrong_place_name` | Dịch sai tên núi 'Chóp Chài' thành '蕉山' (núi chuối). | Sửa '蕉山' thành 'Chóp Chài山' hoặc '卓柴山'. |

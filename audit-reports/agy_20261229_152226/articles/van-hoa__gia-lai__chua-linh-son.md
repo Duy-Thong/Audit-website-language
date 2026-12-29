@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[5]` | cộng đồng cư dân từ miền Trung | la communauté de habitants venus du Centre | `grammar_error` | Thiếu tỉnh lược nguyên âm "d'" hoặc mạo từ "des" trước "habitants" (âm h câm): "de habitants" sai ngữ pháp tiếng Pháp. **→ Gợi ý:** la communauté d'habitants venus du Centre |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[5]` | cộng đồng cư dân từ miền Trung | la communauté de habitants venus du Centre | `grammar_error` | Thiếu tỉnh lược nguyên âm "d'" hoặc mạo từ "des" trước "habitants" (âm h câm): "de habitants" sai ngữ pháp tiếng Pháp. | la communauté d'habitants venus du Centre |

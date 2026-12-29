@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | Die Pagode Tam Thai ist eine fast 400 Jahre alte Nationalpagode auf dem Gipfel des Thủy Sơn... | `omission` | Bản dịch tiếng Đức bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung năm khởi dựng 1630 (1630 gegründet...) vào description. |
-| `en` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | Tam Thai Pagoda is a nearly 400-year-old ancient national pagoda located on the summit of Thuy Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung năm khởi dựng 1630 (Founded in 1630...) vào description. |
-| `es` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | La Pagoda Tam Thai es una pagoda nacional de casi 400 años de antigüedad situada en la cima del Monte Thuy Son... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung năm khởi dựng 1630 (Fundada en 1630...) vào description. |
-| `fr` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | La pagode Tam Thai est une pagode nationale ancienne de près de 400 ans, située au sommet du mont Thuy Son... | `omission` | Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung năm khởi dựng 1630 (Fondée en 1630...) vào description. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | Die Pagode Tam Thai ist eine fast 400 Jahre alte Nationalpagode auf dem Gipfel des Thủy Sơn... | `omission` | Bản dịch tiếng Đức bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1630 (1630 gegründet...) vào description. |
+| `en` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | Tam Thai Pagoda is a nearly 400-year-old ancient national pagoda located on the summit of Thuy Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1630 (Founded in 1630...) vào description. |
+| `es` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | La Pagoda Tam Thai es una pagoda nacional de casi 400 años de antigüedad situada en la cima del Monte Thuy Son... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1630 (Fundada en 1630...) vào description. |
+| `fr` | 🟡 MEDIUM | `description` | Khởi dựng năm 1630, ngôi cổ tự... | La pagode Tam Thai est une pagode nationale ancienne de près de 400 ans, située au sommet du mont Thuy Son... | `omission` | Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1630 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1630 (Fondée en 1630...) vào description. |

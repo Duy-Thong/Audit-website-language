@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `description` | Chùa Linh Ứng Bãi Bụt tọa lạc trên bán đảo Sơn Trà... | Le pagode Linh Ứng Bãi Bụt est situé sur la péninsule de Sơn Trà... | `grammar` | 'pagode' trong tiếng Pháp là danh từ giống cái (la pagode), dùng 'Le pagode' / 'du pagode' là sai ngữ pháp (lặp lại ở blocks[4,5,8,9,11]). **→ Gợi ý:** Đổi 'Le pagode' thành 'La pagode', 'du pagode' thành 'de la pagode' và chia tính từ giống cái. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `description` | Chùa Linh Ứng Bãi Bụt tọa lạc trên bán đảo Sơn Trà... | Le pagode Linh Ứng Bãi Bụt est situé sur la péninsule de Sơn Trà... | `grammar` | 'pagode' trong tiếng Pháp là danh từ giống cái (la pagode), dùng 'Le pagode' / 'du pagode' là sai ngữ pháp (lặp lại ở blocks[4,5,8,9,11]). | Đổi 'Le pagode' thành 'La pagode', 'du pagode' thành 'de la pagode' và chia tính từ giống cái. |

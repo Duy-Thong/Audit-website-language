@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `blocks[10]` | với nghi thức tắm Phật, thả đèn gió và biểu diễn nhạc dân gian | 仏を沐浴する儀式、風灯籠を流す行事、豊かな民族音楽の演奏 | `mistranslated` | Dùng động từ '流す' (thả trôi sông) cho 'đèn gió' (đèn trời). **→ Gợi ý:** 風灯籠を上げる行事 |
-| `zh` | 🔵 LOW | `blocks[5]` | Chùa Serey Meang Kolsakor (chùa Vĩnh Thành) tọa lạc tại xã An Châu | Serey Meang Kolsakor寺（永成寺）位于安江省安州县。 | `mistranslated` | Dịch sai cấp hành chính 'xã An Châu' thành '安州县' (huyện). **→ Gợi ý:** 安江省安州社 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `blocks[10]` | với nghi thức tắm Phật, thả đèn gió và biểu diễn nhạc dân gian | 仏を沐浴する儀式、風灯籠を流す行事、豊かな民族音楽の演奏 | `mistranslated` | Dùng động từ '流す' (thả trôi sông) cho 'đèn gió' (đèn trời). | 風灯籠を上げる行事 |
+| `zh` | 🔵 LOW | `blocks[5]` | Chùa Serey Meang Kolsakor (chùa Vĩnh Thành) tọa lạc tại xã An Châu | Serey Meang Kolsakor寺（永成寺）位于安江省安州县。 | `mistranslated` | Dịch sai cấp hành chính 'xã An Châu' thành '安州县' (huyện). | 安江省安州社 |

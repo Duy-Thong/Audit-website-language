@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `description` | Chùa Linh Ứng Ngũ Hành Sơn là ngôi cổ tự lâu đời nhất... | Le pagode Linh Ứng des Monts des Cinq Éléments est le plus ancien temple... | `grammar` | 'pagode' là danh từ giống cái, dùng 'Le pagode' là sai ngữ pháp (lặp lại ở blocks[5,7,8,10,11,12]). **→ Gợi ý:** Đổi 'Le pagode' thành 'La pagode'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `description` | Chùa Linh Ứng Ngũ Hành Sơn là ngôi cổ tự lâu đời nhất... | Le pagode Linh Ứng des Monts des Cinq Éléments est le plus ancien temple... | `grammar` | 'pagode' là danh từ giống cái, dùng 'Le pagode' là sai ngữ pháp (lặp lại ở blocks[5,7,8,10,11,12]). | Đổi 'Le pagode' thành 'La pagode'. |

@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `description` | cách trung tâm Quy Nhơn khoảng 45–50km | 꾸이년 중심지에서 약 4550km 떨어져 있습니다. | `number_error` | Mất dấu gạch nối trong khoảng cách '45–50km', biến thành '4550km' (sai số liệu nghiêm trọng). **→ Gợi ý:** Sửa '4550km' thành '45~50km'. |
-| `ko` | 🟠 HIGH | `headings[11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_entity_name` | Dịch nhầm tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước); lỗi lặp lại ở blocks[19]. **→ Gợi ý:** Sửa '뚜이프억 사원' thành '띤꽝 사원'. |
-| `de` | 🔵 LOW | `blocks[7]` | Được xếp hạng di tích quốc gia đặc biệt vào năm 2014 | Seit 2014 als nationales Sondendenkmal eingestuft | `typo` | Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r', đúng là 'Sonderdenkmal'). **→ Gợi ý:** Sửa 'Sondendenkmal' thành 'Sonderdenkmal'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `description` | cách trung tâm Quy Nhơn khoảng 45–50km | 꾸이년 중심지에서 약 4550km 떨어져 있습니다. | `number_error` | Mất dấu gạch nối trong khoảng cách '45–50km', biến thành '4550km' (sai số liệu nghiêm trọng). | Sửa '4550km' thành '45~50km'. |
+| `ko` | 🟠 HIGH | `headings[11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_entity_name` | Dịch nhầm tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước); lỗi lặp lại ở blocks[19]. | Sửa '뚜이프억 사원' thành '띤꽝 사원'. |
+| `de` | 🔵 LOW | `blocks[7]` | Được xếp hạng di tích quốc gia đặc biệt vào năm 2014 | Seit 2014 als nationales Sondendenkmal eingestuft | `typo` | Lỗi chính tả tiếng Đức 'Sondendenkmal' (thiếu chữ 'r', đúng là 'Sonderdenkmal'). | Sửa 'Sondendenkmal' thành 'Sonderdenkmal'. |

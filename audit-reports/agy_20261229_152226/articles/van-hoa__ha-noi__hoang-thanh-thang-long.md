@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | từ thời Đại La (thế kỷ VII–IX) | 다이로 시대(7~9세기)에 | `wrong_name` | Sai tên thời kỳ/địa danh 'Đại La' bị phiên âm thành '다이로' (như Đại Lộ) thay vì '다이라'. **→ Gợi ý:** 다이라 시대(7~9세기)에 |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Cột cờ Hà Nội | 하노이 기둥 | `mistranslation` | Dịch sai nghĩa: '하노이 기둥' nghĩa là 'cột/trụ Hà Nội', bỏ sót yếu tố 'cờ' (Cột cờ). **→ Gợi ý:** 하노이 깃대 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[4]` | từ thời Đại La (thế kỷ VII–IX) | 다이로 시대(7~9세기)에 | `wrong_name` | Sai tên thời kỳ/địa danh 'Đại La' bị phiên âm thành '다이로' (như Đại Lộ) thay vì '다이라'. | 다이라 시대(7~9세기)에 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Cột cờ Hà Nội | 하노이 기둥 | `mistranslation` | Dịch sai nghĩa: '하노이 기둥' nghĩa là 'cột/trụ Hà Nội', bỏ sót yếu tố 'cờ' (Cột cờ). | 하노이 깃대 |

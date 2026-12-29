@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `title,h1,headings[0],headings[2],blocks[5]` | Chùa Hang | hang寺 | `untranslated_word_in_sentence` | Từ 'Hang' bị giữ nguyên chữ Latin viết thường lẫn trong câu tiếng Trung ('hang寺', kèm khoảng trắng thừa). **→ Gợi ý:** Dịch thống nhất thành '岩寺' hoặc '杭寺'. |
-| `es` | 🟡 MEDIUM | `blocks[7]` | một nhà sư thường được gọi là sư Bần, người Thiên Trúc | un monje conocido como el monje Bần, originario de Thiên Trúc | `untranslated_word_in_sentence` | Danh từ 'Thiên Trúc' (Ấn Độ cổ) bị giữ nguyên tiếng Việt trong câu tiếng Tây Ban Nha mà không giải thích. **→ Gợi ý:** Đổi thành 'originario de la India (Thiên Trúc)' hoặc 'originario de la India'. |
-| `fr` | 🔵 LOW | `blocks[10]` | một số dấu tích đã bị hư hỏng | certains vestiges ont été endommagrés | `grammar_typo` | Lỗi chính tả tiếng Pháp: 'endommagrés' thừa chữ 'r'. **→ Gợi ý:** Sửa thành 'endommagés'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `title,h1,headings[0],headings[2],blocks[5]` | Chùa Hang | hang寺 | `untranslated_word_in_sentence` | Từ 'Hang' bị giữ nguyên chữ Latin viết thường lẫn trong câu tiếng Trung ('hang寺', kèm khoảng trắng thừa). | Dịch thống nhất thành '岩寺' hoặc '杭寺'. |
+| `es` | 🟡 MEDIUM | `blocks[7]` | một nhà sư thường được gọi là sư Bần, người Thiên Trúc | un monje conocido como el monje Bần, originario de Thiên Trúc | `untranslated_word_in_sentence` | Danh từ 'Thiên Trúc' (Ấn Độ cổ) bị giữ nguyên tiếng Việt trong câu tiếng Tây Ban Nha mà không giải thích. | Đổi thành 'originario de la India (Thiên Trúc)' hoặc 'originario de la India'. |
+| `fr` | 🔵 LOW | `blocks[10]` | một số dấu tích đã bị hư hỏng | certains vestiges ont été endommagrés | `grammar_typo` | Lỗi chính tả tiếng Pháp: 'endommagrés' thừa chữ 'r'. | Sửa thành 'endommagés'. |

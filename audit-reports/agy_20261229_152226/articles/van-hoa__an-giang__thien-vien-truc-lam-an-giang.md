@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `description` | bên lòng hồ Núi Sập thơ mộng | 禅院坐落于诗意的诺山湖畔 | `mistranslated` | Dịch sai địa danh Núi Sập thành 诺山. **→ Gợi ý:** 禅院坐落于诗意的努伊萨普山（Núi Sập）湖畔 |
-| `es` | 🟡 MEDIUM | `blocks[10]` | không gian thiền môn lắng đọng | un espacio de puerta zen sereno | `cultural_term_error` | Dịch máy 'thiền môn' thành 'puerta zen' (cánh cửa thiền). **→ Gợi ý:** un espacio monástico zen sereno |
-| `ko` | 🟡 MEDIUM | `description` | bên lòng hồ Núi Sập thơ mộng | 그림처럼 아름다운 눼이삽 호수 바로 옆에 | `mistranslated` | Lỗi chính tả phiên âm Núi Sập thành '눼이삽'. **→ Gợi ý:** 그림처럼 아름다운 누이삽 호수 바로 옆에 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `description` | bên lòng hồ Núi Sập thơ mộng | 禅院坐落于诗意的诺山湖畔 | `mistranslated` | Dịch sai địa danh Núi Sập thành 诺山. | 禅院坐落于诗意的努伊萨普山（Núi Sập）湖畔 |
+| `es` | 🟡 MEDIUM | `blocks[10]` | không gian thiền môn lắng đọng | un espacio de puerta zen sereno | `cultural_term_error` | Dịch máy 'thiền môn' thành 'puerta zen' (cánh cửa thiền). | un espacio monástico zen sereno |
+| `ko` | 🟡 MEDIUM | `description` | bên lòng hồ Núi Sập thơ mộng | 그림처럼 아름다운 눼이삽 호수 바로 옆에 | `mistranslated` | Lỗi chính tả phiên âm Núi Sập thành '눼이삽'. | 그림처럼 아름다운 누이삽 호수 바로 옆에 |

@@ -19,13 +19,13 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `es` | 🟠 HIGH | `title, h1, blocks[5]` | Hội quán Tuệ Thành | Casa de Reuniones Hui Thanh | `proper_name` | Sai tên riêng 'Tuệ Thành' thành 'Hui Thanh' (không đúng cả âm Việt lẫn bính âm Trung Quốc). **→ Gợi ý:** Casa de Reuniones Tue Thanh |
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). **→ Gợi ý:** ザックラム寺 |
-| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). **→ Gợi ý:** ファップホア寺 |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. **→ Gợi ý:** 작럼 사찰 |
-| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. **→ Gợi ý:** 팝호아 사찰 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 觉林寺 |
-| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 法华寺 |
-| `fr` | 🔵 LOW | `headings[10], blocks[17]` | Bảo tàng Thành phố Hồ Chí Minh | Musée de la Ville de Hô Chi Minh-Ville | `grammar_typo` | Lặp từ 'Ville' (de la Ville de Hô Chi Minh-Ville). **→ Gợi ý:** Musée de Hô Chi Minh-Ville |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `es` | 🟠 HIGH | `title, h1, blocks[5]` | Hội quán Tuệ Thành | Casa de Reuniones Hui Thanh | `proper_name` | Sai tên riêng 'Tuệ Thành' thành 'Hui Thanh' (không đúng cả âm Việt lẫn bính âm Trung Quốc). | Casa de Reuniones Tue Thanh |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). | ザックラム寺 |
+| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). | ファップホア寺 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. | 작럼 사찰 |
+| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. | 팝호아 사찰 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Giác Lâm | Giác Lâm寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 觉林寺 |
+| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Pháp Hoa | Pháp Hoa寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 法华寺 |
+| `fr` | 🔵 LOW | `headings[10], blocks[17]` | Bảo tàng Thành phố Hồ Chí Minh | Musée de la Ville de Hô Chi Minh-Ville | `grammar_typo` | Lặp từ 'Ville' (de la Ville de Hô Chi Minh-Ville). | Musée de Hô Chi Minh-Ville |

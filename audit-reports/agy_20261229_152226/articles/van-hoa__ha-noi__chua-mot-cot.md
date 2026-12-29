@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `title, h1, headings[0], blocks[2], blocks[4..7]` | Chùa Một Cột | 못탑사 | `mistranslated_proper_noun` | Dịch sai "Một Cột" thành "못탑사" (một tháp?), mất nghĩa "một cột" (일주사). **→ Gợi ý:** 일주사 (못꼿 사원) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `title, h1, headings[0], blocks[2], blocks[4..7]` | Chùa Một Cột | 못탑사 | `mistranslated_proper_noun` | Dịch sai "Một Cột" thành "못탑사" (một tháp?), mất nghĩa "một cột" (일주사). | 일주사 (못꼿 사원) |

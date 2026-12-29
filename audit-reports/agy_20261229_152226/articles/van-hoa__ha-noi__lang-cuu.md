@@ -19,11 +19,11 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ Village | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' (tên nghề thủ công, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh. **→ Gợi ý:** Chuyên Mỹ Mother-of-Pearl Inlay Village |
-| `es` | 🟡 MEDIUM | `blocks[5]` | hệ thống biệt thự, nhà ở và từ đường | su sistema de villas, casas y casas comunales | `cultural_term_mistranslation` | 'từ đường' (nhà thờ họ/gia tộc) bị dịch nhầm thành 'casas comunales' (đình làng), gây trùng lặp và nhầm lẫn với 'đình làng' ở câu sau. **→ Gợi ý:** su sistema de villas, casas y templos ancestrales |
-| `ja` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ村 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. **→ Gợi ý:** チュエン・ミー螺鈿細工村 |
-| `ko` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ 마을 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trong tiêu đề tiếng Hàn. **→ Gợi ý:** 추옌미 자개 공예 마을 |
-| `zh` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ村 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. **→ Gợi ý:** 专美螺钿镶嵌村 |
-| `fr` | 🔵 LOW | `blocks[6]` | một lớp cư dân có điều kiện kinh tế khá giả | une classe de habitants relativement aisés | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: 'habitants' bắt đầu bằng 'h' câm nên phải lược âm thành 'd'habitants', không dùng 'de habitants'. **→ Gợi ý:** une classe d'habitants relativement aisés |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ Village | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' (tên nghề thủ công, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh. | Chuyên Mỹ Mother-of-Pearl Inlay Village |
+| `es` | 🟡 MEDIUM | `blocks[5]` | hệ thống biệt thự, nhà ở và từ đường | su sistema de villas, casas y casas comunales | `cultural_term_mistranslation` | 'từ đường' (nhà thờ họ/gia tộc) bị dịch nhầm thành 'casas comunales' (đình làng), gây trùng lặp và nhầm lẫn với 'đình làng' ở câu sau. | su sistema de villas, casas y templos ancestrales |
+| `ja` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ村 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. | チュエン・ミー螺鈿細工村 |
+| `ko` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ 마을 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trong tiêu đề tiếng Hàn. | 추옌미 자개 공예 마을 |
+| `zh` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ村 | `untranslated_fragment` | Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'. | 专美螺钿镶嵌村 |
+| `fr` | 🔵 LOW | `blocks[6]` | một lớp cư dân có điều kiện kinh tế khá giả | une classe de habitants relativement aisés | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: 'habitants' bắt đầu bằng 'h' câm nên phải lược âm thành 'd'habitants', không dùng 'de habitants'. | une classe d'habitants relativement aisés |

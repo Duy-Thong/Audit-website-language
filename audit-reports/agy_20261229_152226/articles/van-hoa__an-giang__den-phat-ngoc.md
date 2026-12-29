@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `headings[10]` | Tây An Cổ Tự | 西山古寺 | `mistranslated` | Dịch sai địa danh: Tây An Cổ Tự bị dịch nhầm thành 西山古寺 (Tây Sơn). **→ Gợi ý:** 西安古寺 |
-| `de` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Vĩnh Tế, tỉnh An Giang | in der Vinh-Te-Ward, Provinz An Giang | `unnatural_phrasing` | Để nguyên từ tiếng Anh 'Ward' chưa dịch trong câu tiếng Đức. **→ Gợi ý:** im Stadtbezirk Vĩnh Tế, Provinz An Giang |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Vĩnh Tế, tỉnh An Giang | 안장성 빈테坊에 속한 | `unnatural_phrasing` | Lẫn ký tự Hán tự '坊' trong văn bản tiếng Hàn. **→ Gợi ý:** 안장성 빈테방(프엉)에 속한 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `headings[10]` | Tây An Cổ Tự | 西山古寺 | `mistranslated` | Dịch sai địa danh: Tây An Cổ Tự bị dịch nhầm thành 西山古寺 (Tây Sơn). | 西安古寺 |
+| `de` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Vĩnh Tế, tỉnh An Giang | in der Vinh-Te-Ward, Provinz An Giang | `unnatural_phrasing` | Để nguyên từ tiếng Anh 'Ward' chưa dịch trong câu tiếng Đức. | im Stadtbezirk Vĩnh Tế, Provinz An Giang |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Vĩnh Tế, tỉnh An Giang | 안장성 빈테坊에 속한 | `unnatural_phrasing` | Lẫn ký tự Hán tự '坊' trong văn bản tiếng Hàn. | 안장성 빈테방(프엉)에 속한 |

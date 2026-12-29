@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[7]` | được khởi công năm 1993 và khánh thành năm 1995 | a été inauguré en 1993 et achevé en 1995 | `mistranslation` | Dịch 'khởi công năm 1993' thành 'inauguré en 1993' (khánh thành năm 1993), gây mâu thuẫn với 'achevé en 1995'. **→ Gợi ý:** a été mis en chantier en 1993 et inauguré en 1995 |
-| `ko` | 🟡 MEDIUM | `headings[14], blocks[21]` | Tòa Thánh Tây Ninh | 떠이닌 성당 | `cultural_term_error` | Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '떠이닌 성당' (nhà thờ Công giáo). **→ Gợi ý:** 떠이닌 성좌 |
-| `zh` | 🟡 MEDIUM | `headings[13], blocks[20]` | Chùa Thiền Lâm (Chùa Gò Kén) | 禅林寺（高棉丘寺） | `wrong_place_name` | Dịch sai địa danh 'Gò Kén' thành '高棉' (Khmer/Cao Miên). **→ Gợi ý:** 禅林寺（鹅肯寺） |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[7]` | được khởi công năm 1993 và khánh thành năm 1995 | a été inauguré en 1993 et achevé en 1995 | `mistranslation` | Dịch 'khởi công năm 1993' thành 'inauguré en 1993' (khánh thành năm 1993), gây mâu thuẫn với 'achevé en 1995'. | a été mis en chantier en 1993 et inauguré en 1995 |
+| `ko` | 🟡 MEDIUM | `headings[14], blocks[21]` | Tòa Thánh Tây Ninh | 떠이닌 성당 | `cultural_term_error` | Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '떠이닌 성당' (nhà thờ Công giáo). | 떠이닌 성좌 |
+| `zh` | 🟡 MEDIUM | `headings[13], blocks[20]` | Chùa Thiền Lâm (Chùa Gò Kén) | 禅林寺（高棉丘寺） | `wrong_place_name` | Dịch sai địa danh 'Gò Kén' thành '高棉' (Khmer/Cao Miên). | 禅林寺（鹅肯寺） |

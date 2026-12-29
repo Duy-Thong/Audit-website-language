@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | 라오까이 디아트렌 전통 종이 마을 - 까오방 \| Deep Culture | `wrong_place_name` | Thêm nhầm địa danh '라오까이' (Lào Cai) dù làng nghề ở Cao Bằng. **→ Gợi ý:** 디아트렌 전통 한지 마을 - 까오방 \| Deep Culture |
-| `zh` | 🟠 HIGH | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | Trên Dìa 手工造纸村 - 高平 \| Deep Culture | `mixed_script` | Đảo ngược tên làng thành 'Trên Dìa' và trộn chữ Latin có dấu với chữ Hán. **→ Gợi ý:** 上夷手工造纸村 - 高平 \| Deep Culture |
-| `ja` | 🟡 MEDIUM | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 \| Deep Culture | `mistranslation` | Phiên âm cả cụm 'Làm Giấy Bản' thành katakana rồi lặp lại '紙製造村'. **→ Gợi ý:** ディアチェン伝統手漉き紙の村 - カオバン省 \| Deep Culture |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | 라오까이 디아트렌 전통 종이 마을 - 까오방 \| Deep Culture | `wrong_place_name` | Thêm nhầm địa danh '라오까이' (Lào Cai) dù làng nghề ở Cao Bằng. | 디아트렌 전통 한지 마을 - 까오방 \| Deep Culture |
+| `zh` | 🟠 HIGH | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | Trên Dìa 手工造纸村 - 高平 \| Deep Culture | `mixed_script` | Đảo ngược tên làng thành 'Trên Dìa' và trộn chữ Latin có dấu với chữ Hán. | 上夷手工造纸村 - 高平 \| Deep Culture |
+| `ja` | 🟡 MEDIUM | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 \| Deep Culture | `mistranslation` | Phiên âm cả cụm 'Làm Giấy Bản' thành katakana rồi lặp lại '紙製造村'. | ディアチェン伝統手漉き紙の村 - カオバン省 \| Deep Culture |

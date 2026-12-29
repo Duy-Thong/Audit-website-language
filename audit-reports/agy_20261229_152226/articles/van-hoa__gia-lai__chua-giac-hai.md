@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `headings[2]` | Chùa Giác Hải – Không gian Phật giáo giữa làng biển Nhơn Lý | 觉海寺——归仁东海渔村中的佛教空间 | `wrong_entity_name` | Dịch 'làng biển Nhơn Lý' thành '归仁东海渔村' (làng chài Quy Nhơn Đông) thay vì '仁里渔村'; lỗi lặp lại ở blocks[4]. **→ Gợi ý:** Sửa '归仁东海渔村' thành '仁里渔村'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `headings[2]` | Chùa Giác Hải – Không gian Phật giáo giữa làng biển Nhơn Lý | 觉海寺——归仁东海渔村中的佛教空间 | `wrong_entity_name` | Dịch 'làng biển Nhơn Lý' thành '归仁东海渔村' (làng chài Quy Nhơn Đông) thay vì '仁里渔村'; lỗi lặp lại ở blocks[4]. | Sửa '归仁东海渔村' thành '仁里渔村'. |

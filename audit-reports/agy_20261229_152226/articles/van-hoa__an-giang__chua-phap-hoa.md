@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `blocks[9]` | phía sau điểm xuyết phù điêu tòa sen | dahinter schmücken ein Lotusteppich-Relief | `mistranslated` | Dịch nhầm 'tòa sen' thành 'thảm sen' (Lotusteppich). **→ Gợi ý:** ein Lotusthron-Relief |
-| `ja` | 🟡 MEDIUM | `blocks[5]` | nay là phường Long Xuyên, tỉnh An Giang | ファップホア寺はアンヤン省ロンスエン坊（旧ドンスエン坊） | `mistranslated` | Phiên âm sai tên tỉnh An Giang thành 'アンヤン省'. **→ Gợi ý:** アンザン省ロンスエン坊 |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Đông Xuyên, thành phố Long Xuyên | 안장성 롱쑤옌시(구 동쑤옌坊) | `unnatural_phrasing` | Lẫn chữ Hán '坊' vào văn bản tiếng Hàn. **→ Gợi ý:** (구 동쑤옌 방) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `blocks[9]` | phía sau điểm xuyết phù điêu tòa sen | dahinter schmücken ein Lotusteppich-Relief | `mistranslated` | Dịch nhầm 'tòa sen' thành 'thảm sen' (Lotusteppich). | ein Lotusthron-Relief |
+| `ja` | 🟡 MEDIUM | `blocks[5]` | nay là phường Long Xuyên, tỉnh An Giang | ファップホア寺はアンヤン省ロンスエン坊（旧ドンスエン坊） | `mistranslated` | Phiên âm sai tên tỉnh An Giang thành 'アンヤン省'. | アンザン省ロンスエン坊 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Đông Xuyên, thành phố Long Xuyên | 안장성 롱쑤옌시(구 동쑤옌坊) | `unnatural_phrasing` | Lẫn chữ Hán '坊' vào văn bản tiếng Hàn. | (구 동쑤옌 방) |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `blocks[11]` | đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ. | 一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。 | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Hải Huệ' và 'Thiện Châu' vào giữa câu tiếng Trung. **→ Gợi ý:** Chuyển sang chữ Hán là '海慧禅师' và '善珠祖师'. |
-| `zh` | 🟡 MEDIUM | `blocks[5]` | Tổ khai sơn được các tư liệu địa phương xác định là Tánh Nhẫn Thiện Châu | 地方文献确定开山祖师为Tánh Nhẫn Thiện Châu | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Tánh Nhẫn Thiện Châu' vào giữa câu tiếng Trung; lặp lại ở blocks[7]. **→ Gợi ý:** Chuyển sang chữ Hán-Việt là '性忍善珠'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `blocks[11]` | đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ. | 一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。 | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Hải Huệ' và 'Thiện Châu' vào giữa câu tiếng Trung. | Chuyển sang chữ Hán là '海慧禅师' và '善珠祖师'. |
+| `zh` | 🟡 MEDIUM | `blocks[5]` | Tổ khai sơn được các tư liệu địa phương xác định là Tánh Nhẫn Thiện Châu | 地方文献确定开山祖师为Tánh Nhẫn Thiện Châu | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Tánh Nhẫn Thiện Châu' vào giữa câu tiếng Trung; lặp lại ở blocks[7]. | Chuyển sang chữ Hán-Việt là '性忍善珠'. |

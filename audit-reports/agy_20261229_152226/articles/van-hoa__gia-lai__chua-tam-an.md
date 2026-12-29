@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi Tower | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại dạng viết thường khi dịch 'Tháp đôi' sang tiếng Anh. **→ Gợi ý:** Sửa thành 'Tháp Đôi (Twin Towers)' hoặc 'Twin Towers'. |
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi塔 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Nhật. **→ Gợi ý:** Sửa thành 'タップドイ（双塔）' hoặc '双塔'. |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi 탑 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Hàn. **→ Gợi ý:** Sửa thành '탑도이(쌍탑)' hoặc '쌍탑'. |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi塔 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Trung. **→ Gợi ý:** Sửa thành '双塔' hoặc '婆罗门双塔'. |
-| `de` | 🔵 LOW | `blocks[9]` | vận động xây dựng Cô Ký Nhi viện trong giai đoạn 1961–1962 | ihr Einsatz für den Bau des Cô Ký Nhi viện in den Jahren 1961–1962 | `leftover_vietnamese` | Từ tiếng Việt 'viện' bị sót lại chưa dịch trong cụm 'Cô Ký Nhi viện'. **→ Gợi ý:** Sửa thành 'des Waisenhauses Cô Ký Nhi'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi Tower | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại dạng viết thường khi dịch 'Tháp đôi' sang tiếng Anh. | Sửa thành 'Tháp Đôi (Twin Towers)' hoặc 'Twin Towers'. |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi塔 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Nhật. | Sửa thành 'タップドイ（双塔）' hoặc '双塔'. |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi 탑 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Hàn. | Sửa thành '탑도이(쌍탑)' hoặc '쌍탑'. |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[16]` | Tháp đôi | đôi塔 | `leftover_vietnamese` | Từ tiếng Việt 'đôi' bị sót lại khi dịch 'Tháp đôi' sang tiếng Trung. | Sửa thành '双塔' hoặc '婆罗门双塔'. |
+| `de` | 🔵 LOW | `blocks[9]` | vận động xây dựng Cô Ký Nhi viện trong giai đoạn 1961–1962 | ihr Einsatz für den Bau des Cô Ký Nhi viện in den Jahren 1961–1962 | `leftover_vietnamese` | Từ tiếng Việt 'viện' bị sót lại chưa dịch trong cụm 'Cô Ký Nhi viện'. | Sửa thành 'des Waisenhauses Cô Ký Nhi'. |

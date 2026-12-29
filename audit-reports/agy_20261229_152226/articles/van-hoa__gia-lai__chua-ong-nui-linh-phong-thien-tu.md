@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[7]` | Mộc Y Sơn Ông, nghĩa là “ông núi mặc áo vỏ cây” | 목의산옹(木醫山翁), 즉 '나무껍질 옷을 입은 산의 노인' | `wrong_hanja` | Sai chữ Hán cho "Mộc Y" (áo vỏ cây): dùng "醫" (y = thầy thuốc) thay vì "衣" (y = áo). **→ Gợi ý:** 목의산옹(木衣山翁), 즉 '나무껍질 옷을 입은 산의 노인' |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | tên chữ Linh Phong Thiền Tự | 한자로 린프엉티엔뜨(靈風禪寺)라 하며 | `wrong_hanja` | Sai chữ Hán cho "Linh Phong": dùng "風" (phong = gió) thay vì "峰" (phong = đỉnh núi). **→ Gợi ý:** 한자로 린프엉티엔뜨(靈峰禪寺)라 하며 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[7]` | Mộc Y Sơn Ông, nghĩa là “ông núi mặc áo vỏ cây” | 목의산옹(木醫山翁), 즉 '나무껍질 옷을 입은 산의 노인' | `wrong_hanja` | Sai chữ Hán cho "Mộc Y" (áo vỏ cây): dùng "醫" (y = thầy thuốc) thay vì "衣" (y = áo). | 목의산옹(木衣山翁), 즉 '나무껍질 옷을 입은 산의 노인' |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | tên chữ Linh Phong Thiền Tự | 한자로 린프엉티엔뜨(靈風禪寺)라 하며 | `wrong_hanja` | Sai chữ Hán cho "Linh Phong": dùng "風" (phong = gió) thay vì "峰" (phong = đỉnh núi). | 한자로 린프엉티엔뜨(靈峰禪寺)라 하며 |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title` | Chả mực Hạ Long – tiếng chày giã nên hương vị vùng biển Quảng Ninh - Quảng Ninh \| Deep Culture | 하롱 찹쌀오징어 떡 – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 \| Deep Culture | `wrong_cultural_term` | Dịch 'Chả mực' thành '찹쌀오징어 떡' (bánh nếp mực) là sai bản chất món ăn. **→ Gợi ý:** 하롱 오징어 어묵(짜믁) – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 \| Deep Culture |
-| `zh` | 🟡 MEDIUM | `headings` | Mảng headings có 6 phần tử | Mảng headings có 5 phần tử (thiếu headings[1]) | `array_index_shift` | Lệch độ dài mảng headings (5 vs 6) làm lệch index từ headings[1] trở đi. **→ Gợi ý:** Đồng bộ số lượng phần tử mảng headings với bản vi. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title` | Chả mực Hạ Long – tiếng chày giã nên hương vị vùng biển Quảng Ninh - Quảng Ninh \| Deep Culture | 하롱 찹쌀오징어 떡 – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 \| Deep Culture | `wrong_cultural_term` | Dịch 'Chả mực' thành '찹쌀오징어 떡' (bánh nếp mực) là sai bản chất món ăn. | 하롱 오징어 어묵(짜믁) – 절구 소리가 빚어낸 꽝닌 바다의 맛 - 꽝닌 \| Deep Culture |
+| `zh` | 🟡 MEDIUM | `headings` | Mảng headings có 6 phần tử | Mảng headings có 5 phần tử (thiếu headings[1]) | `array_index_shift` | Lệch độ dài mảng headings (5 vs 6) làm lệch index từ headings[1] trở đi. | Đồng bộ số lượng phần tử mảng headings với bản vi. |

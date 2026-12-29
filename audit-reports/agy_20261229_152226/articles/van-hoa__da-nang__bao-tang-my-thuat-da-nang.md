@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Mỹ thuật Đà Nẵng tọa lạc tại số 78 Lê Duẩn, phường Hải Châu, thành phố Đà Nẵng | 다낭 미술관은 다낭시 하이쩌우坊 레주언 78번지에 위치하며... | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. **→ Gợi ý:** Thay '하이쩌우坊' bằng '하이쩌우동'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Mỹ thuật Đà Nẵng tọa lạc tại số 78 Lê Duẩn, phường Hải Châu, thành phố Đà Nẵng | 다낭 미술관은 다낭시 하이쩌우坊 레주언 78번지에 위치하며... | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. | Thay '하이쩌우坊' bằng '하이쩌우동'. |

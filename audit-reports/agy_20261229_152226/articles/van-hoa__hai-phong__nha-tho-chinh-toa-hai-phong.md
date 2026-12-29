@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng博物館 / Nam Hải寺 / Dư Hàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** ハイフォン博物館 / ナムハイ寺 / ズーハン寺 |
-| `ko` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng 박물관 / Nam Hải 사찰 / Dư Hàng 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. **→ Gợi ý:** 하이퐁 박물관 / 남하이 사찰 / 즈항 사찰 |
-| `zh` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng博物馆 / Nam Hải寺 / Dư Hàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 海防博物馆 / 南海寺 / 余杭寺 |
-| `en` | 🔵 LOW | `blocks[12]` | Đức cha Phêrô Maria Khuất Văn Tạo | Bishop Pheros Maria Khuat Van Tao | `proper_noun` | Tên thánh 'Phêrô' viết sai thành 'Pheros' (thừa chữ s). **→ Gợi ý:** Bishop Phero Maria Khuat Van Tao |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng博物館 / Nam Hải寺 / Dư Hàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | ハイフォン博物館 / ナムハイ寺 / ズーハン寺 |
+| `ko` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng 박물관 / Nam Hải 사찰 / Dư Hàng 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. | 하이퐁 박물관 / 남하이 사찰 / 즈항 사찰 |
+| `zh` | 🟡 MEDIUM | `headings[8..10]` | Bảo tàng Hải Phòng / Chùa Nam Hải / Chùa Dư Hàng | Hải Phòng博物馆 / Nam Hải寺 / Dư Hàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 海防博物馆 / 南海寺 / 余杭寺 |
+| `en` | 🔵 LOW | `blocks[12]` | Đức cha Phêrô Maria Khuất Văn Tạo | Bishop Pheros Maria Khuat Van Tao | `proper_noun` | Tên thánh 'Phêrô' viết sai thành 'Pheros' (thừa chữ s). | Bishop Phero Maria Khuat Van Tao |

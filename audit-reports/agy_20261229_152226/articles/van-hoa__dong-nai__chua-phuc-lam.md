@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[7]` | Chùa Bửu Đức | Bửu Đức寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Sửa thành 'ブウドゥック寺' hoặc '宝徳寺'. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Phúc Lâm tọa lạc tại phường Tam Hiệp, tỉnh Đồng Nai và được thành lập năm 1956. | 푹럼 사원은 동나이성 땀히엡坊에 위치하며 1956년에 창건되었습니다. | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào câu tiếng Hàn. **→ Gợi ý:** Sửa '땀히엡坊' thành '땀히엡 동' hoặc '땀히엡 방'. |
-| `zh` | 🟡 MEDIUM | `headings[7]` | Chùa Bửu Đức | Bửu Đức寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Dịch sang Hán tự '宝德寺'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[7]` | Chùa Bửu Đức | Bửu Đức寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). | Sửa thành 'ブウドゥック寺' hoặc '宝徳寺'. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Phúc Lâm tọa lạc tại phường Tam Hiệp, tỉnh Đồng Nai và được thành lập năm 1956. | 푹럼 사원은 동나이성 땀히엡坊에 위치하며 1956년에 창건되었습니다. | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào câu tiếng Hàn. | Sửa '땀히엡坊' thành '땀히엡 동' hoặc '땀히엡 방'. |
+| `zh` | 🟡 MEDIUM | `headings[7]` | Chùa Bửu Đức | Bửu Đức寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). | Dịch sang Hán tự '宝德寺'. |

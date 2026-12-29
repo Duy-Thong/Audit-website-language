@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | Die Pagode Quán Thế Âm ist ein renommiertes buddhistisches Zentrum am Fuße des Kim Sơn Berges... | `omission` | Bản dịch tiếng Đức bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm khởi dựng 1957 (1957 gegründet...) vào description. |
-| `en` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | Quan The Am Pagoda is a renowned Buddhist center located at the foot of Kim Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm khởi dựng 1957 (Founded in 1957...) vào description. |
-| `fr` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | La pagode Quán Thế Âm est un centre bouddhique renommé situé au pied de la montagne Kim Sơn... | `omission` | Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. **→ Gợi ý:** Bổ sung thông tin năm khởi dựng 1957 (Fondée en 1957...) vào description. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | Die Pagode Quán Thế Âm ist ein renommiertes buddhistisches Zentrum am Fuße des Kim Sơn Berges... | `omission` | Bản dịch tiếng Đức bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. | Bổ sung thông tin năm khởi dựng 1957 (1957 gegründet...) vào description. |
+| `en` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | Quan The Am Pagoda is a renowned Buddhist center located at the foot of Kim Son Mountain... | `omission` | Bản dịch tiếng Anh bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. | Bổ sung thông tin năm khởi dựng 1957 (Founded in 1957...) vào description. |
+| `fr` | 🟡 MEDIUM | `description` | Khởi dựng năm 1957 bởi Hòa thượng... | La pagode Quán Thế Âm est un centre bouddhique renommé situé au pied de la montagne Kim Sơn... | `omission` | Bản dịch tiếng Pháp bỏ sót năm khởi dựng 1957 có trong bản tiếng Việt. | Bổ sung thông tin năm khởi dựng 1957 (Fondée en 1957...) vào description. |

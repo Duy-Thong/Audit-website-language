@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[11]` | Chùa Bửu Đức được Đại đức Thích Pháp Bửu khai sơn vào năm 1970. | 부득사는 1970년 틱 팝 부득 대덕이 개산하였습니다. | `wrong_name` | Dịch sai tên nhân vật: 'Thích Pháp Bửu' bị dịch thành '틱 팝 부득' (Thích Pháp Bửu Đức), nhầm với tên chùa Bửu Đức. **→ Gợi ý:** 틱 팝 브우 대덕 |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm trên đường Huỳnh Văn Nghệ, phường Trấn Biên, tỉnh Đồng Nai. | 동나이성 쩐비엔坊 후인반응에 거리에 위치합니다. | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào từ tiếng Hàn (쩐비엔坊) thay vì dịch hoặc phiên âm thống nhất sang Hangul. **→ Gợi ý:** 쩐비엔 프엉 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[11]` | Chùa Bửu Đức được Đại đức Thích Pháp Bửu khai sơn vào năm 1970. | 부득사는 1970년 틱 팝 부득 대덕이 개산하였습니다. | `wrong_name` | Dịch sai tên nhân vật: 'Thích Pháp Bửu' bị dịch thành '틱 팝 부득' (Thích Pháp Bửu Đức), nhầm với tên chùa Bửu Đức. | 틱 팝 브우 대덕 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | nằm trên đường Huỳnh Văn Nghệ, phường Trấn Biên, tỉnh Đồng Nai. | 동나이성 쩐비엔坊 후인반응에 거리에 위치합니다. | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào từ tiếng Hàn (쩐비엔坊) thay vì dịch hoặc phiên âm thống nhất sang Hangul. | 쩐비엔 프엉 |

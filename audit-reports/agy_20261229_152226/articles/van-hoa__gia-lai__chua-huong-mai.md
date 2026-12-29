@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `headings[11], blocks[20]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_place_name` | "Chùa Tịnh Quang" bị dịch nhầm thành "뚜이프억 사원" (Chùa Tuy Phước). **→ Gợi ý:** 정광 사원 (hoặc 띤꽝 사원) |
-| `ko` | 🟡 MEDIUM | `headings[10], blocks[19]` | Chùa Giác Hải | 자각해 사원 | `wrong_place_name` | "Giác Hải" (覺海) bị dư âm tiết "자" thành "자각해". **→ Gợi ý:** 각해 사원 (hoặc 작하이 사원) |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `headings[11], blocks[20]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_place_name` | "Chùa Tịnh Quang" bị dịch nhầm thành "뚜이프억 사원" (Chùa Tuy Phước). | 정광 사원 (hoặc 띤꽝 사원) |
+| `ko` | 🟡 MEDIUM | `headings[10], blocks[19]` | Chùa Giác Hải | 자각해 사원 | `wrong_place_name` | "Giác Hải" (覺海) bị dư âm tiết "자" thành "자각해". | 각해 사원 (hoặc 작하이 사원) |

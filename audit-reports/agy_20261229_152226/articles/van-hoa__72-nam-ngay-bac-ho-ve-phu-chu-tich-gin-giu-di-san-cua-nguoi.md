@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🔵 LOW | `blocks[26]` | Từ nhà sàn, ao cá đến những kỷ vật giản dị, di sản tại khu Phủ Chủ tịch | 高床式住居や鯉の池から素朴な遺品に至るまで、主席宮殿地区の遺産は | `cultural_term_error` | Dịch 'ao cá' thành 'hồ cá koi' (鯉の池) và không nhất quán tên '主席府'. **→ Gợi ý:** 高床式住居や魚の池から素朴な遺品に至るまで、主席府地区の遺産は |
-| `ko` | 🔵 LOW | `blocks[16]` | đoàn đại biểu anh hùng, chiến sĩ thi đua các lực lượng vũ trang | 남부 해방 인민무장세력의 영웅, 전투 영웅 대표단이 | `mistranslated` | Dịch 'chiến sĩ thi đua' thành '전투 영웅' (anh hùng chiến đấu). **→ Gợi ý:** 영웅 및 모범 전사 대표단이 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🔵 LOW | `blocks[26]` | Từ nhà sàn, ao cá đến những kỷ vật giản dị, di sản tại khu Phủ Chủ tịch | 高床式住居や鯉の池から素朴な遺品に至るまで、主席宮殿地区の遺産は | `cultural_term_error` | Dịch 'ao cá' thành 'hồ cá koi' (鯉の池) và không nhất quán tên '主席府'. | 高床式住居や魚の池から素朴な遺品に至るまで、主席府地区の遺産は |
+| `ko` | 🔵 LOW | `blocks[16]` | đoàn đại biểu anh hùng, chiến sĩ thi đua các lực lượng vũ trang | 남부 해방 인민무장세력의 영웅, 전투 영웅 대표단이 | `mistranslated` | Dịch 'chiến sĩ thi đua' thành '전투 영웅' (anh hùng chiến đấu). | 영웅 및 모범 전사 대표단이 |

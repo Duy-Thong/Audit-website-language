@@ -19,12 +19,12 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). **→ Gợi ý:** ゴックホアン寺（玉皇殿） |
-| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh博物館 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hán (CJK) và không dịch 'Thành phố'. **→ Gợi ý:** ホーチミン市博物館 |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Bến Thành | 벤탄坊 | `mixed_script` | Lẫn chữ Hán (坊) vào giữa câu tiếng Hàn. **→ Gợi ý:** 벤탄동 |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. **→ Gợi ý:** 응옥호앙 사찰 |
-| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh 박물관 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hangul và không dịch 'Thành phố'. **→ Gợi ý:** 호찌민시 박물관 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 玉皇寺 |
-| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh博物馆 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hán và không dịch 'Thành phố'. **→ Gợi ý:** 胡志明市博物馆 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). | ゴックホアン寺（玉皇殿） |
+| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh博物館 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hán (CJK) và không dịch 'Thành phố'. | ホーチミン市博物館 |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Bến Thành | 벤탄坊 | `mixed_script` | Lẫn chữ Hán (坊) vào giữa câu tiếng Hàn. | 벤탄동 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. | 응옥호앙 사찰 |
+| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh 박물관 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hangul và không dịch 'Thành phố'. | 호찌민시 박물관 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 玉皇寺 |
+| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Bảo tàng Thành phố Hồ Chí Minh | Thành phố Hồ Chí Minh博物馆 | `mixed_script` | Trộn cụm tiếng Việt có dấu với chữ Hán và không dịch 'Thành phố'. | 胡志明市博物馆 |

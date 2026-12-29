@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `blocks[11]` | đón đoàn lãnh đạo tôn giáo và chư tăng Sri Lanka | スリランカの宗教指導者と僧侶の代表团を迎え | `mixed_script` | Simplified Chinese character '团' used in Japanese instead of standard Japanese kanji '団' (代表団). **→ Gợi ý:** Change '代表团' to '代表団'. |
-| `ja` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại 44/448 đường Lý Thường Kiệt | リートゥオンドゥオンキエット通り44/448に位置し | `wrong_name` | 'Lý Thường Kiệt' is garbled as 'リートゥオンドゥオンキエット' (inserted 'ドゥオン' = đường into the person's name). **→ Gợi ý:** Change to 'リー・トゥオン・キエット通り44/448'. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Đạo Thạnh, tỉnh Đồng Tháp | 동탑성 다오타인坊 리트엉끼엣 거리 44/448번지 | `mixed_script` | Hanja character '坊' is mixed directly into Korean Hangul text. **→ Gợi ý:** Replace '다오타인坊' with '다오타인 동' or '다오타인 프엉'. |
-| `ko` | 🟡 MEDIUM | `description` | (truncated vi) ...cùng chánh điện tôn nghiêm thờ xá lợi Phật... | 청정한 공간과 함께 사리불을 모신 엄숙한 대웅전 | `mistranslation` | 'xá lợi Phật' (Buddha relics / 仏舎利 / 佛舍利) is mistranslated as '사리불' (Śāriputra, a disciple). **→ Gợi ý:** Replace '사리불을' with '부처님 진신사리를' or '부처 사리를'. |
-| `de` | 🔵 LOW | `blocks[10]` | các bộ Tam tạng bằng tiếng Thái Lan, Campuchia và tiếng Anh | Sammlungen des Tripitaka in thailändischer, khmerer und englischer Sprache | `grammar` | 'khmerer' is not a valid German adjective. **→ Gợi ý:** Change to 'in thailändischer, kambodschanischer und englischer Sprache' or 'in Thai, Khmer und Englisch'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `blocks[11]` | đón đoàn lãnh đạo tôn giáo và chư tăng Sri Lanka | スリランカの宗教指導者と僧侶の代表团を迎え | `mixed_script` | Simplified Chinese character '团' used in Japanese instead of standard Japanese kanji '団' (代表団). | Change '代表团' to '代表団'. |
+| `ja` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại 44/448 đường Lý Thường Kiệt | リートゥオンドゥオンキエット通り44/448に位置し | `wrong_name` | 'Lý Thường Kiệt' is garbled as 'リートゥオンドゥオンキエット' (inserted 'ドゥオン' = đường into the person's name). | Change to 'リー・トゥオン・キエット通り44/448'. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Đạo Thạnh, tỉnh Đồng Tháp | 동탑성 다오타인坊 리트엉끼엣 거리 44/448번지 | `mixed_script` | Hanja character '坊' is mixed directly into Korean Hangul text. | Replace '다오타인坊' with '다오타인 동' or '다오타인 프엉'. |
+| `ko` | 🟡 MEDIUM | `description` | (truncated vi) ...cùng chánh điện tôn nghiêm thờ xá lợi Phật... | 청정한 공간과 함께 사리불을 모신 엄숙한 대웅전 | `mistranslation` | 'xá lợi Phật' (Buddha relics / 仏舎利 / 佛舍利) is mistranslated as '사리불' (Śāriputra, a disciple). | Replace '사리불을' with '부처님 진신사리를' or '부처 사리를'. |
+| `de` | 🔵 LOW | `blocks[10]` | các bộ Tam tạng bằng tiếng Thái Lan, Campuchia và tiếng Anh | Sammlungen des Tripitaka in thailändischer, khmerer und englischer Sprache | `grammar` | 'khmerer' is not a valid German adjective. | Change to 'in thailändischer, kambodschanischer und englischer Sprache' or 'in Thai, Khmer und Englisch'. |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🔵 LOW | `blocks[8]` | Báo Bình Định cũng ghi nhận chính việc cải táng này | Báo Bình Định also noted that this reburial | `untranslated_word` | Từ 'Báo' bị để nguyên tiếng Việt giữa câu tiếng Anh thay vì dịch là Newspaper. **→ Gợi ý:** Bình Định Newspaper also noted that this reburial |
-| `zh` | 🔵 LOW | `description, headings[3..4], blocks[5,7..10,12]` | Ghềnh Ráng | Gềnh Ráng | `wrong_place_name` | Tên địa danh Ghềnh Ráng bị viết sai chính tả thành Gềnh Ráng (thiếu chữ h) xuyên suốt bài tiếng Trung. **→ Gợi ý:** Sửa thành Ghềnh Ráng (hoặc phiên âm tiếng Trung thống nhất). |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🔵 LOW | `blocks[8]` | Báo Bình Định cũng ghi nhận chính việc cải táng này | Báo Bình Định also noted that this reburial | `untranslated_word` | Từ 'Báo' bị để nguyên tiếng Việt giữa câu tiếng Anh thay vì dịch là Newspaper. | Bình Định Newspaper also noted that this reburial |
+| `zh` | 🔵 LOW | `description, headings[3..4], blocks[5,7..10,12]` | Ghềnh Ráng | Gềnh Ráng | `wrong_place_name` | Tên địa danh Ghềnh Ráng bị viết sai chính tả thành Gềnh Ráng (thiếu chữ h) xuyên suốt bài tiếng Trung. | Sửa thành Ghềnh Ráng (hoặc phiên âm tiếng Trung thống nhất). |

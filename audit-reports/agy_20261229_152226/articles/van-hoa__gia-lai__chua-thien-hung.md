@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `headings[4], blocks[10]` | Đại Bảo Tháp Thiên Ứng | Der Große Bảo Tháp Thiên Hưng | `wrong_name` | Sai tên bảo tháp: 'Thiên Ứng' bị đổi thành 'Thiên Hưng' (tên chùa), đồng thời sót từ 'Bảo Tháp' chưa dịch. **→ Gợi ý:** Sửa thành 'Der Große Stupa Thiên Ứng'. |
-| `ja` | 🟡 MEDIUM | `blocks[10]` | 18 tượng A La Hán bằng đá sa thạch nguyên khối | 18体の一木造砂岩阿羅漢像 | `mistranslation` | '一木造' nghĩa là tạc từ một khối gỗ, mâu thuẫn với '砂岩' (đá sa thạch) khi dịch 'đá sa thạch nguyên khối'. **→ Gợi ý:** Sửa thành '18体の一塊の砂岩から彫られた阿羅漢像'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟠 HIGH | `headings[4], blocks[10]` | Đại Bảo Tháp Thiên Ứng | Der Große Bảo Tháp Thiên Hưng | `wrong_name` | Sai tên bảo tháp: 'Thiên Ứng' bị đổi thành 'Thiên Hưng' (tên chùa), đồng thời sót từ 'Bảo Tháp' chưa dịch. | Sửa thành 'Der Große Stupa Thiên Ứng'. |
+| `ja` | 🟡 MEDIUM | `blocks[10]` | 18 tượng A La Hán bằng đá sa thạch nguyên khối | 18体の一木造砂岩阿羅漢像 | `mistranslation` | '一木造' nghĩa là tạc từ một khối gỗ, mâu thuẫn với '砂岩' (đá sa thạch) khi dịch 'đá sa thạch nguyên khối'. | Sửa thành '18体の一塊の砂岩から彫られた阿羅漢像'. |

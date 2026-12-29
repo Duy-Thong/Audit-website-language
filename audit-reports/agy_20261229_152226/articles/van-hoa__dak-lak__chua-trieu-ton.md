@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Triều Tôn (hay Tổ đình Triều Tôn) tọa lạc tại thôn Triều Sơn, xã Xuân Thọ, tỉnh Đắk Lắk. Được khai sơn vào năm 1803 | 찌에우 똔 사찰(또는 찌에우 똔 조정)은 닥락성 쑤언 토社 찌에우 손 마을에 위치해 있습니다. 자롱 황제 치세인 1803년에 개산된 이래 200년 이상의 역사를 지닌 고찰로, 송꺼우 땅의 가장 오래된 불교 시설 중 | `MIXED_SCRIPT` | Chữ Hán "社" lẫn trong văn bản tiếng Hàn (쑤언 토社). **→ Gợi ý:** Thay "쑤언 토社" bằng "쑤언 토사" hoặc "쑤언 토면". |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Triều Tôn (hay Tổ đình Triều Tôn) tọa lạc tại thôn Triều Sơn, xã Xuân Thọ, tỉnh Đắk Lắk. Được khai sơn vào năm 1803 | 찌에우 똔 사찰(또는 찌에우 똔 조정)은 닥락성 쑤언 토社 찌에우 손 마을에 위치해 있습니다. 자롱 황제 치세인 1803년에 개산된 이래 200년 이상의 역사를 지닌 고찰로, 송꺼우 땅의 가장 오래된 불교 시설 중 | `MIXED_SCRIPT` | Chữ Hán "社" lẫn trong văn bản tiếng Hàn (쑤언 토社). | Thay "쑤언 토社" bằng "쑤언 토사" hoặc "쑤언 토면". |

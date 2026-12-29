@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `blocks[10]` | hồ Pá Khoang và bản Che Căn | Pá Khoang湖和Che Căn村 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Pá Khoang' và 'Che Căn' trong câu tiếng Trung (trong khi headings[7] đã dịch là '车根村'). **→ Gợi ý:** 巴空湖和车根村 |
-| `zh` | 🟡 MEDIUM | `blocks[5], blocks[7]` | rừng Pú Đồn / núi Pú Đồn | Pú Đồn森林 / Pú Đồn山脚下 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Pú Đồn' trực tiếp trong câu tiếng Trung. **→ Gợi ý:** 布敦森林 / 布敦山脚下 |
-| `zh` | 🟡 MEDIUM | `blocks[9]` | tại Hang Huổi He | 在Huổi He洞 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Huổi He' trực tiếp trong câu tiếng Trung. **→ Gợi ý:** 在会赫洞（Huổi He） |
-| `es` | 🔵 LOW | `blocks[9]` | Đến 15 giờ ngày 7/5/1954 | Hasta las 15:00 del 7/5/1954 | `mistranslation` | 'Hasta las 15:00' mang nghĩa 'cho đến 15:00', khác với thời điểm ra lệnh tổng công kích 'vào lúc 15:00'. **→ Gợi ý:** A las 15:00 del 7/5/1954 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `blocks[10]` | hồ Pá Khoang và bản Che Căn | Pá Khoang湖和Che Căn村 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Pá Khoang' và 'Che Căn' trong câu tiếng Trung (trong khi headings[7] đã dịch là '车根村'). | 巴空湖和车根村 |
+| `zh` | 🟡 MEDIUM | `blocks[5], blocks[7]` | rừng Pú Đồn / núi Pú Đồn | Pú Đồn森林 / Pú Đồn山脚下 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Pú Đồn' trực tiếp trong câu tiếng Trung. | 布敦森林 / 布敦山脚下 |
+| `zh` | 🟡 MEDIUM | `blocks[9]` | tại Hang Huổi He | 在Huổi He洞 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt 'Huổi He' trực tiếp trong câu tiếng Trung. | 在会赫洞（Huổi He） |
+| `es` | 🔵 LOW | `blocks[9]` | Đến 15 giờ ngày 7/5/1954 | Hasta las 15:00 del 7/5/1954 | `mistranslation` | 'Hasta las 15:00' mang nghĩa 'cho đến 15:00', khác với thời điểm ra lệnh tổng công kích 'vào lúc 15:00'. | A las 15:00 del 7/5/1954 |

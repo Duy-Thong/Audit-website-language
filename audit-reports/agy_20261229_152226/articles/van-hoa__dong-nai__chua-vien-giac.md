@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** ティンギエム寺 / ダイフオック寺 |
-| `ko` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm 사찰 / Đại Phước 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. **→ Gợi ý:** 띤응이엠 사찰 / 다이프억 사원 |
-| `zh` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. **→ Gợi ý:** 净严寺 / 大福寺 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | ティンギエム寺 / ダイフオック寺 |
+| `ko` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm 사찰 / Đại Phước 사찰 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hangul (사찰) trong mục địa điểm gần đây. | 띤응이엠 사찰 / 다이프억 사원 |
+| `zh` | 🔵 LOW | `headings[7], headings[9]` | Chùa Tịnh Nghiêm / Chùa Đại Phước | Tịnh Nghiêm寺 / Đại Phước寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt với chữ Hán (寺) trong mục địa điểm gần đây. | 净严寺 / 大福寺 |

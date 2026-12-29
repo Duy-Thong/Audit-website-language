@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 박당 거리 253번지 | `mixed_script` | Trộn chữ Hán "坊" vào giữa câu tiếng Hàn thay vì viết Hangul ("방"). **→ Gợi ý:** 자라이성 꾸이년 방 박당 거리 253번지 |
-| `fr` | 🔵 LOW | `blocks[5]` | từ những cộng đồng cư dân đầu tiên | depuis les premières communautés de habitants | `grammar` | Sai ngữ pháp tiếng Pháp: "de" đứng trước "habitants" (h câm) phải lược âm thành "d'habitants". **→ Gợi ý:** depuis les premières communautés d'habitants |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 박당 거리 253번지 | `mixed_script` | Trộn chữ Hán "坊" vào giữa câu tiếng Hàn thay vì viết Hangul ("방"). | 자라이성 꾸이년 방 박당 거리 253번지 |
+| `fr` | 🔵 LOW | `blocks[5]` | từ những cộng đồng cư dân đầu tiên | depuis les premières communautés de habitants | `grammar` | Sai ngữ pháp tiếng Pháp: "de" đứng trước "habitants" (h câm) phải lược âm thành "d'habitants". | depuis les premières communautés d'habitants |

@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟠 HIGH | `blocks[7]` | được khởi công xây dựng vào ngày 2/5/2009 | Le Thiền viện Trúc Lâm Trí Đức a été inauguré le 2 mai 2009 | `mistranslation` | Dịch sai nghĩa 'khởi công xây dựng' thành 'a été inauguré' (được khánh thành), mâu thuẫn với thông tin khánh thành vào tháng 1/2011 ở cuối cùng đoạn văn. **→ Gợi ý:** La construction du Thiền viện Trúc Lâm Trí Đức a débuté le 2 mai 2009 |
-| `de` | 🔵 LOW | `blocks[7]` | được khởi công xây dựng vào ngày 2/5/2009 | wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar Baubeginn begonnen. | `grammar` | Lỗi ngữ pháp tiếng Đức: lặp cấu trúc 'wurde ... Baubeginn begonnen'. **→ Gợi ý:** Mit dem Bau der Einrichtung wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar begonnen. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟠 HIGH | `blocks[7]` | được khởi công xây dựng vào ngày 2/5/2009 | Le Thiền viện Trúc Lâm Trí Đức a été inauguré le 2 mai 2009 | `mistranslation` | Dịch sai nghĩa 'khởi công xây dựng' thành 'a été inauguré' (được khánh thành), mâu thuẫn với thông tin khánh thành vào tháng 1/2011 ở cuối cùng đoạn văn. | La construction du Thiền viện Trúc Lâm Trí Đức a débuté le 2 mai 2009 |
+| `de` | 🔵 LOW | `blocks[7]` | được khởi công xây dựng vào ngày 2/5/2009 | wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar Baubeginn begonnen. | `grammar` | Lỗi ngữ pháp tiếng Đức: lặp cấu trúc 'wurde ... Baubeginn begonnen'. | Mit dem Bau der Einrichtung wurde am 2.5.2009 auf einer Fläche von etwa 10,5 Hektar begonnen. |

@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `blocks[8]` | khánh thành Đại Hùng Bảo điện | le Grand Bouddha Hall (Đại Hùng Bảo điện) | `mixed_language` | Lẫn từ tiếng Anh 'Hall' trong câu tiếng Pháp. **→ Gợi ý:** Sửa thành 'la Grande Salle du Bouddha (Đại Hùng Bảo điện)'. |
-| `es` | 🔵 LOW | `blocks[9]` | lầu chuông, lầu trống | el campanario, el tambor | `mistranslation` | Thiếu chữ 'torre del' cho 'lầu trống', chỉ dịch thành 'cái trống' (el tambor). **→ Gợi ý:** Sửa thành 'el campanario, la torre del tambor'. |
-| `ja` | 🔵 LOW | `headings[12], blocks[22]` | Đền Chợ Củi | チョークイ寺 | `wrong_cultural_term` | Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'. **→ Gợi ý:** Sửa thành 'チョークイ祠' hoặc 'チョークイ廟'. |
-| `ja` | 🔵 LOW | `headings[13], blocks[23]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'. **→ Gợi ý:** Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'. |
-| `zh` | 🔵 LOW | `headings[12], blocks[22]` | Đền Chợ Củi | 集市柴祠 | `mistranslation` | Dịch nghĩa đen từng từ tên riêng 'Chợ Củi' thành '集市柴' (chợ củi). **→ Gợi ý:** Giữ tên riêng 'Chợ Củi庙' hoặc phiên âm phù hợp. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🟡 MEDIUM | `blocks[8]` | khánh thành Đại Hùng Bảo điện | le Grand Bouddha Hall (Đại Hùng Bảo điện) | `mixed_language` | Lẫn từ tiếng Anh 'Hall' trong câu tiếng Pháp. | Sửa thành 'la Grande Salle du Bouddha (Đại Hùng Bảo điện)'. |
+| `es` | 🔵 LOW | `blocks[9]` | lầu chuông, lầu trống | el campanario, el tambor | `mistranslation` | Thiếu chữ 'torre del' cho 'lầu trống', chỉ dịch thành 'cái trống' (el tambor). | Sửa thành 'el campanario, la torre del tambor'. |
+| `ja` | 🔵 LOW | `headings[12], blocks[22]` | Đền Chợ Củi | チョークイ寺 | `wrong_cultural_term` | Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'. | Sửa thành 'チョークイ祠' hoặc 'チョークイ廟'. |
+| `ja` | 🔵 LOW | `headings[13], blocks[23]` | Đền Hồng Sơn | ホンソン寺 | `wrong_cultural_term` | Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'. | Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'. |
+| `zh` | 🔵 LOW | `headings[12], blocks[22]` | Đền Chợ Củi | 集市柴祠 | `mistranslation` | Dịch nghĩa đen từng từ tên riêng 'Chợ Củi' thành '集市柴' (chợ củi). | Giữ tên riêng 'Chợ Củi庙' hoặc phiên âm phù hợp. |

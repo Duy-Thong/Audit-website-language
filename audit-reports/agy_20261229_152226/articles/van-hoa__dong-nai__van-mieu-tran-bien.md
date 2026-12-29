@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🔵 LOW | `description` | Văn Miếu Trấn Biên là văn miếu đầu tiên được xây dựng tại xứ Đàng Trong vào năm 1715. | 짜안비엔 문묘는 1715년 당쯔엉(내륙) 지역에 처음 세워진 문묘입니다. | `cultural_term` | 'xứ Đàng Trong' (vùng lãnh thổ chúa Nguyễn phía Nam) bị chú thích nhầm thành '내륙' (nội địa/đất liền). **→ Gợi ý:** Sửa thành '당쯔엉(남부 지역)' hoặc bỏ chú thích '(내륙)'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🔵 LOW | `description` | Văn Miếu Trấn Biên là văn miếu đầu tiên được xây dựng tại xứ Đàng Trong vào năm 1715. | 짜안비엔 문묘는 1715년 당쯔엉(내륙) 지역에 처음 세워진 문묘입니다. | `cultural_term` | 'xứ Đàng Trong' (vùng lãnh thổ chúa Nguyễn phía Nam) bị chú thích nhầm thành '내륙' (nội địa/đất liền). | Sửa thành '당쯔엉(남부 지역)' hoặc bỏ chú thích '(내륙)'. |

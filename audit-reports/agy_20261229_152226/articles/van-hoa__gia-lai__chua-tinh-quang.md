@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title, h1, headings[0,2,3], blocks[2,4,5,7,11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_name` | Toàn bộ bài viết dịch sai tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước). **→ Gợi ý:** Sửa tất cả thành '띤꽝 사원' hoặc '정광사'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title, h1, headings[0,2,3], blocks[2,4,5,7,11]` | Chùa Tịnh Quang | 뚜이프억 사원 | `wrong_name` | Toàn bộ bài viết dịch sai tên 'Chùa Tịnh Quang' thành '뚜이프억 사원' (Chùa Tuy Phước). | Sửa tất cả thành '띤꽝 사원' hoặc '정광사'. |

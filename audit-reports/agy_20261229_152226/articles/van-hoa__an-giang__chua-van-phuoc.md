@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `blocks[5]` | trước đây là xã An Thạnh Trung, huyện Chợ Mới | 此前为新洲县安盛中社 | `mistranslated` | Dịch sai địa danh: huyện Chợ Mới bị dịch thành 新洲县 (huyện Tân Châu). **→ Gợi ý:** 此前为新市县（Chợ Mới）安盛中社 |
-| `en` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Cần Xây | Cần Xây Cathedral | `cultural_term_error` | Nhà thờ Cần Xây là nhà thờ giáo xứ, dịch là Cathedral là sai cấp bậc. **→ Gợi ý:** Can Xay Church |
-| `ko` | 🟡 MEDIUM | `description` | người dân xung quanh đến chiêm bái và cầu nguyện bình an | 인근 주민들이 참배와 기도을 위해 찾아오는 | `unnatural_phrasing` | Lỗi chính tả tiểu từ tiếng Hàn: dùng '기도을' thay vì '기도를'. **→ Gợi ý:** 인근 주민들이 참배와 기도를 위해 찾아오는 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `blocks[5]` | trước đây là xã An Thạnh Trung, huyện Chợ Mới | 此前为新洲县安盛中社 | `mistranslated` | Dịch sai địa danh: huyện Chợ Mới bị dịch thành 新洲县 (huyện Tân Châu). | 此前为新市县（Chợ Mới）安盛中社 |
+| `en` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Cần Xây | Cần Xây Cathedral | `cultural_term_error` | Nhà thờ Cần Xây là nhà thờ giáo xứ, dịch là Cathedral là sai cấp bậc. | Can Xay Church |
+| `ko` | 🟡 MEDIUM | `description` | người dân xung quanh đến chiêm bái và cầu nguyện bình an | 인근 주민들이 참배와 기도을 위해 찾아오는 | `unnatural_phrasing` | Lỗi chính tả tiểu từ tiếng Hàn: dùng '기도을' thay vì '기도를'. | 인근 주민들이 참배와 기도를 위해 찾아오는 |

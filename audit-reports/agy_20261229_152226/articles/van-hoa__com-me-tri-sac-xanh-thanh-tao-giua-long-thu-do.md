@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟠 HIGH | `title` | Cốm Mễ Trì - Sắc xanh thanh tao giữa lòng thủ đô - Hà Nội \| Deep Culture | 麊池绿米糕——首都中心的清雅翠色 - 河内 \| Deep Culture | `wrong_cultural_term` | Dịch sai 'Mễ Trì' thành '麊池' và 'Cốm' thành '绿米糕' (bánh cốm). **→ Gợi ý:** 米池扁米——首都中心的清雅翠色 - 河内 \| Deep Culture |
-| `en` | 🟡 MEDIUM | `headings` | Mảng headings có 4 phần tử | Mảng headings có 5 phần tử (dư 1 heading tiêu đề) | `array_index_shift` | Lệch độ dài mảng headings (5 vs 4) làm lệch index các mục. **→ Gợi ý:** Đồng bộ mảng headings với bản vi (4 phần tử). |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟠 HIGH | `title` | Cốm Mễ Trì - Sắc xanh thanh tao giữa lòng thủ đô - Hà Nội \| Deep Culture | 麊池绿米糕——首都中心的清雅翠色 - 河内 \| Deep Culture | `wrong_cultural_term` | Dịch sai 'Mễ Trì' thành '麊池' và 'Cốm' thành '绿米糕' (bánh cốm). | 米池扁米——首都中心的清雅翠色 - 河内 \| Deep Culture |
+| `en` | 🟡 MEDIUM | `headings` | Mảng headings có 4 phần tử | Mảng headings có 5 phần tử (dư 1 heading tiêu đề) | `array_index_shift` | Lệch độ dài mảng headings (5 vs 4) làm lệch index các mục. | Đồng bộ mảng headings với bản vi (4 phần tử). |

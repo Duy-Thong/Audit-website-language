@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며 | `mixed_script` | Trộn chữ Hán (坊) vào giữa câu tiếng Hàn (Hán lẫn Hàn) khi dịch 'phường Quy Nhơn'. **→ Gợi ý:** Thay '꾸이년坊' bằng '꾸이년방' (hoặc '꾸이년동'). |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[5]` | phường Quy Nhơn, tỉnh Gia Lai | 자라이성 꾸이년坊 응우옌후에 거리 26번지에 위치하며 | `mixed_script` | Trộn chữ Hán (坊) vào giữa câu tiếng Hàn (Hán lẫn Hàn) khi dịch 'phường Quy Nhơn'. | Thay '꾸이년坊' bằng '꾸이년방' (hoặc '꾸이년동'). |

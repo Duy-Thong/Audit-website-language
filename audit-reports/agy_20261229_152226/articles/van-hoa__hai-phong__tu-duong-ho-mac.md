@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `es` | 🟡 MEDIUM | `blocks[11]` | Di tích hiện còn lưu giữ sắc phong triều Khải Định cùng một số hiện vật thờ tự có giá trị... | El sitio aún conserva un edicto de la Dinastía Khai Dinh junto con algunos objetos de culto valiosos... | `historical_error` | Khải Định was an emperor/reign of the Nguyễn Dynasty, not a separate dynasty ('Dinastía Khai Dinh'). **→ Gợi ý:** ...un edicto imperial del reinado de Khải Định... |
-| `zh` | 🔵 LOW | `title` | Từ đường họ Mạc - Hải Phòng \| Deep Culture | 莫朝祠堂 - 海防 \| Deep Culture | `mistranslation` | 'Từ đường họ Mạc' means the Mạc family/clan ancestral hall (莫氏祠堂), not the Mạc Dynasty hall (莫朝祠堂); the hall was built in 1905 for clan ancestors. **→ Gợi ý:** 莫氏祠堂 - 海防 \| Deep Culture |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `es` | 🟡 MEDIUM | `blocks[11]` | Di tích hiện còn lưu giữ sắc phong triều Khải Định cùng một số hiện vật thờ tự có giá trị... | El sitio aún conserva un edicto de la Dinastía Khai Dinh junto con algunos objetos de culto valiosos... | `historical_error` | Khải Định was an emperor/reign of the Nguyễn Dynasty, not a separate dynasty ('Dinastía Khai Dinh'). | ...un edicto imperial del reinado de Khải Định... |
+| `zh` | 🔵 LOW | `title` | Từ đường họ Mạc - Hải Phòng \| Deep Culture | 莫朝祠堂 - 海防 \| Deep Culture | `mistranslation` | 'Từ đường họ Mạc' means the Mạc family/clan ancestral hall (莫氏祠堂), not the Mạc Dynasty hall (莫朝祠堂); the hall was built in 1905 for clan ancestors. | 莫氏祠堂 - 海防 \| Deep Culture |

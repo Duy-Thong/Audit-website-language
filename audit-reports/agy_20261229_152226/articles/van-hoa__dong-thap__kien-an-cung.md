@@ -19,7 +19,7 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `fr` | 🔵 LOW | `blocks[5]` | Công trình được cộng đồng người Hoa gốc Phúc Kiến xây dựng | L'édifice a été construit par la communauté chinoise d'origine Phúc Kiến | `untranslated_term` | Uses Vietnamese exonym 'Phúc Kiến' instead of standard French 'Fujian' (also in blocks[10]). **→ Gợi ý:** Replace 'Phúc Kiến' with 'du Fujian'. |
-| `fr` | 🔵 LOW | `blocks[8]` | các đòn tay được ráp mộng rồi truyền lực xuống những cột gỗ tròn. | les pannes sont assemblées à tenons et mortaises puis transmises aux colonnes en bois rond. | `grammar` | Missing subject/noun for 'transmises': grammatically says purlins are transmitted to columns rather than loads/forces. **→ Gợi ý:** Use 'et transmettent la charge aux colonnes en bois rond'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `fr` | 🔵 LOW | `blocks[5]` | Công trình được cộng đồng người Hoa gốc Phúc Kiến xây dựng | L'édifice a été construit par la communauté chinoise d'origine Phúc Kiến | `untranslated_term` | Uses Vietnamese exonym 'Phúc Kiến' instead of standard French 'Fujian' (also in blocks[10]). | Replace 'Phúc Kiến' with 'du Fujian'. |
+| `fr` | 🔵 LOW | `blocks[8]` | các đòn tay được ráp mộng rồi truyền lực xuống những cột gỗ tròn. | les pannes sont assemblées à tenons et mortaises puis transmises aux colonnes en bois rond. | `grammar` | Missing subject/noun for 'transmises': grammatically says purlins are transmitted to columns rather than loads/forces. | Use 'et transmettent la charge aux colonnes en bois rond'. |

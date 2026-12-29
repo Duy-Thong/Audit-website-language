@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `blocks[12]` | với sự phối hợp giữa nhà chùa và nghệ nhân Trần Quốc Ẩn | 寺と芸人チャン・クオック・アンの協力によって製作され | `mistranslation` | Dịch 'nghệ nhân' thành '芸人' (nghĩa là nghệ sĩ hài/người làm trò giải trí), sai nghĩa so với nghệ nhân thủ công. **→ Gợi ý:** Thay '芸人' bằng '職人' hoặc '工芸家'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `blocks[12]` | với sự phối hợp giữa nhà chùa và nghệ nhân Trần Quốc Ẩn | 寺と芸人チャン・クオック・アンの協力によって製作され | `mistranslation` | Dịch 'nghệ nhân' thành '芸人' (nghĩa là nghệ sĩ hài/người làm trò giải trí), sai nghĩa so với nghệ nhân thủ công. | Thay '芸人' bằng '職人' hoặc '工芸家'. |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[10]` | tượng Bồ Tát Quan Thế Âm và khu tháp Bát Nhã phía sau | 경내에는 관세음보살상과 뒤편의 팔야 탑 구역도 있습니다. | `cultural_term_error` | Phiên âm sai thuật ngữ Phật giáo 'Bát Nhã' thành '팔야' thay vì '반야'. **→ Gợi ý:** 반야탑 구역 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟡 MEDIUM | `blocks[10]` | tượng Bồ Tát Quan Thế Âm và khu tháp Bát Nhã phía sau | 경내에는 관세음보살상과 뒤편의 팔야 탑 구역도 있습니다. | `cultural_term_error` | Phiên âm sai thuật ngữ Phật giáo 'Bát Nhã' thành '팔야' thay vì '반야'. | 반야탑 구역 |

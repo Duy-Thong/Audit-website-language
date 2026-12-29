@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `blocks[8]` | cùng một cấp bằng sắc tứ | 勅額の位牌を下賜しました | `mistranslation` | Dịch sai `bằng sắc tứ` (văn bằng sắc phong của vua) thành `位牌` (bài vị thờ cúng). **→ Gợi ý:** Sửa thành `勅賜の辞令書` hoặc `勅賜の免状`. |
-| `ja` | 🟡 MEDIUM | `description` | kiến trúc gỗ căm xe đồ sộ | 堂々たるカム xe 材の木造建築 | `mixed_script` | Trộn Katakana (カム), chữ Latin (xe) và Kanji (材) trong tên loại gỗ. **→ Gợi ý:** Sửa thành `カムセ材` hoặc `カム・セ材`. |
-| `de` | 🔵 LOW | `blocks[10]` | các bao lam, liễn đối, hoành phi và đại tự | die Bao Lam, Liễn Đối, Hoành Phi und Đại Tự | `untranslated_term` | Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Đức mà không dịch nghĩa. **→ Gợi ý:** Dịch nghĩa các thuật ngữ kiến trúc như `Schnitzbögen, Spruchpaare, Horizontaltafeln und Großzeichen`. |
-| `es` | 🔵 LOW | `blocks[10]` | các bao lam, liễn đối, hoành phi và đại tự | los bao lam, los liễn đối, los hoành phi y los đại tự | `untranslated_term` | Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Tây Ban Nha mà không dịch nghĩa. **→ Gợi ý:** Dịch nghĩa như `dinteles tallados, pareados, paneles horizontales y grandes caracteres`. |
-| `zh` | 🔵 LOW | `blocks[5], blocks[8]` | bên rạch Tràm | 在檳（Tràm）河畔 / 檳河畔 | `mistranslation` | Dịch nhầm `Tràm` (cây tràm) thành chữ Hán `檳` (cây cau/binh lang). **→ Gợi ý:** Phiên âm hoặc dịch đúng nghĩa cây tràm (ví dụ `梣河` hoặc `茶姆河`). |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `blocks[8]` | cùng một cấp bằng sắc tứ | 勅額の位牌を下賜しました | `mistranslation` | Dịch sai `bằng sắc tứ` (văn bằng sắc phong của vua) thành `位牌` (bài vị thờ cúng). | Sửa thành `勅賜の辞令書` hoặc `勅賜の免状`. |
+| `ja` | 🟡 MEDIUM | `description` | kiến trúc gỗ căm xe đồ sộ | 堂々たるカム xe 材の木造建築 | `mixed_script` | Trộn Katakana (カム), chữ Latin (xe) và Kanji (材) trong tên loại gỗ. | Sửa thành `カムセ材` hoặc `カム・セ材`. |
+| `de` | 🔵 LOW | `blocks[10]` | các bao lam, liễn đối, hoành phi và đại tự | die Bao Lam, Liễn Đối, Hoành Phi und Đại Tự | `untranslated_term` | Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Đức mà không dịch nghĩa. | Dịch nghĩa các thuật ngữ kiến trúc như `Schnitzbögen, Spruchpaare, Horizontaltafeln und Großzeichen`. |
+| `es` | 🔵 LOW | `blocks[10]` | các bao lam, liễn đối, hoành phi và đại tự | los bao lam, los liễn đối, los hoành phi y los đại tự | `untranslated_term` | Giữ nguyên 4 danh từ tiếng Việt giữa câu tiếng Tây Ban Nha mà không dịch nghĩa. | Dịch nghĩa như `dinteles tallados, pareados, paneles horizontales y grandes caracteres`. |
+| `zh` | 🔵 LOW | `blocks[5], blocks[8]` | bên rạch Tràm | 在檳（Tràm）河畔 / 檳河畔 | `mistranslation` | Dịch nhầm `Tràm` (cây tràm) thành chữ Hán `檳` (cây cau/binh lang). | Phiên âm hoặc dịch đúng nghĩa cây tràm (ví dụ `梣河` hoặc `茶姆河`). |

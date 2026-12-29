@@ -19,11 +19,11 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ博物館 | `mixed_script` | Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館. **→ Gợi ý:** 南部女性博物館 |
-| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺. **→ Gợi ý:** 玉皇寺 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ博物馆 | `mixed_script` | Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆. **→ Gợi ý:** 南部妇女博物馆 |
-| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿. **→ Gợi ý:** 玉皇殿 |
-| `ko` | 🔵 LOW | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ 박물관 | `untranslated_fragment` | Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관. **→ Gợi ý:** 남부 여성 박물관 |
-| `ko` | 🔵 LOW | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng 사찰 | `untranslated_fragment` | Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사. **→ Gợi ý:** 옥황사 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ博物館 | `mixed_script` | Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館. | 南部女性博物館 |
+| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺. | 玉皇寺 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ博物馆 | `mixed_script` | Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆. | 南部妇女博物馆 |
+| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng寺 | `mixed_script` | Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿. | 玉皇殿 |
+| `ko` | 🔵 LOW | `headings[8], blocks[15]` | Bảo tàng Phụ nữ Nam Bộ | Phụ nữ Nam Bộ 박물관 | `untranslated_fragment` | Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관. | 남부 여성 박물관 |
+| `ko` | 🔵 LOW | `headings[9], blocks[16]` | Chùa Ngọc Hoàng | Ngọc Hoàng 사찰 | `untranslated_fragment` | Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사. | 옥황사 |

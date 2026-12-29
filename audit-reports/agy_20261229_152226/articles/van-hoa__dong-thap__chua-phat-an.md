@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `description` | Khởi dựng năm 1950, chùa là trụ sở của Trường Trung cấp Phật... | 该寺始建于1950年，是佛学院中级佛学院的所在地 | `dịch sai nghĩa` | Lặp cụm từ lỗi '佛学院中级佛学院' (Phật học viện Trung cấp Phật học viện). **→ Gợi ý:** Sửa thành '是中级佛学院的所在地'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `description` | Khởi dựng năm 1950, chùa là trụ sở của Trường Trung cấp Phật... | 该寺始建于1950年，是佛学院中级佛学院的所在地 | `dịch sai nghĩa` | Lặp cụm từ lỗi '佛学院中级佛学院' (Phật học viện Trung cấp Phật học viện). | Sửa thành '是中级佛学院的所在地'. |

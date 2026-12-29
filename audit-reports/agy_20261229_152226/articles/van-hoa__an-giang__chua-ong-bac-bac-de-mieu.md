@@ -19,8 +19,8 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `title` | Chùa Ông Bắc (Bắc Đế Miếu) - An Giang \| Deep Culture | 오우 북 사원 (북제묘) - 안장 \| Deep Culture | `mistranslated` | Phiên âm sai tên 'Ông Bắc' thành '오우 북'. **→ Gợi ý:** 옹박 사원 (북제묘) - 안장 \| Deep Culture |
-| `zh` | 🟠 HIGH | `title` | Chùa Ông Bắc (Bắc Đế Miếu) - An Giang \| Deep Culture | 北帝庙（关帝庙） - 安江 \| Deep Culture | `cultural_term_error` | Dịch sai Chùa Ông Bắc (Bắc Đế Miếu) thành '关帝庙' (Miếu Quan Công). **→ Gợi ý:** 翁北庙（北帝庙） - 安江 \| Deep Culture |
-| `fr` | 🟡 MEDIUM | `blocks[6]` | Dấu ấn hội quán của cộng đồng người Hoa | L'empreinte de la maison de commerce de la communauté chinoise | `cultural_term_error` | Dịch 'hội quán' thành 'maison de commerce' (nhà buôn). **→ Gợi ý:** L'empreinte de la salle d'assemblée (hội quán) de la communauté chinoise |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `title` | Chùa Ông Bắc (Bắc Đế Miếu) - An Giang \| Deep Culture | 오우 북 사원 (북제묘) - 안장 \| Deep Culture | `mistranslated` | Phiên âm sai tên 'Ông Bắc' thành '오우 북'. | 옹박 사원 (북제묘) - 안장 \| Deep Culture |
+| `zh` | 🟠 HIGH | `title` | Chùa Ông Bắc (Bắc Đế Miếu) - An Giang \| Deep Culture | 北帝庙（关帝庙） - 安江 \| Deep Culture | `cultural_term_error` | Dịch sai Chùa Ông Bắc (Bắc Đế Miếu) thành '关帝庙' (Miếu Quan Công). | 翁北庙（北帝庙） - 安江 \| Deep Culture |
+| `fr` | 🟡 MEDIUM | `blocks[6]` | Dấu ấn hội quán của cộng đồng người Hoa | L'empreinte de la maison de commerce de la communauté chinoise | `cultural_term_error` | Dịch 'hội quán' thành 'maison de commerce' (nhà buôn). | L'empreinte de la salle d'assemblée (hội quán) de la communauté chinoise |

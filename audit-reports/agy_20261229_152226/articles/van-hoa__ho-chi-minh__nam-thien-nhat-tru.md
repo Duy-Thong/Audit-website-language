@@ -19,10 +19,10 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `blocks[11]` | Đây là điểm dừng chân phù hợp | 적합한 들러리입니다. | `mistranslation` | Dịch sai 'điểm dừng chân' thành '들러리' (phù dâu/kẻ làm nền) do nhầm lẫn từ vựng với '들르다' (ghé qua). **→ Gợi ý:** 적합한 방문지입니다. |
-| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). **→ Gợi ý:** ジエウファップ寺 |
-| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. **→ Gợi ý:** 지우팝 사찰 |
-| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. **→ Gợi ý:** 妙法寺 |
-| `ko` | 🔵 LOW | `blocks[5]` | phường Thủ Đức | 투득 프엉 | `untranslated_word` | Sót đơn vị hành chính 'phường' phiên âm sang Hangul ('프엉') thay vì dịch nghĩa ('동'). **→ Gợi ý:** 투득동 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ko` | 🟠 HIGH | `blocks[11]` | Đây là điểm dừng chân phù hợp | 적합한 들러리입니다. | `mistranslation` | Dịch sai 'điểm dừng chân' thành '들러리' (phù dâu/kẻ làm nền) do nhầm lẫn từ vựng với '들르다' (ghé qua). | 적합한 방문지입니다. |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK). | ジエウファップ寺 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul. | 지우팝 사찰 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[15]` | Chùa Diệu Pháp | Diệu Pháp寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán. | 妙法寺 |
+| `ko` | 🔵 LOW | `blocks[5]` | phường Thủ Đức | 투득 프엉 | `untranslated_word` | Sót đơn vị hành chính 'phường' phiên âm sang Hangul ('프엉') thay vì dịch nghĩa ('동'). | 투득동 |

@@ -19,6 +19,6 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `zh` | 🟡 MEDIUM | `headings[2], blocks[4], blocks[5]` | Tổ đình Phước Lâm, chốn Tổ bên rạch Muồng với hơn hai thế kỷ truyền thừa | 福林祖庭，槟榔渠畔的祖庭，两百余年的传承 | `wrong_place_name` | Dịch sai địa danh 'rạch Muồng' thành '槟榔渠' (kênh/rạch Cau; 'cau' mới là 槟榔, còn 'muồng' là tên cây khác). **→ Gợi ý:** Sửa '槟榔渠' thành '芒渠' hoặc giữ nguyên 'Muồng渠'. |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `zh` | 🟡 MEDIUM | `headings[2], blocks[4], blocks[5]` | Tổ đình Phước Lâm, chốn Tổ bên rạch Muồng với hơn hai thế kỷ truyền thừa | 福林祖庭，槟榔渠畔的祖庭，两百余年的传承 | `wrong_place_name` | Dịch sai địa danh 'rạch Muồng' thành '槟榔渠' (kênh/rạch Cau; 'cau' mới là 槟榔, còn 'muồng' là tên cây khác). | Sửa '槟榔渠' thành '芒渠' hoặc giữ nguyên 'Muồng渠'. |

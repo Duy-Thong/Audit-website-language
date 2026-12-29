@@ -19,9 +19,9 @@
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
-| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `en` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội Cathedral | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (Church), dịch thành 'Cathedral' (Nhà thờ chính tòa) là sai loại hình công trình. **→ Gợi ý:** Vĩnh Hội Church |
-| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội大聖堂 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教会), dịch thành '大聖堂' (Nhà thờ chính tòa) là sai cấp bậc công trình. **→ Gợi ý:** Vĩnh Hội教会 |
-| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội 대성당 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (성당), dịch thành '대성당' (Nhà thờ chính tòa) là sai cấp bậc công trình. **→ Gợi ý:** Vĩnh Hội 성당 |
-| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội大教堂 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教堂), dịch thành '大教堂' (Nhà thờ chính tòa) là sai cấp bậc công trình. **→ Gợi ý:** Vĩnh Hội教堂 |
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội Cathedral | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (Church), dịch thành 'Cathedral' (Nhà thờ chính tòa) là sai loại hình công trình. | Vĩnh Hội Church |
+| `ja` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội大聖堂 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教会), dịch thành '大聖堂' (Nhà thờ chính tòa) là sai cấp bậc công trình. | Vĩnh Hội教会 |
+| `ko` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội 대성당 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (성당), dịch thành '대성당' (Nhà thờ chính tòa) là sai cấp bậc công trình. | Vĩnh Hội 성당 |
+| `zh` | 🟡 MEDIUM | `headings[9], blocks[16]` | Nhà thờ Vĩnh Hội | Vĩnh Hội大教堂 | `mistranslation` | Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教堂), dịch thành '大教堂' (Nhà thờ chính tòa) là sai cấp bậc công trình. | Vĩnh Hội教堂 |
