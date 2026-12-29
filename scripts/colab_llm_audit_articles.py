@@ -29,17 +29,23 @@ time.sleep(3)
 # Có thể pull trước để tiết kiệm thời gian:
 !ollama pull qwen2.5:14b
 
-# Cell 2 (Khuyên dùng): Mount Google Drive để lưu báo cáo không bị mất khi Colab ngắt
-from google.colab import drive
-drive.mount('/content/drive')
+# Cell 2: Đặt GIT_TOKEN (dùng 1 trong các tên: GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN)
+import os
+try:
+    from google.colab import userdata
+    os.environ["GIT_TOKEN"] = userdata.get("GIT_TOKEN")
+except Exception:
+    os.environ["GIT_TOKEN"] = "PASTE_YOUR_GIT_TOKEN_HERE"
 
-# Cell 3: Chạy audit (tự pull repo, tự resume nếu bị ngắt giữa chừng)
-!python colab_llm_audit_articles.py \
-    --output-dir /content/drive/MyDrive/deepculture_audit_reports \
-    --locales en,ja,ko,zh,fr,de,es
+# Cell 3: Chạy audit (tự pull repo, tự resume từ Git, tự commit & push mỗi 5 bài, không cần Drive)
+!python3 colab_llm_audit_articles.py \
+    --locales en,ja,ko,zh,fr,de,es \
+    --push-every 5
 
-# (Tùy chọn) Test nhanh 5 bài đầu tiên trước khi chạy hết:
-# !python colab_llm_audit_articles.py --limit 5
+# (Tùy chọn) Test nhanh 5 bài đầu tiên:
+# !python3 colab_llm_audit_articles.py --limit 5
+# (Tùy chọn) Dùng repo GitLab:
+# !python3 colab_llm_audit_articles.py --repo-url https://gitlab.com/<user>/<repo>.git --git-branch main
 # (Tùy chọn) Chỉ định model tay: --model qwen2.5:32b | qwen3:14b | gemma3:12b
 """
 
@@ -55,6 +61,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote, urlsplit, urlunsplit
 
 import requests
 
@@ -136,13 +143,81 @@ OLLAMA_RESPONSE_SCHEMA: dict[str, Any] = {
 }
 
 
-def run_cmd(cmd: list[str], cwd: Path | None = None) -> None:
-    print(f"$ {' '.join(cmd)}")
-    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
+def resolve_git_token(cli_token: str = "") -> str:
+    for val in (
+        cli_token,
+        os.environ.get("GIT_TOKEN", ""),
+        os.environ.get("GITLAB_TOKEN", ""),
+        os.environ.get("GITHUB_TOKEN", ""),
+        os.environ.get("GH_TOKEN", ""),
+    ):
+        if val and val.strip():
+            return val.strip()
+    return ""
 
 
-def sync_repo(repo_dir: Path, sparse: bool = True) -> Path:
-    """Clone hoặc pull bản mới nhất từ GitHub (mặc định sparse-checkout data/articles/by-slug)."""
+def build_auth_repo_url(repo_url: str, git_token: str) -> str:
+    """Chèn token vào HTTPS URL cho cả GitLab (oauth2) và GitHub (x-access-token)."""
+    if not git_token:
+        return repo_url
+    parsed = urlsplit(repo_url)
+    if parsed.scheme not in ("http", "https"):
+        return repo_url
+    host = parsed.netloc.split("@")[-1]
+    username = "oauth2" if "gitlab" in host.lower() else "x-access-token"
+    encoded_token = quote(git_token, safe="")
+    return urlunsplit((parsed.scheme, f"{username}:{encoded_token}@{host}", parsed.path, parsed.query, parsed.fragment))
+
+
+def redact_secrets(text: str, secrets: list[str] | None) -> str:
+    if not text or not secrets:
+        return text
+    masked = text
+    for sec in secrets:
+        if not sec:
+            continue
+        masked = masked.replace(sec, "***")
+        enc = quote(sec, safe="")
+        if enc and enc != sec:
+            masked = masked.replace(enc, "***")
+    return masked
+
+
+def run_cmd(
+    cmd: list[str],
+    cwd: Path | None = None,
+    secrets: list[str] | None = None,
+    check: bool = True,
+    capture: bool = False,
+) -> subprocess.CompletedProcess[str]:
+    safe_cmd = redact_secrets(" ".join(cmd), secrets)
+    print(f"$ {safe_cmd}")
+    env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+    proc = subprocess.run(
+        cmd,
+        cwd=str(cwd) if cwd else None,
+        env=env,
+        text=True,
+        capture_output=capture,
+        check=False,
+    )
+    if check and proc.returncode != 0:
+        err_detail = redact_secrets((proc.stderr or proc.stdout or "").strip(), secrets)
+        raise RuntimeError(f"Lệnh thất bại (exit={proc.returncode}): {safe_cmd}\n{err_detail}")
+    return proc
+
+
+def sync_repo(
+    repo_dir: Path,
+    repo_url: str,
+    branch: str,
+    git_token: str = "",
+    sparse: bool = True,
+) -> Path:
+    """Clone hoặc pull bản mới nhất từ Git (sparse-checkout data/articles/by-slug và reports)."""
+    auth_url = build_auth_repo_url(repo_url, git_token)
+    secrets = [git_token] if git_token else []
+
     if not (repo_dir / ".git").exists():
         repo_dir.parent.mkdir(parents=True, exist_ok=True)
         if sparse:
@@ -152,26 +227,89 @@ def sync_repo(repo_dir: Path, sparse: bool = True) -> Path:
                     "clone",
                     "--depth",
                     "1",
+                    "--branch",
+                    branch,
                     "--filter=blob:none",
                     "--sparse",
-                    REPO_URL,
+                    auth_url,
                     str(repo_dir),
-                ]
+                ],
+                secrets=secrets,
             )
-            # Cone mode chỉ nhận thư mục (git >= 2.36 báo lỗi nếu truyền file như data/routes.json)
+            # Cone mode chỉ nhận thư mục; kéo kèm `reports` để resume từ Git & push trực tiếp.
             run_cmd(
-                ["git", "sparse-checkout", "set", "data/articles/by-slug"],
+                ["git", "sparse-checkout", "set", "data/articles/by-slug", "reports"],
                 cwd=repo_dir,
             )
         else:
-            run_cmd(["git", "clone", "--depth", "1", REPO_URL, str(repo_dir)])
+            run_cmd(["git", "clone", "--depth", "1", "--branch", branch, auth_url, str(repo_dir)], secrets=secrets)
+        # Xóa token khỏi .git/config để không lưu plaintext trên đĩa
+        run_cmd(["git", "remote", "set-url", "origin", repo_url], cwd=repo_dir)
     else:
-        run_cmd(["git", "pull", "--ff-only"], cwd=repo_dir)
+        run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets)
 
     by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
     if not by_slug_dir.exists():
         raise FileNotFoundError(f"Không tìm thấy thư mục {by_slug_dir} sau khi pull repo.")
     return by_slug_dir
+
+
+def git_commit_and_push(
+    repo_dir: Path,
+    output_dir: Path,
+    repo_url: str,
+    branch: str,
+    git_token: str,
+    message: str,
+    git_user_name: str,
+    git_user_email: str,
+) -> bool:
+    """Commit toàn bộ báo cáo trong output_dir và push thẳng lên Git (không cần Drive)."""
+    if not (repo_dir / ".git").exists():
+        print("  ! Bỏ qua git push: không tìm thấy .git trong --repo-dir.")
+        return False
+
+    try:
+        rel_out = output_dir.resolve().relative_to(repo_dir.resolve())
+    except ValueError:
+        print(
+            f"  ! Bỏ qua git push: --output-dir ({output_dir.resolve()}) "
+            f"phải nằm bên trong --repo-dir ({repo_dir.resolve()})."
+        )
+        return False
+
+    secrets = [git_token] if git_token else []
+    auth_url = build_auth_repo_url(repo_url, git_token)
+
+    run_cmd(["git", "config", "user.name", git_user_name], cwd=repo_dir, capture=True)
+    run_cmd(["git", "config", "user.email", git_user_email], cwd=repo_dir, capture=True)
+    run_cmd(["git", "add", "-A", "--", str(rel_out)], cwd=repo_dir, capture=True)
+
+    diff_check = run_cmd(
+        ["git", "diff", "--cached", "--quiet", "--", str(rel_out)],
+        cwd=repo_dir,
+        check=False,
+        capture=True,
+    )
+    if diff_check.returncode == 0:
+        return False
+
+    run_cmd(["git", "commit", "-m", message], cwd=repo_dir, capture=True)
+
+    push_proc = run_cmd(
+        ["git", "push", auth_url, f"HEAD:{branch}"],
+        cwd=repo_dir,
+        secrets=secrets,
+        check=False,
+        capture=True,
+    )
+    if push_proc.returncode != 0:
+        print("  ! Push bị từ chối (remote có commit mới), đang pull --rebase rồi push lại...")
+        run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets, capture=True)
+        run_cmd(["git", "push", auth_url, f"HEAD:{branch}"], cwd=repo_dir, secrets=secrets, capture=True)
+
+    print(f"  ✓ Đã commit & push lên nhánh `{branch}`: {message}")
+    return True
 
 
 def pick_best_model() -> str:
@@ -666,12 +804,48 @@ def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], mod
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Pull repo Audit-website-language và dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md từng bài viết."
+        description="Pull repo Audit-website-language, dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md từng bài viết và push thẳng lên Git."
+    )
+    parser.add_argument(
+        "--repo-url",
+        default=REPO_URL,
+        help=f"URL repo GitHub/GitLab (mặc định: {REPO_URL}).",
     )
     parser.add_argument(
         "--repo-dir",
         default="./Audit-website-language",
-        help="Thư mục clone/pull repo GitHub (mặc định: ./Audit-website-language).",
+        help="Thư mục clone/pull repo Git (mặc định: ./Audit-website-language).",
+    )
+    parser.add_argument(
+        "--git-branch",
+        default="main",
+        help="Nhánh Git để pull & push báo cáo (mặc định: main).",
+    )
+    parser.add_argument(
+        "--git-token",
+        default="",
+        help="Personal Access Token cho GitLab/GitHub (hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN).",
+    )
+    parser.add_argument(
+        "--git-user-name",
+        default="Colab Audit Bot",
+        help="Tên tác giả git commit (mặc định: Colab Audit Bot).",
+    )
+    parser.add_argument(
+        "--git-user-email",
+        default="colab-audit-bot@users.noreply.github.com",
+        help="Email tác giả git commit.",
+    )
+    parser.add_argument(
+        "--push-every",
+        type=int,
+        default=5,
+        help="Tự động commit & push lên Git sau mỗi N bài mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
+    )
+    parser.add_argument(
+        "--no-push",
+        action="store_true",
+        help="Không tự động commit & push lên Git (chỉ dùng khi test local).",
     )
     parser.add_argument(
         "--skip-pull",
@@ -680,8 +854,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--output-dir",
-        default="./Audit-website-language/reports/articles_llm",
-        help="Thư mục lưu các file .md báo cáo (mặc định: ./Audit-website-language/reports/articles_llm).",
+        default="",
+        help="Thư mục lưu các file .md báo cáo (mặc định: <repo-dir>/reports/articles_llm).",
     )
     parser.add_argument(
         "--model",
@@ -723,7 +897,7 @@ def parse_args() -> argparse.Namespace:
         "--max-blocks",
         type=int,
         default=0,
-        help="Số đoạn VI tối đa kiểm tra mỗi bài (0 = không giới hạn, mặc định; bài dài nhất hiện ~30 đoạn).",
+        help="Số đoạn VI tối đa kiểm tra mỗi bài (0 = không giới hạn, mặc định).",
     )
     parser.add_argument(
         "--chunk-size",
@@ -759,8 +933,17 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    git_token = resolve_git_token(args.git_token)
+    if not args.no_push and not git_token:
+        print(
+            "LỖI: Chưa có Git token để push báo cáo lên Git.\n"
+            "Hãy truyền --git-token <TOKEN> hoặc đặt biến môi trường GIT_TOKEN / GITLAB_TOKEN / GITHUB_TOKEN\n"
+            "(hoặc thêm --no-push nếu chỉ muốn chạy thử local)."
+        )
+        return 1
+
     repo_dir = Path(args.repo_dir)
-    output_dir = Path(args.output_dir)
+    output_dir = Path(args.output_dir) if args.output_dir else (repo_dir / "reports" / "articles_llm")
 
     target_locales = [
         loc.strip().lower()
@@ -771,8 +954,14 @@ def main() -> int:
     # Clone TRƯỚC khi tạo output_dir: output mặc định nằm trong repo_dir, nếu tạo trước
     # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
     if not args.skip_pull:
-        print("[1/3] Đang pull dữ liệu mới nhất từ GitHub...")
-        by_slug_dir = sync_repo(repo_dir, sparse=True)
+        print("[1/3] Đang pull dữ liệu mới nhất từ Git...")
+        by_slug_dir = sync_repo(
+            repo_dir=repo_dir,
+            repo_url=args.repo_url,
+            branch=args.git_branch,
+            git_token=git_token,
+            sparse=True,
+        )
     else:
         by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
         if not by_slug_dir.exists():
@@ -796,7 +985,10 @@ def main() -> int:
     if args.limit > 0:
         slug_files = slug_files[: args.limit]
 
-    print(f"[3/3] Bắt đầu audit {len(slug_files)} bài viết trên {len(target_locales)} ngôn ngữ...")
+    print(
+        f"[3/3] Bắt đầu audit {len(slug_files)} bài viết trên {len(target_locales)} ngôn ngữ | "
+        f"Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
+    )
 
     index_state: dict[str, dict[str, Any]] = {}
     if meta_cache_path.exists():
@@ -804,62 +996,91 @@ def main() -> int:
 
     t0 = time.time()
     processed = 0
+    unpushed = 0
 
-    for i, fpath in enumerate(slug_files, start=1):
-        md_name = fpath.stem + ".md"
-        md_path = output_dir / md_name
+    def flush_git(reason: str) -> None:
+        nonlocal unpushed
+        if args.no_push or unpushed == 0:
+            return
+        msg = f"chore(audit-ollama): {reason} (+{unpushed} articles, total {len(index_state)})"
+        if git_commit_and_push(
+            repo_dir=repo_dir,
+            output_dir=output_dir,
+            repo_url=args.repo_url,
+            branch=args.git_branch,
+            git_token=git_token,
+            message=msg,
+            git_user_name=args.git_user_name,
+            git_user_email=args.git_user_email,
+        ):
+            unpushed = 0
 
-        if md_path.exists() and not args.force and md_name in index_state:
-            print(f"  [{i}/{len(slug_files)}] Bỏ qua (đã có): {md_name}")
-            continue
+    try:
+        for i, fpath in enumerate(slug_files, start=1):
+            md_name = fpath.stem + ".md"
+            md_path = output_dir / md_name
 
-        article_data = json.loads(fpath.read_text(encoding="utf-8"))
-        route = article_data.get("route", fpath.stem)
-        t_start = time.time()
-        report = audit_single_article(
-            article_data=article_data,
-            target_locales=target_locales,
-            ollama_url=args.ollama_url,
-            model=args.model,
-            max_blocks=args.max_blocks,
-            max_chars_per_block=args.max_chars,
-            chunk_size=args.chunk_size,
-            num_ctx=args.num_ctx,
-            timeout=args.timeout,
-        )
+            if md_path.exists() and not args.force and md_name in index_state:
+                print(f"  [{i}/{len(slug_files)}] Bỏ qua (đã có): {md_name}")
+                continue
 
-        md_content = render_article_markdown(report, target_locales)
-        md_path.write_text(md_content, encoding="utf-8")
+            article_data = json.loads(fpath.read_text(encoding="utf-8"))
+            route = article_data.get("route", fpath.stem)
+            t_start = time.time()
+            report = audit_single_article(
+                article_data=article_data,
+                target_locales=target_locales,
+                ollama_url=args.ollama_url,
+                model=args.model,
+                max_blocks=args.max_blocks,
+                max_chars_per_block=args.max_chars,
+                chunk_size=args.chunk_size,
+                num_ctx=args.num_ctx,
+                timeout=args.timeout,
+            )
 
-        c_crit = sum(1 for x in report["issues"] if x["severity"] == "CRITICAL")
-        c_high = sum(1 for x in report["issues"] if x["severity"] == "HIGH")
-        c_med = sum(1 for x in report["issues"] if x["severity"] == "MEDIUM")
-        c_low = sum(1 for x in report["issues"] if x["severity"] == "LOW")
+            md_content = render_article_markdown(report, target_locales)
+            md_path.write_text(md_content, encoding="utf-8")
 
-        index_state[md_name] = {
-            "route": route,
-            "title": report["vi_title"],
-            "md_name": md_name,
-            "critical": c_crit,
-            "high": c_high,
-            "medium": c_med,
-            "low": c_low,
-            "total_issues": len(report["issues"]),
-        }
-        meta_cache_path.write_text(
-            json.dumps(index_state, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+            c_crit = sum(1 for x in report["issues"] if x["severity"] == "CRITICAL")
+            c_high = sum(1 for x in report["issues"] if x["severity"] == "HIGH")
+            c_med = sum(1 for x in report["issues"] if x["severity"] == "MEDIUM")
+            c_low = sum(1 for x in report["issues"] if x["severity"] == "LOW")
+
+            index_state[md_name] = {
+                "route": route,
+                "title": report["vi_title"],
+                "md_name": md_name,
+                "critical": c_crit,
+                "high": c_high,
+                "medium": c_med,
+                "low": c_low,
+                "total_issues": len(report["issues"]),
+            }
+            meta_cache_path.write_text(
+                json.dumps(index_state, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            write_index_markdown(output_dir, list(index_state.values()), args.model)
+
+            processed += 1
+            unpushed += 1
+            dt = time.time() - t_start
+            print(
+                f"  [{i}/{len(slug_files)}] {route} -> {len(report['issues'])} lỗi "
+                f"(CRIT={c_crit}, HIGH={c_high}, MED={c_med}, LOW={c_low}) [{dt:.1f}s]"
+            )
+
+            if args.push_every > 0 and unpushed >= args.push_every:
+                flush_git("checkpoint")
+    except KeyboardInterrupt:
+        print("\n⚠️ Đã nhận tín hiệu dừng (Ctrl+C), đang lưu & push tiến độ hiện tại...")
         write_index_markdown(output_dir, list(index_state.values()), args.model)
-
-        processed += 1
-        dt = time.time() - t_start
-        print(
-            f"  [{i}/{len(slug_files)}] {route} -> {len(report['issues'])} lỗi "
-            f"(CRIT={c_crit}, HIGH={c_high}, MED={c_med}, LOW={c_low}) [{dt:.1f}s]"
-        )
+        flush_git("checkpoint on interrupt")
+        return 130
 
     write_index_markdown(output_dir, list(index_state.values()), args.model)
+    flush_git("completed batch")
     print(
         f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
         f"Báo cáo lưu tại: {output_dir.resolve()}"
