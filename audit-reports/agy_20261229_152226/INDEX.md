@@ -53,7 +53,7 @@
 
 ---
 
-## Giai đoạn 3b: Review Ngữ Nghĩa Bài Viết (Đợt 2 (200/667 bài): `200/667` bài)
+## Giai đoạn 3b: Review Ngữ Nghĩa Bài Viết (Đợt 3 (280/667 bài): `280/667` bài)
 
 - **Danh mục chi tiết:** [articles_semantic_index.md](articles_semantic_index.md)
-- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `89` bài (`274` lỗi: `162` HIGH, `100` MEDIUM, `12` LOW)
+- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `135` bài (`557` lỗi: `266` HIGH, `242` MEDIUM, `49` LOW)

@@ -1,0 +1,618 @@
+{
+  "batch": 14,
+  "articles": {
+    "van-hoa__hai-phong__chua-nhan-trai": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "xã Kiến Hưng, thành phố Hải Phòng",
+        "target_text": "하이퐁시 끼엔흥社 지역 주민들이 부르는 이름인",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "thôn Nhân Trai, xã Kiến Hưng, thành phố Hải Phòng",
+        "target_text": "하이퐁시 끼엔흥社 년짜이 마을에 위치해 있습니다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      }
+    ],
+    "van-hoa__hai-phong__chua-pho-chieu": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Lê Chân, thành phố Hải Phòng",
+        "target_text": "하이퐁시 레쩐坊에 위치해 있다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      }
+    ],
+    "van-hoa__hai-phong__chua-vinh-dinh": [],
+    "van-hoa__hai-phong__den-ba-de": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Đồ Sơn, thành phố Hải Phòng",
+        "target_text": "하이퐁시 도선坊에 속한 독산 기슭에 자리하고 있습니다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      }
+    ],
+    "van-hoa__hai-phong__den-chua-mo": [],
+    "van-hoa__hai-phong__dinh-hang-kenh": [],
+    "van-hoa__hai-phong__dinh-thu-vua-bao-dai": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Đồ Sơn, thành phố Hải Phòng",
+        "target_text": "하이퐁시 도선坊에 속한 붕 언덕 정상에 자리잡고 있습니다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      }
+    ],
+    "van-hoa__hai-phong__khu-tuong-niem-cac-vua-nha-mac": [],
+    "van-hoa__hai-phong__nha-tho-chinh-toa-hai-phong": [],
+    "van-hoa__hai-phong__thap-tuong-long": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Đồ Sơn, thành phố Hải Phòng",
+        "target_text": "하이퐁시 도선坊에 속한 롱선산 정상에 자리하고 있습니다.",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán (社/坊) gắn trực tiếp sau phiên âm Hangul thay vì tiếng Hàn.",
+        "suggestion": "Đổi 社 thành 사 (hoặc 면), 坊 thành 동 (hoặc 프엉)."
+      }
+    ],
+    "van-hoa__hai-phong__tu-duong-ho-mac": [],
+    "van-hoa__hai-phong__tu-luong-xam": [
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "Công trình được bố cục theo kiểu nội công, ngoại quốc",
+        "target_text": "建造物群は「内 công、外 quốc」の様式で配置され",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán và tiếng Việt có dấu (内 công、外 quốc) cho thuật ngữ kiến trúc.",
+        "suggestion": "Dịch thống nhất sang tiếng Nhật: 「内工・外郭」の様式."
+      }
+    ],
+    "van-hoa__hai-phong__van-mieu-mao-dien": [],
+    "van-hoa__hat-chau-van-loi-hat-nghi-le-trong-tin-nguong-tho-mau": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(en.blocks)=30: A đàn nguyệt string vibrated in the temple courtyard. The vỉa chant fo",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(ja.blocks)=30: phủの中庭で、月琴の弦が一つ鳴り響いた。それに続いてvỉaの句が歌われ、祭りに向かう人々の足取りが緩やかになった。その響きは、Phủ Dầ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(ko.blocks)=30: 사원 마당 한가운데에서 월금의 한 줄이 울린다. 그에 따라 노래 가사가 이어지고, 축제를 찾은 사람들의 발걸음이 느려진다. 그",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(zh.blocks)=30: 一声月琴弦在府院中震颤响起。唱词随之而起，赶会人的脚步慢了下来。那余音仿佛是对往后多个春天的约定，届时Phủ Dầy将迎来更多新的歌声，而文",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(fr.blocks)=30: Une corde de đàn nguyệt vibre au milieu de la cour du palais. La phras",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(de.blocks)=30: Eine Saite der Mondlaute erklingt mitten im Hof des Palastes. Der Gesa",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=31: Một dây đàn nguyệt rung lên giữa sân phủ. Câu vỉa cất theo, bước chân ",
+        "target_text": "len(es.blocks)=30: Una cuerda de đàn nguyệt vibró en el patio del phủ. La frase de vỉa se",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (30 so với 31 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__hat-do-liep-tuyet-loi-ca-linh-thieng-cua-vung-dat-xu-doai": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(en.blocks)=23: Today, the hát dô songs no longer have to wait 36 years to be sung. Ea",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(ja.blocks)=23: hát dô の歌は、もはや36年待たなければ歌えないものではない。Khánh Xuân 祠の前で扇が開かれるたびに、豊作を願う歌は聴く人に",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(ko.blocks)=23: 핫 도(hát dô) 노래는 이제 36년을 기다려야만 들려줄 수 있는 것이 아니다. 카인쑤언(Khánh Xuân) 사당 앞에서",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(zh.blocks)=23: 如今，hát dô歌词不再需要等待36年才能唱响。每当扇子在庆春祠前展开，祈 season 的歌声又多了一次抵达听众的机会，并继续走向未来的",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(fr.blocks)=23: Aujourd'hui, le chant dô n'a plus à attendre 36 ans pour s'élever. Cha",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(de.blocks)=23: Der hát dô-Gesang muss heute nicht mehr 36 Jahre lang auf sein Erkling",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Câu hát dô nay không còn phải đợi 36 năm mới được cất lên. Mỗi lần chi",
+        "target_text": "len(es.blocks)=23: Hoy, las canciones de hát dô ya no tienen que esperar 36 años para ser",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__hat-gheo-phu-tho-loi-giao-duyen-tu-tuc-nuoc-nghia": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(en.blocks)=23: Legend has it that the timber raft for building the communal house lon",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(ja.blocks)=23: 伝えられるところによれば、かつて亭を建てた木筏は、歌とともに押す幾多の手によって浅瀬から離れた。今日、社の児童たちが最初のゲオの句を練習する",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(ko.blocks)=25: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(zh.blocks)=23: 相传，当年建亭的木筏在歌声与众人齐推之下脱离了浅滩。今天，当社里的学生们练习唱出第一句逗歌时，那段深情之曲又有了新的接力者，将顺流驶向未来的",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (23 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(fr.blocks)=25: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(de.blocks)=25: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=24: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "target_text": "len(es.blocks)=25: Tương truyền, bè gỗ dựng đình năm xưa đã rời được chỗ cạn trong tiếng ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 24 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__hat-then-va-dan-tinh-nghe-thuat-dien-xuong-truyen-thong-cua-nguoi-tay-nung-thai": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(en.blocks)=25: Then singing and the tính lute are therefore not only a form of perfor",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(ja.blocks)=25: したがって、thenの歌とđàn tínhは、芸術的価値を持つ演劇形式であるだけでなく、Tày、Nùng、Tháiの人々の文化的記憶を保存す",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(ko.blocks)=25: 따라서 뗀 노래와 딘띤은 예술적 가치가 있는 연행 형식일 뿐만 아니라 따이족, 눙족, 타이족의 문화적 기억을 간직하는 방식이기",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(zh.blocks)=25: 因此，天琴演唱和天琴不仅是一种具有艺术价值的表演形式，也是岱依族、侬族、泰族保存文化记忆的方式。通过代代相传的琴声和唱词，社区的观念、知识和",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(fr.blocks)=25: Le chant then et le đàn tính ne sont donc pas seulement une forme de r",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(de.blocks)=25: Then-Gesang und Tính-Laute sind daher nicht nur eine Form der Aufführu",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=26: Hát then và đàn tính vì thế không chỉ là một hình thức diễn xướng có g",
+        "target_text": "len(es.blocks)=25: El canto then y el đàn tính, por lo tanto, no son solo una forma de in",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (25 so với 26 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[19]",
+        "vi_text": "nắm vững lời ca, làn điệu, kỹ thuật sử dụng đàn tính",
+        "target_text": "노래 가사와 선율, 딘띤 사용 기술을掌握하고 있을 뿐만 아니라",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lẫn chữ Hán (掌握) trực tiếp trong câu tiếng Hàn.",
+        "suggestion": "Thay 掌握하고 bằng 장악하고 (hoặc 숙지하고)."
+      }
+    ],
+    "van-hoa__hat-trong-quan-loi-hat-doi-dap-cua-dong-bang-bac-bo": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(en.blocks)=24: On the Lô River wharf, a small drum softly calls, a verse rises and wa",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(ja.blocks)=24: ローの川岸で、小さな太鼓の音がそっと呼びかけ、ひとつの歌が歌い出されて、応える人を待つ。返歌を望む人がいる限り、歌の掛け合いは開かれている。",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(ko.blocks)=24: 로강 나루터 위에서 작은 북소리가 조용히 사람을 부르고, 한 가락 노래가 시작되어 대답할 사람을 기다린다. 맞받아 답하고 싶은",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(zh.blocks)=24: 在泸江码头，小鼓轻敲，一句歌声响起，等待有人回应。只要还有人想对唱，歌会便继续敞开。今天的课堂正把第一句应答教给孩子，让来年的庙会增添更多新",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(fr.blocks)=24: Sur le quai de la rivière Lô, le petit tambour appelle doucement, une ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(de.blocks)=24: Am Ufer des Lô-Flusses ruft leise die kleine Trommel, ein Gesang hebt ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Trên bến sông Lô, tiếng trống con khẽ gọi, một câu hát cất lên rồi chờ",
+        "target_text": "len(es.blocks)=24: En el embarcadero del río Lô, el tambor pequeño llama suavemente, una ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__hat-xam-ninh-binh-loi-hat-ke-chuyen-cua-nguoi-viet-mien-bac": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(en.blocks)=28: In Yên Từ, a pair of small hands taps the phách to the guidance of an ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(ja.blocks)=28: イエントゥでは、小さな手が年配の芸術家の指導に従って拍子木を打つ。その拍子は、新たなシンの歌への道を開いている。いつの日か、若い世代は、先人",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(ko.blocks)=28: 옌뜨에서는 작은 손이 연로한 예술인의 지도에 따라 박자를 두드린다. 그 박자 소리는 새로운 쌤 가사로 가는 길을 열고 있다. ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(zh.blocks)=28: 在Yên Từ，一双小手随着年长艺人的指点敲击着拍板。那拍板的节奏正为新的盲人曲句子开辟道路。将来，年轻一代会有更多属于自己时代的故事可讲，",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(fr.blocks)=28: À Yên Từ, une petite main frappe le phách au rythme indiqué par un art",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(de.blocks)=28: In Yên Từ klopft ein kleines Paar Hände den Phách nach der Anleitung e",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=29: Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi",
+        "target_text": "len(es.blocks)=28: En Yên Từ, un par de manos pequeñas golpea el phách siguiendo las indi",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (28 so với 29 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[27]",
+        "vi_text": "Ở Yên Từ, một đôi tay nhỏ gõ phách theo lời chỉ của nghệ nhân cao tuổi.",
+        "target_text": "옌뜨에서는 작은 손이 연로한 예술인의 지도에 따라 박자를 두드린다.",
+        "severity": "MEDIUM",
+        "error_type": "place_name_error",
+        "reason": "Nhầm địa danh Yên Từ (Ninh Bình) thành Yên Tử (옌뜨, Quảng Ninh).",
+        "suggestion": "Sửa thành 옌뜨 (Yên Từ) để phân biệt với Yên Tử."
+      }
+    ],
+    "van-hoa__hat-xoan-phu-tho-nghe-thuat-dien-xuong-gan-voi-tin-nguong-tho-hung-vuong": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(en.blocks)=24: The preservation of hat xoan therefore does not lie only in archiving ",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(ja.blocks)=24: したがって、ハット・ソアンの保存は、資料のアーカイブ化や祭りの機会における公演の開催にとどまるものではない。より重要なのは、遺産が共同体の中",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(ko.blocks)=24: 따라서 hát xoan의 보존은 자료 보관이나 축제 기간의 공연 기획에만 머물지 않는다. 더 중요하게는, 이 유산이 공동체 안",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(zh.blocks)=24: 因此，唱春的保存不仅在于资料存档或节庆期间组织演出。更重要的是，遗产需要在社区中继续实践，各唱坊在此维持传统规矩并将艺术传给下一代。通过这种",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(fr.blocks)=24: La préservation du hát xoan ne réside donc pas seulement dans les acti",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(de.blocks)=24: Die Bewahrung des Xoan-Gesangs liegt daher nicht nur in der Archivieru",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "len(vi.blocks)=25: Việc bảo tồn hát xoan vì thế không chỉ nằm ở hoạt động lưu trữ tư liệu",
+        "target_text": "len(es.blocks)=24: Por lo tanto, la conservación del hát xoan no reside únicamente en las",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Số phần tử mảng blocks lệch (24 so với 25 của vi), gây lệch chỉ mục các đoạn cuối.",
+        "suggestion": "Đồng bộ lại số phần tử mảng blocks khớp 1-1 với bản tiếng Việt."
+      }
+    ]
+  }
+}

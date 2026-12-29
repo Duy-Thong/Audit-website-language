@@ -1,0 +1,296 @@
+{
+  "batch": 6,
+  "part": "d",
+  "articles": {
+    "van-hoa__dien-bien__chua-linh-son": [
+      {
+        "locale": "en",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với 'Museum' trong mục Địa điểm gần đây.",
+        "suggestion": "Victory Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物館' trong mục Địa điểm gần đây.",
+        "suggestion": "戦勝博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "cách trung tâm thành phố Điện Biên Phủ khoảng 8–10 km.",
+        "target_text": "디엔비엔푸 시 중심에서 약 810km 떨어져 있습니다.",
+        "severity": "HIGH",
+        "error_type": "number_error",
+        "reason": "Mất dấu gạch nối '8–10 km' bị ghép thành '810km', sai lệch khoảng cách địa lý.",
+        "suggestion": "디엔비엔푸 시 중심에서 약 8~10km 떨어져 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây.",
+        "suggestion": "전승 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物馆' trong mục Địa điểm gần đây.",
+        "suggestion": "胜利博物馆"
+      }
+    ],
+    "van-hoa__dien-bien__den-hoang-cong-chat": [
+      {
+        "locale": "en",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với 'Museum' trong mục Địa điểm gần đây.",
+        "suggestion": "Victory Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物館' trong mục Địa điểm gần đây.",
+        "suggestion": "戦勝博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "giao lưu và trải nghiệm ẩm thực truyền thống.",
+        "target_text": "교류 및 전통 음식 체험等活动이 진행됩니다.",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Lẫn chữ Hán giản thể '等活动' vào giữa câu tiếng Hàn.",
+        "suggestion": "교류 및 전통 음식 체험 등의 활동이 진행됩니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây.",
+        "suggestion": "전승 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物馆' trong mục Địa điểm gần đây.",
+        "suggestion": "胜利博物馆"
+      }
+    ],
+    "van-hoa__dien-bien__den-tho-liet-si-tai-chien-truong-dien-bien-phu": [
+      {
+        "locale": "en",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với 'Museum' trong mục Địa điểm gần đây.",
+        "suggestion": "Victory Museum"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物館' trong mục Địa điểm gần đây.",
+        "suggestion": "戦勝博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây.",
+        "suggestion": "전승 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物馆' trong mục Địa điểm gần đây.",
+        "suggestion": "胜利博物馆"
+      }
+    ],
+    "van-hoa__dien-bien__doi-a1": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "(thiếu headings[4]: Khối bộc phá 960 kg và rạng sáng 7/5/1954)",
+        "target_text": "headings[4]: The 960 kg Explosive Charge and the Early Morning of May 7, 1954",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Mảng headings bản vi có 14 phần tử do sót tiêu đề 'Khối bộc phá 960 kg và rạng sáng 7/5/1954' (có ở blocks[9]); cả 7 bản dịch đều có 15 phần tử.",
+        "suggestion": "Bổ sung 'Khối bộc phá 960 kg và rạng sáng 7/5/1954' vào vi.headings[4] cho khớp."
+      },
+      {
+        "locale": "en",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với 'Museum' trong mục Địa điểm gần đây.",
+        "suggestion": "Victory Museum"
+      },
+      {
+        "locale": "en",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành 'Temple' ở cuối, để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "Martyrs' Temple at Dien Bien Phu Battlefield"
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[11]",
+        "vi_text": "phường Mường Thanh / gần trung tâm Mường Thanh",
+        "target_text": "ムオンヌアン坊 / ムオンヌアン中心部近く",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Phiên âm sai địa danh 'Mường Thanh' thành 'ムオンヌアン' (Muong Nuan).",
+        "suggestion": "ムオンタイン (Mường Thanh)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物館' trong mục Địa điểm gần đây.",
+        "suggestion": "戦勝博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '祠', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "ディエンビエンフー戦場烈士寺院"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây.",
+        "suggestion": "전승 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '사당', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "디엔비엔푸 전장 열사 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Bảo tàng Chiến thắng",
+        "target_text": "Chiến thắng博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Việt 'Chiến thắng' ghép với '博物馆' trong mục Địa điểm gần đây.",
+        "suggestion": "胜利博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '庙', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "奠边府战场烈士祠"
+      }
+    ],
+    "van-hoa__dien-bien__doi-d1": [
+      {
+        "locale": "en",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành 'Temple' ở cuối, để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "Martyrs' Temple at Dien Bien Phu Battlefield"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '祠', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "ディエンビエンフー戦場烈士寺院"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '사당', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "디엔비엔푸 전장 열사 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Chỉ dịch chữ 'Đền' thành '庙', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'.",
+        "suggestion": "奠边府战场烈士祠"
+      }
+    ]
+  }
+}

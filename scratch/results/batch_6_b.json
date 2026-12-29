@@ -1,0 +1,636 @@
+{
+  "batch": 6,
+  "part": "b",
+  "articles": {
+    "van-hoa__dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: From the rivers – Where the Vietnamese community took shape",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: 川から――ベトナム人の共同体が形成された場所",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: 강에서부터 – 베트남인의 공동체가 형성된 곳",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[43]",
+        "vi_text": "Cơm tấm, hủ tiếu, bánh xèo hay canh chua là những món ăn quen thuộc",
+        "target_text": "껌땀, 후띠에우, 반쎄오 또는 똥챠이는 남쪽 땅의 풍요로움을 반영하는 익숙한 음식이다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Món 'canh chua' bị phiên âm sai nghiêm trọng thành '똥챠이' (gây hiểu nhầm nghĩa thô tục trong tiếng Hàn).",
+        "suggestion": "Sửa thành '까인쭈어' (hoặc '까인쭈어(신맛 수프)')."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[53]",
+        "vi_text": "Khi thời khắc giao thừa đến, các thành viên trong gia đình thường quây quần",
+        "target_text": "교체의 순간이 다가오면 가족 구성원들은 보통 둘러앉아 새해 제사를 지내고",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'thời khắc giao thừa' bị dịch máy thành '교체의 순간' (khoảnh khắc thay thế), sai nghĩa văn hóa.",
+        "suggestion": "Sửa thành '제야의 순간' hoặc '섣달 그믐 자정이 다가오면'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: 从河流开始——越南人社区形成之地",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[32]",
+        "vi_text": "Áo dài được cải tiến qua nhiều giai đoạn... Tà áo dài xuất hiện trong trường học",
+        "target_text": "Áo dài经过多个阶段在款式、剪裁和面料上的改良... Áo dài的衣摆出现在学校",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu 'Áo dài' vào câu tiếng Trung (trong khi tiêu đề đã dịch là '长衫').",
+        "suggestion": "Thống nhất dùng '奥黛' hoặc '越式长衫' thay cho 'Áo dài'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: Des fleuves – Là où se forme la communauté vietnamienne",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: Von den Flüssen – Wo die Gemeinschaft der Vietnamesen entstand",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[21]",
+        "vi_text": "các thành viên lại quây quần trước bàn thờ, thắp nén hương tưởng nhớ ông bà, tổ tiên.",
+        "target_text": "versammeln sich die Familienmitglieder vor dem Altar und entzünden eine Räucherstäbchen",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống mạo từ tiếng Đức: 'Räucherstäbchen' là danh từ giống trung (das), không dùng 'eine'.",
+        "suggestion": "Sửa 'eine Räucherstäbchen' thành 'ein Räucherstäbchen' hoặc 'Räucherstäbchen'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[48]",
+        "vi_text": "Trong nhiều gia đình người Kinh, bàn thờ tổ tiên luôn được đặt ở nơi trang trọng.",
+        "target_text": "In vielen Familien der Kinh steht der Ahnentaltar stets an einem würdigen Ort.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức: 'Ahnentaltar' (thừa chữ t).",
+        "suggestion": "Sửa 'Ahnentaltar' thành 'Ahnenaltar'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Trên dải đất hình chữ S, có những hình ảnh đã trở nên thân thuộc trong ký ức của nhiều thế hệ...",
+        "target_text": "blocks[4]: De los ríos – Donde se formó la comunidad vietnamita",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 71 phần tử so với 72 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 72 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "headings[4]",
+        "vi_text": "Từ tấm áo nâu đến tà áo dài – Dáng hình người Việt qua thời gian",
+        "target_text": "Del hábito de color pardo al túnica larga – La figura del vietnamita a través del tiempo",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống mạo từ tiếng Tây Ban Nha: 'túnica' là giống cái nên phải dùng 'a la túnica larga', không dùng 'al'.",
+        "suggestion": "Sửa 'al túnica larga' thành 'a la túnica larga' (cũng áp dụng cho blocks[26])."
+      }
+    ],
+    "van-hoa__dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'THE LA HA PEOPLE...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "en",
+        "field": "headings[5]",
+        "vi_text": "Hương nếp nương, rượu cần và tình người nơi bản nhỏ",
+        "target_text": "The fragrance of upland sticky rice, rượu cần and the warmth of people in a small village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Từ 'rượu cần' để nguyên tiếng Việt có dấu giữa câu tiếng Anh không giải thích.",
+        "suggestion": "Dịch hoặc giải thích rõ như 'rice wine (rượu cần)' hoặc 'stem-drunk rice wine'."
+      },
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Hơi thở nghệ thuật trong từng nan tre, sợi nứa",
+        "target_text": "The breath of art in every bamboo strip, every sliver of nứa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Từ 'nứa' để nguyên tiếng Việt giữa câu tiếng Anh (cũng lặp lại ở blocks[46], blocks[48]).",
+        "suggestion": "Dịch 'nứa' thành 'neohouzeaua bamboo' hoặc 'thin-walled bamboo'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'ラハ族 – 西北の大森林地帯...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[31]",
+        "vi_text": "Một hình ảnh nổi bật của lễ hội là cây Xặng Bók, được dựng từ cây móc và chuối rừng",
+        "target_text": "祭りの際立った光景の一つはXặng Bókの木で、これはmócの木と山のバナナで組み立てられ",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn ký tự Latin có dấu 'Xặng Bók', 'móc' vào văn bản tiếng Nhật.",
+        "suggestion": "Phiên âm Katakana (ví dụ 'サン・ボックの木') cho nhất quán với 'パン・アー'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch '라하 민족 – 서북부 대산림...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5]",
+        "vi_text": "Hương nếp nương, rượu cần và tình người nơi bản nhỏ",
+        "target_text": "산밭 찹쌀밥 향, 꿀술, 그리고 작은 마을의 인정",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'rượu cần' bị dịch sai thành '꿀술' (rượu mật ong).",
+        "suggestion": "Sửa thành '르어우껀(항아리 술)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[25]",
+        "vi_text": "Những nguyên liệu sẵn có trong tự nhiên như rau rừng, củ và các loại sản vật theo mùa",
+        "target_text": "산나물, 뿌리, 계절별 산물 등 자연에서 readily available한 재료들은 식사를 더욱 풍성하게 한다.",
+        "severity": "HIGH",
+        "error_type": "mixed_language_english",
+        "reason": "Sót cụm tiếng Anh 'readily available한' giữa câu tiếng Hàn (cũng lặp lại ở blocks[26]).",
+        "suggestion": "Dịch sang tiếng Hàn thành '쉽게 구할 수 있는'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[42]",
+        "vi_text": "Một nét đặc biệt trong văn hóa tín ngưỡng của người La Ha là tục bảo vệ rừng ma",
+        "target_text": "라하족의 신앙 문화에서 특별한 점은 '마을 숲'을 보호하는 관습이다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'rừng ma' bị dịch sai thành '마을 숲' (rừng làng), mất nghĩa tâm linh (ở headings[8] đã dịch là '귀신 숲').",
+        "suggestion": "Sửa '마을 숲' thành '귀신 숲' hoặc '영혼의 숲' cho đồng bộ."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch '拉哈族——西北大山区中的文化本色'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[31]",
+        "vi_text": "Một hình ảnh nổi bật của lễ hội là cây Xặng Bók",
+        "target_text": "节日中一个引人注目的形象是Xặng Bók树",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn ký tự Latin có dấu 'Xặng Bók' với chữ Hán.",
+        "suggestion": "Phiên âm tiếng Trung (ví dụ '桑博树' hoặc '桑博（Xặng Bók）树')."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'LE PEUPLE LA HA...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9]",
+        "vi_text": "Hơi thở nghệ thuật trong từng nan tre, sợi nứa",
+        "target_text": "Le souffle artistique dans chaque lamelle de bambou, chaque fibre de nứa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Từ 'nứa' để nguyên tiếng Việt giữa câu tiếng Pháp (cũng lặp lại ở blocks[46], blocks[48]).",
+        "suggestion": "Dịch 'nứa' thành 'bambou mince' hoặc 'bambou nứa'."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'DIE LA HA – KULTURELLE IDENTITÄT...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "headings[1]",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "DIE LA HA – KULTURELLE IDENTITÄT IM HERZEN DES NORDWESTLICHEN DAI NGAN",
+        "severity": "HIGH",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Để sót cụm tiếng Việt mất dấu 'DAI NGAN' (đại ngàn) giữa tiêu đề tiếng Đức (cũng có ở description và blocks[4]).",
+        "suggestion": "Dịch 'DAI NGAN' thành 'URWALDS' hoặc 'GROSSEN BERGWALDES'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[9]",
+        "vi_text": "Hơi thở nghệ thuật trong từng nan tre, sợi nứa",
+        "target_text": "Der künstlerische Atem in jedem Bambusstreifen, jeder Nứa-Faser",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Từ 'Nứa' để nguyên tiếng Việt giữa câu tiếng Đức (cũng lặp lại ở blocks[46], blocks[48]).",
+        "suggestion": "Dịch 'Nứa-Faser' thành 'Schilfrohr-Faser' hoặc 'dünnwandiger Bambusfaser'."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'ETNIA LA HA – IDENTIDAD CULTURAL...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 11 phần tử (vi có 10) và blocks có 57 phần tử (vi có 56) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "headings[5]",
+        "vi_text": "Hương nếp nương, rượu cần và tình người nơi bản nhỏ",
+        "target_text": "Aroma de arroz de nương, rượu cần y calidez humana en la pequeña aldea",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Để sót từ tiếng Việt 'arroz de nương' và 'rượu cần' giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'arroz glutinoso de montaña, vino de jarra con caña'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[9]",
+        "vi_text": "Hơi thở nghệ thuật trong từng nan tre, sợi nứa",
+        "target_text": "El aliento artístico en cada tira de bambú y fibra de nứa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Từ 'nứa' để nguyên tiếng Việt giữa câu tiếng Tây Ban Nha (cũng lặp lại ở blocks[46], blocks[48]).",
+        "suggestion": "Dịch 'nứa' thành 'caña' hoặc 'bambú fino'."
+      }
+    ],
+    "van-hoa__dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: Footprints of the Lao people on Vietnamese soil",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[15]",
+        "vi_text": "Bộ trang phục gồm khăn đội đầu, áo và quần kiểu lá tọa",
+        "target_text": "The outfit consists of a headscarf, shirt and leaf-shaped trousers",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'quần kiểu lá tọa' bị dịch sai nghĩa đen thành 'leaf-shaped trousers' (quần hình chiếc lá).",
+        "suggestion": "Sửa thành 'wide-legged traditional trousers (quần lá tọa)'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: ベトナムの地に刻まれたラオ族の足跡",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: 베트남 땅 위의 라오족 발자취",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: 老挝人在越南土地上的足迹",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: Les traces du peuple Lao sur le territoire vietnamien",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: Fußspuren der Lao auf dem vietnamesischen Land",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Giữa những bản làng nằm dưới chân núi, bên những dòng suối uốn quanh vùng Tây Bắc...",
+        "target_text": "blocks[4]: Huellas lao en la tierra de Vietnam",
+        "severity": "HIGH",
+        "error_type": "array_mismatch_missing_intro",
+        "reason": "blocks có 47 phần tử so với 48 của vi do thiếu hoàn toàn đoạn mở đầu (vi.blocks[4]).",
+        "suggestion": "Dịch và chèn lại đoạn mở đầu vào blocks[4] cho khớp 48 phần tử với bản tiếng Việt."
+      }
+    ],
+    "van-hoa__dan-toc-muong-net-van-hoa-dac-sac-giua-vung-trung-du-va-mien-nui-bac-bo": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'THE MƯỜNG PEOPLE...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "A group of Mường women performing gongs at the Khai hạ Festival of Mường Bi (Phú Thọ). bold text",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành 'bold text'.",
+        "suggestion": "Xóa cụm 'bold text' ở cuối câu."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'ムオン族 - 北部中流地域...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "Mường Bi（Phú Thọ）のKhai hạ祭りで銅鑼を演奏するムオン族の女性たち。 太字",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành '太字'.",
+        "suggestion": "Xóa cụm '太字' ở cuối câu."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch '므엉족 - 북부 중부 산간...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "므엉비 카이하 축제(푸토)에서 므엉족 여성들이 꽹과리를 연주하는 모습. 굵은 글씨",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành '굵은 글씨'.",
+        "suggestion": "Xóa cụm '굵은 글씨' ở cuối câu."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[24]",
+        "vi_text": "thịt trâu nấu lá lồm (lá chua rừng)",
+        "target_text": "롬잎(산초잎)에 삶은 물소고기",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'lá chua rừng' (lá lồm) bị dịch sai thành '산초잎' (lá tiêu Tứ Xuyên/lá mắc khén).",
+        "suggestion": "Sửa '산초잎' thành '산 신맛 잎'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[25]",
+        "vi_text": "Rượu cần cũng là thức uống truyền thống nổi tiếng của người Mường.",
+        "target_text": "꿀대나무 술 또한 므엉족의 유명한 전통 음료이다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'Rượu cần' bị dịch sai thành '꿀대나무 술' (rượu mật ong tre; cũng lặp ở blocks[26]).",
+        "suggestion": "Sửa thành '르어우껀(항아리 술)'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch '芒族——北部中游与山区之间...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "芒族妇女代表团在Mường Bi（Phú Thọ）的Khai hạ节上表演锣。 粗体字",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành '粗体字'.",
+        "suggestion": "Xóa cụm '粗体字' ở cuối câu."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'LE PEUPLE MƯỜNG...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "Un groupe de femmes mường jouant du chiêng lors de la fête Khai hạ de Mường Bi (Phú Thọ). texte en gras",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành 'texte en gras'.",
+        "suggestion": "Xóa cụm 'texte en gras' ở cuối câu."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'DIE MƯỜNG – EINE BESONDERE...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "Eine Gruppe Mường-Frauen führt beim Khai hạ-Fest von Mường Bi (Phú Thọ) Gong-Aufführungen auf. Fettdruck",
+        "severity": "LOW",
+        "error_type": "source_artifact_translated",
+        "reason": "Dịch nguyên văn chữ rác 'chữ đậm' từ bản gốc thành 'Fettdruck'.",
+        "suggestion": "Xóa cụm 'Fettdruck' ở cuối câu."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[24]",
+        "vi_text": "thịt trâu nấu lá lồm (lá chua rừng), thịt chua và cá suối.",
+        "target_text": "mit Lồm-Blättern (sauer schmeckenden Waldblättern) gekochtes Büffelfleisch, Sauerkleisch und Bachfisch.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức: 'Sauerkleisch' (sai chữ k).",
+        "suggestion": "Sửa 'Sauerkleisch' thành 'Sauerfleisch' hoặc 'fermentiertes Fleisch'."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "target_text": "headings[0] giữ nguyên tiếng Việt, headings[1] lặp tiêu đề dịch 'ETNIA MƯỜNG: UNA CULTURA SINGULAR...'",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch_duplicate_heading",
+        "reason": "headings có 8 phần tử (vi có 7) và blocks có 36 phần tử (vi có 35) do giữ H1 tiếng Việt và chèn thêm H1 đã dịch.",
+        "suggestion": "Dịch headings[0]/blocks[2] và xóa phần tử tiêu đề dịch bị lặp ở headings[1]/blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[20]",
+        "vi_text": "Đoàn phụ nữ Mường biểu diễn chiêng trong lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "target_text": "Grupo de mujeres Mường interpretando el gong en el lễ hội Khai hạ Mường Bi (Phú Thọ). chữ đậm",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_vietnamese_term",
+        "reason": "Để sót nguyên cụm tiếng Việt 'lễ hội' và chữ rác 'chữ đậm' ở cuối câu.",
+        "suggestion": "Sửa thành 'en el festival Khai hạ de Mường Bi (Phú Thọ)' và xóa 'chữ đậm'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[23]",
+        "vi_text": "Ẩm thực người Mường mang đậm nét đặc trưng của vùng trung du và miền núi",
+        "target_text": "La gastronomía del pueblo Mường posee rasgos muy característicos de la región del midland y de las zonas montañosas",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language_english",
+        "reason": "Dùng từ tiếng Anh 'midland' chưa dịch trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Sửa 'del midland' thành 'del altiplano medio' hoặc 'de tierras medias'."
+      }
+    ],
+    "van-hoa__dien-bien__ban-che-can": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Bản Che Căn nằm tại xã Mường Phăng, tỉnh Điện Biên... Đây là nơi sinh sống lâu đời của đồng bào dân tộc...",
+        "target_text": "ここは白タイ族の古くからの居住地であり、伝統文化の価値がかなり原型を保ったまま残されています...",
+        "severity": "HIGH",
+        "error_type": "factual_error_ethnic_group",
+        "reason": "Dịch sai dân tộc thành '白タイ族' (Thái Trắng), trong khi toàn bài nói về người Thái Đen.",
+        "suggestion": "Sửa '白タイ族' thành '黒タイ族'."
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Bản Che Căn nằm tại xã Mường Phăng, tỉnh Điện Biên... Đây là nơi sinh sống lâu đời của đồng bào dân tộc...",
+        "target_text": "이곳은 타이짱(흰 타이) 민족이 오랫동안 거주해 온 곳으로, 전통 문화 가치를 상당 부분 원형 그대로 보존하고...",
+        "severity": "HIGH",
+        "error_type": "factual_error_ethnic_group",
+        "reason": "Dịch sai dân tộc thành '타이짱(흰 타이)' (Thái Trắng), trong khi toàn bài nói về người Thái Đen.",
+        "suggestion": "Sửa '타이짱(흰 타이)' thành '타이덴(검은 타이)'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Bản Che Căn nằm tại xã Mường Phăng, tỉnh Điện Biên... Đây là nơi sinh sống lâu đời của đồng bào dân tộc...",
+        "target_text": "这里是白泰族同胞世代居住之地，至今仍较为完整地保留着传统文化价值……",
+        "severity": "HIGH",
+        "error_type": "factual_error_ethnic_group",
+        "reason": "Dịch sai dân tộc thành '白泰族' (Thái Trắng), trong khi toàn bài nói về người Thái Đen.",
+        "suggestion": "Sửa '白泰族' thành '黑泰族'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "Các ngôi nhà sàn tại bản Che Căn mang đậm kiến trúc người Thái Đen với phần mái lợp khau cút đặc trưng",
+        "target_text": "班车根村的干栏式房屋带有浓厚的黑泰人建筑风格，拥有独特的“考古”草屋顶",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'khau cút' (biểu tượng trang trí nóc mái nhà Thái Đen) bị dịch sai nghĩa hoàn toàn thành '“考古”草屋顶' (mái cỏ 'khảo cổ').",
+        "suggestion": "Sửa thành '独特的“考库”（khau cút）屋顶装饰'."
+      }
+    ]
+  }
+}

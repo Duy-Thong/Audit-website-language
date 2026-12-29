@@ -9,11 +9,11 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-thanh-luong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/chua-thanh-luong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 3 | 1 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 3 | 1 | 2 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 3 | 3 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
 
@@ -21,5 +21,15 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `description` | Thanh Lương Cổ Tự là một trong những ngôi chùa cổ kính bậc nhất Biên Hòa với niên đại từ năm 1684. Tọa lạc ven sông Đ... | Le Vieux Pagode Thanh Lương est l'un des plus anciens pagodes de Biên Hòa, datant de 1684. Situé au bord de la rivièr... | `grammar` | Dùng sai giống danh từ pagode (giống cái: la/une/de la pagode, không phải le/du pagode). **→ Gợi ý:** Sửa Le Vieux Pagode thành La Vieille Pagode và du pagode thành de la pagode xuyên suốt bài. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai, là một trong những ngôi chùa cổ tại Biên Hòa, được tạo ... | 타인르엉 고사는 동나이성 비엔호아坊에 위치하며, 1684년경에 세워진 비엔호아의 고사 중 하나입니다. 이 사원은 동나이 지역에 화교 공동체가 정착한 과정과 연결되어 있으며, 역사적 가치를 지닌 건축 흔적과 유물... | `mixed_script` | Trộn chữ Hán (비엔호아坊) vào địa danh hành chính tiếng Hàn. **→ Gợi ý:** Đổi 비엔호아坊 thành 비엔호아동 hoặc 비엔호아방. |
+| `en` | 🟠 HIGH | `headings[7]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh Temple | `untranslated_term` | Sót động từ tiếng Việt 'thờ' trong tên địa danh tiếng Anh (cũng lặp lại ở blocks[15]). **→ Gợi ý:** Sửa thành 'Nguyễn Hữu Cảnh Temple'. |
+| `fr` | 🟠 HIGH | `blocks[5]` | Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai, là một trong những ngôi chùa cổ tại Biên Hòa... | Le Vieux Pagode Thanh Lương est situé dans le quartier Biên Hoà... et est l'un des anciens pagodes de Biên Hòa... | `grammar` | Sai giống danh từ 'pagode' (giống cái) xuyên suốt các đoạn blocks[5,7,8,10,11,12]: 'Le Vieux Pagode', 'est situé', 'l'un des anciens pagodes', 'fondé', 'lié', 'du pagode'. **→ Gợi ý:** Đổi toàn bộ về giống cái: 'La Vieille Pagode', 'située', 'l'une des anciennes pagodes', 'fondée', 'liée', 'de la pagode'. |
+| `fr` | 🟠 HIGH | `description` | Thanh Lương Cổ Tự là một trong những ngôi chùa cổ kính bậc nhất Biên Hòa với niên đại từ năm 1684. | Le Vieux Pagode Thanh Lương est l'un des plus anciens pagodes de Biên Hòa, datant de 1684. | `grammar` | Sai giống danh từ: 'pagode' là giống cái (la pagode), nhưng dùng mạo từ và tính từ giống đực ('Le Vieux Pagode', 'l'un des plus anciens pagodes', 'Situé', 'le pagode'). **→ Gợi ý:** Sửa thành 'La Vieille Pagode Thanh Lương est l'une des plus anciennes pagodes de Biên Hòa... Située... la pagode...'. |
+| `fr` | 🟠 HIGH | `headings[2]` | Chùa Thanh Lương – Dấu ấn ngôi cổ tự hơn ba thế kỷ ở Biên Hòa | Pagode Thanh Lương – Empreinte d'un vieux pagode de plus de trois siècles à Biên Hòa | `grammar` | Sai giống danh từ 'pagode' (giống cái): dùng 'un vieux pagode' (cũng lặp lại ở blocks[4]). **→ Gợi ý:** Sửa thành 'd'une vieille pagode'. |
+| `ja` | 🟠 HIGH | `headings[7]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh祠 | `untranslated_term` | Sót chữ tiếng Việt 'thờ' và trộn Latin có dấu với chữ Hán '祠' (cũng lặp lại ở blocks[15]). **→ Gợi ý:** Sửa thành 'グエン・フー・カイン廟' hoặc '阮有鏡祠'. |
+| `ko` | 🟠 HIGH | `headings[7]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh 사당 | `untranslated_term` | Sót chữ tiếng Việt 'thờ' và tên riêng chưa phiên âm trong tiếng Hàn (cũng lặp lại ở blocks[15]). **→ Gợi ý:** Sửa thành '응우옌 흐우 까인 사당'. |
+| `zh` | 🟠 HIGH | `headings[7]` | Đền thờ Nguyễn Hữu Cảnh | thờ Nguyễn Hữu Cảnh庙 | `untranslated_term` | Sót chữ tiếng Việt 'thờ' và trộn Latin có dấu với chữ Hán '庙' (cũng lặp lại ở blocks[15]). **→ Gợi ý:** Dịch sang Hán tự '阮有镜庙'. |
+| `ja` | 🟡 MEDIUM | `headings[8]` | Chùa Ông - Thất Phủ Cổ Miếu | Ông - Thất Phủ Cổ Miếu寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Sửa thành 'オン寺（七府古廟）'. |
+| `ja` | 🟡 MEDIUM | `headings[9]` | Chùa Đại Giác | Đại Giác寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Sửa thành 'ダイギアック寺' hoặc '大覚寺'. |
+| `ko` | 🟡 MEDIUM | `blocks[5]` | Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai... | 타인르엉 고사는 동나이성 비엔호아坊에 위치하며... | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào câu tiếng Hàn. **→ Gợi ý:** Sửa '비엔호아坊' thành '비엔호아 동' hoặc '비엔호아 방'. |
+| `zh` | 🟡 MEDIUM | `headings[8]` | Chùa Ông - Thất Phủ Cổ Miếu | Ông - Thất Phủ Cổ Miếu寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]). **→ Gợi ý:** Dịch sang Hán tự '关帝庙 - 七府古庙'. |
+| `zh` | 🟡 MEDIUM | `headings[9]` | Chùa Đại Giác | Đại Giác寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[17]). **→ Gợi ý:** Dịch sang Hán tự '大觉寺'. |

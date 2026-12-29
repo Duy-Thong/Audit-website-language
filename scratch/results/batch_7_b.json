@@ -1,0 +1,366 @@
+{
+  "batch": 7,
+  "part": "b",
+  "articles": {
+    "van-hoa__dien-bien__thanh-ban-phu": [
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Thành Bản Phủ (còn gọi là Thành Chiềng Lề) nằm tại xã Noong Hẹt, tỉnh Điện Biên",
+        "target_text": "班府城（又称 Chiềng Lề 城）位于奠边省清安县（原属奠边县）",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai tên địa danh 'xã Noong Hẹt' thành '清安县' (Thanh An) và dùng sai cấp hành chính '县' (huyện) thay vì '社' (xã).",
+        "suggestion": "班府城（又称 Chiềng Lề 城）位于奠边省农赫社（原属奠边县）"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "nằm tại thôn Tân Lập, xã Thanh An, tỉnh Điện Biên",
+        "target_text": "位于奠边省清安县新立村",
+        "severity": "LOW",
+        "error_type": "wrong_terminology",
+        "reason": "Dịch cấp hành chính 'xã Thanh An' thành '清安县' (huyện Thanh An) gây nhầm lẫn cấp xã và cấp huyện.",
+        "suggestion": "位于奠边省清安社新立村"
+      }
+    ],
+    "van-hoa__dien-bien__tran-dia-phao-105mm": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "headings có 14 phần tử (không gồm câu mở đầu blocks[4])",
+        "target_text": "headings có 15 phần tử, thừa headings[2]: 105 mm Artillery Positions and the Special Feats...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng headings (15 vs 14) do tiêu đề đoạn mở đầu ở blocks[4] bị đưa thêm vào headings[2].",
+        "suggestion": "Xóa phần tử thừa ở headings[2] để khớp cấu trúc 14 headings của bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "headings có 14 phần tử (không gồm câu mở đầu blocks[4])",
+        "target_text": "headings có 15 phần tử, thừa headings[2]: 105mm砲陣地とディエンビエンフー戦場における...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng headings (15 vs 14) do tiêu đề đoạn mở đầu ở blocks[4] bị đưa thêm vào headings[2].",
+        "suggestion": "Xóa phần tử thừa ở headings[2] để khớp cấu trúc 14 headings của bản tiếng Việt."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "Đại đội 806, Tiểu đoàn 954, Trung đoàn 45, Đại đoàn 351",
+        "target_text": "第351大団第45連隊第954大隊第806大隊",
+        "severity": "HIGH",
+        "error_type": "wrong_terminology",
+        "reason": "Dịch sai cấp đơn vị quân đội 'Đại đội' (806, 805) thành '大隊' (tiểu đoàn), trùng với cấp 'Tiểu đoàn 954' (第954大隊).",
+        "suggestion": "第351大団第45連隊第954大隊第806中隊 (và 第805中隊 ở headings/blocks[9])"
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "headings có 14 phần tử (không gồm câu mở đầu blocks[4])",
+        "target_text": "headings có 15 phần tử, thừa headings[2]: 105mm 포병 진지와 디엔비엔푸 전장에서의...",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng headings (15 vs 14) do tiêu đề đoạn mở đầu ở blocks[4] bị đưa thêm vào headings[2].",
+        "suggestion": "Xóa phần tử thừa ở headings[2] để khớp cấu trúc 14 headings của bản tiếng Việt."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "nay thuộc phường Điện Biên Phủ",
+        "target_text": "현재는 디엔비엔푸엔 방에 속하며",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tên địa danh '디엔비엔푸엔' (thừa âm '엔' ở cuối).",
+        "suggestion": "현재는 디엔비엔푸 방에 속하며"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "Đại đội 806, Tiểu đoàn 954, Trung đoàn 45, Đại đoàn 351",
+        "target_text": "806대대, 954연대, 45연대, 351대단의",
+        "severity": "HIGH",
+        "error_type": "wrong_terminology",
+        "reason": "Dịch sai cấp đơn vị quân đội: 'Đại đội 806' thành '806대대' (tiểu đoàn) và 'Tiểu đoàn 954' thành '954연대' (trung đoàn). Tương tự với 805대대.",
+        "suggestion": "351대단 45연대 954대대 806중대의 (và 805중대)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[9]",
+        "vi_text": "trong đó có sân bay Mường Thanh... gồm 9 hầm pháo",
+        "target_text": "중요한 목표물, including 므엉타인 비행장... 9개의 포 bunker와",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Anh 'including' và 'bunker' chưa dịch giữa câu tiếng Hàn.",
+        "suggestion": "Dùng '포함한' thay cho 'including' và '포 진지/포 엄폐호' thay cho 'bunker'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[2]",
+        "vi_text": "Đại đội 806 và những loạt đạn đầu tiên vào Him Lam",
+        "target_text": "105毫米炮阵地与越南人民军在奠边府战场上的特别战功 - 在奠边府战场国家特别遗迹中... - 806连与射向欣蓝的第一批炮弹",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Lệch mảng headings (13 vs 14) và blocks (20 vs 21): gộp cả tiêu đề blocks[4], đoạn văn blocks[5] và headings[2] thành một chuỗi dài duy nhất.",
+        "suggestion": "Tách riêng headings[2] ('806连与射向欣蓝的第一批炮弹'), blocks[4] và blocks[5] khớp với bản tiếng Việt."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10]",
+        "vi_text": "Tượng đài Kéo Pháo",
+        "target_text": "Monument du Traction de Canon",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp tiếng Pháp: 'traction' là danh từ giống cái (la traction) nên không thể dùng mạo từ giống đực 'du'.",
+        "suggestion": "Monument de la Traction de Canon"
+      }
+    ],
+    "van-hoa__dien-bien__trung-tam-de-khang-him-lam": [
+      {
+        "locale": "en",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple",
+        "severity": "MEDIUM",
+        "error_type": "broken_proper_name",
+        "reason": "Mất chữ 'Đền' ở đầu tên di tích khi ghép thêm 'Temple' (lặp lại ở blocks[16]).",
+        "suggestion": "Martyrs' Temple at Dien Bien Phu Battlefield"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠",
+        "severity": "MEDIUM",
+        "error_type": "broken_proper_name",
+        "reason": "Mất chữ 'Đền' ở đầu tên di tích khi ghép thêm '祠' (lặp lại ở blocks[16]).",
+        "suggestion": "ディエンビエンフー戦場烈士寺院"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "Di tích quốc gia đặc biệt Chiến trường Điện Biên Phủ",
+        "target_text": "ディエンビエンフー戦場国特別遺跡",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Thiếu chữ '家' trong cụm '国家特別遺跡' (ghi nhầm thành '国特別遺跡').",
+        "suggestion": "ディエンビエンフー戦場国家特別遺跡"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당",
+        "severity": "MEDIUM",
+        "error_type": "broken_proper_name",
+        "reason": "Mất chữ 'Đền' ở đầu tên di tích khi ghép thêm '사당' (lặp lại ở blocks[16]).",
+        "suggestion": "디엔비엔푸 전장 열사 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ",
+        "target_text": "thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙",
+        "severity": "MEDIUM",
+        "error_type": "broken_proper_name",
+        "reason": "Mất chữ 'Đền' ở đầu tên di tích khi ghép thêm '庙' (lặp lại ở blocks[16]).",
+        "suggestion": "奠边府战场烈士祠"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "Di tích quốc gia đặc biệt",
+        "target_text": "des nationalen Sondendenkmals Schlachtfeld Điện Biên Phủ",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi chính tả tiếng Đức: viết nhầm 'Sonderdenkmals' thành 'Sondendenkmals'.",
+        "suggestion": "des nationalen Sonderdenkmals Schlachtfeld Điện Biên Phủ"
+      }
+    ],
+    "van-hoa__dien-bien__tuong-dai-keo-phao": [
+      {
+        "locale": "fr",
+        "field": "title",
+        "vi_text": "Tượng đài Kéo Pháo - Điện Biên | Deep Culture",
+        "target_text": "Monument du Traction de Canon - Dien Bien | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp tiếng Pháp: 'traction' là danh từ giống cái nên 'du Traction' sai ngữ pháp (lặp lại ở h1, headings, blocks).",
+        "suggestion": "Monument de la Traction de Canon - Dien Bien | Deep Culture"
+      }
+    ],
+    "van-hoa__dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai": [
+      {
+        "locale": "en",
+        "field": "title",
+        "vi_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep Culture",
+        "target_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Nationwide | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "untranslated_title",
+        "reason": "Bài viết đã dịch sang tiếng Anh nhưng tiêu đề bài viết ở title, h1, headings[0] và blocks[2] vẫn để nguyên tiếng Việt.",
+        "suggestion": "Xoe Dance Under the White Bauhinia Season - The Enduring Charm of the Thai People"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[4]",
+        "vi_text": "Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê... (đoạn mở đầu)",
+        "target_text": "(Thiếu đoạn mở đầu; blocks[4] nhảy thẳng sang heading 'An ancient community beside basin valleys')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng blocks (38 vs 39): thiếu hoàn toàn đoạn văn mở đầu bài viết, khiến description cũng lấy nhầm đoạn thân bài.",
+        "suggestion": "Bổ sung bản dịch đoạn mở đầu vào blocks[4] và cập nhật description tương ứng."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[34]",
+        "vi_text": "chế tác ra ép khẩu, gùi, sọt, đó đơm cá và mâm mây",
+        "target_text": "the people craft ep khau, gui, sot, fish traps, and rattan trays",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót các từ tiếng Việt phổ thông 'gui', 'sot' chưa dịch hoặc giải nghĩa trong câu tiếng Anh.",
+        "suggestion": "the people craft ep khau (sticky-rice baskets), back-baskets (gui), woven baskets (sot), fish traps, and rattan trays"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[33]",
+        "vi_text": "nhuộm thảo mộc tự nhiên (lá chàm, củ nâu, vỏ cây vang, củ nghệ)",
+        "target_text": "dyeing with natural herbs (indigo leaves, wild arrowroot, vang tree bark, turmeric)",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'củ nâu' (củ dùng nhuộm vải màu nâu/đen, Dioscorea cirrhosa) bị dịch sai thành 'wild arrowroot' (củ dong/hoàng tinh).",
+        "suggestion": "dyeing with natural herbs (indigo leaves, dye yam tubers, vang tree bark, turmeric)"
+      },
+      {
+        "locale": "fr",
+        "field": "title",
+        "vi_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep Culture",
+        "target_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Tout le pays | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "untranslated_title",
+        "reason": "Bài viết đã dịch sang tiếng Pháp nhưng tiêu đề ở title, h1, headings[0] và blocks[2] vẫn để nguyên tiếng Việt.",
+        "suggestion": "La danse Xòe sous la saison des bauhinies blanches - Le charme durable du peuple Thái"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê... (đoạn mở đầu)",
+        "target_text": "(Thiếu đoạn mở đầu; blocks[4] nhảy thẳng sang heading 'Une communauté ancienne au bord des vallées en cuvette')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng blocks (38 vs 39): thiếu hoàn toàn đoạn văn mở đầu bài viết, khiến description lấy nhầm đoạn thân bài.",
+        "suggestion": "Bổ sung bản dịch đoạn mở đầu vào blocks[4] và cập nhật description tương ứng."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[22]",
+        "vi_text": "và nhiều lễ cầu mùa giàu tính gắn kết",
+        "target_text": "et de nombreuses fêtes de invocation des saisons riches en cohésion",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Lỗi viết tắt mạo từ tiếng Pháp: phải dùng 'd'invocation' thay vì 'de invocation'.",
+        "suggestion": "et de nombreuses fêtes d'invocation des saisons riches en cohésion"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[32]",
+        "vi_text": "nhuộm thảo mộc tự nhiên (lá chàm, củ nâu, vỏ cây vang, củ nghệ)",
+        "target_text": "de la teinture aux plantes naturelles (feuilles d'indigo, tubercules de noix de galle, écorce de vang, rhizome de curcuma)",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'củ nâu' bị dịch sai thành 'tubercules de noix de galle' (ngũ bội tử / mụn cây sồi).",
+        "suggestion": "tubercules de faux-igname tinctorial (củ nâu)"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[33]",
+        "vi_text": "Tận dụng tre, giang, nứa, mây từ rừng núi",
+        "target_text": "Tirant parti du bambou, du giang, du nứa et du rotin des montagnes et forêts",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót các từ tiếng Việt 'giang', 'nứa' không dịch hoặc chú thích trong câu tiếng Pháp.",
+        "suggestion": "Tirant parti du bambou, du giang, du nứa (variétés de bambou) et du rotin"
+      },
+      {
+        "locale": "de",
+        "field": "title",
+        "vi_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep Culture",
+        "target_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Landesweit | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "untranslated_title",
+        "reason": "Bài viết đã dịch sang tiếng Đức nhưng tiêu đề ở title, h1, headings[0] và blocks[2] vẫn để nguyên tiếng Việt.",
+        "suggestion": "Xòe-Tanz unter weißen Bauhinienblüten - Der beständige Charme der Thái"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê... (đoạn mở đầu)",
+        "target_text": "(Thiếu đoạn mở đầu; blocks[4] nhảy thẳng sang heading 'Eine alte Gemeinschaft in den Talkesseln')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng blocks (38 vs 39): thiếu hoàn toàn đoạn văn mở đầu bài viết, khiến description lấy nhầm đoạn thân bài.",
+        "suggestion": "Bổ sung bản dịch đoạn mở đầu vào blocks[4] và cập nhật description tương ứng."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[22]",
+        "vi_text": "tụ họp dâng lễ tạ ơn quanh cây nêu (xặng bók)",
+        "target_text": "sich versammeln und rund um den Neujahrsbaum (xặng bók) Dankopfer darbringen",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'cây nêu' trong lễ hội Hết Chá (tháng 3 âm lịch) thành 'Neujahrsbaum' (cây năm mới) gây sai ngữ cảnh văn hóa.",
+        "suggestion": "rund um den Zeremonialpfahl (cây nêu / xặng bók)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[32]",
+        "vi_text": "nhuộm thảo mộc tự nhiên (lá chàm, củ nâu, vỏ cây vang, củ nghệ)",
+        "target_text": "dem Färben mit natürlichen Pflanzenstoffen (Indigoblätter, Nussknollen, Rinde des Vang-Baums, Kurkumaknollen)",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'củ nâu' thành 'Nussknollen' (củ hạt) là dịch sai nghĩa.",
+        "suggestion": "Färbewurzel (củ nâu)"
+      },
+      {
+        "locale": "es",
+        "field": "title",
+        "vi_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep Culture",
+        "target_text": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Todo el pais | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "untranslated_title",
+        "reason": "Bài viết đã dịch sang tiếng Tây Ban Nha nhưng tiêu đề ở title, h1, headings[0] và blocks[2] vẫn để nguyên tiếng Việt.",
+        "suggestion": "La danza Xòe bajo la temporada de flores ban blancas - El encanto perdurable del pueblo Thái"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê... (đoạn mở đầu)",
+        "target_text": "(Thiếu đoạn mở đầu; blocks[4] nhảy thẳng sang heading 'Una comunidad ancestral junto a los valles en forma de cuenco')",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử mảng blocks (38 vs 39): thiếu hoàn toàn đoạn văn mở đầu bài viết, khiến description lấy nhầm đoạn thân bài.",
+        "suggestion": "Bổ sung bản dịch đoạn mở đầu vào blocks[4] và cập nhật description tương ứng."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[32]",
+        "vi_text": "nhuộm thảo mộc tự nhiên (lá chàm, củ nâu, vỏ cây vang, củ nghệ)",
+        "target_text": "el teñido con tintes naturales (hojas de añil, tubérculos de nuez, corteza de árbol vang, tubérculos de cúrcuma)",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'củ nâu' thành 'tubérculos de nuez' (củ quả óc chó) là sai nghĩa.",
+        "suggestion": "tubérculos tintóreos (củ nâu)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[33]",
+        "vi_text": "chế tác ra ép khẩu, gùi, sọt, đó đơm cá và mâm mây",
+        "target_text": "los comuneros elaboran ép khẩu, gùi, sọt, đó đơm cá y bandejas de ratán",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word",
+        "reason": "Sót hàng loạt từ tiếng Việt 'giang', 'gùi', 'sọt', 'đó đơm cá' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "elaboran cestas ép khẩu, canastas de espalda (gùi), cestos (sọt), nasas para pescar y bandejas de ratán"
+      }
+    ]
+  }
+}

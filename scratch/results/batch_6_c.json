@@ -1,0 +1,125 @@
+{
+  "batch": 6,
+  "part": "c",
+  "articles": {
+    "van-hoa__dien-bien__ban-long": [
+      {
+        "locale": "ja",
+        "field": "blocks[12]",
+        "vi_text": "Bản Lồng được chính quyền nhân dân định hướng là điểm đến chiến lược của du lịch Điện Biên",
+        "target_text": "バン・ロンは、2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ",
+        "severity": "LOW",
+        "error_type": "omission",
+        "reason": "Bỏ sót chủ thể 'chính quyền nhân dân' (人民政府/地元当局) trong câu bị động.",
+        "suggestion": "バン・ロンは、地元当局によって2026年から2035年のディエンビエン観光の戦略的観光地として位置づけられ"
+      }
+    ],
+    "van-hoa__dien-bien__ban-men": [
+      {
+        "locale": "en",
+        "field": "headings[13], blocks[18]",
+        "vi_text": "Bản Văn hóa Du lịch Phiêng Lơi",
+        "target_text": "Văn hóa Du lịch Phiêng Lơi Village",
+        "severity": "MEDIUM",
+        "error_type": "partial_translation",
+        "reason": "Chỉ dịch 'Bản' thành 'Village', để sót cụm từ tiếng Việt 'Văn hóa Du lịch' chưa dịch.",
+        "suggestion": "Phieng Loi Cultural Tourism Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[13], blocks[18]",
+        "vi_text": "Bản Văn hóa Du lịch Phiêng Lơi",
+        "target_text": "Văn hóa Du lịch Phiêng Lơi村",
+        "severity": "MEDIUM",
+        "error_type": "partial_translation",
+        "reason": "Chỉ dịch 'Bản' thành '村', để sót cụm tiếng Việt có dấu 'Văn hóa Du lịch' lẫn chữ Hán.",
+        "suggestion": "ピエンロイ文化観光村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[13], blocks[18]",
+        "vi_text": "Bản Văn hóa Du lịch Phiêng Lơi",
+        "target_text": "Văn hóa Du lịch Phiêng Lơi 마을",
+        "severity": "MEDIUM",
+        "error_type": "partial_translation",
+        "reason": "Chỉ dịch 'Bản' thành '마을', để sót cụm tiếng Việt 'Văn hóa Du lịch' chưa dịch.",
+        "suggestion": "피엥러이 문화관광마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[13], blocks[18]",
+        "vi_text": "Bản Văn hóa Du lịch Phiêng Lơi",
+        "target_text": "Văn hóa Du lịch Phiêng Lơi村",
+        "severity": "MEDIUM",
+        "error_type": "partial_translation",
+        "reason": "Chỉ dịch 'Bản' thành '村', để sót cụm tiếng Việt có dấu 'Văn hóa Du lịch' lẫn chữ Hán.",
+        "suggestion": "扁莱文化旅游村"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "tại Bản Mển",
+        "target_text": "バン・・メンにおける",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Lỗi đánh máy lặp hai dấu chấm giữa 'バン・・メン'.",
+        "suggestion": "バン・メンにおける"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[3], blocks[7]",
+        "vi_text": "nghệ thuật Xòe Thái / múa xòe Thái",
+        "target_text": "泰族扇舞艺术 / 泰族扇舞",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Dịch sai thuật ngữ văn hóa: Xòe Thái là múa vòng tròn (圈舞), không phải múa quạt (扇舞).",
+        "suggestion": "泰族圈舞艺术 / 泰族圈舞"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "thịt trâu gác bếp",
+        "target_text": "腊肉",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'腊肉' chỉ thịt xông khói nói chung (thường là thịt lợn), làm mất nghĩa đặc sản 'thịt trâu gác bếp'.",
+        "suggestion": "烟熏水牛肉干"
+      }
+    ],
+    "van-hoa__dien-bien__ban-van-hoa-du-lich-phieng-loi": [
+      {
+        "locale": "ja",
+        "field": "blocks[8]",
+        "vi_text": "xôi nếp nương, pa pỉnh tộp, thịt trâu gác bếp",
+        "target_text": "山地のもち米、パピンtộp、乾燥させた水牛肉",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Sót chữ tiếng Việt có dấu 'tộp' ghép trực tiếp vào katakana 'パピンtộp'.",
+        "suggestion": "山地のもち米、パ・ピン・トップ、燻製の水牛肉"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[17], blocks[22]",
+        "vi_text": "Tượng đài Kéo Pháo",
+        "target_text": "Monument du Traction de Canon",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Danh từ 'Traction' trong tiếng Pháp là giống cái (la traction), dùng 'du' là sai ngữ pháp.",
+        "suggestion": "Monument de la Traction de Canon"
+      }
+    ],
+    "van-hoa__dien-bien__bao-tang-chien-thang": [
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "chiếc mũ lưới ngụy trang của người chiến sĩ Điện Biên",
+        "target_text": "ディエンビエンの兵士の camouflage net 帽子",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Để sót cụm tiếng Anh 'camouflage net' chưa dịch trong câu tiếng Nhật.",
+        "suggestion": "ディエンビエンの兵士の迷彩ネット付き帽子"
+      }
+    ],
+    "van-hoa__dien-bien__chua-linh-quang": []
+  }
+}

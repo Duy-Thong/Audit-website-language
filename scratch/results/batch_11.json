@@ -1,0 +1,471 @@
+{
+  "batch": 11,
+  "articles": {
+    "van-hoa__gio-to-hung-vuong-huong-ve-coi-nguon-dan-toc-viet-nam": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
+        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
+      },
+      {
+        "locale": "ja",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
+        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
+        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra duplicated/untranslated heading at index 0 shifts all subsequent headings by 1.",
+        "suggestion": "Remove the extra heading at index 0 so headings length matches vi (4)."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[3]",
+        "vi_text": "Những nghi lễ và hoạt động văn hóa...",
+        "target_text": "雄王祠节中独特的礼仪与文化 activity",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "English word activity leaked into Chinese heading.",
+        "suggestion": "Replace activity with 活动."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "25 items",
+        "target_text": "26 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 26 elements instead of 25.",
+        "suggestion": "Align blocks array length with vi (25)."
+      }
+    ],
+    "van-hoa__giu-lua-lang-nghe-duc-dong-long-thuong": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove the duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      }
+    ],
+    "van-hoa__go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "5 items",
+        "target_text": "4 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift.",
+        "suggestion": "Align headings array length with vi (5)."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "20 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 20 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "5 items",
+        "target_text": "4 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "headings has 4 elements instead of 5 (vi has duplicated first heading), causing index shift.",
+        "suggestion": "Align headings array length with vi (5)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "20 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 20 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "21 items",
+        "target_text": "22 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 22 elements instead of 21.",
+        "suggestion": "Align blocks array length with vi (21)."
+      }
+    ],
+    "van-hoa__gom-bau-truc-net-doc-dao-trong-nghe-thuat-thu-cong-cua-nguoi-cham": [
+      {
+        "locale": "en",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "25 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 25 elements instead of 24.",
+        "suggestion": "Align blocks array length with vi (24)."
+      },
+      {
+        "locale": "ko",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "25 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 25 elements instead of 24.",
+        "suggestion": "Align blocks array length with vi (24)."
+      },
+      {
+        "locale": "zh",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "5 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Duplicated first heading shifts all subsequent headings by 1.",
+        "suggestion": "Remove duplicated heading so headings length matches vi (4)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "25 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 25 elements instead of 24.",
+        "suggestion": "Align blocks array length with vi (24)."
+      },
+      {
+        "locale": "fr",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "6 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
+        "suggestion": "Remove extra headings so length matches vi (4)."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "20 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
+        "suggestion": "Restore missing blocks so length matches vi (24)."
+      },
+      {
+        "locale": "de",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "6 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
+        "suggestion": "Remove extra headings so length matches vi (4)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "20 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
+        "suggestion": "Restore missing blocks so length matches vi (24)."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "4 items",
+        "target_text": "6 items",
+        "severity": "HIGH",
+        "error_type": "index_shift",
+        "reason": "Extra UI headings (Informations, Découvrir davantage...) shift headings array.",
+        "suggestion": "Remove extra headings so length matches vi (4)."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "24 items",
+        "target_text": "20 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 20 elements instead of 24 (missing content blocks).",
+        "suggestion": "Restore missing blocks so length matches vi (24)."
+      }
+    ],
+    "van-hoa__ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026": [
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "26 items",
+        "target_text": "27 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 27 elements instead of 26.",
+        "suggestion": "Align blocks array length with vi (26)."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "26 items",
+        "target_text": "27 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 27 elements instead of 26.",
+        "suggestion": "Align blocks array length with vi (26)."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "26 items",
+        "target_text": "27 items",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "blocks array has 27 elements instead of 26.",
+        "suggestion": "Align blocks array length with vi (26)."
+      }
+    ],
+    "van-hoa__ha-noi__chua-chu-quyen": [],
+    "van-hoa__ha-noi__chua-mot-cot": [],
+    "van-hoa__ha-noi__chua-quan-su": [],
+    "van-hoa__ha-noi__chua-tay-phuong": [
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Ngoài ra, chùa còn lưu giữ...",
+        "target_text": "此外, 사원에는 여러 시대에 걸친...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Chinese characters 此外 leaked into Korean text.",
+        "suggestion": "Replace 此外 with 또한 or 이 밖에도."
+      }
+    ],
+    "van-hoa__ha-noi__chua-thay": [],
+    "van-hoa__ha-noi__den-bach-ma": [],
+    "van-hoa__ha-noi__den-kim-lien": [],
+    "van-hoa__ha-noi__den-quan-thanh": [],
+    "van-hoa__ha-noi__den-voi-phuc": [],
+    "van-hoa__ha-noi__di-tich-thanh-co-loa": [],
+    "van-hoa__ha-noi__dinh-tay-dang": [],
+    "van-hoa__ha-noi__ho-guom-den-ngoc-son": [],
+    "van-hoa__ha-noi__hoang-thanh-thang-long": [],
+    "van-hoa__ha-noi__khu-di-tich-quoc-gia-dac-biet-den-soc": [],
+    "van-hoa__ha-noi__lang-co-duong-lam": []
+  }
+}

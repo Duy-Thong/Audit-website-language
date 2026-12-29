@@ -9,26 +9,25 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 2 | 1 | 1 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 3 | 1 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 3 | 2 | 1 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 2 | 1 | 1 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/dien-bien/doi-a1 | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/doi-a1 | 🟢 OK | 0 | 0 | 0 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/doi-a1 | 🟢 OK | 0 | 0 | 0 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/dien-bien/doi-a1 | 🟢 OK | 0 | 0 | 0 | 0 |
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `de` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của de (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của de cho khớp 14 phần tử với bản vi. |
-| `en` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của en (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của en cho khớp 14 phần tử với bản vi. |
-| `es` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của es (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của es cho khớp 14 phần tử với bản vi. |
-| `fr` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của fr (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của fr cho khớp 14 phần tử với bản vi. |
-| `ja` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của ja (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của ja cho khớp 14 phần tử với bản vi. |
-| `ko` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của ko (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của ko cho khớp 14 phần tử với bản vi. |
-| `zh` | 🟠 HIGH | `headings` | headings length=14 | headings length=15 | `array_index_shift` | Số lượng phần tử mảng headings của zh (15) không khớp với vi (14), gây lệch chỉ số mảng. **→ Gợi ý:** Đồng bộ lại mảng headings của zh cho khớp 14 phần tử với bản vi. |
-| `en` | 🟡 MEDIUM | `headings[9]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple | `proper_noun_truncated` | Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙). **→ Gợi ý:** Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ. |
-| `ja` | 🟡 MEDIUM | `headings[9]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠 | `proper_noun_truncated` | Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙). **→ Gợi ý:** Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ. |
-| `ko` | 🟡 MEDIUM | `headings[9]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당 | `proper_noun_truncated` | Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙). **→ Gợi ý:** Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ. |
-| `zh` | 🟡 MEDIUM | `headings[9]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙 | `proper_noun_truncated` | Tên riêng địa danh bị cắt mất chữ Đền ở đầu và ghép nửa vời với từ chỉ loại (Temple/祠/사당/庙). **→ Gợi ý:** Dịch đầy đủ hoặc giữ nguyên Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ. |
+| `en` | 🟠 HIGH | `headings[8], blocks[14]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ Temple | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành 'Temple' ở cuối, để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** Martyrs' Temple at Dien Bien Phu Battlefield |
+| `ja` | 🟠 HIGH | `description, blocks[11]` | phường Mường Thanh / gần trung tâm Mường Thanh | ムオンヌアン坊 / ムオンヌアン中心部近く | `wrong_place_name` | Phiên âm sai địa danh 'Mường Thanh' thành 'ムオンヌアン' (Muong Nuan). **→ Gợi ý:** ムオンタイン (Mường Thanh) |
+| `ja` | 🟠 HIGH | `headings[9], blocks[15]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ祠 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '祠', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** ディエンビエンフー戦場烈士寺院 |
+| `ko` | 🟠 HIGH | `headings[9], blocks[15]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ 사당 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '사당', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** 디엔비엔푸 전장 열사 사당 |
+| `zh` | 🟠 HIGH | `headings[9], blocks[15]` | Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ | thờ Liệt sĩ tại Chiến trường Điện Biên Phủ庙 | `untranslated_fragment` | Chỉ dịch chữ 'Đền' thành '庙', để sót nguyên cụm tiếng Việt 'thờ Liệt sĩ tại Chiến trường Điện Biên Phủ'. **→ Gợi ý:** 奠边府战场烈士祠 |
+| `en` | 🟡 MEDIUM | `headings[7], blocks[13]` | Bảo tàng Chiến thắng | Chiến thắng Museum | `untranslated_fragment` | Sót từ tiếng Việt 'Chiến thắng' ghép với 'Museum' trong mục Địa điểm gần đây. **→ Gợi ý:** Victory Museum |
+| `ja` | 🟡 MEDIUM | `headings[8], blocks[14]` | Bảo tàng Chiến thắng | Chiến thắng博物館 | `untranslated_fragment` | Sót từ tiếng Việt 'Chiến thắng' ghép với '博物館' trong mục Địa điểm gần đây. **→ Gợi ý:** 戦勝博物館 |
+| `ko` | 🟡 MEDIUM | `headings[8], blocks[14]` | Bảo tàng Chiến thắng | Chiến thắng 박물관 | `untranslated_fragment` | Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây. **→ Gợi ý:** 전승 박물관 |
+| `zh` | 🟡 MEDIUM | `headings[8], blocks[14]` | Bảo tàng Chiến thắng | Chiến thắng博物馆 | `untranslated_fragment` | Sót từ tiếng Việt 'Chiến thắng' ghép với '博物馆' trong mục Địa điểm gần đây. **→ Gợi ý:** 胜利博物馆 |
+| `en` | 🔵 LOW | `headings` | (thiếu headings[4]: Khối bộc phá 960 kg và rạng sáng 7/5/1954) | headings[4]: The 960 kg Explosive Charge and the Early Morning of May 7, 1954 | `array_mismatch` | Mảng headings bản vi có 14 phần tử do sót tiêu đề 'Khối bộc phá 960 kg và rạng sáng 7/5/1954' (có ở blocks[9]); cả 7 bản dịch đều có 15 phần tử. **→ Gợi ý:** Bổ sung 'Khối bộc phá 960 kg và rạng sáng 7/5/1954' vào vi.headings[4] cho khớp. |

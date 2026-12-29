@@ -1,0 +1,90 @@
+{
+  "batch": 12,
+  "articles": {
+    "van-hoa__ha-noi__lang-cuu": [],
+    "van-hoa__ha-noi__lang-dong-ngac": [],
+    "van-hoa__ha-noi__lang-gom-bat-trang": [],
+    "van-hoa__ha-noi__lang-kham-trai-chuyen-my": [],
+    "van-hoa__ha-noi__lang-lua-van-phuc": [],
+    "van-hoa__ha-noi__lang-roi-nuoc-dao-thuc": [],
+    "van-hoa__ha-noi__lang-uoc-le": [],
+    "van-hoa__ha-noi__nha-tho-lon-ha-noi": [],
+    "van-hoa__ha-noi__nha-tu-hoa-lo": [],
+    "van-hoa__ha-noi__qt-ba-dinh-phu-chu-tich-lang-bac": [],
+    "van-hoa__ha-noi__thanh-co-son-tay": [
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Thành cổ Sơn Tây là một trong số ít thành lũy quân sự thời Nguyễn còn bảo tồn tương đối nguyên vẹn ở Việt Nam, tọa lạc t",
+        "target_text": "선떠이 고성은 베트남에서 비교적 원형이 잘 보존된 응우옌 왕조 시대의 몇 안 되는 군사 요새 중 하나로, 하노이시 선떠이坊에 위치해 있습니다. 이 건축물은 민망 황제 치세인 1822년에 건설되었으며, 탕롱 왕도 서쪽",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lan chu Han 坊 trong tieng Han (선떠이坊).",
+        "suggestion": "Doi 선떠이坊 thanh 선떠이동 hoac 선떠이방."
+      }
+    ],
+    "van-hoa__ha-noi__van-mieu-quoc-tu-giam": [
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Văn Miếu – Quốc Tử Giám là quần thể di tích lịch sử, văn hóa và giáo dục tiêu biểu của Việt Nam, tọa lạc tại phường Văn ",
+        "target_text": "반미에우-꾸옥뜨지암은 베트남을 대표하는 역사, 문화, 교육 유적으로, 하노이시 반미에우-꾸옥뜨지암坊에 위치해 있습니다. 문묘는 1070년 리타인똥 왕 치하에서 공자와 유교 현인들을 모시기 위해 건립되었습니다. 107",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lan chu Han 坊 trong tieng Han (반미에우-꾸옥뜨지암坊).",
+        "suggestion": "Doi 坊 thanh 동 (반미에우-꾸옥뜨지암동)."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-am-dien-quang-tu": [],
+    "van-hoa__ha-tinh__chua-cam-son": [
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Chùa Cảm Sơn - Hà Tĩnh | Deep Culture",
+        "target_text": "感応寺 - ハティン省 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Dich sai ten Chua Cam Son thanh 感応寺 (Cam Ung Tu) xuyen suot bai tieng Nhat.",
+        "suggestion": "Doi 感応寺 thanh 感山寺 (hoac カムソン寺) va 感応山 thanh 感山 trong toan bai."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-con-son": [],
+    "van-hoa__ha-tinh__chua-da-thach-dong-tu": [],
+    "van-hoa__ha-tinh__chua-dai-hung": [],
+    "van-hoa__ha-tinh__chua-giai-lam": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Chùa Giai Lam (Giai Lam Tự) nằm tại tổ dân phố Bình Tiến, phường Hà Huy Tập, tỉnh Hà Tĩnh. Theo tư liệu lịch sử địa phươ",
+        "target_text": "자이람 사원(자이람사)은 하띤성 하후이떱坊 빈띠엔 주거구역에 위치해 있다. 지역 역사 자료에 따르면, 사원은 처음에 께넘 지역에 세워져 넘 사원이라는 이름으로도 불렸다. 1857년(정유년,...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lan chu Han 坊 trong tieng Han (하후이떱坊, cung xuat hien o blocks[5]).",
+        "suggestion": "Doi 하후이떱坊 thanh 하후이떱동 (hoac 하후이떱방)."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-hang": [
+      {
+        "locale": "zh",
+        "field": "title",
+        "vi_text": "Chùa Hang - Hà Tĩnh | Deep Culture",
+        "target_text": "香寺 - 河静 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Dich sai ten Chua Hang thanh 香寺 (Chua Huong) xuyen suot bai tieng Trung.",
+        "suggestion": "Doi 香寺 thanh 洞寺 hoac 杭寺 (Chua Hang) trong toan bai."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": " mở ra không gian khoáng đạt, trong lành. Chính cảnh quan này khiến Chùa Hang được ví như “Đà Lạt thu nhỏ” giữa Hà Tĩnh.",
+        "target_text": "河静香寺最独特之处在于建筑与自然的融合。三宝殿恰好置于天然岩洞之中，前方展开绿色山谷与松林。上山之路沿山腰蜿蜒，越往高处，空间越显开阔清新。正因这一景观，香寺被誉为河静版的“小达拉”。",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Dich sai dia danh Da Lat thanh 达拉 (Dalat phai la 大叻).",
+        "suggestion": "Doi 小达拉 thanh 小大叻."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-kim-lien": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batch": 13,
+  "articles": {
+    "van-hoa__ha-tinh__chua-kim-quang": [],
+    "van-hoa__ha-tinh__chua-pho-do": [],
+    "van-hoa__ha-tinh__chua-phong-phan": [],
+    "van-hoa__ha-tinh__chua-qua-ho-nam-quoc-thai-tu": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Chùa Quả hiện nằm tại xã Đức Thọ, tỉnh Hà Tĩnh, trong khuôn viên gắn với Đền Hồ Nam.",
+        "target_text": "과 사원은 현재 하띤성 득터社에 있으며, 호남 사당과 연결된 경내에 자리하고 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (社) trực tiếp vào tiếng Hàn (득터社) không có ngoặc chú thích.",
+        "suggestion": "득터사 (hoặc 득터면)"
+      }
+    ],
+    "van-hoa__ha-tinh__chua-thanh-luong": [],
+    "van-hoa__ha-tinh__chua-thanh-quang": [],
+    "van-hoa__ha-tinh__chua-tien-lu": [],
+    "van-hoa__ha-tinh__chua-trieu-son": [],
+    "van-hoa__ha-tinh__den-ca-dinh-do-quan-hoang-muoi": [],
+    "van-hoa__ha-tinh__den-cho-cui": [],
+    "van-hoa__ha-tinh__khu-di-tich-dai-thi-hao-nguyen-du": [],
+    "van-hoa__ha-tinh__khu-di-tich-tong-bi-thu-ha-huy-tap": [],
+    "van-hoa__ha-tinh__nga-ba-dong-loc": [],
+    "van-hoa__hai-phong__bao-tang-hai-phong": [],
+    "van-hoa__hai-phong__chua-do": [],
+    "van-hoa__hai-phong__chua-du-hang": [],
+    "van-hoa__hai-phong__chua-hai-ninh": [],
+    "van-hoa__hai-phong__chua-hang": [],
+    "van-hoa__hai-phong__chua-hung-khanh": [],
+    "van-hoa__hai-phong__chua-nam-hai": []
+  }
+}
