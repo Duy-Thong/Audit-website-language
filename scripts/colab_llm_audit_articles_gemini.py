@@ -964,12 +964,25 @@ def audit_i18n_section(
     }
 
 
+I18N_SECTION_ROUTES: dict[str, str] = {
+    "common": "/* (toàn site)",
+    "home": "/",
+    "vanHoa": "/van-hoa",
+    "restore": "/dong-chay-thoi-gian",
+    "keChuyen": "/ke-chuyen",
+    "chatbot": "/chat",
+    "heritage": "/van-hoa/*",
+}
+
+
 def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> str:
     sec = report["section"]
+    sec_route = I18N_SECTION_ROUTES.get(sec, "/*")
     lines: list[str] = [
         f"# Báo cáo Audit Giao diện UI (i18n): `{sec}`",
         "",
         f"- **Nhóm key**: `{sec}` (`{report['key_count']}` keys)",
+        f"- **Route áp dụng**: `{sec_route}`",
         f"- **Nguồn dữ liệu**: `data/i18n/<locale>.json`",
         f"- **Model kiểm tra**: `{report['model']}`",
         f"- **Thời gian kiểm tra**: {report['audited_at']}",
@@ -977,15 +990,16 @@ def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> s
         "",
         "## 1. Tổng quan theo ngôn ngữ",
         "",
-        "| Ngôn ngữ | File i18n | Trạng thái | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi |",
-        "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
+        "| Ngôn ngữ | Route áp dụng | File i18n | Trạng thái | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi |",
+        "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
     ]
     for loc in target_locales:
         info = report["per_locale"].get(loc, {})
         c = info.get("counts", {})
         badge = SEVERITY_BADGE.get(info.get("max_severity", "OK"), "🟢 OK")
+        loc_route = f"/{loc}" if sec_route == "/" else f"/{loc}{sec_route}"
         lines.append(
-            f"| **{loc.upper()}** ({LOCALE_NAMES.get(loc, loc)}) | `data/i18n/{loc}.json` | {badge} | "
+            f"| **{loc.upper()}** ({LOCALE_NAMES.get(loc, loc)}) | `{loc_route}` | `data/i18n/{loc}.json` | {badge} | "
             f"{c.get('CRITICAL', 0)} | {c.get('HIGH', 0)} | {c.get('MEDIUM', 0)} | {c.get('LOW', 0)} | "
             f"**{info.get('total_issues', 0)}** |"
         )
@@ -995,16 +1009,17 @@ def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> s
         lines.append("✅ Không phát hiện lỗi dịch UI đáng kể nào ở các ngôn ngữ đã kiểm tra.")
     else:
         lines.append(
-            "| Ngôn ngữ | Key i18n | Tiếng Việt (Gốc) | Bản dịch hiện tại | Mức độ sai | Loại lỗi | Lý do & Đề xuất sửa |"
+            "| Ngôn ngữ | Route áp dụng | Key i18n | Tiếng Việt (Gốc) | Bản dịch hiện tại | Mức độ sai | Loại lỗi | Lý do & Đề xuất sửa |"
         )
-        lines.append("| :---: | :--- | :--- | :--- | :---: | :--- | :--- |")
+        lines.append("| :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |")
         for iss in report["issues"]:
             badge = SEVERITY_BADGE.get(iss["severity"], iss["severity"])
             fix_col = escape_md_cell(iss["reason"], 180)
             if iss["suggestion"]:
                 fix_col += f" **→ Gợi ý:** {escape_md_cell(iss['suggestion'], 200)}"
+            loc_route = f"/{iss['locale']}" if sec_route == "/" else f"/{iss['locale']}{sec_route}"
             lines.append(
-                f"| **{iss['locale'].upper()}** | `{escape_md_cell(iss['field'], 55)}` | "
+                f"| **{iss['locale'].upper()}** | `{loc_route}` | `{escape_md_cell(iss['field'], 55)}` | "
                 f"{escape_md_cell(iss['vi_text'], 220)} | {escape_md_cell(iss['target_text'], 220)} | "
                 f"{badge} | `{iss['error_type']}` | {fix_col} |"
             )
