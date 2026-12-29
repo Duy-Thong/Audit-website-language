@@ -1,0 +1,41 @@
+# Báo cáo Audit Ngữ Nghĩa Bài Viết — `/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien`
+
+- **Route:** `/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien`
+- **URL gốc:** https://v3-deepculture.vercel.app/vi/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien
+- **Nguồn dữ liệu:** `data/articles/by-slug/van-hoa__mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien.json`
+- **Người đánh giá:** AGY (Giai đoạn 3b — Semantic Review)
+
+## Tổng quan theo ngôn ngữ
+
+| Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
+|---|---|---|---:|---:|---:|---:|
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟠 HIGH | 4 | 2 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟠 HIGH | 5 | 1 | 4 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+
+## Chi tiết lỗi ngữ nghĩa & thuật ngữ
+
+| Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `ja` | 🟠 HIGH | `blocks[36]` | Hương bánh chưng, dưa hành và canh măng trong những ngày xuân | 春の日々に漂うバインチュン、ハンハイン、そしてタケノコのスープの香り | `MISTRANSLATION` | dưa hành (pickled shallots/onions) is garbled as ハンハイン. | Replace ハンハイン with ラッキョウの酢漬け or 酢漬けの玉ねぎ. |
+| `ja` | 🟠 HIGH | `description, headings[1], blocks[4]-[5]` | Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà Và Ngày Đoàn Viên | 北部のベトナムのお盆の膳：家庭の味と再会の日 | `CULTURAL_TERM_ERROR` | Tết (Lunar New Year) is mistranslated as お盆 (Obon, Japanese summer Buddhist festival of the dead). | Replace お盆の膳 with テトの膳 or 旧正月の膳. |
+| `ko` | 🟠 HIGH | `blocks[36]` | Hương bánh chưng, dưa hành và canh măng trong những ngày xuân | 봄날의 바인 찡, 자은 절임, 죽순국 향은 | `MISTRANSLATION` | dưa hành (pickled shallots/onions) is garbled as 자은 절임. | Replace 자은 절임 with 절인 파(즈어 하인). |
+| `de` | 🟡 MEDIUM | `blocks` | blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36) | blocks[2]: untranslated vi h1; blocks[4]: Mâm Cơm Tết Miền Bắc: Der Geschmack... (length 37) | `ARRAY_MISMATCH` | blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title. | Put the translated title at blocks[2] and remove blocks[4]. |
+| `de` | 🟡 MEDIUM | `headings` | headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4) | headings[0]: untranslated vi h1; headings[1]: Mâm Cơm Tết Miền Bắc: Der Geschmack... (length 5) | `ARRAY_MISMATCH` | headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1]. | Replace headings[0] with the translated title and remove the duplicate. |
+| `en` | 🟡 MEDIUM | `blocks` | blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36) | blocks[2]: untranslated vi h1; blocks[4]: Northern Vietnamese Tet Meal Tray... (length 37) | `ARRAY_MISMATCH` | blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title. | Put the translated title at blocks[2] and remove blocks[4]. |
+| `en` | 🟡 MEDIUM | `headings` | headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4) | headings[0]: untranslated vi h1; headings[1]: Northern Vietnamese Tet Meal Tray... (length 5) | `ARRAY_MISMATCH` | headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1]. | Replace headings[0] with the translated title and remove the duplicate. |
+| `es` | 🟡 MEDIUM | `blocks[18]` | Bánh chưng thường được làm từ gạo nếp, đậu xanh, thịt lợn và lá dong. | El bánh chưng suele hacerse con arroz glutinoso, judías verdes, carne de cerdo y hojas de dong. | `MISTRANSLATION` | đậu xanh (mung beans) is mistranslated as judías verdes (green string beans). | Replace judías verdes with frijoles mungo. |
+| `fr` | 🟡 MEDIUM | `blocks[19]` | Bánh chưng thường được làm từ gạo nếp, đậu xanh, thịt lợn và lá dong. | Le bánh chưng est généralement fait de riz gluant, de haricots verts, de porc et de feuilles de dong. | `MISTRANSLATION` | đậu xanh (mung beans) is mistranslated as haricots verts (green string beans). | Replace haricots verts with haricots mungo. |
+| `ja` | 🟡 MEDIUM | `blocks` | blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36) | blocks[2]: untranslated vi h1; blocks[4]: 北部のベトナムのお盆の膳... (length 37) | `ARRAY_MISMATCH` | blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title. | Put the translated title at blocks[2] and remove blocks[4]. |
+| `ja` | 🟡 MEDIUM | `headings` | headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4) | headings[0]: untranslated vi h1; headings[1]: 北部のベトナムのお盆の膳... (length 5) | `ARRAY_MISMATCH` | headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1]. | Replace headings[0] with the translated title and remove the duplicate. |
+| `ko` | 🟡 MEDIUM | `blocks` | blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36) | blocks[2]: untranslated vi h1; blocks[4]: 북부의 뗏 밥상: 집안의 맛과... (length 37) | `ARRAY_MISMATCH` | blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title. | Put the translated title at blocks[2] and remove blocks[4]. |
+| `ko` | 🟡 MEDIUM | `blocks[23]-[24]` | Một món canh khác thường xuất hiện trong cỗ Hà Nội là canh bóng thả. | 하노이 상차림에 자주 등장하는 또 다른 국은 깐 피부를 넣은 탕(까인 봉)이다. | `MISTRANSLATION` | bóng bì (fried pork rind) is mistranslated as 피부 (human/animal skin/dermis). | Use 돼지껍질 탕(까인 봉타). |
+| `ko` | 🟡 MEDIUM | `blocks[26]` | Giò lụa, giò thủ, thịt gà luộc và xôi gấc cũng góp mặt | 조 루아(돼지고기 어묵), 조 투(돼지 머리고기 어묵), 삶은 닭고기, 박(가크) 찹쌀밥도 | `CULTURAL_TERM_ERROR` | Giò lụa and giò thủ (pork sausages/terrines) are mistranslated as 어묵 (fish cake). | Explain giò lụa/giò thủ as 베트남식 돼지고기 햄/편육 instead of 어묵. |
+| `ko` | 🟡 MEDIUM | `headings` | headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4) | headings[0]: untranslated vi h1; headings[1]: 북부의 뗏 밥상: 집안의 맛과... (length 5) | `ARRAY_MISMATCH` | headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1]. | Replace headings[0] with the translated title and remove the duplicate. |
+| `zh` | 🟡 MEDIUM | `blocks` | blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36) | blocks[2]: untranslated vi h1; blocks[4]: 北方春节餐桌：家的味道与团圆之日 (length 37) | `ARRAY_MISMATCH` | blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title. | Put the translated title at blocks[2] and remove blocks[4]. |
+| `zh` | 🟡 MEDIUM | `description, blocks[6]-[14]` | hiện diện với bánh chưng, canh măng, thịt đông... sự tích Lang Liêu | 北方春节餐桌上有bánh chưng、竹笋汤、冻肉... bóng thả... Lang Liêu的传说 | `LEFTOVER_VIETNAMESE` | Leftover Vietnamese 'bánh chưng', 'bóng thả', 'Lang Liêu' in Chinese text (while later blocks use 粽子). | Translate consistently as 方形粽子(Bánh chưng), 肉皮汤, 郎辽. |
+| `zh` | 🟡 MEDIUM | `headings` | headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4) | headings[0]: untranslated vi h1; headings[1]: 北方春节餐桌：家的味道与团圆之日 (length 5) | `ARRAY_MISMATCH` | headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1]. | Replace headings[0] with the translated title and remove the duplicate. |

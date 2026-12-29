@@ -1,0 +1,356 @@
+{
+  "batch": 22,
+  "part": "a",
+  "articles": {
+    "van-hoa__le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+        "target_text": "The first thunder welcoming ceremony of the Ơ Đu people - A distinctive custom in the upper reaches of xứ Nghệ",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+        "target_text": "Ơ Đu族の年初の雷を迎える儀礼 - ゲアン上流地域に特徴的な習俗",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+        "target_text": "오두족의 새해 첫 천둥 맞이 의례 - 응에안 상류 지역의 독특한 풍습",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7], blocks[11], blocks[20]",
+        "vi_text": "bản Văng Môn",
+        "target_text": "반방몬 마을",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Phiên âm gộp cả danh từ chung 'bản' (반) vào tên riêng 'Văng Môn' thành '반방몬', rồi lại thêm từ '마을' (làng/bản) gây lặp nghĩa.",
+        "suggestion": "방몬 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[9]",
+        "vi_text": "người dân có tập quán kiêng đánh trống, đánh chiêng hoặc tạo ra âm thanh vang dội",
+        "target_text": "주민들은 일상생활에서 북이나 징을 치거나 요란한 소리를 내는 것을 금기는 풍습이 있다.",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai ngữ pháp tiếng Hàn: dùng '금기는' (không phải dạng định ngữ đúng của động từ) trước '풍습'.",
+        "suggestion": "...요란한 소리를 내는 것을 금기시하는 풍습이 있다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[15]",
+        "vi_text": "nghi thức buộc chỉ thiên vào cổ tay nhằm giữ hồn, giữ vía",
+        "target_text": "구성원의 혼과 넋을 지키기 위해 손목에 천을 묶는 의식이 행해진다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa từ 'chỉ' (sợi chỉ: 실) thành '천' (mảnh vải).",
+        "suggestion": "손목에 실을 묶는 의식"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[22]",
+        "vi_text": "của người Ơ Đu",
+        "target_text": "Ơ Đu족의",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Ơ Đu' với Hangul '족' ở đoạn cuối, không nhất quán với '오두족' ở toàn bộ phần trên.",
+        "suggestion": "오두족의"
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+        "target_text": "Ơ Đu族的新年迎雷仪式——义安上游地区的特色习俗",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      }
+    ],
+    "van-hoa__le-hoi-choi-trau-do-son-bieu-tuong-tinh-than-thuong-vo-cua-nguoi-dan-hai-phong": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+        "target_text": "Đồ Sơn buffalo fighting festival - a symbol of the martial spirit of Hải Phòng residents",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+        "target_text": "Đồ Sơnの闘牛祭り - ハイフォン市民の尚武の精神を象徴する",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[14]",
+        "vi_text": "Những miếng đánh như hổ lao, cáng hầu, khóa sừng",
+        "target_text": "虎の突進、肩車、角のロックといった技は",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch sai nghĩa thuật ngữ 'cáng hầu' (miếng đánh hất/móc vào hầu đối thủ) thành '肩車' (cõng người trên vai).",
+        "suggestion": "喉元を突き上げる技（cáng hầu）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+        "target_text": "도선 투우 축제 - 하이퐁 주민의 상무정신을 상징하는 정신적 아이콘",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+        "target_text": "Đồ Sơn 斗牛节——海防市人民尚武精神的象征",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      }
+    ],
+    "van-hoa__le-hoi-chu-dong-tu-tien-dung-dau-an-van-hoa-doi-bo-song-hong": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+        "target_text": "Chử Đồng Tử - Tiên Dung Festival: A Cultural Imprint on Both Banks of the Red River",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+        "target_text": "チュ・ドン・トゥー・ティエン・ズン祭り：ホン川両岸の文化的痕跡",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+        "target_text": "쯔동뜨-띠엔중 축제: 홍강 양안의 문화적 흔적",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+        "target_text": "渚童子—仙容节庆：红河两岸的文化印记",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+        "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[23], blocks[24]",
+        "vi_text": "Ở Dạ Trạch... Câu lạc bộ Trống quân Dạ Trạch... đoàn rước Dạ Trạch",
+        "target_text": "在多罗，对唱的情歌... 多罗鼓军俱乐部... 当多罗的迎神队伍行至码头",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Dịch sai tên địa danh 'Dạ Trạch' thành '多罗' (Đa La) ở hai đoạn cuối, trong khi toàn bộ phần trên đều dịch đúng là '夜泽'.",
+        "suggestion": "在夜泽... 夜泽鼓军俱乐部... 当夜泽的迎神队伍行至码头"
+      }
+    ],
+    "van-hoa__le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+        "target_text": "Keo Pagoda Festival: A Thousand-Year Cultural Heritage in Vu Tien Land",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[14]",
+        "vi_text": "chèo cạn, múa ếch vồ",
+        "target_text": "dry cheo singing, frog-catching dance",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'chèo cạn' là điệu múa chèo thuyền trên cạn, không phải hát chèo ('cheo singing'); 'múa ếch vồ' là múa mô phỏng ếch vồ mồi, không phải bắt ếch ('frog-catching').",
+        "suggestion": "dry-land rowing dance, pouncing frog dance"
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+        "target_text": "ケオ寺の祭り――ヴーティエンの地に千年続く文化",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[5], blocks[8], blocks[10]",
+        "vi_text": "Quốc sư Dương Không Lộ",
+        "target_text": "国師ズオン・コン・ロック",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành 'ロック' (Lộc) thay vì 'ロ' (Lộ).",
+        "suggestion": "ズオン・コン・ロ"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[14]",
+        "vi_text": "chèo cạn, múa ếch vồ",
+        "target_text": "乾いた田でのチェオ劇、蛙捕まえの踊り",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch sai hoàn toàn 'chèo cạn' thành 'チェオ劇 trên ruộng khô' (đây là múa chèo thuyền trên cạn) và 'múa ếch vồ' thành 'điệu múa bắt ếch'.",
+        "suggestion": "陸漕ぎ踊り（chèo cạn）、飛びかかる蛙の踊り（múa ếch vồ）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+        "target_text": "께오 사원 축제 - 브우띠엔 땅의 천년 문화",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[5], blocks[8], blocks[10]",
+        "vi_text": "Quốc sư Dương Không Lộ",
+        "target_text": "국사 즈엉 콩 록",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành '록' (Lộc) thay vì '로' (Lộ).",
+        "suggestion": "즈엉 콩 로"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "múa ếch vồ",
+        "target_text": "개구리 사냥춤",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch sai 'múa ếch vồ' (mô phỏng con ếch vồ mồi) thành '개구리 사냥춤' (điệu múa săn bắt ếch).",
+        "suggestion": "개구리 덮치기 춤"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[14]",
+        "vi_text": "thi têm trầu cánh phượng",
+        "target_text": "약혼 잎槟榔 만들기 시합",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán giản thể '槟榔' vào giữa câu tiếng Hàn thay vì viết bằng Hangul '빈랑'.",
+        "suggestion": "봉황 날개 모양 빈랑 잎 싸기 대회"
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+        "target_text": "胶寺节——武仙大地上的千年文化",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+        "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[20]",
+        "vi_text": "bản sắc văn hóa vùng châu thổ Bắc Bộ.",
+        "target_text": "丰富了北部湾三角洲地区的文化特色。",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Dịch sai địa danh 'vùng châu thổ Bắc Bộ' thành '北部湾三角洲地区' (Vịnh Bắc Bộ là vùng biển, không phải châu thổ Bắc Bộ).",
+        "suggestion": "北部三角洲地区"
+      }
+    ],
+    "van-hoa__le-hoi-co-loa-dau-an-lich-su-va-tin-nguong-tren-dat-kinh-do-au-lac": [
+      {
+        "locale": "ja",
+        "field": "blocks[10], blocks[13]",
+        "vi_text": "làng Quậy",
+        "target_text": "クアン村",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_noun",
+        "reason": "Phiên âm sai tên địa danh 'làng Quậy' thành 'クアン村' (Quang/Quan).",
+        "suggestion": "クアイ村"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "và hát quan họ",
+        "target_text": "관호 singing과 같은 전통 예술 공연도",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót từ tiếng Anh 'singing' giữa câu tiếng Hàn.",
+        "suggestion": "관호 노래"
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Lễ hội Cổ Loa - Dấu ấn lịch sử và tín ngưỡng trên đất kinh đô Âu Lạc",
+        "target_text": "古螺节——瓯雒国都故地上的历史与信仰印记",
+        "severity": "LOW",
+        "error_type": "array_mismatch",
+        "reason": "Lệch số phần tử (headings 4 vs 5, blocks 22 vs 23) do bản gốc vi bị lặp tiêu đề ở headings[1] và blocks[4], còn bản zh không lặp.",
+        "suggestion": "Đồng bộ lại cấu trúc tiêu đề giữa bản gốc vi và các bản dịch."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[15]",
+        "vi_text": "tuồng, chèo, múa rối nước và hát quan họ",
+        "target_text": "嘲剧、嘲歌、水上木偶和官贺等传统艺术形式",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch sai thuật ngữ nghệ thuật truyền thống: 'tuồng' bị dịch thành '嘲剧' (Chèo), còn 'chèo' bị dịch thành '嘲歌'.",
+        "suggestion": "丛剧、嘲剧、水上木偶和官贺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[20]",
+        "vi_text": "biểu diễn tuồng, chèo, múa rối nước, hát quan họ.",
+        "target_text": "以及tuồng、chèo、水上木偶、quan họ歌唱表演。",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót các từ tiếng Việt có dấu ('tuồng', 'chèo', 'quan họ') chưa dịch ngay trong câu tiếng Trung.",
+        "suggestion": "以及丛剧、嘲剧、水上木偶、官贺歌唱表演。"
+      }
+    ]
+  }
+}

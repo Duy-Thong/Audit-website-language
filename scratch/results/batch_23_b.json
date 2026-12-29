@@ -1,0 +1,386 @@
+{
+  "batch": 23,
+  "part": "b",
+  "articles": {
+    "van-hoa__nghe-an__chua-can-linh": [
+      {
+        "locale": "en",
+        "field": "blocks[15]",
+        "vi_text": "trong thời kỳ Xô viết Nghệ Tĩnh",
+        "target_text": "during the Xô viết Nghệ Tĩnh period",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ 'Xô viết Nghệ Tĩnh' bị sót nguyên tiếng Việt chưa dịch sang tiếng Anh.",
+        "suggestion": "during the Nghe Tinh Soviets period"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[15]",
+        "vi_text": "khu vực trận địa pháo",
+        "target_text": "a artillery battlefield area",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai mạo từ 'a' trước nguyên âm 'artillery'.",
+        "suggestion": "an artillery position area"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+        "target_text": "Nghệ An博物館, Hồng Sơn祠, Diệc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán/Nhật ở các địa danh gần đây.",
+        "suggestion": "ゲアン博物館, ホンソン祠, ディエック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại phường Thành Vinh, tỉnh Nghệ An",
+        "target_text": "응에안성 타인빈坊에 위치해 있습니다.",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Lẫn chữ Hán '坊' trực tiếp vào giữa câu tiếng Hàn.",
+        "suggestion": "응에안성 타인빈동(방)에 위치해 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5], blocks[8]",
+        "vi_text": "dân gian quen gọi là Chùa Sư Nữ",
+        "target_text": "민간에서 흔히 스님니 사원(Chùa Sư Nữ)으로 불리며",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Chùa Sư Nữ' bị dịch sai/lủng củng thành '스님니 사원' thay vì '비구니 사원'.",
+        "suggestion": "비구니 사원(Chùa Sư Nữ)"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+        "target_text": "Nghệ An 박물관, Hồng Sơn 사당, Diệc 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở các địa danh gần đây.",
+        "suggestion": "응에안 박물관, 홍선 사당, 디엑 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+        "target_text": "Nghệ An博物馆, Hồng Sơn庙, Diệc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở các địa danh gần đây.",
+        "suggestion": "乂安博物馆, 鸿山庙, 掖寺"
+      }
+    ],
+    "van-hoa__nghe-an__chua-dai-tue": [
+      {
+        "locale": "en",
+        "field": "blocks[12]",
+        "vi_text": "hệ thống tượng gỗ dâu nguyên khối lớn nhất",
+        "target_text": "the largest monolithic jackfruit wood statue system",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít).",
+        "suggestion": "the largest monolithic mulberry wood statue system"
+      },
+      {
+        "locale": "en",
+        "field": "headings[2], blocks[4]",
+        "vi_text": "Thờ Phật Bà Đại Tuệ",
+        "target_text": "Worshipping Phật Bà Đại Tuệ",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm danh từ tiếng Việt 'Phật Bà' trong tiêu đề tiếng Anh.",
+        "suggestion": "Worshipping Goddess Buddha Đại Tuệ"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "Quần thể chùa gồm Chùa Trình, Chùa Hạ, Chùa Trung và Chùa Thượng",
+        "target_text": "The pagoda complex includes Chùa Trình, Chùa Hạ, Chùa Trung, and Chùa Thượng",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Các danh từ chung 'Chùa' trong tên các hạng mục chưa được dịch sang 'Pagoda'.",
+        "suggestion": "Trình Pagoda, Hạ Pagoda, Trung Pagoda, and Thượng Pagoda"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "trước khi tiến quân ra Thăng Long đánh quân Thanh",
+        "target_text": "タインホアを攻める前に",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Sai nghiêm trọng về lịch sử/địa danh: dịch 'tiến quân ra Thăng Long đánh quân Thanh' thành 'tấn công Thanh Hóa' (タインホアを攻める).",
+        "suggestion": "タンロンへ進軍して清軍を討つ前に"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9..10], blocks[18..19]",
+        "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+        "target_text": "Hà寺, Sen Quê Bác村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+        "suggestion": "ハー寺, ランセン（ホーおじさんの故郷）村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9..10], blocks[18..19]",
+        "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+        "target_text": "Hà 사찰, Sen Quê Bác 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+        "suggestion": "하 사원, 호찌민 주석 고향 센 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "Quần thể chùa gồm Chùa Trình, Chùa Hạ, Chùa Trung và Chùa Thượng",
+        "target_text": "寺庙建筑群包括下寺、中寺和上寺，沿山腰石阶依次相连。",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bỏ sót 'Chùa Trình' trong danh sách 4 ngôi chùa của quần thể.",
+        "suggestion": "寺庙建筑群包括呈寺、下寺、中寺和上寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9..10], blocks[18..19]",
+        "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+        "target_text": "Hà寺, Sen Quê Bác村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+        "suggestion": "河寺, 莲村（胡伯伯故乡）"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[2], blocks[4]",
+        "vi_text": "Ngôi Cổ Tự Thờ Phật Bà Đại Tuệ",
+        "target_text": "d'un ancien temple dédié à la Bouddha Đại Tuệ",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp của danh từ 'Bouddha' (giống đực 'le Bouddha', không dùng 'la Bouddha').",
+        "suggestion": "dédié à la Bouddha Mère Đại Tuệ"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "Đức Phật Thích Ca Mâu Ni, Phật Di Lặc... đánh quân Thanh",
+        "target_text": "Buda Thích Ca Mâu Ni, al Buda Di Lặc... ejército Thanh",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên gọi tiếng Việt 'Thích Ca Mâu Ni', 'Di Lặc' và 'Thanh' (quân Thanh) trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Buda Sakyamuni, al Buda Maitreya... ejército Qing"
+      }
+    ],
+    "van-hoa__nghe-an__chua-diec": [
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+        "target_text": "Nghệ An博物館, Hồng Sơn祠, Cần Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+        "suggestion": "ゲアン博物館, ホンソン祠, カンリン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "bản gốc Văn Chiêu hồn của Đại thi hào Nguyễn Du",
+        "target_text": "대시인 응우옌 주의 반혼문 원본",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai tên tác phẩm 'Văn Chiêu hồn' (招魂文) thành '반혼문' (Văn phản hồn / ghép sai từ).",
+        "suggestion": "대시인 응우옌 주의 초혼문(Văn Chiêu hồn) 원본"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+        "target_text": "Nghệ An 박물관, Hồng Sơn 사당, Cần Linh 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+        "suggestion": "응에안 박물관, 홍선 사당, 껀린 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[18..20]",
+        "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+        "target_text": "Nghệ An博物馆, Hồng Sơn庙, Cần Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+        "suggestion": "乂安博物馆, 鸿山庙, 芹灵寺"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "cổng Tam quan và hai tấm bia đá",
+        "target_text": "das Tam-quan-Tor und zwei Steinsteine",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Lỗi từ vựng/đánh máy: 'hai tấm bia đá' bị dịch thành 'zwei Steinsteine' (hai cục đá-đá) thay vì 'zwei Steinstelen'.",
+        "suggestion": "das Tam-quan-Tor und zwei Steinstelen"
+      }
+    ],
+    "van-hoa__nghe-an__chua-duc-hau": [
+      {
+        "locale": "en",
+        "field": "blocks[12]",
+        "vi_text": "mái ngói mũi hài, “lưỡng long chầu nguyệt”",
+        "target_text": "the \"mũi hài\" tile roof and \"lưỡng long chầu nguyệt\"",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót thuật ngữ kiến trúc tiếng Việt trong ngoặc kép mà không có giải thích tiếng Anh.",
+        "suggestion": "the \"mũi hài\" (shoe-tip) tile roof and \"two dragons flanking the moon\" motif"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9,11], blocks[19,21]",
+        "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+        "target_text": "Hưng Khánh寺, Cần Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+        "suggestion": "フンカイン寺, カンリン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9,11], blocks[19,21]",
+        "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+        "target_text": "Hưng Khánh 사찰, Cần Linh 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+        "suggestion": "흥카인 사원, 껀린 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại khối Nghi Đức, phường Vinh Phú, tỉnh Nghệ An",
+        "target_text": "坐落于 乂安省荣富坊 Nghi Đức 街区",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Để sót tên địa danh tiếng Việt có dấu 'Nghi Đức' trong câu tiếng Trung.",
+        "suggestion": "坐落于乂安省荣富坊宜德街区"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9,11], blocks[19,21]",
+        "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+        "target_text": "Hưng Khánh寺, Cần Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+        "suggestion": "兴庆寺, 芹灵寺"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "thờ Đức Tam Bảo, Phật Thích Ca, Phật Bà Quan Thế Âm, Thánh Mẫu Liễu Hạnh",
+        "target_text": "se venera Đức Tam Bảo, Buda Thích Ca, Buda Quan Thế Âm... Thánh Mẫu Liễu Hạnh",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót nhiều thuật ngữ tôn giáo tiếng Việt ('Đức Tam Bảo', 'Thích Ca', 'Quan Thế Âm', 'Thánh Mẫu') chưa dịch.",
+        "suggestion": "las Tres Joyas, Buda Sakyamuni, Bodhisattva Avalokiteshvara, la Santa Madre Liễu Hạnh"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "Chính điện... lầu khánh... thất chuyên tu",
+        "target_text": "Chính điện... torre de khánh... thất chuyên tu",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót các từ tiếng Việt 'Chính điện' và 'thất chuyên tu' trong câu tiếng Tây Ban Nha.",
+        "suggestion": "salón principal... torre del khánh... celdas de práctica intensiva"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[12]",
+        "vi_text": "“lưỡng long chầu nguyệt”",
+        "target_text": "\"lưỡng long chầu nguyệt\"",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm thuật ngữ kiến trúc tiếng Việt không được dịch hay chú thích.",
+        "suggestion": "\"dos dragones adorando la luna\""
+      }
+    ],
+    "van-hoa__nghe-an__chua-ha": [
+      {
+        "locale": "en",
+        "field": "blocks[18]",
+        "vi_text": "ba pho tượng Phật bằng gỗ dâu nguyên khối",
+        "target_text": "three Buddha statues made of solid jackfruit wood",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít).",
+        "suggestion": "three Buddha statues made of solid mulberry wood"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9..11], blocks[22..24]",
+        "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+        "target_text": "Sen Quê Bác村, Chung Sơn祠, Đại Tuệ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+        "suggestion": "ランセン村, チュンソン祠, ダイ・トゥエ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9..11], blocks[22..24]",
+        "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+        "target_text": "Sen Quê Bác 마을, Chung Sơn 사당, Đại Tuệ 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+        "suggestion": "센 마을, 쭝선 사당, 대혜사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9..11], blocks[22..24]",
+        "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+        "target_text": "Sen Quê Bác村, Chung Sơn庙, Đại Tuệ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+        "suggestion": "莲村, 钟山祠, 大慧寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[5], blocks[5..15]",
+        "vi_text": "Chùa Hà được phục hồi... tọa lạc tại... đã trở thành...",
+        "target_text": "Pagode Hà restauré... est situé... est devenu...",
+        "severity": "HIGH",
+        "error_type": "grammar",
+        "reason": "Sai giống ngữ pháp xuyên suốt bài: 'pagode' là danh từ giống cái trong tiếng Pháp nhưng lại chia toàn bộ động từ/tính từ ở giống đực (situé, restauré, reconstruit, devenu, associé, dégradé) và bỏ mạo từ 'La'.",
+        "suggestion": "La pagode Hà restaurée... est située... est devenue..."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[15]",
+        "vi_text": "Chùa Hà chính thức hạ móng xây dựng vào tháng 9/2019",
+        "target_text": "wurde Hà-Pagode im September 2019 offiziell gegründet",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa: 'hạ móng xây dựng' (động thổ xây lại) bị dịch thành 'offiziell gegründet' (chính thức thành lập).",
+        "suggestion": "wurde im September 2019 offiziell mit dem Bau der Hà-Pagode begonnen"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[15]",
+        "vi_text": "lầu chuông, lầu trống",
+        "target_text": "el campanario, el tambor",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Dịch thiếu chữ 'lầu' trong 'lầu trống', thành 'el tambor' (cái trống) thay vì tháp trống.",
+        "suggestion": "el campanario, la torre del tambor"
+      }
+    ]
+  }
+}

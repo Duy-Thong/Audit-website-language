@@ -19310,5 +19310,3221 @@
       "reason": "Trộn tiếng Việt có dấu 'công tiết chế' vào giữa câu tiếng Trung.",
       "suggestion": "Sửa thành '国公节制兴道大王陈国峻'."
     }
+  ],
+  "van-hoa__le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe": [
+    {
+      "locale": "en",
+      "field": "headings, blocks",
+      "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+      "target_text": "The first thunder welcoming ceremony of the Ơ Đu people - A distinctive custom in the upper reaches of xứ Nghệ",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "headings, blocks",
+      "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+      "target_text": "Ơ Đu族の年初の雷を迎える儀礼 - ゲアン上流地域に特徴的な習俗",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+      "target_text": "오두족의 새해 첫 천둥 맞이 의례 - 응에안 상류 지역의 독특한 풍습",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7], blocks[11], blocks[20]",
+      "vi_text": "bản Văng Môn",
+      "target_text": "반방몬 마을",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm gộp cả danh từ chung 'bản' (반) vào tên riêng 'Văng Môn' thành '반방몬', rồi lại thêm từ '마을' (làng/bản) gây lặp nghĩa.",
+      "suggestion": "방몬 마을"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[9]",
+      "vi_text": "người dân có tập quán kiêng đánh trống, đánh chiêng hoặc tạo ra âm thanh vang dội",
+      "target_text": "주민들은 일상생활에서 북이나 징을 치거나 요란한 소리를 내는 것을 금기는 풍습이 있다.",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai ngữ pháp tiếng Hàn: dùng '금기는' (không phải dạng định ngữ đúng của động từ) trước '풍습'.",
+      "suggestion": "...요란한 소리를 내는 것을 금기시하는 풍습이 있다."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[15]",
+      "vi_text": "nghi thức buộc chỉ thiên vào cổ tay nhằm giữ hồn, giữ vía",
+      "target_text": "구성원의 혼과 넋을 지키기 위해 손목에 천을 묶는 의식이 행해진다.",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai nghĩa từ 'chỉ' (sợi chỉ: 실) thành '천' (mảnh vải).",
+      "suggestion": "손목에 실을 묶는 의식"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "của người Ơ Đu",
+      "target_text": "Ơ Đu족의",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt 'Ơ Đu' với Hangul '족' ở đoạn cuối, không nhất quán với '오두족' ở toàn bộ phần trên.",
+      "suggestion": "오두족의"
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn xứ nghệ",
+      "target_text": "Ơ Đu族的新年迎雷仪式——义安上游地区的特色习俗",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 23 vs 22) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    }
+  ],
+  "van-hoa__le-hoi-choi-trau-do-son-bieu-tuong-tinh-than-thuong-vo-cua-nguoi-dan-hai-phong": [
+    {
+      "locale": "en",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+      "target_text": "Đồ Sơn buffalo fighting festival - a symbol of the martial spirit of Hải Phòng residents",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+      "target_text": "Đồ Sơnの闘牛祭り - ハイフォン市民の尚武の精神を象徴する",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[14]",
+      "vi_text": "Những miếng đánh như hổ lao, cáng hầu, khóa sừng",
+      "target_text": "虎の突進、肩車、角のロックといった技は",
+      "severity": "HIGH",
+      "error_type": "mistranslation_cultural_term",
+      "reason": "Dịch sai nghĩa thuật ngữ 'cáng hầu' (miếng đánh hất/móc vào hầu đối thủ) thành '肩車' (cõng người trên vai).",
+      "suggestion": "喉元を突き上げる技（cáng hầu）"
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+      "target_text": "도선 투우 축제 - 하이퐁 주민의 상무정신을 상징하는 정신적 아이콘",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+      "target_text": "Đồ Sơn 斗牛节——海防市人民尚武精神的象征",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    }
+  ],
+  "van-hoa__le-hoi-chu-dong-tu-tien-dung-dau-an-van-hoa-doi-bo-song-hong": [
+    {
+      "locale": "en",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+      "target_text": "Chử Đồng Tử - Tiên Dung Festival: A Cultural Imprint on Both Banks of the Red River",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+      "target_text": "チュ・ドン・トゥー・ティエン・ズン祭り：ホン川両岸の文化的痕跡",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+      "target_text": "쯔동뜨-띠엔중 축제: 홍강 양안의 문화적 흔적",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng",
+      "target_text": "渚童子—仙容节庆：红河两岸的文化印记",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 25 vs 24) do giữ h1 tiếng Việt ở headings[0]/blocks[2] và chèn thêm bản dịch tiêu đề ở headings[1]/blocks[4].",
+      "suggestion": "Dịch trực tiếp headings[0] và blocks[2], bỏ phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[23], blocks[24]",
+      "vi_text": "Ở Dạ Trạch... Câu lạc bộ Trống quân Dạ Trạch... đoàn rước Dạ Trạch",
+      "target_text": "在多罗，对唱的情歌... 多罗鼓军俱乐部... 当多罗的迎神队伍行至码头",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai tên địa danh 'Dạ Trạch' thành '多罗' (Đa La) ở hai đoạn cuối, trong khi toàn bộ phần trên đều dịch đúng là '夜泽'.",
+      "suggestion": "在夜泽... 夜泽鼓军俱乐部... 当夜泽的迎神队伍行至码头"
+    }
+  ],
+  "van-hoa__le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien": [
+    {
+      "locale": "en",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+      "target_text": "Keo Pagoda Festival: A Thousand-Year Cultural Heritage in Vu Tien Land",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[14]",
+      "vi_text": "chèo cạn, múa ếch vồ",
+      "target_text": "dry cheo singing, frog-catching dance",
+      "severity": "HIGH",
+      "error_type": "mistranslation_cultural_term",
+      "reason": "'chèo cạn' là điệu múa chèo thuyền trên cạn, không phải hát chèo ('cheo singing'); 'múa ếch vồ' là múa mô phỏng ếch vồ mồi, không phải bắt ếch ('frog-catching').",
+      "suggestion": "dry-land rowing dance, pouncing frog dance"
+    },
+    {
+      "locale": "ja",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+      "target_text": "ケオ寺の祭り――ヴーティエンの地に千年続く文化",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "description, blocks[5], blocks[8], blocks[10]",
+      "vi_text": "Quốc sư Dương Không Lộ",
+      "target_text": "国師ズオン・コン・ロック",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành 'ロック' (Lộc) thay vì 'ロ' (Lộ).",
+      "suggestion": "ズオン・コン・ロ"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[14]",
+      "vi_text": "chèo cạn, múa ếch vồ",
+      "target_text": "乾いた田でのチェオ劇、蛙捕まえの踊り",
+      "severity": "HIGH",
+      "error_type": "mistranslation_cultural_term",
+      "reason": "Dịch sai hoàn toàn 'chèo cạn' thành 'チェオ劇 trên ruộng khô' (đây là múa chèo thuyền trên cạn) và 'múa ếch vồ' thành 'điệu múa bắt ếch'.",
+      "suggestion": "陸漕ぎ踊り（chèo cạn）、飛びかかる蛙の踊り（múa ếch vồ）"
+    },
+    {
+      "locale": "ko",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+      "target_text": "께오 사원 축제 - 브우띠엔 땅의 천년 문화",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks[5], blocks[8], blocks[10]",
+      "vi_text": "Quốc sư Dương Không Lộ",
+      "target_text": "국사 즈엉 콩 록",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành '록' (Lộc) thay vì '로' (Lộ).",
+      "suggestion": "즈엉 콩 로"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[14]",
+      "vi_text": "múa ếch vồ",
+      "target_text": "개구리 사냥춤",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_cultural_term",
+      "reason": "Dịch sai 'múa ếch vồ' (mô phỏng con ếch vồ mồi) thành '개구리 사냥춤' (điệu múa săn bắt ếch).",
+      "suggestion": "개구리 덮치기 춤"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[14]",
+      "vi_text": "thi têm trầu cánh phượng",
+      "target_text": "약혼 잎槟榔 만들기 시합",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán giản thể '槟榔' vào giữa câu tiếng Hàn thay vì viết bằng Hangul '빈랑'.",
+      "suggestion": "봉황 날개 모양 빈랑 잎 싸기 대회"
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên",
+      "target_text": "胶寺节——武仙大地上的千年文化",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch.",
+      "suggestion": "Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[20]",
+      "vi_text": "bản sắc văn hóa vùng châu thổ Bắc Bộ.",
+      "target_text": "丰富了北部湾三角洲地区的文化特色。",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai địa danh 'vùng châu thổ Bắc Bộ' thành '北部湾三角洲地区' (Vịnh Bắc Bộ là vùng biển, không phải châu thổ Bắc Bộ).",
+      "suggestion": "北部三角洲地区"
+    }
+  ],
+  "van-hoa__le-hoi-co-loa-dau-an-lich-su-va-tin-nguong-tren-dat-kinh-do-au-lac": [
+    {
+      "locale": "ja",
+      "field": "blocks[10], blocks[13]",
+      "vi_text": "làng Quậy",
+      "target_text": "クアン村",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai tên địa danh 'làng Quậy' thành 'クアン村' (Quang/Quan).",
+      "suggestion": "クアイ村"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[16]",
+      "vi_text": "và hát quan họ",
+      "target_text": "관호 singing과 같은 전통 예술 공연도",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Anh 'singing' giữa câu tiếng Hàn.",
+      "suggestion": "관호 노래"
+    },
+    {
+      "locale": "zh",
+      "field": "headings, blocks",
+      "vi_text": "Lễ hội Cổ Loa - Dấu ấn lịch sử và tín ngưỡng trên đất kinh đô Âu Lạc",
+      "target_text": "古螺节——瓯雒国都故地上的历史与信仰印记",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "Lệch số phần tử (headings 4 vs 5, blocks 22 vs 23) do bản gốc vi bị lặp tiêu đề ở headings[1] và blocks[4], còn bản zh không lặp.",
+      "suggestion": "Đồng bộ lại cấu trúc tiêu đề giữa bản gốc vi và các bản dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[15]",
+      "vi_text": "tuồng, chèo, múa rối nước và hát quan họ",
+      "target_text": "嘲剧、嘲歌、水上木偶和官贺等传统艺术形式",
+      "severity": "HIGH",
+      "error_type": "mistranslation_cultural_term",
+      "reason": "Dịch sai thuật ngữ nghệ thuật truyền thống: 'tuồng' bị dịch thành '嘲剧' (Chèo), còn 'chèo' bị dịch thành '嘲歌'.",
+      "suggestion": "丛剧、嘲剧、水上木偶和官贺"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[20]",
+      "vi_text": "biểu diễn tuồng, chèo, múa rối nước, hát quan họ.",
+      "target_text": "以及tuồng、chèo、水上木偶、quan họ歌唱表演。",
+      "severity": "HIGH",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót các từ tiếng Việt có dấu ('tuồng', 'chèo', 'quan họ') chưa dịch ngay trong câu tiếng Trung.",
+      "suggestion": "以及丛剧、嘲剧、水上木偶、官贺歌唱表演。"
+    }
+  ],
+  "van-hoa__le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "19 items",
+      "target_text": "20 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (20 vs 19).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "en",
+      "field": "description",
+      "vi_text": "Lễ hội Đả cầu, cướp phết Bàn Giản - Nét đẹp thượng võ xứ Đoài",
+      "target_text": "The Đả cầu (shuttlecock kicking) and cướp phết (seizing the wooden ball) festival of Bàn Giản",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thuật ngữ văn hóa: 'Đả cầu' (đánh quả cầu gỗ bằng mồng phết) bị nhầm thành 'đá cầu' (shuttlecock kicking).",
+      "suggestion": "The Đả cầu (wooden ball-hitting) and cướp phết (seizing the wooden ball) festival of Bàn Giản"
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "19 items",
+      "target_text": "20 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (20 vs 19).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[11]",
+      "vi_text": "dâng gà thờ, bánh giầy, hương hoa, rượu và trầu cau lên bàn thờ.",
+      "target_text": "各村の代表が鶏の供物、餅、香花、酒、槟榔を恭敬に祭壇に捧げます。",
+      "severity": "LOW",
+      "error_type": "mixed_characters",
+      "reason": "Dùng chữ Hán giản thể '槟' (Trung Quốc) thay vì chữ Kanji Nhật chuẩn '檳' (檳榔 hoặc ビンロウ).",
+      "suggestion": "各村の代表が鶏の供物、餅、香花、酒、檳榔を恭敬に祭壇に捧げます。"
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "19 items",
+      "target_text": "20 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (20 vs 19).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[17]",
+      "vi_text": "nét đẹp thượng võ đặc sắc của miền quê Bàn Giản xưa",
+      "target_text": "이 축제는 옛 Bàn Giản 마을 특유의 뛰어난 무예 정신의 아름다움을 그대로 간직했을 뿐만 아니라",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót tên địa danh Latin tiếng Việt 'Bàn Giản' giữa câu tiếng Hàn, không nhất quán với '반지안' ở các đoạn trước.",
+      "suggestion": "이 축제는 옛 반지안 마을 특유의 뛰어난 무예 정신의 아름다움을 그대로 간직했을 뿐만 아니라"
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "19 items",
+      "target_text": "20 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (20 vs 19).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "Diễn ra vào ngày mùng 7 tháng Giêng âm lịch tại thôn Đông Lai, xã Liên Hòa, tỉnh Phú Thọ",
+      "target_text": "于农历正月十七在富寿省莲和乡东来村（原永福省立石县Bàn Giản乡辖地）举行",
+      "severity": "HIGH",
+      "error_type": "date_number_error",
+      "reason": "Dịch sai ngày lễ hội: 'mùng 7 tháng Giêng' (初七) bị dịch thành '正月十七' (ngày 17 tháng Giêng) ở description, blocks[5] và blocks[13].",
+      "suggestion": "于农历正月初七在富寿省莲和乡东来村（原永福省立石县Bàn Giản乡辖地）举行"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[13]",
+      "vi_text": "dệt nên bức tranh hội xuân mùng 7 tháng Giêng trọn vẹn sắc màu.",
+      "target_text": "织就了正月十七春日庙会色彩斑斓的完整画卷。",
+      "severity": "HIGH",
+      "error_type": "date_number_error",
+      "reason": "Dịch sai ngày lễ hội: 'mùng 7 tháng Giêng' bị dịch thành '正月十七' (ngày 17 tháng Giêng).",
+      "suggestion": "织就了正月初七春日庙会色彩斑斓的完整画卷。"
+    }
+  ],
+  "van-hoa__le-hoi-den-suoi-mo-khuc-tri-an-vi-thanh-mau-mo-mach-nguon-song": [
+    {
+      "locale": "ja",
+      "field": "blocks[5]",
+      "vi_text": "tưởng nhớ công đức Thánh Mẫu Thượng Ngàn Quế Mỵ Nương",
+      "target_text": "Suối Mỡ 祠の祭りは、聖母上Ngàn Quế Mỵ Nương の功徳を偲んで毎年開催される。",
+      "severity": "MEDIUM",
+      "error_type": "mixed_characters",
+      "reason": "Trộn chữ Kanji và chữ Việt '聖母上Ngàn' (lặp lại ở description, blocks[7], [9], [13], [14], [19]).",
+      "suggestion": "聖母トゥオンガン・クエミーヌオン（または上岸聖母）"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "góp phần gìn giữ không gian văn hóa Suối Mỡ. Qua mỗi mùa lễ hội, câu chuyện về Quế Mỵ Nương",
+      "target_text": "Suối Mỡ의 문화 공간을 지키는 데 기여한다. 축제 시즌이 돌아올 때마다 Quế Mỵ Nương와 전설의 시내에 관한 이야기는",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót chữ Latin tiếng Việt 'Suối Mỡ' và 'Quế Mỵ Nương' giữa câu tiếng Hàn, không nhất quán với '수오이모' và '꾸에미느엉' ở các đoạn trên.",
+      "suggestion": "수오이모의 문화 공간을 지키는 데 기여한다. 축제 시즌이 돌아올 때마다 꾸에미느엉과 전설의 시내에 관한 이야기는"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[22]",
+      "vi_text": "góp phần gìn giữ không gian văn hóa Suối Mỡ. Qua mỗi mùa lễ hội, câu chuyện về Quế Mỵ Nương",
+      "target_text": "共同守护着Suối Mỡ文化空间。每一个节庆季，关于Quế Mỵ Nương和传说溪流的故事继续被传承",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót chữ Latin tiếng Việt 'Suối Mỡ' và 'Quế Mỵ Nương' giữa câu tiếng Trung, không nhất quán với '溪脂' và '桂媚娘' ở các đoạn trên.",
+      "suggestion": "共同守护着溪脂文化空间。每一个节庆季，关于桂媚娘和传说溪流的故事继续被传承"
+    }
+  ],
+  "van-hoa__le-hoi-den-tho-le-hoan-dau-an-tien-le-tren-dat-xuan-lap": [
+    {
+      "locale": "en",
+      "field": "blocks[12]",
+      "vi_text": "nghi thức trình chúc văn tôn vinh công đức tiên đế",
+      "target_text": "the ritual of presenting the congratulatory text honoring the merits of the late emperor",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thuật ngữ văn hóa: 'chúc văn' (bài văn tế/khấn) bị dịch thành 'congratulatory text' (văn chúc mừng).",
+      "suggestion": "the ritual of presenting the ceremonial eulogy (chúc văn) honoring the merits of the late emperor"
+    },
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "diễn tấu cồng chiêng, chơi bài điếm của đồng bào Mường",
+      "target_text": "gong performances, and bai diem singing of the Muong people",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai nghĩa: 'chơi bài điếm' là trò chơi dân gian đánh bài của người Mường, không phải hát ('singing').",
+      "suggestion": "gong performances, and bai diem card game of the Muong people"
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "5 items (lặp tiêu đề ở headings[0] và headings[1])",
+      "target_text": "4 items (chỉ giữ 1 tiêu đề ở headings[0], bỏ dòng tiêu đề lặp)",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "Bản tiếng Việt lặp 2 dòng tiêu đề ở headings[0] và headings[1]; bản tiếng Trung gộp còn 1 dòng nên lệch số phần tử (4 vs 5).",
+      "suggestion": "Đồng bộ cấu trúc headings giữa vi và zh nếu cần."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "22 items (lặp tiêu đề ở blocks[2] và blocks[4])",
+      "target_text": "21 items (bỏ dòng tiêu đề lặp ở blocks[4])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "Bản tiếng Trung bỏ dòng tiêu đề lặp tương ứng blocks[4] của bản tiếng Việt, làm lệch số phần tử (21 vs 22).",
+      "suggestion": "Đồng bộ cấu trúc blocks giữa vi và zh nếu cần."
+    }
+  ],
+  "van-hoa__le-hoi-den-tien-la-hon-thieng-nu-tuong-vung-dong-bac-bo": [
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "gắn liền với ký ức giữ nước hào hùng của dân tộc từ những năm đầu Công nguyên.",
+      "target_text": "威厳ある建築を持ち、紀元初頭からの民族の英雄的な建国の記憶と結びついています。",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "'giữ nước' (bảo vệ đất nước / 守国) bị dịch nhầm thành '建国' (dựng nước).",
+      "suggestion": "威厳ある建築を持ち、紀元初頭からの民族の英雄的な守国の記憶と結びついています。"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[22]",
+      "vi_text": "Lễ hội đền Tiên La là kết tinh sâu sắc giữa truyền thống yêu nước bất khuất",
+      "target_text": "Đền Tiên Laの祭りは、不屈の愛国伝統と古くからの民間信仰の美しさが深く結晶したものである。",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót tên tiếng Việt 'Đền Tiên La' giữa câu tiếng Nhật, không nhất quán với 'ティエンラ祠' ở các đoạn trên.",
+      "suggestion": "ティエンラ祠の祭りは、不屈の愛国伝統と古くからの民間信仰の美しさが深く結晶したものである。"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[15]",
+      "vi_text": "hát chèo, thi têm trầu cánh phượng, giã bánh dày, kéo co",
+      "target_text": "쩨오 노래, 봉황 날개 잎차 담기 시합, 찹쌀떡 만들기, 줄다리기",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thuật ngữ văn hóa: 'têm trầu cánh phượng' (têm trầu cau hình cánh phượng) bị dịch thành '잎차 담기' (đóng gói trà lá).",
+      "suggestion": "쩨오 노래, 봉황 날개 모양 빈랑 쌈 싸기 시합, 찹쌀떡 만들기, 줄다리기"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "Lễ hội đền Tiên La là kết tinh sâu sắc giữa truyền thống yêu nước bất khuất",
+      "target_text": "Lễ hội đền Tiên La는 불굴의 애국 전통과 오랜 민간 신앙의 아름다움이 깊이 응집된 결정체입니다.",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót cụm tiếng Việt 'Lễ hội đền Tiên La' ở đầu câu tiếng Hàn, không nhất quán với '띠엔 라 사당 축제' ở các đoạn trên.",
+      "suggestion": "띠엔 라 사당 축제는 불굴의 애국 전통과 오랜 민간 신앙의 아름다움이 깊이 응집된 결정체입니다."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[10]",
+      "vi_text": "nuôi dưỡng lòng yêu nước và gắn kết tình làng nghĩa xóm của cư dân vùng châu thổ Bắc Bộ.",
+      "target_text": "滋养着爱国情怀，凝聚着北部湾三角洲地区居民的乡邻情谊。",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai địa danh: 'châu thổ Bắc Bộ' (Đồng bằng Bắc Bộ) bị dịch thành '北部湾三角洲' (Vịnh Bắc Bộ).",
+      "suggestion": "滋养着爱国情怀，凝聚着北部三角洲地区居民的乡邻情谊。"
+    }
+  ],
+  "van-hoa__le-hoi-hoa-ban-dien-bien-sac-trang-nui-rung-va-ban-sac-van-hoa-tay-bac": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[9]",
+      "vi_text": "hoa ban gắn với câu chuyện tình yêu giữa nàng Ban và chàng Khum.",
+      "target_text": "민간 설화에 따르면 반꽃은 반 낭과 쿰 낭의 사랑 이야기와 연결된다.",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai giới tính nhân vật: 'chàng Khum' (chàng trai) bị dịch thành '쿰 낭' (낭/娘 là cô gái).",
+      "suggestion": "민간 설화에 따르면 반꽃은 반 낭자와 쿰 도령의 사랑 이야기와 연결된다."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[16]",
+      "vi_text": "những trò chơi, hoạt động thể thao dân gian như ném còn, kéo co, đẩy gậy",
+      "target_text": "des jeux et des activités sportives folkloriques tels que le ném còn, le tir à la corde, le poussin-poussant",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai nghĩa hoàn toàn: môn thể thao dân tộc 'đẩy gậy' bị dịch thành 'le poussin-poussant' ('poussin' là gà con).",
+      "suggestion": "des jeux et des activités sportives folkloriques tels que le ném còn, le tir à la corde, le poussé de bâton"
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "4 items (headings[0] là tiêu đề bài)",
+      "target_text": "5 items: headings[0] sót tiêu đề VI, headings[1] lặp tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót tiêu đề tiếng Việt chưa dịch ở headings[0] và thêm tiêu đề đã dịch ở headings[1], làm lệch số phần tử (5 vs 4).",
+      "suggestion": "Xóa headings[0] tiếng Việt, giữ lại tiêu đề đã dịch."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "22 items",
+      "target_text": "23 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (23 vs 22).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    }
+  ],
+  "van-hoa__le-hoi-ok-om-bok-va-duong-dua-ghe-ngo-cua-nguoi-khmer-nam-bo-khi-ca-dong-song-ho-reo": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ok Om Bok... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: Ok Om Bok Festival... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Anh ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ok Om Bok... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 南部クメール人の... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Nhật ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[11]",
+      "vi_text": "đường đua ghe Ngo",
+      "target_text": "ガイドボートレース",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'ghe Ngo' thành 'ガイドボート' (guide boat) xuyên suốt bài (description, headings, blocks[4,11,15,16,19,20]).",
+      "suggestion": "Dịch là 'ゴ船' (ンゴ船 / ゲ・ンゴ) hoặc 'クメールの伝統長舟（ゲ・ンゴ）'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[12]",
+      "vi_text": "dây trầu 12 lá (12 tháng) và dây cau 7 trái (7 ngày)",
+      "target_text": "12枚の葉（12ヶ月）のビンロウの蔓と7個の実（7日）のキンマの蔓",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Đảo ngược 'trầu' và 'cau': trầu là キンマ (kinma), cau là ビンロウ (binrō).",
+      "suggestion": "Sửa thành '12枚の葉（12ヶ月）のキンマの蔓と7個の実（7日）のビンロウの蔓'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ok Om Bok... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 남부 크메르족의... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Hàn ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "Lễ đút cốm dẹp (làm từ nếp non rang chín, giã dẹp)",
+      "target_text": "뻬(편곡한 어린 찹쌀) 먹이기 의례",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'giã dẹp' thành '편곡한' (biên khúc / phối khí âm nhạc) và gọi cốm dẹp là '뻬' (cũng lặp ở blocks[12,13,19]).",
+      "suggestion": "Dịch là '꼼젭(어린 찹쌀을 볶아 납작하게 찧은 것)'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[12]",
+      "vi_text": "dây trầu 12 lá (12 tháng)",
+      "target_text": "12잎(12개월)의 후추 덩굴",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'dây trầu' (lá trầu không) thành '후추 덩굴' (dây hồ tiêu).",
+      "suggestion": "Dịch là '구장나무 잎(베텔 잎) 줄기'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ok Om Bok... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 南部高棉人的... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Trung ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[12]",
+      "vi_text": "dây trầu 12 lá (12 tháng) và dây cau 7 trái (7 ngày)",
+      "target_text": "12片槟榔叶串（代表12个月）和7颗槟榔果串（代表7天）",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'dây trầu' thành '槟榔叶' (lá cau) thay vì '蒌叶' (lá trầu), trùng với 'cau'.",
+      "suggestion": "Sửa '槟榔叶串' thành '蒌叶串'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[13]",
+      "vi_text": "cùng thả đèn gió và đèn hoa đăng trên sông",
+      "target_text": "一同放风筝灯和河灯",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'đèn gió' (đèn trời) thành '风筝灯' (đèn diều).",
+      "suggestion": "Sửa '风筝灯' thành '天灯' hoặc '孔明灯'."
+    }
+  ],
+  "van-hoa__le-hoi-ruong-bac-thang-mien-doi-ban-sac-van-hoa-muong-trong-ngay-hoi-com-moi": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ruộng bậc thang Miền Đồi... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: Miền Đồi Terraced Field... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Anh ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "Bên cạnh thịt gà, thịt lợn, xôi, bánh và rượu cần",
+      "target_text": "Besides chicken, pork, sticky rice, cakes, and rượu cần",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Từ tiếng Việt 'rượu cần' sót nguyên giữa câu tiếng Anh không giải thích (lặp lại ở blocks[22]).",
+      "suggestion": "Dịch hoặc chú thích thành 'rượu cần (fermented rice wine drunk through bamboo straws)'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ruộng bậc thang Miền Đồi... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: ミエン・ドイ棚田祭り... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Nhật ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[22]",
+      "vi_text": "gạo nếp trứng khe Miền Đồi",
+      "target_text": "ミエン・ドイのケー・ミエン・ドイ産もち米",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Dịch 'nếp trứng khe' (tên giống lúa nếp) thành 'ケー・ミエン・ドイ産もち米' (sót chữ 'trứng' và lặp 'Miền Đồi').",
+      "suggestion": "Dịch là 'ミエン・ドイのチュンケーもち米（nếp trứng khe）'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ruộng bậc thang Miền Đồi... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 미엔 도이 계단식 논 축제... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Hàn ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "gạo nếp trứng khe Miền Đồi",
+      "target_text": "미엔도이 계곡의 찹쌀",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm tên giống lúa 'nếp trứng khe' thành '계곡의 찹쌀' (gạo nếp của thung lũng/khe).",
+      "suggestion": "Dịch là '미엔도이 쯩케(trứng khe) 찹쌀'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội Ruộng bậc thang Miền Đồi... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: Miền Đồi 梯田节... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Trung ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[22]",
+      "vi_text": "hạt dổi Chí Đạo",
+      "target_text": "Chí Đạo的草果",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'hạt dổi' thành '草果' (thảo quả); đây là hai loại gia vị khác nhau.",
+      "suggestion": "Dịch là 'Chí Đạo的野花椒籽（hạt dổi）' hoặc '木姜子/土沉香籽（hạt dổi）'."
+    }
+  ],
+  "van-hoa__le-hoi-song-son-ba-doi-dau-an-tin-nguong-va-lich-su-xu-thanh": [
+    {
+      "locale": "ko",
+      "field": "blocks[13]",
+      "vi_text": "trung tâm thờ tự lớn trong tín ngưỡng Đạo Mẫu",
+      "target_text": "송 사당을 도교 성모 신앙의 대표적 제사 중심지로 만들었다",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'Đạo Mẫu' (tín ngưỡng thờ Mẫu bản địa Việt Nam) thành '도교' (Đạo giáo).",
+      "suggestion": "Sửa '도교 성모 신앙' thành '베트남 모신 신앙(Đạo Mẫu)'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "Lễ hội Sòng Sơn - Ba Dội",
+      "target_text": "岑山—巴堆庙会",
+      "severity": "LOW",
+      "error_type": "inconsistency",
+      "reason": "Dịch tên 'Sòng Sơn - Ba Dội' không nhất quán: title/h1/blocks[17-19] dùng '宋山-三堆', còn description/blocks[4-16] dùng '岑山—巴堆'.",
+      "suggestion": "Thống nhất dùng '宋山—三堆' (hoặc '宋山—巴堆') xuyên suốt bài."
+    }
+  ],
+  "van-hoa__le-hoi-vat-cau-nuoc-lang-van-net-dep-thuong-vo-trong-tin-nguong-cau-mua": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: The Vân Village Water Ball... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Anh ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: ヴァン村の水鞠相撲祭り... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Nhật ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[21]",
+      "vi_text": "nghi thức và lề luật vật cầu",
+      "target_text": "物取り相撲の儀式と作法",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Đoạn cuối (blocks[21,22,24]) dịch nhầm 'vật cầu' thành '物取り相撲' (vật lấy đồ) thay vì '鞠相撲' như phần đầu.",
+      "suggestion": "Thống nhất dùng '鞠相撲' / '水鞠相撲' xuyên suốt bài."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 반(Vân) 마을의 물 씨름 축제... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Hàn ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[21]",
+      "vi_text": "nghi thức và lề luật vật cầu bắt đầu từ khi các xóm tuyển chọn quân cầu",
+      "target_text": "쩐꺼우(tranh cầu) 의식과 규율을 전수하는 일이 각 촌락에서 꾸언 꺼우(quân cầu)를...",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Đoạn này chuyển sang phiên âm '쩐꺼우(tranh cầu)' và '꾸언 꺼우(quân cầu)' thay vì dùng '씨름'/'씨름꾼' như các đoạn trước.",
+      "suggestion": "Thống nhất dùng '물 씨름' và '씨름꾼' để đồng bộ với toàn bài."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: 云村水球摔跤节... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Trung ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[21]",
+      "vi_text": "trao truyền những nghi thức và lề luật vật cầu",
+      "target_text": "物球仪式的传承",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Đoạn cuối (blocks[21,22,24]) dịch nhầm chữ 'vật' (vật lộn) thành '物' (vật thể) trong '物球'/'水物球会'.",
+      "suggestion": "Thống nhất dùng '球摔跤'/'水球摔跤会' như phần đầu bài."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: La lutte à la balle dans l'eau... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Pháp ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[18]",
+      "vi_text": "người cầm trịch lại gõ những tiếng “cắc, cắc”",
+      "target_text": "le arbitre frappe des « cắc, cắc »",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai ngữ pháp tiếng Pháp: thiếu lược âm trước nguyên âm ('le arbitre' thay vì 'l'arbitre').",
+      "suggestion": "Sửa 'le arbitre' thành 'l'arbitre'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[23]",
+      "vi_text": "Đông đảo người dân và du khách tập trung",
+      "target_text": "Une foule de habitants et de visiteurs se rassemble",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai ngữ pháp tiếng Pháp: 'habitants' bắt đầu bằng 'h' câm nên phải lược âm thành 'd'habitants'.",
+      "suggestion": "Sửa 'de habitants' thành 'd'habitants'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[22]",
+      "vi_text": "Theo hương ước, làng Vân bốn năm mở hội vật cầu nước một lần",
+      "target_text": "Selon la coutume du village, Vân organise la fête du vật cầu nước tous les quatre ans.",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Đoạn cuối (blocks[21-24]) để sót nhiều từ tiếng Việt chưa dịch như 'vật cầu nước', 'dân ca Quan họ Bắc Ninh', 'lộc bùn'.",
+      "suggestion": "Dịch hoặc chú thích rõ (vd: 'chants folkloriques Quan họ de Bắc Ninh', 'bénédiction de la boue')."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: Das Wasser-Cầu-Fest im Dorf Vân... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Đức ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "headings[0]: Lễ hội vật cầu nước làng Vân... (4 phần tử)",
+      "target_text": "headings[0]: Lễ hội...; headings[1]: Festival de lucha por la pelota... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Tây Ban Nha ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[22]",
+      "vi_text": "Theo hương ước, làng Vân bốn năm mở hội vật cầu nước một lần",
+      "target_text": "Según el hương ước, la aldea Vân celebra el festival de vật cầu nước una vez cada cuatro años.",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Đoạn cuối (blocks[21-24]) để sót nhiều từ tiếng Việt chưa dịch như 'hương ước', 'vật cầu nước', 'dân ca Quan họ', 'lộc bùn'.",
+      "suggestion": "Dịch sang tiếng Tây Ban Nha (vd: 'estatuto de la aldea', 'lucha por la pelota en el agua')."
+    }
+  ],
+  "van-hoa__lon-cap-nach-lai-chau-huong-vi-am-thuc-vung-cao": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: Lai Châu Arm-Pit Pig... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Anh ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[14]",
+      "vi_text": "lợn được thui đủ hai lửa",
+      "target_text": "the pig is singed over fire on both sides",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai 'thui đủ hai lửa' (thui hai lượt lửa) thành 'on both sides' (hai bên).",
+      "suggestion": "Dịch là 'singed twice over the fire'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: ライチャウのルン・カップ・ナック... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Nhật ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[22]",
+      "vi_text": "đưa lợn cắp nách đến gần hơn với người tiêu dùng",
+      "target_text": "ルォン・キャップ・ナックを消費者にとってより身近なものにした",
+      "severity": "LOW",
+      "error_type": "inconsistency",
+      "reason": "Phiên âm không nhất quán: blocks[0-20] dùng 'ルン・カップ・ナック', còn blocks[22-28] đổi thành 'ルォン・キャップ・ナック'.",
+      "suggestion": "Thống nhất một cách phiên âm xuyên suốt bài."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: 라이쩌우의 캅낙돼지... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Hàn ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[22]",
+      "vi_text": "đưa lợn cắp nách đến gần hơn với người tiêu dùng",
+      "target_text": "돼지 새끼를 소비자에게 더 가까이 데려오는 데 기여했다면",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Phần cuối (blocks[22-28]) dịch 'lợn cắp nách' thành '돼지 새끼' (lợn con/heo sữa) thay vì '캅낙돼지' như phần đầu.",
+      "suggestion": "Thống nhất dùng '캅낙돼지' (hoặc '럼 깝낙 돼지') như phần đầu bài."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: 莱州腋下猪... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Trung ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "Lợn cắp nách, còn được gọi là lợn lửng",
+      "target_text": "腋下猪，又称“lợn lửng”",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Để sót từ tiếng Việt 'lợn lửng' không giải thích trong câu tiếng Trung.",
+      "suggestion": "Dịch hoặc chú thích thêm (vd: '又称“矮脚猪”（lợn lửng）')."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: Le porc « cắp nách » de Lai Châu... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Pháp ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: Lợn Cắp Nách Lai Châu – Der Geschmack... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Đức ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "headings[0]: Lợn Cắp Nách Lai Châu... (4 phần tử)",
+      "target_text": "headings[0]: Lợn Cắp Nách...; headings[1]: Lợn Cắp Nách Lai Châu – Sabor de la... (5 phần tử)",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "Sót h1 tiếng Việt chưa dịch ở headings[0] và lặp tiêu đề tiếng Tây Ban Nha ở headings[1] (blocks[2] và blocks[4] tương tự).",
+      "suggestion": "Xóa phần tử h1 tiếng Việt dư ở headings[0] và blocks[2], chỉ giữ bản dịch."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "mang theo những chú lợn nhỏ bằng cách gùi, xách tay hoặc cắp bên nách",
+      "target_text": "llevando consigo pequeños cerdos en gùi, en la mano o bajo el brazo",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Sót từ tiếng Việt 'gùi' giữa câu tiếng Tây Ban Nha (lặp lại ở blocks[9]).",
+      "suggestion": "Dịch 'gùi' thành 'cesta de espalda' hoặc 'canasto'."
+    }
+  ],
+  "van-hoa__lua-tan-chau-sac-den-ong-muot-tu-trai-mac-nua": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 4)",
+      "target_text": "headings[1]: Tan Chau Silk - the glossy black hue from the Mac Nua fruit (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because headings[1] duplicates the translated title already in headings[0].",
+      "suggestion": "Remove the duplicated title at headings[1]."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 22)",
+      "target_text": "blocks[4]: Tan Chau Silk - the glossy black hue from the Mac Nua fruit (length 23)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 23 items vs 22 in vi due to an extra duplicated title block at blocks[4].",
+      "suggestion": "Remove the duplicated title block at blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 4)",
+      "target_text": "headings[1]: 떤쩌 비단 - 먹느어 열매에서 우러난 윤기 나는 검은 빛 (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because headings[1] duplicates the title at headings[0].",
+      "suggestion": "Remove the duplicated title at headings[1]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 22)",
+      "target_text": "blocks[4]: 떤쩌 비단 - 먹느어 열매에서 우러난 윤기 나는 검은 빛 (length 23)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 23 items vs 22 in vi due to an extra duplicated title block at blocks[4].",
+      "suggestion": "Remove the duplicated title block at blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks",
+      "vi_text": "Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa",
+      "target_text": "떤쩌 비단 - 먹느어 열매에서 우러난 윤기 나는 검은 빛",
+      "severity": "LOW",
+      "error_type": "PLACE_NAME_ERROR",
+      "reason": "Tân Châu is inconsistently transliterated as 떤쩌 in description/body vs 떤쩌우 in title/h1.",
+      "suggestion": "Standardize Tân Châu to 떤쩌우 throughout."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 4)",
+      "target_text": "headings[1]: 新洲丝绸——来自乌木果的乌黑光泽 (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because headings[1] duplicates the title at headings[0].",
+      "suggestion": "Remove the duplicated title at headings[1]."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa (length 22)",
+      "target_text": "blocks[4]: 新洲丝绸——来自乌木果的乌黑光泽 (length 23)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 23 items vs 22 in vi due to an extra duplicated title block at blocks[4].",
+      "suggestion": "Remove the duplicated title block at blocks[4]."
+    }
+  ],
+  "van-hoa__lung-ta-le-hoi-goi-dau-tien-nam-cu-cua-nguoi-thai-trang-o-quynh-nhai-son-la": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: Lúng Ta - The hair-washing festival... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 21)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: Lúng Ta - The hair-washing festival... (length 22)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 22 items vs 21 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: ルンタ - ソンラ省クインニャイの白タイ族... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 21)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: ルンタ - ソンラ省クインニャイの白タイ族... (length 22)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 22 items vs 21 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[21]",
+      "vi_text": "Giữa nhịp sống hiện đại, Lúng Ta vẫn được gìn giữ... cách người Thái Trắng nhắc nhớ về cội nguồn",
+      "target_text": "現代の生活のリズムの中で、Lúng Taは今なお... タイ・チャン族が自らのルーツを思い起こし",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Lúng Ta' (elsewhere ルンタ) and literal 'タイ・チャン族' for Thái Trắng (elsewhere 白タイ族).",
+      "suggestion": "Use ルンタ and 白タイ族 consistently."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: 룽따 - 꾸인나이, 선라의 타이짱족... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 21)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: 룽따 - 꾸인나이, 선라의 타이짱족... (length 22)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 22 items vs 21 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[21]",
+      "vi_text": "Giữa nhịp sống hiện đại, Lúng Ta vẫn được gìn giữ... cách người Thái Trắng nhắc nhớ về cội nguồn",
+      "target_text": "현대 생활의 흐름 속에서도 Lúng Ta는... Thái Trắng 사람들이 뿌리를 기억하고",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Lúng Ta' and 'Thái Trắng' in Korean sentence (elsewhere 룽따 and 타이짱족).",
+      "suggestion": "Use 룽따 and 타이짱족 consistently."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: Lúng Ta——山罗省琼崖白泰人... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Lúng Ta - Lễ hội gội đầu tiễn năm cũ... (length 21)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: Lúng Ta——山罗省琼崖白泰人... (length 22)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 22 items vs 21 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    }
+  ],
+  "van-hoa__mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: Northern Vietnamese Tet Meal Tray... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: Northern Vietnamese Tet Meal Tray... (length 37)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: 北部のベトナムのお盆の膳... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: 北部のベトナムのお盆の膳... (length 37)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "description, headings[1], blocks[4]-[5]",
+      "vi_text": "Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà Và Ngày Đoàn Viên",
+      "target_text": "北部のベトナムのお盆の膳：家庭の味と再会の日",
+      "severity": "HIGH",
+      "error_type": "CULTURAL_TERM_ERROR",
+      "reason": "Tết (Lunar New Year) is mistranslated as お盆 (Obon, Japanese summer Buddhist festival of the dead).",
+      "suggestion": "Replace お盆の膳 with テトの膳 or 旧正月の膳."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[36]",
+      "vi_text": "Hương bánh chưng, dưa hành và canh măng trong những ngày xuân",
+      "target_text": "春の日々に漂うバインチュン、ハンハイン、そしてタケノコのスープの香り",
+      "severity": "HIGH",
+      "error_type": "MISTRANSLATION",
+      "reason": "dưa hành (pickled shallots/onions) is garbled as ハンハイン.",
+      "suggestion": "Replace ハンハイン with ラッキョウの酢漬け or 酢漬けの玉ねぎ."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: 북부의 뗏 밥상: 집안의 맛과... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: 북부의 뗏 밥상: 집안의 맛과... (length 37)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[23]-[24]",
+      "vi_text": "Một món canh khác thường xuất hiện trong cỗ Hà Nội là canh bóng thả.",
+      "target_text": "하노이 상차림에 자주 등장하는 또 다른 국은 깐 피부를 넣은 탕(까인 봉)이다.",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "bóng bì (fried pork rind) is mistranslated as 피부 (human/animal skin/dermis).",
+      "suggestion": "Use 돼지껍질 탕(까인 봉타)."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[26]",
+      "vi_text": "Giò lụa, giò thủ, thịt gà luộc và xôi gấc cũng góp mặt",
+      "target_text": "조 루아(돼지고기 어묵), 조 투(돼지 머리고기 어묵), 삶은 닭고기, 박(가크) 찹쌀밥도",
+      "severity": "MEDIUM",
+      "error_type": "CULTURAL_TERM_ERROR",
+      "reason": "Giò lụa and giò thủ (pork sausages/terrines) are mistranslated as 어묵 (fish cake).",
+      "suggestion": "Explain giò lụa/giò thủ as 베트남식 돼지고기 햄/편육 instead of 어묵."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[36]",
+      "vi_text": "Hương bánh chưng, dưa hành và canh măng trong những ngày xuân",
+      "target_text": "봄날의 바인 찡, 자은 절임, 죽순국 향은",
+      "severity": "HIGH",
+      "error_type": "MISTRANSLATION",
+      "reason": "dưa hành (pickled shallots/onions) is garbled as 자은 절임.",
+      "suggestion": "Replace 자은 절임 with 절인 파(즈어 하인)."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: 北方春节餐桌：家的味道与团圆之日 (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: 北方春节餐桌：家的味道与团圆之日 (length 37)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[6]-[14]",
+      "vi_text": "hiện diện với bánh chưng, canh măng, thịt đông... sự tích Lang Liêu",
+      "target_text": "北方春节餐桌上有bánh chưng、竹笋汤、冻肉... bóng thả... Lang Liêu的传说",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'bánh chưng', 'bóng thả', 'Lang Liêu' in Chinese text (while later blocks use 粽子).",
+      "suggestion": "Translate consistently as 方形粽子(Bánh chưng), 肉皮汤, 郎辽."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[19]",
+      "vi_text": "Bánh chưng thường được làm từ gạo nếp, đậu xanh, thịt lợn và lá dong.",
+      "target_text": "Le bánh chưng est généralement fait de riz gluant, de haricots verts, de porc et de feuilles de dong.",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "đậu xanh (mung beans) is mistranslated as haricots verts (green string beans).",
+      "suggestion": "Replace haricots verts with haricots mungo."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "headings[0]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 4)",
+      "target_text": "headings[0]: untranslated vi h1; headings[1]: Mâm Cơm Tết Miền Bắc: Der Geschmack... (length 5)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "headings has 5 items vs 4 in vi because untranslated h1 is kept at [0] and translated title is added at [1].",
+      "suggestion": "Replace headings[0] with the translated title and remove the duplicate."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "blocks[2]: Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà... (length 36)",
+      "target_text": "blocks[2]: untranslated vi h1; blocks[4]: Mâm Cơm Tết Miền Bắc: Der Geschmack... (length 37)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "blocks has 37 items vs 36 in vi because blocks[2] is untranslated vi h1 and blocks[4] adds the translated title.",
+      "suggestion": "Put the translated title at blocks[2] and remove blocks[4]."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[18]",
+      "vi_text": "Bánh chưng thường được làm từ gạo nếp, đậu xanh, thịt lợn và lá dong.",
+      "target_text": "El bánh chưng suele hacerse con arroz glutinoso, judías verdes, carne de cerdo y hojas de dong.",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "đậu xanh (mung beans) is mistranslated as judías verdes (green string beans).",
+      "suggestion": "Replace judías verdes with frijoles mungo."
+    }
+  ],
+  "van-hoa__may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai": [
+    {
+      "locale": "en",
+      "field": "blocks[8]",
+      "vi_text": "những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng",
+      "target_text": "simple household items for agricultural life such as baskets, winnowing trays, hampers, pot scrubbers, sieves...",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "rế (woven pot trivet/stand) is mistranslated as pot scrubbers.",
+      "suggestion": "Replace pot scrubbers with pot trivets."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[13]",
+      "vi_text": "nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn",
+      "target_text": "dyed with colors from oak leaves and coated with a safe plant-based lacquer",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "cây sòi (Chinese tallow tree) is mistranslated as oak (confusing sòi with sồi).",
+      "suggestion": "Replace oak leaves with tallow tree leaves."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[8]",
+      "vi_text": "những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng",
+      "target_text": "農業生活に役立つ籠、ざる、かご、せいろ、ふるい、篩などの素朴な日用品",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "rế (woven pot trivet) is mistranslated as せいろ (bamboo steamer).",
+      "suggestion": "Replace せいろ with 鍋敷き."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[13]",
+      "vi_text": "nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn",
+      "target_text": "シイの木の葉から採った染料で染色され、安全な植物性塗料でコーティングされます",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "cây sòi (Chinese tallow tree) is mistranslated as シイの木 (chinquapin, confusing sòi with sồi).",
+      "suggestion": "Replace シイの木の葉 with ナンキンハゼの葉."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng",
+      "target_text": "소박한 생활용품인 바구니, 채반, 광주리, 밥상 덮개, 키, 체",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "rế (woven pot trivet) is mistranslated as 밥상 덮개 (table cover).",
+      "suggestion": "Replace 밥상 덮개 with 냄비 받침."
+    },
+    {
+      "locale": "zh",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Mây tre đan Phú Vinh - tinh hoa bàn tay lụa vùng xứ Đoài",
+      "target_text": "富荣竹藤编织——Đoài地区丝绸之手的精华",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Đoài' in Chinese title/heading (elsewhere translated as 兑地).",
+      "suggestion": "Replace Đoài地区 with 兑地."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng",
+      "target_text": "制作筐、箩、篮、笊篱、簸箕、筛子等日常器具",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "rế (woven pot trivet) is mistranslated as 笊篱 (strainer/skimmer).",
+      "suggestion": "Replace 笊篱 with 锅垫."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[13]",
+      "vi_text": "nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn",
+      "target_text": "或用栎树叶染色，再涂覆安全的植物漆",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "cây sòi (Chinese tallow tree) is mistranslated as 栎树 (oak, confusing sòi with sồi).",
+      "suggestion": "Replace 栎树叶 with 乌桕叶."
+    }
+  ],
+  "van-hoa__mi-quang-hon-dat-xu-quang-tren-soi-mi-gao": [
+    {
+      "locale": "ja",
+      "field": "blocks[5], blocks[16]",
+      "vi_text": "mùi thơm của dầu phộng khử nén... củ nén giã dập vừa ngả vàng",
+      "target_text": "レモングラスで香りづけしたピーナッツ油... 潰したレモングラスの根がほんのり色づくと",
+      "severity": "HIGH",
+      "error_type": "MISTRANSLATION",
+      "reason": "củ nén (nén shallots / Allium chinense) is mistranslated as レモングラス (lemongrass).",
+      "suggestion": "Replace レモングラス with エシャロット or 小ネギの根元(củ nén)."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[21]",
+      "vi_text": "Với nhiều phụ nữ Phú Chiêm... Tri thức dân gian Mỳ Quảng, tỉnh Quảng Nam",
+      "target_text": "多くのPhú Chiêmの女性にとって... クアンナム省のMỳ Quảngに関する民間知識",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Phú Chiêm' and 'Mỳ Quảng' inside Japanese sentences (elsewhere フーチエム, ミークアン).",
+      "suggestion": "Use フーチエム and ミークアン consistently."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5], blocks[11], blocks[14], blocks[17]",
+      "vi_text": "miếng bánh tráng nướng giòn tan... Bánh chín, từng lá mì được nhấc ra",
+      "target_text": "바삭하게 구운 반짝 한 조각... 반짝이 익으면 미 잎을 하나씩 들어내어",
+      "severity": "MEDIUM",
+      "error_type": "MISTRANSLATION",
+      "reason": "bánh tráng (rice paper) is mistransliterated as 반짝 (Korean for 'sparkle'), and also used for steamed noodle sheet.",
+      "suggestion": "Use 반짱(라이스페이퍼) for bánh tráng and 반죽(면피) for bánh chín in blocks[14]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[21]",
+      "vi_text": "Với nhiều phụ nữ Phú Chiêm, gánh mì... nấu riêu cua",
+      "target_text": "많은 Phú Chiêm의 여성들에게 미(麵) 장사는... 꽃게 리에우를 끓이는 비법은",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Phú Chiêm' (elsewhere 푸찌엠), Hanja (麵) mixed in Korean, and cua đồng (field crab) mistranslated as 꽃게 (sea crab).",
+      "suggestion": "Use 푸찌엠, remove Hanja (麵), and replace 꽃게 with 논게."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "vi blocks ends at blocks[21] (length 22)",
+      "target_text": "zh blocks splits paragraphs, adds 图1-图7 prefixes, and adds extra blocks[29]-[30] (length 31)",
+      "severity": "MEDIUM",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "zh blocks has 31 items vs 22 in vi due to splitting paragraphs (vi[8],[15],[17],[19],[21]) and adding 2 extra trailing blocks[29]-[30] not in vi.",
+      "suggestion": "Align paragraph structure with vi and remove the 2 extra trailing blocks not in the source."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[28]-[30]",
+      "vi_text": "tỉnh Quảng Nam... Tinh hoa mì Quảng - Phú Chiêm",
+      "target_text": "将 Quảng Nam省Mỳ Quảng民间知识... Mỳ Quảng精华 - Phú Chiêm... Quảng地的厨房里",
+      "severity": "MEDIUM",
+      "error_type": "LEFTOVER_VIETNAMESE",
+      "reason": "Leftover Vietnamese 'Quảng Nam', 'Mỳ Quảng', 'Phú Chiêm', 'Quảng' inside Chinese sentences (elsewhere 广南, 广南面, 富占).",
+      "suggestion": "Translate consistently as 广南, 广南面, 富占."
+    }
+  ],
+  "van-hoa__mua-roi-viet-nam-nghe-thuat-ke-chuyen-bang-nhung-con-roi": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) ở tất cả 7 bản dịch nên chỉ còn 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Anh cho đoạn mở đầu vi.blocks[4] vào trước tiêu đề mục đầu tiên."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[12]",
+      "vi_text": "mặt nước trước thủy đình khẽ động",
+      "target_text": "the water surface before the thủy đình ripples",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Từ chung 'thủy đình' bị giữ nguyên tiếng Việt giữa câu tiếng Anh (trong khi blocks[26] dịch là 'water pavilion').",
+      "suggestion": "Dịch 'thủy đình' thành 'water pavilion' (hoặc 'water pavilion (thủy đình)')."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "gặp Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , rồi bật cười khi Thoát Hoan chui ống đồng",
+      "target_text": "encounter Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , and laugh when Thoát Hoan chui ống đồng",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Cả 3 tên tích trò tiếng Việt đều bị giữ nguyên không dịch sang tiếng Anh.",
+      "suggestion": "Dịch nghĩa các tích trò, ví dụ: 'Thánh Gióng fighting the Ân invaders', 'Thạch Sanh slaying the giant python'..."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[18]",
+      "vi_text": "Đỡ cho trò diễn là tiếng đàn, tiếng sáo, tiếng nhị, tiếng trống",
+      "target_text": "Supporting the performance are the sounds of đàn, sáo, nhị, drums",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Các danh từ chỉ nhạc cụ 'đàn', 'sáo', 'nhị' bị để nguyên tiếng Việt giữa câu tiếng Anh.",
+      "suggestion": "Dịch thành 'traditional stringed instruments, flutes, two-stringed fiddles, drums'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Nhật cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[6]",
+      "vi_text": "Theo Nhà hát Múa rối Việt Nam",
+      "target_text": "ベトナム水上人形劇場によれば",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Nhà hát Múa rối Việt Nam' (cả rối nước và rối cạn) bị dịch thành 'Nhà hát Múa rối nước Việt Nam' (lặp lại ở blocks[24],[25]).",
+      "suggestion": "Sửa thành 'ベトナム人形劇場' (Vietnam Puppet Theatre)."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[15]",
+      "vi_text": "gặp Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , rồi bật cười khi Thoát Hoan chui ống đồng",
+      "target_text": "『Thánh Gióng đánh giặc Ân』、『Thạch Sanh chém trăn tinh』に出会い、『Thoát Hoan chui ống đồng』では笑いを誘われる。",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "3 tên tích trò tiếng Việt bị để nguyên chưa dịch sang tiếng Nhật.",
+      "suggestion": "Dịch nghĩa 3 tích trò sang tiếng Nhật để người đọc hiểu nội dung."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Hàn cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "Theo Báo Nhân Dân",
+      "target_text": "년전 신문에 따르면",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Báo Nhân Dân' bị phiên âm sai thành '년전 신문' (Nyeonjeon).",
+      "suggestion": "Sửa thành '년전' -> '년전(Nhân Dân)' hoặc '인민일보(Nhân Dân)'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[15]",
+      "vi_text": "Thánh Gióng đánh giặc Ân ... Thoát Hoan chui ống đồng",
+      "target_text": "탕조옹이 언군과 싸우다 ... 토아트 호안이 구리 통에 들어가다",
+      "severity": "MEDIUM",
+      "error_type": "transliteration_error",
+      "reason": "'Thánh Gióng' phiên âm sai thành '탕조옹' và 'Thoát Hoan' thành '토아트 호안' (tách sai âm tiết).",
+      "suggestion": "Sửa thành '타인종' và '토앗 호안'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[24]",
+      "vi_text": "vở rối Dế Mèn phiêu lưu ký",
+      "target_text": "인형극 지엔 멘 표류기",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Dế Mèn' bị phiên âm sai thành '지엔 멘' (lặp lại ở blocks[25]).",
+      "suggestion": "Sửa thành '귀뚜라미 표류기' hoặc '제멘 표류기'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Trung cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[15]",
+      "vi_text": "theo lối tuồng... Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh... Thoát Hoan chui ống đồng",
+      "target_text": "按照tuồng风格...《Thánh Gióng打Ân军》、《Thạch Sanh斩蟒精》...《Thoát Hoan钻铜管》",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Để sót từ tiếng Việt ('tuồng', 'Thánh Gióng', 'Ân', 'Thạch Sanh', 'Thoát Hoan') trộn lẫn chữ Hán.",
+      "suggestion": "Dịch toàn bộ sang tiếng Trung: '丛剧(tuồng)', '《圣扶董打殷军》', '《石生斩蟒精》', '《脱欢钻铜管》'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Pháp cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[6]",
+      "vi_text": "diễn mừng thọ nhà vua",
+      "target_text": "pour célébrer l'anniversaire du roi",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'mừng thọ' (lễ chúc thọ) bị dịch nhầm thành 'l'anniversaire' (sinh nhật).",
+      "suggestion": "Sửa thành 'pour célébrer la longévité du roi'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[18]",
+      "vi_text": "là tiếng đàn, tiếng sáo, tiếng nhị, tiếng trống",
+      "target_text": "par le son du đàn, de la flûte, du nhị, du tambour",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Danh từ chỉ nhạc cụ 'đàn', 'nhị' bị giữ nguyên tiếng Việt giữa câu tiếng Pháp.",
+      "suggestion": "Dịch thành 'des instruments à cordes, de la flûte, de la vièle à deux cordes, du tambour'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Đức cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[6]",
+      "vi_text": "diễn mừng thọ nhà vua",
+      "target_text": "zu Ehren des königlichen Geburtstags",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'mừng thọ' bị dịch nhầm thành 'königlichen Geburtstags' (sinh nhật nhà vua).",
+      "suggestion": "Sửa thành 'zu Ehren der Langlebigkeit des Königs'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[15]",
+      "vi_text": "gặp Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , rồi bật cười khi Thoát Hoan chui ống đồng",
+      "target_text": "kann Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh sehen und lacht bei Thoát Hoan chui ống đồng",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "3 tên tích trò tiếng Việt bị để nguyên chưa dịch sang tiếng Đức.",
+      "suggestion": "Dịch nghĩa 3 tích trò sang tiếng Đức."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[18]",
+      "vi_text": "là tiếng đàn, tiếng sáo, tiếng nhị, tiếng trống",
+      "target_text": "von Đàn-, Flöten-, Nhị- und Trommelklängen",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên nhạc cụ 'Đàn', 'Nhị' bị để nguyên tiếng Việt giữa câu tiếng Đức.",
+      "suggestion": "Dịch thành 'Lauten-, Flöten-, zweisaitigen Geigen- und Trommelklängen'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "Múa rối là loại hình sân khấu mà nhân vật do nghệ nhân tự tay tạo hình và điều khiển...",
+      "target_text": "blocks has 27 items vs 28 in vi (missing vi.blocks[4] intro paragraph)",
+      "severity": "HIGH",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu đoạn mở đầu (vi.blocks[4]) nên chỉ có 27 phần tử so với 28 của vi.",
+      "suggestion": "Bổ sung bản dịch tiếng Tây Ban Nha cho đoạn mở đầu vi.blocks[4]."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[6]",
+      "vi_text": "diễn mừng thọ nhà vua",
+      "target_text": "para celebrar el cumpleaños del rey",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'mừng thọ' bị dịch nhầm thành 'el cumpleaños del rey' (sinh nhật nhà vua).",
+      "suggestion": "Sửa thành 'para celebrar la longevidad del rey'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[15]",
+      "vi_text": "gặp Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , rồi bật cười khi Thoát Hoan chui ống đồng",
+      "target_text": "encontrar Thánh Gióng đánh giặc Ân , Thạch Sanh chém trăn tinh , y reír con Thoát Hoan chui ống đồng",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "3 tên tích trò tiếng Việt bị để nguyên chưa dịch sang tiếng Tây Ban Nha.",
+      "suggestion": "Dịch nghĩa 3 tích trò sang tiếng Tây Ban Nha."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[18]",
+      "vi_text": "là tiếng đàn, tiếng sáo, tiếng nhị, tiếng trống",
+      "target_text": "con el sonido del đàn, la flauta, el nhị, el tambor",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên nhạc cụ 'đàn', 'nhị' bị để nguyên tiếng Việt giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch thành 'laúd, la flauta, la viola de dos cuerdas, el tambor'."
+    }
+  ],
+  "van-hoa__nem-chua-thanh-hoa-vi-chua-cay-goi-trong-la-xanh": [
+    {
+      "locale": "en",
+      "field": "blocks[7]",
+      "vi_text": "có đủ địa hình miền núi, đồng bằng và ven biển",
+      "target_text": "with enough mountainous, plain, and coastal terrain",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Dịch từng chữ 'có đủ' thành 'with enough' gây tối nghĩa; ý đúng là 'có đầy đủ các dạng địa hình'.",
+      "suggestion": "Sửa thành 'featuring mountainous, plain, and coastal terrain'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[14]",
+      "vi_text": "thêm tỏi, ớt và lá đinh lăng hoặc lá ổi",
+      "target_text": "with garlic, chili, and đinh lăng leaves or guava leaves added",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Từ 'đinh lăng' để nguyên tiếng Việt không giải thích (lặp lại ở blocks[19]).",
+      "suggestion": "Dịch hoặc chú thích 'đinh lăng (Polyscias fruticosa) leaves'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[9]",
+      "vi_text": "Nghề nem lan tỏa khắp xứ",
+      "target_text": "ネムの職業が地全域に広がる",
+      "severity": "MEDIUM",
+      "error_type": "grammar_typo",
+      "reason": "'地全域' thiếu chữ, không tự nhiên trong tiếng Nhật.",
+      "suggestion": "Sửa thành 'ネム作りの技が地域全域に広がる'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[14]",
+      "vi_text": "lá đinh lăng hoặc lá ổi",
+      "target_text": "タマギボウシの葉またはグアバの葉",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'lá đinh lăng' (Polyscias fruticosa) bị dịch sai thành 'タマギボウシの葉' (cây ngọc trâm / Hosta plantaginea, loài hoàn toàn khác; lặp lại ở blocks[19]).",
+      "suggestion": "Sửa thành 'ポリシャスの葉' hoặc 'ディンラン（ナンヨウウコギ）の葉'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[20]",
+      "vi_text": "bó nem chua... Nghề làm nem... tại phường Hạc Thành... vào dịp Tết",
+      "target_text": "nem chuaの束... nem作り... Hạc Thành坊... Tếtや夏",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Từ blocks[20] đến [22] đột ngột để nguyên chữ Latin tiếng Việt ('nem chua', 'nem', 'Hạc Thành', 'Tết') thay vì katakana như blocks[0..19].",
+      "suggestion": "Thống nhất dùng katakana 'ネムチュア', 'ネム', 'ハックタイン坊', 'テト' như phần trên."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[19]",
+      "vi_text": "biến tấu thành nem nướng, nem rán, nem trộn xoài",
+      "target_text": "냄 느엉, 냄 잔, 망고에 무친 냄 등으로 변주된다",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "'nem nướng', 'nem rán' chỉ phiên âm Hangul mà không dịch nghĩa (nướng/rán).",
+      "suggestion": "Sửa thành '구운 냄(냄 느엉), 튀긴 냄(냄 잔)'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[20]",
+      "vi_text": "bó nem chua... Nghề làm nem... phường Hạc Thành",
+      "target_text": "껌추아 한 묶음... 껌 제조업... Hạc Thành 프엉",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'nem chua'/'nem' ở blocks[20..22] bị dịch sai thành '껌추아'/'껌' (nghe như cơm/kem, sai hẳn '냄 쭈아'/'냄' ở phần trên) và để sót Latin 'Hạc Thành', 'Hương Rừng', 'Hậu Len'.",
+      "suggestion": "Sửa '껌추아'/'껌' thành '냄 쭈아'/'냄' và phiên âm thống nhất '하억타인' như blocks[5],[10]."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "headings[0] & headings[1] lặp tiêu đề bài viết",
+      "target_text": "headings has 5 items vs 6 in vi (merged duplicate title headings[0]/[1])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "zh gộp tiêu đề lặp vi.headings[0] và vi.headings[1] thành 1 phần tử nên còn 5 mục so với 6 của vi.",
+      "suggestion": "Giữ nguyên hoặc bổ sung nếu cần khớp cấu trúc 6 phần tử."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "vi.blocks[4] lặp lại tiêu đề phụ 'Nem chua Thanh Hóa – Vị chua cay gói trong lá xanh'",
+      "target_text": "blocks has 22 items vs 23 in vi (omitted duplicate subtitle vi.blocks[4])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "zh bỏ qua tiêu đề phụ lặp ở vi.blocks[4] nên chỉ có 22 phần tử so với 23 của vi.",
+      "suggestion": "Kiểm tra lại cấu trúc hiển thị nếu cần khớp 23 phần tử."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[19]",
+      "vi_text": "bó nem chua... Nghề làm nem... Hương Rừng... Hậu Len",
+      "target_text": "扎装nem chua... 制nem业... Hương Rừng nem chua... Hậu Len nem chua",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Ở blocks[19..21], 'nem chua' và 'nem' bị để nguyên Latin tiếng Việt trộn trong câu tiếng Trung thay vì '酸肉' như blocks[0..18].",
+      "suggestion": "Thay 'nem chua'/'nem' bằng '酸肉'/'制肉'."
+    }
+  ],
+  "van-hoa__net-dep-van-hoa-dan-toc-la-hu-sac-mau-khan-len-giua-dai-ngan-tay-bac": [
+    {
+      "locale": "en",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, sau đó chèn thêm tiêu đề đã dịch ở headings[1] nên thừa 1 phần tử (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa phần tử lặp ở headings[1]."
+    },
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[31]",
+      "vi_text": "như củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "such as báng root, đao root, nâu root and mài root",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên các loại củ ('báng', 'đao', 'nâu', 'mài') bị giữ nguyên tiếng Việt giữa câu tiếng Anh.",
+      "suggestion": "Dịch hoặc chú thích tên thực vật, ví dụ 'canna root (củ đao), dye yam (củ nâu), wild yam (củ mài)'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[41]",
+      "vi_text": "như thảo quả và cây dược liệu",
+      "target_text": "such as thảo quả and medicinal plants",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "'thảo quả' bị để nguyên tiếng Việt giữa câu tiếng Anh.",
+      "suggestion": "Dịch 'thảo quả' thành 'black cardamom'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, sau đó chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[1]",
+      "vi_text": "SẮC MÀU KHĂN LEN GIỮA ĐẠI NGÀN TÂY BẮC",
+      "target_text": "西北の大森林に映える毛糸の帽子の色彩",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'KHĂN LEN' (khăn đội đầu/khăn len) bị dịch sai thành '毛糸の帽子' (mũ len) ở description, headings[1] và blocks[4].",
+      "suggestion": "Sửa '毛糸の帽子' thành '毛糸の頭巾' hoặc 'ウールのスカーフ'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[31]",
+      "vi_text": "củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "バン芋、ダオ芋、ナウ芋、マ芋",
+      "severity": "LOW",
+      "error_type": "transliteration_error",
+      "reason": "'củ mài' phiên âm thiếu chữ 'イ' thành 'マ芋'.",
+      "suggestion": "Sửa thành 'マイ芋' (hoặc 'ヤマイモ')."
+    },
+    {
+      "locale": "ko",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[31]",
+      "vi_text": "như củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "예컨대 괴경, 도(刀)괴경, 남(藍)괴경, 마(麻)괴경 등은",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "4 loại củ bị dịch sai nghĩa hoàn toàn theo mặt chữ Hán tự bịa: báng->괴경, đao->刀(dao), nâu->藍(chàm), mài->麻(gai).",
+      "suggestion": "Phiên âm hoặc dịch đúng tên thực vật: '방(báng) 괴경, 다오(đao) 괴경, 너우(nâu) 괴경, 마이(mài) 괴경'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[49]",
+      "vi_text": "Từ tên gọi Xá Lá Vàng gắn với tập quán cư trú xưa",
+      "target_text": "옛 거주 관습과 연결된 사라방금이라는 이름에서부터",
+      "severity": "MEDIUM",
+      "error_type": "transliteration_error",
+      "reason": "'Xá Lá Vàng' bị viết sai thành '사라방금' (thừa chữ '금', trong khi ở đầu bài viết là '사라방').",
+      "suggestion": "Sửa '사라방금' thành '사라방'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "như Xá Lá Vàng, Cò Xung, Khù Sung, Khả Quy, Cọ Sọ, Nê Thú",
+      "target_text": "以黄叶舍、Cò Xung、Khù Sung、Khả Quy、Cọ Sọ、Nê Thú等多个其他名称",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Các tên gọi khác của dân tộc La Hủ để nguyên tiếng Việt Latin xen giữa chữ Hán.",
+      "suggestion": "Phiên âm sang chữ Hán hoặc chú thích Latin trong ngoặc."
+    },
+    {
+      "locale": "fr",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[29]",
+      "vi_text": "bên bếp lửa hoặc trên nương",
+      "target_text": "près du foyer ou dans les champs en terrasses",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "'trên nương' (nương rẫy) bị dịch thành 'champs en terrasses' (ruộng bậc thang).",
+      "suggestion": "Sửa thành 'dans les champs sur brûlis' hoặc 'dans les champs en pente'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[31]",
+      "vi_text": "củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "le tubercule de báng, le tubercule de đao, le tubercule de nâu et le tubercule de mài",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên các loại củ ('báng', 'đao', 'nâu', 'mài') bị giữ nguyên tiếng Việt.",
+      "suggestion": "Dịch hoặc chú thích tên thực vật sang tiếng Pháp."
+    },
+    {
+      "locale": "de",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[17]",
+      "vi_text": "chiếc khăn đội đầu",
+      "target_text": "einem Kopfkopftuch",
+      "severity": "MEDIUM",
+      "error_type": "grammar_typo",
+      "reason": "Lỗi đánh máy lặp từ 'Kopfkopftuch' (lặp lại ở blocks[17], [18], [20]).",
+      "suggestion": "Sửa 'Kopfkopftuch' thành 'Kopftuch'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[31]",
+      "vi_text": "củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "wie củ báng, củ đao, củ nâu und củ mài",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Cả 4 cụm từ 'củ báng, củ đao, củ nâu, củ mài' bị để nguyên tiếng Việt trong câu tiếng Đức.",
+      "suggestion": "Dịch hoặc chú thích các loại củ sang tiếng Đức."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[41]",
+      "vi_text": "như thảo quả và cây dược liệu",
+      "target_text": "wie thảo quả und Heilpflanzen",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "'thảo quả' bị để nguyên tiếng Việt giữa câu tiếng Đức.",
+      "suggestion": "Dịch 'thảo quả' thành 'Schwarzer Kardamom'."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "10 headings (chỉ có 1 tiêu đề bài viết ở headings[0])",
+      "target_text": "headings has 11 items vs 10 in vi (untranslated h1 + translated title at headings[1])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "headings[0] giữ nguyên h1 tiếng Việt chưa dịch, chèn thêm tiêu đề đã dịch ở headings[1] (11 vs 10).",
+      "suggestion": "Thay headings[0] bằng bản dịch và xóa headings[1]."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "49 blocks (sau blocks[3] là đoạn mở đầu blocks[4])",
+      "target_text": "blocks has 50 items vs 49 in vi (extra translated title at blocks[4])",
+      "severity": "MEDIUM",
+      "error_type": "array_mismatch",
+      "reason": "blocks[2] giữ nguyên h1 tiếng Việt và blocks[4] chèn thêm tiêu đề đã dịch nên thừa 1 phần tử (50 vs 49).",
+      "suggestion": "Dịch blocks[2] và xóa blocks[4] bị lặp."
+    },
+    {
+      "locale": "es",
+      "field": "headings[1]",
+      "vi_text": "SẮC MÀU KHĂN LEN GIỮA ĐẠI NGÀN TÂY BẮC",
+      "target_text": "EL COLOR DE LA LANA EN MEDIO DE LA GRAN MONTAÑA DEL NOROESTE",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'KHĂN LEN' bị dịch thiếu chỉ còn 'LA LANA' (len) và 'ĐẠI NGÀN' (rừng lớn) dịch thành 'GRAN MONTAÑA' (núi lớn) ở description, headings[1], blocks[4].",
+      "suggestion": "Sửa thành 'LOS PAÑUELOS DE LANA EN MEDIO DE LA GRAN SELVA DEL NOROESTE'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[31]",
+      "vi_text": "củ báng, củ đao, củ nâu và củ mài",
+      "target_text": "como el củ báng, el củ đao, el củ nâu y el củ mài",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Cả 4 cụm từ 'củ báng, củ đao, củ nâu, củ mài' bị để nguyên tiếng Việt trong câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch hoặc chú thích tên các loại củ sang tiếng Tây Ban Nha."
+    }
+  ],
+  "van-hoa__ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep": [
+    {
+      "locale": "en",
+      "field": "blocks",
+      "vi_text": "Bài viết của chuyên mục Đời sống Văn hoá",
+      "target_text": "blocks has 22 items vs 23 in vi (missing vi.blocks[4] category tagline)",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu dòng chú thích chuyên mục vi.blocks[4] ('Bài viết của chuyên mục Đời sống Văn hoá') nên có 22 phần tử so với 23 của vi.",
+      "suggestion": "Bổ sung bản dịch cho vi.blocks[4] vào sau blocks[3] nếu cần khớp cấu trúc."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks",
+      "vi_text": "Bài viết của chuyên mục Đời sống Văn hoá",
+      "target_text": "blocks has 22 items vs 23 in vi (missing vi.blocks[4] category tagline)",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu dòng chú thích chuyên mục vi.blocks[4] nên có 22 phần tử so với 23 của vi.",
+      "suggestion": "Bổ sung bản dịch cho vi.blocks[4] vào sau blocks[3] nếu cần khớp cấu trúc."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks",
+      "vi_text": "Bài viết của chuyên mục Đời sống Văn hoá",
+      "target_text": "blocks has 22 items vs 23 in vi (missing vi.blocks[4] category tagline)",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu dòng chú thích chuyên mục vi.blocks[4] nên có 22 phần tử so với 23 của vi.",
+      "suggestion": "Bổ sung bản dịch cho vi.blocks[4] vào sau blocks[3] nếu cần khớp cấu trúc."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[4]",
+      "vi_text": "gợi nhắc mỗi người gìn giữ bản sắc",
+      "target_text": "공동체 안에서 아름다운 삶의 방식을 키워나가도록每个人에게 상기시키는 계기이다",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán giản thể '每个人' vào giữa câu tiếng Hàn (lặp lại ở blocks[16]).",
+      "suggestion": "Thay '每个人에게' thành '모든 사람에게' hoặc '각자에게'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks",
+      "vi_text": "Bài viết của chuyên mục Đời sống Văn hoá",
+      "target_text": "blocks has 22 items vs 23 in vi (missing vi.blocks[4] category tagline)",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks thiếu dòng chú thích chuyên mục vi.blocks[4] nên có 22 phần tử so với 23 của vi.",
+      "suggestion": "Bổ sung bản dịch cho vi.blocks[4] vào sau blocks[3] nếu cần khớp cấu trúc."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks",
+      "vi_text": "23 blocks",
+      "target_text": "blocks has 24 items vs 23 in vi (added fallback notice at blocks[5])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks có thêm thông báo chưa có bản dịch đầy đủ ở blocks[5] nên có 24 phần tử so với 23 của vi.",
+      "suggestion": "Dịch đầy đủ bài viết và gỡ thông báo fallback ở blocks[5]."
+    },
+    {
+      "locale": "de",
+      "field": "blocks",
+      "vi_text": "23 blocks",
+      "target_text": "blocks has 24 items vs 23 in vi (added fallback notice at blocks[5])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks có thêm thông báo chưa có bản dịch đầy đủ ở blocks[5] nên có 24 phần tử so với 23 của vi.",
+      "suggestion": "Dịch đầy đủ bài viết và gỡ thông báo fallback ở blocks[5]."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "23 blocks",
+      "target_text": "blocks has 24 items vs 23 in vi (added fallback notice at blocks[5])",
+      "severity": "LOW",
+      "error_type": "array_mismatch",
+      "reason": "blocks có thêm thông báo chưa có bản dịch đầy đủ ở blocks[5] nên có 24 phần tử so với 23 của vi.",
+      "suggestion": "Dịch đầy đủ bài viết và gỡ thông báo fallback ở blocks[5]."
+    }
+  ],
+  "van-hoa__nghe-an__bao-tang-nghe-an": [
+    {
+      "locale": "ja",
+      "field": "headings[11]",
+      "vi_text": "Đền Yên Duệ",
+      "target_text": "イエンズエ寺",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Đền' (miếu/đền thờ) bị dịch nhầm thành '寺' (chùa Phật giáo), không nhất quán với '祠'/'廟' ở các đền khác (lặp lại ở blocks[22]).",
+      "suggestion": "Sửa 'イエンズエ寺' thành 'イエンズエ廟' hoặc 'イエンズエ祠'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "thuộc phường Thành Vinh, tỉnh Nghệ An",
+      "target_text": "응에안성 타인빈坊 다오떤 거리 7번지와 10번지에",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn ('타인빈坊').",
+      "suggestion": "Sửa thành '타인빈 프엉(phường)' hoặc '타인빈 동'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[13]",
+      "vi_text": "Đền Ông Hoàng Mười",
+      "target_text": "오황무이 사당",
+      "severity": "LOW",
+      "error_type": "transliteration_error",
+      "reason": "'Ông' bị phiên âm thiếu phụ âm cuối thành '오' (lặp lại ở blocks[24]).",
+      "suggestion": "Sửa thành '옹 호앙 므어이 사당' hoặc '옹황무이 사당'."
+    },
+    {
+      "locale": "fr",
+      "field": "headings[8]",
+      "vi_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "3 địa danh đầu trong mục 'Lieux à proximité' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Temple/Pagode) (lặp lại ở blocks[19..21]).",
+      "suggestion": "Dịch thống nhất thành 'Pagode Diệc', 'Temple Hồng Sơn', 'Pagode Cần Linh'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "Tiền thân là Bảo tàng Nghệ An",
+      "target_text": "Es ist der ehemalige Museum von Nghệ An",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai giống danh từ tiếng Đức: 'Museum' là giống trung (das Museum), không dùng 'der ehemalige Museum'.",
+      "suggestion": "Sửa thành 'Es ist das ehemalige Museum von Nghệ An'."
+    },
+    {
+      "locale": "de",
+      "field": "headings[8]",
+      "vi_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "3 địa danh đầu trong 'Orte in der Nähe' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Tempel/Pagode) (lặp lại ở blocks[19..21]).",
+      "suggestion": "Dịch thống nhất thành 'Pagode Diệc', 'Hồng-Sơn-Tempel', 'Pagode Cần Linh'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[8]",
+      "vi_text": "Dao găm chuôi hình rắn ngậm chân voi",
+      "target_text": "también cuenta con el Daga con mango en forma de serpiente",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai giống danh từ tiếng Tây Ban Nha: 'Daga' là giống cái (la Daga), không dùng 'el Daga'.",
+      "suggestion": "Sửa thành 'la Daga con mango en forma de serpiente'."
+    },
+    {
+      "locale": "es",
+      "field": "headings[8]",
+      "vi_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "3 địa danh đầu trong 'Lugares cercanos' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Templo/Pagoda) (lặp lại ở blocks[19..21]).",
+      "suggestion": "Dịch thống nhất thành 'Pagoda Diệc', 'Templo Hồng Sơn', 'Pagoda Cần Linh'."
+    }
+  ],
+  "van-hoa__nghe-an__chua-can-linh": [
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "trong thời kỳ Xô viết Nghệ Tĩnh",
+      "target_text": "during the Xô viết Nghệ Tĩnh period",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Cụm từ 'Xô viết Nghệ Tĩnh' bị sót nguyên tiếng Việt chưa dịch sang tiếng Anh.",
+      "suggestion": "during the Nghe Tinh Soviets period"
+    },
+    {
+      "locale": "en",
+      "field": "blocks[15]",
+      "vi_text": "khu vực trận địa pháo",
+      "target_text": "a artillery battlefield area",
+      "severity": "LOW",
+      "error_type": "grammar",
+      "reason": "Sai mạo từ 'a' trước nguyên âm 'artillery'.",
+      "suggestion": "an artillery position area"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+      "target_text": "Nghệ An博物館, Hồng Sơn祠, Diệc寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán/Nhật ở các địa danh gần đây.",
+      "suggestion": "ゲアン博物館, ホンソン祠, ディエック寺"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "tọa lạc tại phường Thành Vinh, tỉnh Nghệ An",
+      "target_text": "응에안성 타인빈坊에 위치해 있습니다.",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Lẫn chữ Hán '坊' trực tiếp vào giữa câu tiếng Hàn.",
+      "suggestion": "응에안성 타인빈동(방)에 위치해 있습니다."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5], blocks[8]",
+      "vi_text": "dân gian quen gọi là Chùa Sư Nữ",
+      "target_text": "민간에서 흔히 스님니 사원(Chùa Sư Nữ)으로 불리며",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Chùa Sư Nữ' bị dịch sai/lủng củng thành '스님니 사원' thay vì '비구니 사원'.",
+      "suggestion": "비구니 사원(Chùa Sư Nữ)"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+      "target_text": "Nghệ An 박물관, Hồng Sơn 사당, Diệc 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở các địa danh gần đây.",
+      "suggestion": "응에안 박물관, 홍선 사당, 디엑 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Diệc",
+      "target_text": "Nghệ An博物馆, Hồng Sơn庙, Diệc寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở các địa danh gần đây.",
+      "suggestion": "乂安博物馆, 鸿山庙, 掖寺"
+    }
+  ],
+  "van-hoa__nghe-an__chua-dai-tue": [
+    {
+      "locale": "en",
+      "field": "blocks[12]",
+      "vi_text": "hệ thống tượng gỗ dâu nguyên khối lớn nhất",
+      "target_text": "the largest monolithic jackfruit wood statue system",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít).",
+      "suggestion": "the largest monolithic mulberry wood statue system"
+    },
+    {
+      "locale": "en",
+      "field": "headings[2], blocks[4]",
+      "vi_text": "Thờ Phật Bà Đại Tuệ",
+      "target_text": "Worshipping Phật Bà Đại Tuệ",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót cụm danh từ tiếng Việt 'Phật Bà' trong tiêu đề tiếng Anh.",
+      "suggestion": "Worshipping Goddess Buddha Đại Tuệ"
+    },
+    {
+      "locale": "en",
+      "field": "blocks[11]",
+      "vi_text": "Quần thể chùa gồm Chùa Trình, Chùa Hạ, Chùa Trung và Chùa Thượng",
+      "target_text": "The pagoda complex includes Chùa Trình, Chùa Hạ, Chùa Trung, and Chùa Thượng",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Các danh từ chung 'Chùa' trong tên các hạng mục chưa được dịch sang 'Pagoda'.",
+      "suggestion": "Trình Pagoda, Hạ Pagoda, Trung Pagoda, and Thượng Pagoda"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "trước khi tiến quân ra Thăng Long đánh quân Thanh",
+      "target_text": "タインホアを攻める前に",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Sai nghiêm trọng về lịch sử/địa danh: dịch 'tiến quân ra Thăng Long đánh quân Thanh' thành 'tấn công Thanh Hóa' (タインホアを攻める).",
+      "suggestion": "タンロンへ進軍して清軍を討つ前に"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9..10], blocks[18..19]",
+      "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+      "target_text": "Hà寺, Sen Quê Bác村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+      "suggestion": "ハー寺, ランセン（ホーおじさんの故郷）村"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9..10], blocks[18..19]",
+      "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+      "target_text": "Hà 사찰, Sen Quê Bác 마을",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+      "suggestion": "하 사원, 호찌민 주석 고향 센 마을"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[11]",
+      "vi_text": "Quần thể chùa gồm Chùa Trình, Chùa Hạ, Chùa Trung và Chùa Thượng",
+      "target_text": "寺庙建筑群包括下寺、中寺和上寺，沿山腰石阶依次相连。",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Bỏ sót 'Chùa Trình' trong danh sách 4 ngôi chùa của quần thể.",
+      "suggestion": "寺庙建筑群包括呈寺、下寺、中寺和上寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9..10], blocks[18..19]",
+      "vi_text": "Chùa Hà, Làng Sen Quê Bác",
+      "target_text": "Hà寺, Sen Quê Bác村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+      "suggestion": "河寺, 莲村（胡伯伯故乡）"
+    },
+    {
+      "locale": "fr",
+      "field": "headings[2], blocks[4]",
+      "vi_text": "Ngôi Cổ Tự Thờ Phật Bà Đại Tuệ",
+      "target_text": "d'un ancien temple dédié à la Bouddha Đại Tuệ",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai giống ngữ pháp của danh từ 'Bouddha' (giống đực 'le Bouddha', không dùng 'la Bouddha').",
+      "suggestion": "dédié à la Bouddha Mère Đại Tuệ"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "Đức Phật Thích Ca Mâu Ni, Phật Di Lặc... đánh quân Thanh",
+      "target_text": "Buda Thích Ca Mâu Ni, al Buda Di Lặc... ejército Thanh",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót tên gọi tiếng Việt 'Thích Ca Mâu Ni', 'Di Lặc' và 'Thanh' (quân Thanh) trong câu tiếng Tây Ban Nha.",
+      "suggestion": "Buda Sakyamuni, al Buda Maitreya... ejército Qing"
+    }
+  ],
+  "van-hoa__nghe-an__chua-diec": [
+    {
+      "locale": "ja",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+      "target_text": "Nghệ An博物館, Hồng Sơn祠, Cần Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+      "suggestion": "ゲアン博物館, ホンソン祠, カンリン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "bản gốc Văn Chiêu hồn của Đại thi hào Nguyễn Du",
+      "target_text": "대시인 응우옌 주의 반혼문 원본",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai tên tác phẩm 'Văn Chiêu hồn' (招魂文) thành '반혼문' (Văn phản hồn / ghép sai từ).",
+      "suggestion": "대시인 응우옌 주의 초혼문(Văn Chiêu hồn) 원본"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+      "target_text": "Nghệ An 박물관, Hồng Sơn 사당, Cần Linh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+      "suggestion": "응에안 박물관, 홍선 사당, 껀린 사원"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Bảo tàng Nghệ An, Đền Hồng Sơn, Chùa Cần Linh",
+      "target_text": "Nghệ An博物馆, Hồng Sơn庙, Cần Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+      "suggestion": "乂安博物馆, 鸿山庙, 芹灵寺"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "cổng Tam quan và hai tấm bia đá",
+      "target_text": "das Tam-quan-Tor und zwei Steinsteine",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Lỗi từ vựng/đánh máy: 'hai tấm bia đá' bị dịch thành 'zwei Steinsteine' (hai cục đá-đá) thay vì 'zwei Steinstelen'.",
+      "suggestion": "das Tam-quan-Tor und zwei Steinstelen"
+    }
+  ],
+  "van-hoa__nghe-an__chua-duc-hau": [
+    {
+      "locale": "en",
+      "field": "blocks[12]",
+      "vi_text": "mái ngói mũi hài, “lưỡng long chầu nguyệt”",
+      "target_text": "the \"mũi hài\" tile roof and \"lưỡng long chầu nguyệt\"",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót thuật ngữ kiến trúc tiếng Việt trong ngoặc kép mà không có giải thích tiếng Anh.",
+      "suggestion": "the \"mũi hài\" (shoe-tip) tile roof and \"two dragons flanking the moon\" motif"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9,11], blocks[19,21]",
+      "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+      "target_text": "Hưng Khánh寺, Cần Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+      "suggestion": "フンカイン寺, カンリン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9,11], blocks[19,21]",
+      "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+      "target_text": "Hưng Khánh 사찰, Cần Linh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+      "suggestion": "흥카인 사원, 껀린 사원"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "tọa lạc tại khối Nghi Đức, phường Vinh Phú, tỉnh Nghệ An",
+      "target_text": "坐落于 乂安省荣富坊 Nghi Đức 街区",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Để sót tên địa danh tiếng Việt có dấu 'Nghi Đức' trong câu tiếng Trung.",
+      "suggestion": "坐落于乂安省荣富坊宜德街区"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9,11], blocks[19,21]",
+      "vi_text": "Chùa Hưng Khánh, Chùa Cần Linh",
+      "target_text": "Hưng Khánh寺, Cần Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+      "suggestion": "兴庆寺, 芹灵寺"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[8]",
+      "vi_text": "thờ Đức Tam Bảo, Phật Thích Ca, Phật Bà Quan Thế Âm, Thánh Mẫu Liễu Hạnh",
+      "target_text": "se venera Đức Tam Bảo, Buda Thích Ca, Buda Quan Thế Âm... Thánh Mẫu Liễu Hạnh",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót nhiều thuật ngữ tôn giáo tiếng Việt ('Đức Tam Bảo', 'Thích Ca', 'Quan Thế Âm', 'Thánh Mẫu') chưa dịch.",
+      "suggestion": "las Tres Joyas, Buda Sakyamuni, Bodhisattva Avalokiteshvara, la Santa Madre Liễu Hạnh"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[11]",
+      "vi_text": "Chính điện... lầu khánh... thất chuyên tu",
+      "target_text": "Chính điện... torre de khánh... thất chuyên tu",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót các từ tiếng Việt 'Chính điện' và 'thất chuyên tu' trong câu tiếng Tây Ban Nha.",
+      "suggestion": "salón principal... torre del khánh... celdas de práctica intensiva"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[12]",
+      "vi_text": "“lưỡng long chầu nguyệt”",
+      "target_text": "\"lưỡng long chầu nguyệt\"",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót cụm thuật ngữ kiến trúc tiếng Việt không được dịch hay chú thích.",
+      "suggestion": "\"dos dragones adorando la luna\""
+    }
+  ],
+  "van-hoa__nghe-an__chua-ha": [
+    {
+      "locale": "en",
+      "field": "blocks[18]",
+      "vi_text": "ba pho tượng Phật bằng gỗ dâu nguyên khối",
+      "target_text": "three Buddha statues made of solid jackfruit wood",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít).",
+      "suggestion": "three Buddha statues made of solid mulberry wood"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9..11], blocks[22..24]",
+      "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+      "target_text": "Sen Quê Bác村, Chung Sơn祠, Đại Tuệ寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Nhật/Hán ở mục địa điểm gần đây.",
+      "suggestion": "ランセン村, チュンソン祠, ダイ・トゥエ寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9..11], blocks[22..24]",
+      "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+      "target_text": "Sen Quê Bác 마을, Chung Sơn 사당, Đại Tuệ 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul ở mục địa điểm gần đây.",
+      "suggestion": "센 마을, 쭝선 사당, 대혜사"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9..11], blocks[22..24]",
+      "vi_text": "Làng Sen Quê Bác, Đền Chung Sơn, Chùa Đại Tuệ",
+      "target_text": "Sen Quê Bác村, Chung Sơn庙, Đại Tuệ寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục địa điểm gần đây.",
+      "suggestion": "莲村, 钟山祠, 大慧寺"
+    },
+    {
+      "locale": "fr",
+      "field": "headings[5], blocks[5..15]",
+      "vi_text": "Chùa Hà được phục hồi... tọa lạc tại... đã trở thành...",
+      "target_text": "Pagode Hà restauré... est situé... est devenu...",
+      "severity": "HIGH",
+      "error_type": "grammar",
+      "reason": "Sai giống ngữ pháp xuyên suốt bài: 'pagode' là danh từ giống cái trong tiếng Pháp nhưng lại chia toàn bộ động từ/tính từ ở giống đực (situé, restauré, reconstruit, devenu, associé, dégradé) và bỏ mạo từ 'La'.",
+      "suggestion": "La pagode Hà restaurée... est située... est devenue..."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[15]",
+      "vi_text": "Chùa Hà chính thức hạ móng xây dựng vào tháng 9/2019",
+      "target_text": "wurde Hà-Pagode im September 2019 offiziell gegründet",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai nghĩa: 'hạ móng xây dựng' (động thổ xây lại) bị dịch thành 'offiziell gegründet' (chính thức thành lập).",
+      "suggestion": "wurde im September 2019 offiziell mit dem Bau der Hà-Pagode begonnen"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[15]",
+      "vi_text": "lầu chuông, lầu trống",
+      "target_text": "el campanario, el tambor",
+      "severity": "MEDIUM",
+      "error_type": "omission",
+      "reason": "Dịch thiếu chữ 'lầu' trong 'lầu trống', thành 'el tambor' (cái trống) thay vì tháp trống.",
+      "suggestion": "el campanario, la torre del tambor"
+    }
+  ],
+  "van-hoa__nghe-an__chua-hung-khanh": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "khởi lập khoảng thế kỷ XVI – XVII tại huyện Hưng Nguyên, tỉnh Nghệ An.",
+      "target_text": "흥카인 사원(옌너우 사원)은 1617세기경 응에안성 흥응우옌현에 세워진 고찰이다.",
+      "severity": "MEDIUM",
+      "error_type": "typo_number",
+      "reason": "Thiếu dấu gạch nối/ngã giữa 16 và 17 khiến 'thế kỷ XVI – XVII' thành '1617세기경' (thế kỷ 1617).",
+      "suggestion": "Sửa '1617세기경' thành '16~17세기경'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "tọa lạc tại làng Yên Nậu, xã Hưng Nguyên Nam, tỉnh Nghệ An",
+      "target_text": "兴庆寺坐落于安耨村， 乂安省兴原南县 。",
+      "severity": "MEDIUM",
+      "error_type": "wrong_admin_unit",
+      "reason": "Dịch sai đơn vị hành chính: 'xã Hưng Nguyên Nam' bị dịch thành '兴原南县' (huyện).",
+      "suggestion": "Sửa '兴原南县' thành '兴原南乡' hoặc '兴原南社'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[11]",
+      "vi_text": "hệ thống khung vì kèo gỗ lim cổ",
+      "target_text": "el sistema de estructura de madera de caoba antigua",
+      "severity": "LOW",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai tên loại gỗ: 'gỗ lim' (ironwood) bị dịch thành 'caoba' (gỗ gụ/mahogany).",
+      "suggestion": "Sửa 'madera de caoba' thành 'madera de hierro (lim)'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[12]",
+      "vi_text": "đại hồng chung bằng đồng với đặc điểm ba vành, bốn vũ",
+      "target_text": "三環四宇、龍の形をした鐘の把手を持つ銅製の大洪鐘",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term",
+      "reason": "'bốn vũ' (4 núm chuông, Hán-Việt: 四乳) bị dịch nhầm thành '四宇' (bốn mái hiên).",
+      "suggestion": "Sửa '四宇' thành '四乳'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[12]",
+      "vi_text": "đại hồng chung bằng đồng với đặc điểm ba vành, bốn vũ",
+      "target_text": "삼환(三環), 사우(四禹), 용 머리 모양의 종걸이를 특징으로 하는 청동 대홍종",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term",
+      "reason": "'bốn vũ' (4 núm chuông) bị phiên âm Hán tự sai thành '사우(四禹)' (Vua Vũ).",
+      "suggestion": "Sửa '사우(四禹)' thành '사유(四乳)' hoặc '4개의 유두(종 유두)'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[12]",
+      "vi_text": "đại hồng chung bằng đồng với đặc điểm ba vành, bốn vũ",
+      "target_text": "une grande cloche de bronze avec trois anneaux, quatre ailes, une anse en forme de dragon",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term",
+      "reason": "'bốn vũ' (4 núm chuông) bị dịch nhầm nghĩa 'vũ' (cánh) thành 'quatre ailes' (4 cánh).",
+      "suggestion": "Sửa 'quatre ailes' thành 'quatre mamelons' hoặc 'quatre bosses'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[12]",
+      "vi_text": "đại hồng chung bằng đồng với đặc điểm ba vành, bốn vũ",
+      "target_text": "eine große Bronzeglocke mit drei Ringen, vier Flügeln, einem Drachengriff",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term",
+      "reason": "'bốn vũ' (4 núm chuông) bị dịch nhầm thành 'vier Flügeln' (4 cánh).",
+      "suggestion": "Sửa 'vier Flügeln' thành 'vier Buckeln' hoặc 'vier Zierbuckeln'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[12]",
+      "vi_text": "đại hồng chung bằng đồng với đặc điểm ba vành, bốn vũ",
+      "target_text": "una gran campana de bronce con características de tres anillos, cuatro pétalos, asa de campana en forma de dragón",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term",
+      "reason": "'bốn vũ' (4 núm chuông) bị dịch nhầm thành 'cuatro pétalos' (4 cánh hoa).",
+      "suggestion": "Sửa 'cuatro pétalos' thành 'cuatro protuberancias' hoặc 'cuatro tetones'."
+    }
+  ],
+  "van-hoa__nghe-an__chua-lam-son": [
+    {
+      "locale": "de",
+      "field": "blocks[11]",
+      "vi_text": "Các hạng mục chính sử dụng chủ yếu gỗ lim và gỗ sến nhập khẩu từ châu Phi",
+      "target_text": "Die Hauptbauwerke verwenden überwiegend Limettenholz und aus Afrika importiertes Sến-Holz",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'gỗ lim' (ironwood) bị dịch sai thành 'Limettenholz' (gỗ cây chanh/đoạn).",
+      "suggestion": "Sửa 'Limettenholz' thành 'Lim-Holz (Eisenholz)'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[14]",
+      "vi_text": "tượng Bồ Đề Đạt Ma bằng gỗ nu nghiến nguyên khối.",
+      "target_text": "특히 너구리목 괴목으로 만든 보리달마상이 돋보입니다.",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'gỗ nu nghiến' bị dịch sai hoàn toàn thành '너구리목' (gỗ con lửng/chó gấu trúc).",
+      "suggestion": "Sửa '너구리목 괴목' thành '응이엔(nghiến) 나무 혹목(느티/단목류)'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[12]",
+      "vi_text": "Đền thờ Hồng Hưng Dật",
+      "target_text": "호흥주옌 사당",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun",
+      "reason": "Phiên âm sai tên nhân vật lịch sử Hồ Hưng Dật ('Dật' thành '주옌' giống Duyên).",
+      "suggestion": "Sửa '호흥주옌 사당' thành '호흥쟛 사당' hoặc '호흥일 사당'."
+    }
+  ],
+  "van-hoa__nghe-an__chua-linh-son-nghe-an": [
+    {
+      "locale": "zh",
+      "field": "headings[3]",
+      "vi_text": "Chùa Linh Sơn nằm trong không gian văn hóa tâm linh Đền Cuông",
+      "target_text": "灵山寺位于公祠精神文化空间内",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun",
+      "reason": "Dịch sai tên riêng 'Đền Cuông' thành '公祠' (Công từ), làm mất tên địa danh (lặp lại ở blocks[15], blocks[17]).",
+      "suggestion": "Sửa '公祠' thành 'Cuông庙' hoặc '光祠' cho đồng nhất."
+    },
+    {
+      "locale": "es",
+      "field": "headings[3]",
+      "vi_text": "Chùa Linh Sơn nằm trong không gian văn hóa tâm linh Đền Cuông",
+      "target_text": "La Pagoda Linh Sơn se encuentra en el espacio cultural y espiritual del Templo Đền Cương",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun",
+      "reason": "Viết sai chính tả tên riêng 'Đền Cuông' thành 'Đền Cương' (lặp lại ở blocks[15], blocks[17]).",
+      "suggestion": "Sửa 'Đền Cương' thành 'Đền Cuông'."
+    },
+    {
+      "locale": "es",
+      "field": "headings[5]",
+      "vi_text": "Không gian thanh tịnh giữa núi rừng Mộ Dạ",
+      "target_text": "Espacio sereno entre las montañas y bosques de Mô Đá",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun",
+      "reason": "Viết sai dấu tên địa danh núi 'Mộ Dạ' thành 'Mô Đá' (lặp lại ở blocks[5], [7], [13], [15]).",
+      "suggestion": "Sửa 'Mô Đá' thành 'Mộ Dạ'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[17]",
+      "vi_text": "tạo thêm một điểm dừng chân cho du khách khi khám phá vùng đất An Châu.",
+      "target_text": "안쩌우 땅을 탐방할 때 관광객을 위한 또 하나의 들러리 장소를 만들어냅니다.",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'điểm dừng chân' bị dịch nhầm thành '들러리 장소' ('들러리' nghĩa là phù dâu/người làm nền).",
+      "suggestion": "Sửa '들러리 장소' thành '경유지' hoặc '쉬어가는 장소'."
+    }
+  ],
+  "van-hoa__nghe-an__chua-lo-son": [
+    {
+      "locale": "fr",
+      "field": "description",
+      "vi_text": "Chùa Lô Sơn là ngôi chùa cổ linh thiêng tại thị xã Cửa Lò",
+      "target_text": "Le pagode Lô Sơn est un ancien pagode sacré situé dans la ville de Cửa Lò",
+      "severity": "MEDIUM",
+      "error_type": "grammar",
+      "reason": "Sai giống ngữ pháp tiếng Pháp: 'pagode' là danh từ giống cái nhưng bị dùng giống đực xuyên suốt bài (le/du/un ancien).",
+      "suggestion": "Sửa 'Le pagode / un ancien pagode / du pagode' thành 'La pagode / une ancienne pagode / de la pagode' toàn bài."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[13]",
+      "vi_text": "cây đại hơn 420 năm tuổi, cây mít hơn 360 năm tuổi và cây nhãn hơn 260 năm tuổi",
+      "target_text": "수령 420년 이상의 대수, 360년 이상의 미수, 260년 이상의 용안수가 있어",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'cây mít' bị ghép âm Hán-Hàn vô nghĩa thành '미수'.",
+      "suggestion": "Sửa '미수' thành '잭프루트 나무'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[13]",
+      "vi_text": "cây đại hơn 420 năm tuổi",
+      "target_text": "note a đại tree over 420 years old",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Để sót từ tiếng Việt 'đại' (hoa đại/frangipani) giữa câu tiếng Anh.",
+      "suggestion": "Sửa 'đại tree' thành 'frangipani tree'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[13]",
+      "vi_text": "cây đại hơn 420 năm tuổi",
+      "target_text": "mentionnent un arbre đại de plus de 420 ans",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Để sót từ tiếng Việt 'đại' giữa câu tiếng Pháp.",
+      "suggestion": "Sửa 'un arbre đại' thành 'un frangipanier'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[13]",
+      "vi_text": "cây đại hơn 420 năm tuổi",
+      "target_text": "ein über 420 Jahre alter đại-Baum",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Để sót từ tiếng Việt 'đại' giữa câu tiếng Đức.",
+      "suggestion": "Sửa 'đại-Baum' thành 'Frangipani-Baum'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[13]",
+      "vi_text": "cây đại hơn 420 năm tuổi",
+      "target_text": "registran un árbol đại de más de 420 años",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Để sót từ tiếng Việt 'đại' giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Sửa 'un árbol đại' thành 'un árbol de frangipani'."
+    }
+  ],
+  "van-hoa__nghe-an__chua-trang-an": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Tràng An thuộc * phường Quỳnh Mai *, tỉnh Nghệ An.",
+      "target_text": "쭈아 짱안은 응에안성 * 꾸인마이坊 *에 속해 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Từ 'phường' bị dịch thành chữ Hán '坊' trộn lẫn trong câu tiếng Hàn.",
+      "suggestion": "Sửa '꾸인마이坊' thành '꾸인마이동' hoặc '꾸인마이 프엉'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[14]",
+      "vi_text": "...giúp mỗi người có thêm khoảng thời gian tĩnh tâm và hướng về những giá trị tốt đẹp.",
+      "target_text": "...차분한 느낌을 만들어내어每个人이 잠시 마음을 가라앉히고 좋은 가치를 향해 나아갈 시간을 갖게 합니다.",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Chữ Hán giản thể '每个人' (mỗi người) bị lẫn trực tiếp vào giữa câu tiếng Hàn.",
+      "suggestion": "Thay '每个人이' bằng '각자가' hoặc '모든 사람이'."
+    }
+  ],
+  "van-hoa__nghe-an__den-con": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Đền Cờn nằm tại phường Quỳnh Mai, tỉnh Nghệ An...",
+      "target_text": "던 껀 사원은 응에안성 꾸인마이坊에 위치하며...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Từ 'phường' bị dịch thành chữ Hán '坊' trộn lẫn trong câu tiếng Hàn.",
+      "suggestion": "Sửa '꾸인마이坊' thành '꾸인마이동' hoặc '꾸인마이 프엉'."
+    },
+    {
+      "locale": "de",
+      "field": "headings[2], headings[3], headings[5], blocks[4], blocks[7], blocks[15]",
+      "vi_text": "Tín ngưỡng thờ Tứ vị Thánh Nương bên cửa biển",
+      "target_text": "Der Glaube an die Vier Heiligen Damen an der Meerenge",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Cửa biển' (cửa sông đổ ra biển/hải khẩu) bị dịch sai nghĩa thành 'Meerenge' (eo biển).",
+      "suggestion": "Thay 'Meerenge' bằng 'Meeresmündung' hoặc 'Flussmündung'."
+    }
+  ],
+  "van-hoa__nghe-an__den-cuong": [
+    {
+      "locale": "ja",
+      "field": "blocks[7], blocks[13]",
+      "vi_text": "Khi đến khu vực núi Mộ Dạ, sát biển Cửa Hiền ngày nay...",
+      "target_text": "現在の門海口に近いモダ山の地域に到着したとき...",
+      "severity": "HIGH",
+      "error_type": "wrong_place_name",
+      "reason": "Địa danh 'Cửa Hiền' bị dịch sai thành '門海口', làm mất hoàn toàn tên riêng 'Hiền'.",
+      "suggestion": "Sửa '門海口' thành 'クアヒエン' hoặc 'ヒエン海口'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[5], blocks[7], blocks[14]",
+      "vi_text": "...những năm tháng cuối cùng của nhà nước Âu Lạc...",
+      "target_text": "この寺は、瓯雒国の最後の年月に関する伝説と...",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Dùng chữ Hán giản thể '瓯' thay vì chữ Kanji Nhật '甌' hoặc katakana cho 'Âu Lạc'.",
+      "suggestion": "Sửa '瓯雒' thành '甌雒' hoặc 'アウラック'."
+    }
+  ],
+  "van-hoa__nghe-an__den-dien-co": [
+    {
+      "locale": "ja",
+      "field": "blocks[8], blocks[11]",
+      "vi_text": "Đền cũng phối thờ Thái sư Cương Quốc công Nguyễn Xí...",
+      "target_text": "祠はまた、太師剛国公阮廌、阮式万...",
+      "severity": "HIGH",
+      "error_type": "wrong_person_name",
+      "reason": "Tên nhân vật lịch sử 'Nguyễn Xí' bị dịch nhầm sang chữ Hán của Nguyễn Trãi ('阮廌').",
+      "suggestion": "Sửa '阮廌' thành '阮熾' hoặc phiên âm 'グエン・シー'."
+    },
+    {
+      "locale": "ja",
+      "field": "description, blocks[5], blocks[11], blocks[21]",
+      "vi_text": "...khởi dựng thời Lê Trung Hưng...",
+      "target_text": "...黎中兴期に創建された歴史的・文化的・精神的遺跡です。",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Dùng chữ Hán giản thể '兴' trong '黎中兴期' thay vì chữ Kanji Nhật '興'.",
+      "suggestion": "Sửa '黎中兴' thành '黎中興'."
+    }
   ]
 }
