@@ -559,7 +559,7 @@ class GeminiAuditorClient:
                         contents=user_content,
                         config=types.GenerateContentConfig(
                             system_instruction=system_instruction,
-                            temperature=0.1,
+                            temperature=0.0,
                             max_output_tokens=self.max_output_tokens,
                             response_mime_type="application/json",
                             response_schema=schema,
@@ -870,21 +870,27 @@ def flatten_i18n(obj: Any, prefix: str = "") -> dict[str, str]:
     return out
 
 
+PLACEHOLDER_RE = re.compile(r"\{[a-zA-Z0-9_]+\}")
+
+
 def audit_i18n_section(
     section: str,
     vi_flat: dict[str, str],
     target_flats: dict[str, dict[str, str]],
     target_locales: list[str],
     auditor: GeminiAuditorClient,
+    i18n_chunk_size: int = 50,
 ) -> dict[str, Any]:
     all_issues: list[dict[str, str]] = []
     translations_payload: dict[str, dict[str, str]] = {loc: {} for loc in target_locales}
 
     for key, vi_val in vi_flat.items():
         vi_norm = normalize_text(vi_val)
+        vi_ph = sorted(PLACEHOLDER_RE.findall(vi_norm))
         for loc in target_locales:
             t_val = target_flats.get(loc, {}).get(key)
-            if t_val is None or not normalize_text(t_val):
+            t_norm = normalize_text(t_val or "")
+            if t_val is None or not t_norm:
                 all_issues.append(
                     {
                         "locale": loc,
@@ -897,18 +903,57 @@ def audit_i18n_section(
                         "suggestion": f"Bổ sung bản dịch UI sang {LOCALE_NAMES.get(loc, loc)}.",
                     }
                 )
+                continue
+
+            t_ph = sorted(PLACEHOLDER_RE.findall(t_norm))
+            if vi_ph != t_ph:
+                all_issues.append(
+                    {
+                        "locale": loc,
+                        "field": key,
+                        "vi_text": vi_norm,
+                        "target_text": t_norm,
+                        "severity": "CRITICAL",
+                        "error_type": "truncated_or_broken",
+                        "reason": f"Sai/thiếu biến placeholder ({vi_ph} -> {t_ph}).",
+                        "suggestion": f"Giữ nguyên biến {', '.join(vi_ph)} trong bản dịch {loc.upper()}.",
+                    }
+                )
+            elif len(VI_STRICT_RE.findall(t_norm)) >= 2:
+                all_issues.append(
+                    {
+                        "locale": loc,
+                        "field": key,
+                        "vi_text": vi_norm,
+                        "target_text": t_norm,
+                        "severity": "CRITICAL",
+                        "error_type": "untranslated",
+                        "reason": f"Còn sót ký tự tiếng Việt chưa dịch ở key `{key}`.",
+                        "suggestion": f"Dịch hoàn toàn sang {LOCALE_NAMES.get(loc, loc)}.",
+                    }
+                )
             else:
-                translations_payload[loc][key] = normalize_text(t_val)
+                translations_payload[loc][key] = t_norm
 
     active_locs = [loc for loc in target_locales if translations_payload.get(loc)]
     used_model = "rule-only (0 API call)"
     if active_locs and vi_flat:
-        payload = {
-            "source_vi": {k: normalize_text(v) for k, v in vi_flat.items()},
-            "translations": {loc: translations_payload[loc] for loc in active_locs},
-        }
-        res, used_model = auditor.audit_i18n_multilingual(section, payload, active_locs)
-        all_issues.extend(res.get("issues", []))
+        keys_list = list(vi_flat.keys())
+        for start in range(0, len(keys_list), i18n_chunk_size):
+            batch_keys = keys_list[start : start + i18n_chunk_size]
+            batch_trans = {
+                loc: {k: translations_payload[loc][k] for k in batch_keys if k in translations_payload[loc]}
+                for loc in active_locs
+            }
+            batch_locs = [loc for loc in active_locs if batch_trans.get(loc)]
+            if not batch_locs:
+                continue
+            payload = {
+                "source_vi": {k: normalize_text(vi_flat[k]) for k in batch_keys},
+                "translations": {loc: batch_trans[loc] for loc in batch_locs},
+            }
+            res, used_model = auditor.audit_i18n_multilingual(section, payload, batch_locs)
+            all_issues.extend(res.get("issues", []))
 
     formatted_issues: list[dict[str, str]] = []
     seen_keys: set[tuple[str, str, str]] = set()
