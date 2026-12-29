@@ -1,0 +1,133 @@
+{
+  "route": "/hoc-tieng-viet",
+  "locales": {
+    "vi": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/vi/hoc-tieng-viet",
+      "status": "ok",
+      "title": "Học tiếng Việt | Deep Culture",
+      "description": "Học tiếng Việt cùng Tiếng Việt TV: luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "en": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/en/hoc-tieng-viet",
+      "status": "ok",
+      "title": "Learn Vietnamese | Deep Culture",
+      "description": "Learn Vietnamese with Tieng Viet TV: practice pronunciation and converse with AI through everyday Vietnamese life scenarios.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "ja": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/ja/hoc-tieng-viet",
+      "status": "ok",
+      "title": "ベトナム語を学ぶ | Deep Culture",
+      "description": "Tieng Viet TVでベトナム語を学びましょう。ベトナムの日常シーンを通して発音を練習し、AIと会話できます。",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "ko": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/ko/hoc-tieng-viet",
+      "status": "ok",
+      "title": "베트남어 배우기 | Deep Culture",
+      "description": "Tieng Viet TV와 함께 베트남어를 배우세요. 베트남 일상 속 친숙한 상황으로 발음을 연습하고 AI와 대화할 수 있습니다.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "zh": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/zh/hoc-tieng-viet",
+      "status": "ok",
+      "title": "学习越南语 | Deep Culture",
+      "description": "与 Tieng Viet TV 一起学习越南语：通过贴近越南日常生活的场景练习发音并与 AI 对话。",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "fr": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/fr/hoc-tieng-viet",
+      "status": "ok",
+      "title": "Apprendre le vietnamien | Deep Culture",
+      "description": "Apprenez le vietnamien avec Tieng Viet TV : entraînez votre prononciation et discutez avec l'IA dans des situations quotidiennes de la vie vietnamienne.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "de": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/de/hoc-tieng-viet",
+      "status": "ok",
+      "title": "Vietnamesisch lernen | Deep Culture",
+      "description": "Lernen Sie Vietnamesisch mit Tieng Viet TV: Üben Sie die Aussprache und sprechen Sie mit KI in vertrauten Alltagssituationen aus Vietnam.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "es": {
+      "route": "/hoc-tieng-viet",
+      "url": "https://v3-deepculture.vercel.app/es/hoc-tieng-viet",
+      "status": "ok",
+      "title": "Aprender vietnamita | Deep Culture",
+      "description": "Aprende vietnamita con Tieng Viet TV: practica la pronunciación y conversa con IA en situaciones cotidianas de la vida vietnamita.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    }
+  }
+}

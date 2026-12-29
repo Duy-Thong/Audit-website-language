@@ -219,10 +219,13 @@ def sync_repo(
     github_token: str = "",
     sparse: bool = True,
 ) -> Path:
-    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout data/articles/by-slug và reports_root)."""
+    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout i18n, functional, articles và reports_root)."""
     auth_url = build_github_auth_url(repo_url, github_token)
     secrets = [github_token] if github_token else []
     clean_root = reports_root.strip("/")
+    sparse_dirs = ["data/i18n", "data/functional/by-slug", "data/articles/by-slug"]
+    if clean_root:
+        sparse_dirs.append(clean_root)
 
     if not (repo_dir / ".git").exists():
         repo_dir.parent.mkdir(parents=True, exist_ok=True)
@@ -242,23 +245,19 @@ def sync_repo(
                 ],
                 secrets=secrets,
             )
-            sparse_dirs = ["data/articles/by-slug"]
-            if clean_root:
-                sparse_dirs.append(clean_root)
             run_cmd(["git", "sparse-checkout", "set", *sparse_dirs], cwd=repo_dir)
         else:
             run_cmd(["git", "clone", "--depth", "1", "--branch", branch, auth_url, str(repo_dir)], secrets=secrets)
         # Xóa token khỏi .git/config để không lưu plaintext trên đĩa
         run_cmd(["git", "remote", "set-url", "origin", repo_url], cwd=repo_dir)
     else:
-        if sparse and clean_root:
-            run_cmd(["git", "sparse-checkout", "add", clean_root], cwd=repo_dir, check=False, capture=True)
+        if sparse:
+            run_cmd(["git", "sparse-checkout", "add", *sparse_dirs], cwd=repo_dir, check=False, capture=True)
         run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets)
 
-    by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
-    if not by_slug_dir.exists():
-        raise FileNotFoundError(f"Không tìm thấy thư mục {by_slug_dir} sau khi pull repo.")
-    return by_slug_dir
+    if not (repo_dir / "data").exists():
+        raise FileNotFoundError(f"Không tìm thấy thư mục {repo_dir / 'data'} sau khi pull repo.")
+    return repo_dir
 
 
 def resolve_run_output_dir(
@@ -804,38 +803,218 @@ def render_article_markdown(report: dict[str, Any], target_locales: list[str]) -
     return "\n".join(lines)
 
 
+def flatten_i18n(obj: Any, prefix: str = "") -> dict[str, str]:
+    out: dict[str, str] = {}
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            out.update(flatten_i18n(v, f"{prefix}.{k}" if prefix else str(k)))
+    else:
+        out[prefix] = "" if obj is None else str(obj)
+    return out
+
+
+def audit_i18n_section(
+    section: str,
+    vi_flat: dict[str, str],
+    target_flats: dict[str, dict[str, str]],
+    target_locales: list[str],
+    ollama_url: str,
+    model: str,
+    num_ctx: int,
+    timeout: int,
+    i18n_chunk_size: int = 25,
+) -> dict[str, Any]:
+    all_issues: list[dict[str, str]] = []
+    per_locale_summary: dict[str, dict[str, Any]] = {}
+
+    for loc in target_locales:
+        loc_issues: list[dict[str, str]] = []
+        pairs: list[dict[str, str]] = []
+        tgt_map = target_flats.get(loc, {})
+        for key, vi_val in vi_flat.items():
+            vi_norm = normalize_text(vi_val)
+            t_val = tgt_map.get(key)
+            if t_val is None or not normalize_text(t_val):
+                loc_issues.append(
+                    {
+                        "field": key,
+                        "vi_text": vi_norm,
+                        "target_text": "(Thiếu key / trống)",
+                        "severity": "CRITICAL",
+                        "error_type": "missing_content",
+                        "reason": f"Thiếu bản dịch UI cho key `{key}` ở ngôn ngữ {loc.upper()}.",
+                        "suggestion": f"Bổ sung bản dịch UI sang {LOCALE_NAMES.get(loc, loc)}.",
+                    }
+                )
+            else:
+                pairs.append({"field": key, "vi": vi_norm, "target": normalize_text(t_val)})
+
+        seen_keys: set[tuple[str, str]] = set()
+        for start in range(0, len(pairs), i18n_chunk_size):
+            chunk = {"mode": "pairs", "pairs": pairs[start : start + i18n_chunk_size]}
+            llm_res = call_ollama_audit(
+                ollama_url=ollama_url,
+                model=model,
+                locale=loc,
+                route=f"i18n:{section}",
+                chunk=chunk,
+                num_ctx=num_ctx,
+                timeout=timeout,
+            )
+            for iss in llm_res.get("issues", []):
+                fld = normalize_text(iss.get("field", ""))
+                tgt_txt = normalize_text(iss.get("target_text", ""))
+                dk = (fld, tgt_txt)
+                if dk in seen_keys:
+                    continue
+                seen_keys.add(dk)
+                loc_issues.append(iss)
+
+        counts = {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0}
+        for iss in loc_issues:
+            sev = iss.get("severity", "MEDIUM").upper()
+            if sev not in counts:
+                sev = "MEDIUM"
+            counts[sev] += 1
+            fld = normalize_text(iss.get("field", ""))
+            all_issues.append(
+                {
+                    "locale": loc,
+                    "field": fld,
+                    "vi_text": normalize_text(iss.get("vi_text", "")) or normalize_text(vi_flat.get(fld, "")),
+                    "target_text": normalize_text(iss.get("target_text", "")),
+                    "severity": sev,
+                    "error_type": iss.get("error_type", ""),
+                    "reason": iss.get("reason", ""),
+                    "suggestion": iss.get("suggestion", ""),
+                }
+            )
+
+        max_sev = "OK"
+        for sev in ("CRITICAL", "HIGH", "MEDIUM", "LOW"):
+            if counts[sev] > 0:
+                max_sev = sev
+                break
+        per_locale_summary[loc] = {
+            "counts": counts,
+            "total_issues": sum(counts.values()),
+            "max_severity": max_sev,
+        }
+
+    all_issues.sort(key=lambda x: (SEVERITY_RANK.get(x["severity"], 9), x["locale"], x["field"]))
+    return {
+        "section": section,
+        "key_count": len(vi_flat),
+        "model": model,
+        "audited_at": now_vn().strftime("%Y-%m-%d %H:%M:%S +07"),
+        "per_locale": per_locale_summary,
+        "issues": all_issues,
+    }
+
+
+def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> str:
+    sec = report["section"]
+    lines: list[str] = [
+        f"# Báo cáo Audit Giao diện UI (i18n): `{sec}`",
+        "",
+        f"- **Nhóm key**: `{sec}` (`{report['key_count']}` keys)",
+        f"- **Nguồn dữ liệu**: `data/i18n/<locale>.json`",
+        f"- **Model LLM**: `{report['model']}`",
+        f"- **Thời gian kiểm tra**: {report['audited_at']}",
+        f"- **Tổng số lỗi phát hiện**: `{len(report['issues'])}`",
+        "",
+        "## 1. Tổng quan theo ngôn ngữ",
+        "",
+        "| Ngôn ngữ | File i18n | Trạng thái | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi |",
+        "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
+    ]
+    for loc in target_locales:
+        info = report["per_locale"].get(loc, {})
+        c = info.get("counts", {})
+        badge = SEVERITY_BADGE.get(info.get("max_severity", "OK"), "🟢 OK")
+        lines.append(
+            f"| **{loc.upper()}** ({LOCALE_NAMES.get(loc, loc)}) | `data/i18n/{loc}.json` | {badge} | "
+            f"{c.get('CRITICAL', 0)} | {c.get('HIGH', 0)} | {c.get('MEDIUM', 0)} | {c.get('LOW', 0)} | "
+            f"**{info.get('total_issues', 0)}** |"
+        )
+
+    lines.extend(["", "## 2. Bảng chi tiết lỗi dịch UI cần sửa", ""])
+    if not report["issues"]:
+        lines.append("✅ Không phát hiện lỗi dịch UI đáng kể nào ở các ngôn ngữ đã kiểm tra.")
+    else:
+        lines.append(
+            "| Ngôn ngữ | Key i18n | Tiếng Việt (Gốc) | Bản dịch hiện tại | Mức độ sai | Loại lỗi | Lý do & Đề xuất sửa |"
+        )
+        lines.append("| :---: | :--- | :--- | :--- | :---: | :--- | :--- |")
+        for iss in report["issues"]:
+            badge = SEVERITY_BADGE.get(iss["severity"], iss["severity"])
+            fix_col = escape_md_cell(iss["reason"], 180)
+            if iss["suggestion"]:
+                fix_col += f" **→ Gợi ý:** {escape_md_cell(iss['suggestion'], 200)}"
+            lines.append(
+                f"| **{iss['locale'].upper()}** | `{escape_md_cell(iss['field'], 55)}` | "
+                f"{escape_md_cell(iss['vi_text'], 220)} | {escape_md_cell(iss['target_text'], 220)} | "
+                f"{badge} | `{iss['error_type']}` | {fix_col} |"
+            )
+
+    lines.append("")
+    return "\n".join(lines)
+
+
 def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], model: str) -> None:
+    cat_order = {"i18n": 0, "functional": 1, "articles": 2}
     index_rows.sort(
         key=lambda r: (
+            cat_order.get(r.get("category", "articles"), 9),
             -r["critical"],
             -r["high"],
             -r["total_issues"],
             r["route"],
         )
     )
+    counts_by_cat: dict[str, int] = {}
+    issues_by_cat: dict[str, int] = {}
+    for r in index_rows:
+        cat = r.get("category", "articles")
+        counts_by_cat[cat] = counts_by_cat.get(cat, 0) + 1
+        issues_by_cat[cat] = issues_by_cat.get(cat, 0) + r["total_issues"]
+
     lines = [
-        "# Tổng hợp Audit Đa ngôn ngữ theo từng bài viết (Local LLM)",
+        "# Tổng hợp Audit Đa ngôn ngữ Toàn Website (Local LLM)",
         "",
         f"- **Model**: `{model}`",
-        f"- **Cập nhật lúc**: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-        f"- **Số bài viết đã kiểm tra**: `{len(index_rows)}`",
+        f"- **Cập nhật lúc**: {now_vn().strftime('%Y-%m-%d %H:%M:%S +07')}",
+        f"- **Tổng số mục đã kiểm tra**: `{len(index_rows)}` "
+        f"(UI i18n: `{counts_by_cat.get('i18n', 0)}` nhóm / `{issues_by_cat.get('i18n', 0)}` lỗi | "
+        f"Trang chức năng: `{counts_by_cat.get('functional', 0)}` trang / `{issues_by_cat.get('functional', 0)}` lỗi | "
+        f"Bài viết: `{counts_by_cat.get('articles', 0)}` bài / `{issues_by_cat.get('articles', 0)}` lỗi)",
         "",
-        "| # | Route | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Báo cáo chi tiết |",
-        "| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |",
+        "| # | Loại | Route / Nhóm | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Báo cáo chi tiết |",
+        "| :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |",
     ]
     for i, r in enumerate(index_rows, start=1):
+        cat = r.get("category", "articles")
+        rel = r["md_name"]
         lines.append(
-            f"| {i} | `{r['route']}` | {escape_md_cell(r['title'], 70)} | "
+            f"| {i} | `{cat}` | `{r['route']}` | {escape_md_cell(r['title'], 60)} | "
             f"{r['critical']} | {r['high']} | {r['medium']} | {r['low']} | "
-            f"**{r['total_issues']}** | [{r['md_name']}](./{r['md_name']}) |"
+            f"**{r['total_issues']}** | [{rel}](./{rel}) |"
         )
     lines.append("")
     (output_dir / "INDEX.md").write_text("\n".join(lines), encoding="utf-8")
 
 
+def parse_scopes(scope_str: str) -> list[str]:
+    raw = [s.strip().lower() for s in scope_str.split(",") if s.strip()]
+    if not raw or "all" in raw:
+        return ["i18n", "functional", "articles"]
+    valid = [s for s in ("i18n", "functional", "articles") if s in raw]
+    return valid or ["i18n", "functional", "articles"]
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Pull repo Audit-website-language, dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md vào subfolder theo thời gian chạy và push thẳng lên GitHub."
+        description="Pull repo Audit-website-language, dùng local LLM (Ollama: Qwen/GLM) audit toàn site (i18n UI + 9 trang chức năng + 666 bài viết) và push thẳng lên GitHub."
     )
     parser.add_argument(
         "--repo-url",
@@ -881,10 +1060,15 @@ def parse_args() -> argparse.Namespace:
         ),
     )
     parser.add_argument(
+        "--scope",
+        default="all",
+        help="Phạm vi audit: `all` (mặc định: i18n + functional + articles) hoặc chọn riêng: `i18n`, `functional`, `articles`, `i18n,functional`.",
+    )
+    parser.add_argument(
         "--push-every",
         type=int,
         default=5,
-        help="Tự động commit & push lên GitHub sau mỗi N bài mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
+        help="Tự động commit & push lên GitHub sau mỗi N mục mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
     )
     parser.add_argument(
         "--no-push",
@@ -919,24 +1103,24 @@ def parse_args() -> argparse.Namespace:
         "--limit",
         type=int,
         default=0,
-        help="Giới hạn số bài viết chạy thử (0 = chạy toàn bộ).",
+        help="Giới hạn tổng số mục chạy thử (0 = chạy toàn bộ).",
     )
     parser.add_argument(
         "--start-from",
         type=int,
         default=0,
-        help="Bỏ qua N bài đầu tiên (hữu ích khi chia batch chạy nhiều phiên Colab).",
+        help="Bỏ qua N mục đầu tiên trong hàng đợi.",
     )
     parser.add_argument(
         "--route-filter",
         default="",
-        help="Chỉ chạy các bài viết có route chứa chuỗi này (vd: /ke-chuyen/bai-viet/ hoặc /van-hoa/ha-noi).",
+        help="Chỉ chạy các mục có route/nhóm chứa chuỗi này (vd: common, /chat, /van-hoa/ha-noi).",
     )
     parser.add_argument(
         "--max-blocks",
         type=int,
         default=0,
-        help="Số đoạn VI tối đa kiểm tra mỗi bài (0 = không giới hạn, mặc định).",
+        help="Số đoạn VI tối đa kiểm tra mỗi trang/bài (0 = không giới hạn, mặc định).",
     )
     parser.add_argument(
         "--chunk-size",
@@ -965,7 +1149,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Chạy lại và ghi đè cả những bài đã có file .md báo cáo.",
+        help="Chạy lại và ghi đè cả những mục đã có file .md báo cáo.",
     )
     return parser.parse_args()
 
@@ -982,6 +1166,7 @@ def main() -> int:
         return 1
 
     repo_dir = Path(args.repo_dir)
+    scopes = parse_scopes(args.scope)
 
     target_locales = [
         loc.strip().lower()
@@ -993,7 +1178,7 @@ def main() -> int:
     # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
     if not args.skip_pull:
         print("[1/3] Đang pull dữ liệu mới nhất từ GitHub...")
-        by_slug_dir = sync_repo(
+        sync_repo(
             repo_dir=repo_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
@@ -1001,11 +1186,9 @@ def main() -> int:
             github_token=github_token,
             sparse=True,
         )
-    else:
-        by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
-        if not by_slug_dir.exists():
-            print(f"Không tìm thấy {by_slug_dir}")
-            return 1
+    elif not (repo_dir / "data").exists():
+        print(f"Không tìm thấy {repo_dir / 'data'}")
+        return 1
 
     output_dir, run_id = resolve_run_output_dir(
         repo_dir=repo_dir,
@@ -1021,18 +1204,46 @@ def main() -> int:
     print(f"[2/3] Kiểm tra Ollama & model `{args.model}`...")
     check_ollama_ready(args.ollama_url, args.model)
 
-    slug_files = sorted(by_slug_dir.glob("*.json"))
+    # Xây dựng hàng đợi thống nhất: i18n -> functional -> articles
+    tasks: list[dict[str, Any]] = []
+    i18n_vi_data: dict[str, Any] = {}
+    i18n_tgt_data: dict[str, dict[str, Any]] = {}
+
+    if "i18n" in scopes:
+        i18n_dir = repo_dir / "data" / "i18n"
+        vi_i18n_path = i18n_dir / f"{SOURCE_LOCALE}.json"
+        if vi_i18n_path.exists():
+            i18n_vi_data = json.loads(vi_i18n_path.read_text(encoding="utf-8"))
+            for loc in target_locales:
+                lp = i18n_dir / f"{loc}.json"
+                i18n_tgt_data[loc] = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
+            for sec in i18n_vi_data.keys():
+                tasks.append({"category": "i18n", "key": sec, "rel_md": f"i18n/{sec}.md"})
+
+    if "functional" in scopes:
+        func_dir = repo_dir / "data" / "functional" / "by-slug"
+        if func_dir.exists():
+            for fp in sorted(func_dir.glob("*.json")):
+                tasks.append({"category": "functional", "path": fp, "key": fp.stem, "rel_md": f"functional/{fp.stem}.md"})
+
+    if "articles" in scopes:
+        art_dir = repo_dir / "data" / "articles" / "by-slug"
+        if art_dir.exists():
+            for fp in sorted(art_dir.glob("*.json")):
+                tasks.append({"category": "articles", "path": fp, "key": fp.stem, "rel_md": f"articles/{fp.stem}.md"})
+
     if args.route_filter:
         flt = args.route_filter.strip("/")
-        slug_files = [p for p in slug_files if flt.replace("/", "__") in p.name or flt in p.name]
+        flt_slug = flt.replace("/", "__")
+        tasks = [t for t in tasks if flt in t["key"] or flt_slug in t["key"] or flt in t["rel_md"]]
     if args.start_from > 0:
-        slug_files = slug_files[args.start_from :]
+        tasks = tasks[args.start_from :]
     if args.limit > 0:
-        slug_files = slug_files[: args.limit]
+        tasks = tasks[: args.limit]
 
     print(
-        f"[3/3] Đợt chạy: `{args.reports_root}/{run_id}` | {len(slug_files)} bài viết trên "
-        f"{len(target_locales)} ngôn ngữ | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
+        f"[3/3] Đợt chạy: `{args.reports_root}/{run_id}` | Phạm vi: {scopes} ({len(tasks)} mục) | "
+        f"{len(target_locales)} ngôn ngữ | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} mục'}"
     )
 
     index_state: dict[str, dict[str, Any]] = {}
@@ -1047,7 +1258,7 @@ def main() -> int:
         nonlocal unpushed
         if args.no_push or unpushed == 0:
             return
-        msg = f"chore(audit-ollama): {run_id} {reason} (+{unpushed} articles, total {len(index_state)})"
+        msg = f"chore(audit-ollama): {run_id} {reason} (+{unpushed} items, total {len(index_state)})"
         if git_commit_and_push(
             repo_dir=repo_dir,
             output_dir=output_dir,
@@ -1061,41 +1272,63 @@ def main() -> int:
             unpushed = 0
 
     try:
-        for i, fpath in enumerate(slug_files, start=1):
-            md_name = fpath.stem + ".md"
-            md_path = output_dir / md_name
+        for i, task in enumerate(tasks, start=1):
+            cat = task["category"]
+            rel_md = task["rel_md"]
+            md_path = output_dir / rel_md
 
-            if md_path.exists() and not args.force and md_name in index_state:
-                print(f"  [{i}/{len(slug_files)}] Bỏ qua (đã có): {md_name}")
+            if md_path.exists() and not args.force and rel_md in index_state:
+                print(f"  [{i}/{len(tasks)}] Bỏ qua (đã có): {rel_md}")
                 continue
 
-            article_data = json.loads(fpath.read_text(encoding="utf-8"))
-            route = article_data.get("route", fpath.stem)
+            md_path.parent.mkdir(parents=True, exist_ok=True)
             t_start = time.time()
-            report = audit_single_article(
-                article_data=article_data,
-                target_locales=target_locales,
-                ollama_url=args.ollama_url,
-                model=args.model,
-                max_blocks=args.max_blocks,
-                max_chars_per_block=args.max_chars,
-                chunk_size=args.chunk_size,
-                num_ctx=args.num_ctx,
-                timeout=args.timeout,
-            )
 
-            md_content = render_article_markdown(report, target_locales)
-            md_path.write_text(md_content, encoding="utf-8")
+            if cat == "i18n":
+                sec = task["key"]
+                vi_flat = flatten_i18n(i18n_vi_data.get(sec, {}), sec)
+                tgt_flats = {loc: flatten_i18n(i18n_tgt_data.get(loc, {}).get(sec, {}), sec) for loc in target_locales}
+                report = audit_i18n_section(
+                    section=sec,
+                    vi_flat=vi_flat,
+                    target_flats=tgt_flats,
+                    target_locales=target_locales,
+                    ollama_url=args.ollama_url,
+                    model=args.model,
+                    num_ctx=args.num_ctx,
+                    timeout=args.timeout,
+                )
+                md_path.write_text(render_i18n_markdown(report, target_locales), encoding="utf-8")
+                route_label = f"i18n:{sec}"
+                title_label = f"UI i18n `{sec}` ({len(vi_flat)} keys)"
+            else:
+                fpath: Path = task["path"]
+                article_data = json.loads(fpath.read_text(encoding="utf-8"))
+                route_label = article_data.get("route", fpath.stem)
+                report = audit_single_article(
+                    article_data=article_data,
+                    target_locales=target_locales,
+                    ollama_url=args.ollama_url,
+                    model=args.model,
+                    max_blocks=args.max_blocks,
+                    max_chars_per_block=args.max_chars,
+                    chunk_size=args.chunk_size,
+                    num_ctx=args.num_ctx,
+                    timeout=args.timeout,
+                )
+                md_path.write_text(render_article_markdown(report, target_locales), encoding="utf-8")
+                title_label = report["vi_title"]
 
             c_crit = sum(1 for x in report["issues"] if x["severity"] == "CRITICAL")
             c_high = sum(1 for x in report["issues"] if x["severity"] == "HIGH")
             c_med = sum(1 for x in report["issues"] if x["severity"] == "MEDIUM")
             c_low = sum(1 for x in report["issues"] if x["severity"] == "LOW")
 
-            index_state[md_name] = {
-                "route": route,
-                "title": report["vi_title"],
-                "md_name": md_name,
+            index_state[rel_md] = {
+                "category": cat,
+                "route": route_label,
+                "title": title_label,
+                "md_name": rel_md,
                 "critical": c_crit,
                 "high": c_high,
                 "medium": c_med,
@@ -1112,7 +1345,7 @@ def main() -> int:
             unpushed += 1
             dt = time.time() - t_start
             print(
-                f"  [{i}/{len(slug_files)}] {route} -> {len(report['issues'])} lỗi "
+                f"  [{i}/{len(tasks)}] [{cat}] {route_label} -> {len(report['issues'])} lỗi "
                 f"(CRIT={c_crit}, HIGH={c_high}, MED={c_med}, LOW={c_low}) [{dt:.1f}s]"
             )
 
@@ -1128,7 +1361,7 @@ def main() -> int:
     write_index_markdown(output_dir, list(index_state.values()), args.model)
     flush_git("completed batch")
     print(
-        f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
+        f"\nHoàn tất! Đã xử lý mới {processed} mục trong {time.time() - t0:.1f}s. "
         f"Thư mục báo cáo: {output_dir.resolve()} (`{args.reports_root}/{run_id}`)"
     )
     return 0

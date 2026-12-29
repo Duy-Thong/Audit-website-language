@@ -1,0 +1,85 @@
+{
+  "route": "/van-hoa",
+  "locales": {
+    "vi": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/vi/van-hoa",
+      "status": "ok",
+      "title": "Chủ đề văn hóa Việt Nam | Deep Culture",
+      "description": "Khám phá di tích, làng nghề, bảo tàng, lễ hội, đời sống văn hóa, ẩm thực, văn hóa số, nghệ thuật và bản sắc các dân tộc Việt Nam trên Deep Culture.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "en": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/en/van-hoa",
+      "status": "ok",
+      "title": "Vietnamese Cultural Topics | Deep Culture",
+      "description": "Explore historical sites, craft villages, museums, festivals, cultural life, cuisine, digital culture, arts, and ethnic groups across Vietnam on Deep Culture.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "ja": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/ja/van-hoa",
+      "status": "ok",
+      "title": "ベトナムの文化テーマ | Deep Culture",
+      "description": "ベトナム各地の歴史遺跡、伝統工芸村、博物館、祭り、文化生活、郷土料理、デジタル文化、伝統芸術、民族文化をDeep Cultureで探索。",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "ko": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/ko/van-hoa",
+      "status": "ok",
+      "title": "베트남 문화 주제 | Deep Culture",
+      "description": "Deep Culture에서 베트남 전역의 역사 유적, 공예 마을, 박물관, 축제, 문화 생활, 전통 음식, 디지털 문화, 전통 예술 및 민족 문화를 만나보세요.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "zh": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/zh/van-hoa",
+      "status": "ok",
+      "title": "越南文化主题 | Deep Culture",
+      "description": "在 Deep Culture 探索越南各地的历史遗迹、传统手工艺村、博物馆、传统节日、文化生活、传统美食、数字文化、传统艺术及各民族风情。",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "fr": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/fr/van-hoa",
+      "status": "ok",
+      "title": "Thèmes culturels du Vietnam | Deep Culture",
+      "description": "Explorez les sites historiques, villages artisanaux, musées, festivals, vie culturelle, gastronomie, culture numérique, arts et ethnies du Vietnam sur Deep Culture.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "de": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/de/van-hoa",
+      "status": "ok",
+      "title": "Kulturthemen Vietnams | Deep Culture",
+      "description": "Entdecken Sie historische Stätten, Handwerksdörfer, Museen, Feste, Kulturleben, Küche, digitale Kultur, Künste und Volksgruppen in ganz Vietnam auf Deep Culture.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "es": {
+      "route": "/van-hoa",
+      "url": "https://v3-deepculture.vercel.app/es/van-hoa",
+      "status": "ok",
+      "title": "Temas culturales de Vietnam | Deep Culture",
+      "description": "Explora sitios históricos, pueblos artesanales, museos, festivales, vida cultural, gastronomía, cultura digital, artes y grupos étnicos de Vietnam en Deep Culture.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    }
+  }
+}

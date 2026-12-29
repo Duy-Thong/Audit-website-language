@@ -14,14 +14,18 @@ PAGES_DIR = os.path.join(ROOT_DIR, "data", "pages")
 ARTICLES_DIR = os.path.join(ROOT_DIR, "data", "articles")
 BY_LOCALE_DIR = os.path.join(ARTICLES_DIR, "by-locale")
 BY_SLUG_DIR = os.path.join(ARTICLES_DIR, "by-slug")
+FUNCTIONAL_BY_SLUG_DIR = os.path.join(ROOT_DIR, "data", "functional", "by-slug")
 
 
 def route_to_filepath(locale: str, route: str) -> str:
-    return os.path.join(PAGES_DIR, locale, f"{route.lstrip('/')}.html")
+    clean = route.lstrip("/")
+    if not clean:
+        return os.path.join(PAGES_DIR, locale, "index.html")
+    return os.path.join(PAGES_DIR, locale, f"{clean}.html")
 
 
 def extract_article(fpath: str, locale: str, route: str) -> dict:
-    url = f"{BASE_URL}/{locale}{route}"
+    url = f"{BASE_URL}/{locale}" if route == "/" else f"{BASE_URL}/{locale}{route}"
     if not os.path.exists(fpath):
         return {"route": route, "url": url, "status": "missing"}
 
@@ -55,7 +59,7 @@ def extract_article(fpath: str, locale: str, route: str) -> dict:
         if txt and txt not in headings:
             headings.append(txt)
 
-    # Extract text blocks from p, li, figcaption, blockquote, h1-h4
+    # Extract text blocks from p, li, figcaption, blockquote, h1-h4, button, a (short UI labels skipped if already in headings)
     blocks = []
     for bm in re.finditer(r"<(?:p|li|figcaption|blockquote|h[1-4])\b[^>]*>(.*?)</(?:p|li|figcaption|blockquote|h[1-4])>", body_html, re.S | re.I):
         txt = html_lib.unescape(re.sub(r"<[^>]+>", " ", bm.group(1)))
@@ -78,6 +82,7 @@ def extract_article(fpath: str, locale: str, route: str) -> dict:
 def main():
     os.makedirs(BY_LOCALE_DIR, exist_ok=True)
     os.makedirs(BY_SLUG_DIR, exist_ok=True)
+    os.makedirs(FUNCTIONAL_BY_SLUG_DIR, exist_ok=True)
 
     with open(ROUTES_PATH, "r", encoding="utf-8") as f:
         routes_data = json.load(f)
@@ -85,9 +90,13 @@ def main():
     article_routes = sorted(
         [r for r in routes_data["all_routes"] if r.startswith("/van-hoa/") or r.startswith("/ke-chuyen/bai-viet/")]
     )
-    print(f"Extracting {len(article_routes)} articles across {len(LOCALES)} locales...")
+    functional_routes = sorted(
+        [r for r in routes_data["all_routes"] if not r.startswith("/van-hoa/") and not r.startswith("/ke-chuyen/bai-viet/")]
+    )
+    print(f"Extracting {len(article_routes)} articles + {len(functional_routes)} functional pages across {len(LOCALES)} locales...")
 
     by_slug = {rt: {"route": rt, "locales": {}} for rt in article_routes}
+    func_by_slug = {rt: {"route": rt, "locales": {}} for rt in functional_routes}
 
     for loc in LOCALES:
         loc_articles = []
@@ -96,6 +105,10 @@ def main():
             art = extract_article(fp, loc, rt)
             loc_articles.append(art)
             by_slug[rt]["locales"][loc] = art
+
+        for rt in functional_routes:
+            fp = route_to_filepath(loc, rt)
+            func_by_slug[rt]["locales"][loc] = extract_article(fp, loc, rt)
 
         out_loc = os.path.join(BY_LOCALE_DIR, f"{loc}.json")
         with open(out_loc, "w", encoding="utf-8") as f:
@@ -110,7 +123,15 @@ def main():
             json.dump(data, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-    print(f"Saved {len(by_slug)} per-slug files in {BY_SLUG_DIR}")
+    for rt, data in func_by_slug.items():
+        safe_name = ("home" if rt == "/" else rt.lstrip("/").replace("/", "__")) + ".json"
+        out_slug = os.path.join(FUNCTIONAL_BY_SLUG_DIR, safe_name)
+        with open(out_slug, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+
+    print(f"Saved {len(by_slug)} article files in {BY_SLUG_DIR}")
+    print(f"Saved {len(func_by_slug)} functional page files in {FUNCTIONAL_BY_SLUG_DIR}")
 
 
 if __name__ == "__main__":

@@ -197,10 +197,13 @@ def sync_repo(
     github_token: str = "",
     sparse: bool = True,
 ) -> Path:
-    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout data/articles/by-slug và reports_root)."""
+    """Clone hoặc pull bản mới nhất từ GitHub (sparse-checkout i18n, functional, articles và reports_root)."""
     auth_url = build_github_auth_url(repo_url, github_token)
     secrets = [github_token] if github_token else []
     clean_root = reports_root.strip("/")
+    sparse_dirs = ["data/i18n", "data/functional/by-slug", "data/articles/by-slug"]
+    if clean_root:
+        sparse_dirs.append(clean_root)
 
     if not (repo_dir / ".git").exists():
         repo_dir.parent.mkdir(parents=True, exist_ok=True)
@@ -220,23 +223,19 @@ def sync_repo(
                 ],
                 secrets=secrets,
             )
-            sparse_dirs = ["data/articles/by-slug"]
-            if clean_root:
-                sparse_dirs.append(clean_root)
             run_cmd(["git", "sparse-checkout", "set", *sparse_dirs], cwd=repo_dir)
         else:
             run_cmd(["git", "clone", "--depth", "1", "--branch", branch, auth_url, str(repo_dir)], secrets=secrets)
         # Xóa token khỏi .git/config để không lưu plaintext trên đĩa
         run_cmd(["git", "remote", "set-url", "origin", repo_url], cwd=repo_dir)
     else:
-        if sparse and clean_root:
-            run_cmd(["git", "sparse-checkout", "add", clean_root], cwd=repo_dir, check=False, capture=True)
+        if sparse:
+            run_cmd(["git", "sparse-checkout", "add", *sparse_dirs], cwd=repo_dir, check=False, capture=True)
         run_cmd(["git", "pull", "--rebase", auth_url, branch], cwd=repo_dir, secrets=secrets)
 
-    by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
-    if not by_slug_dir.exists():
-        raise FileNotFoundError(f"Không tìm thấy thư mục {by_slug_dir} sau khi pull repo.")
-    return by_slug_dir
+    if not (repo_dir / "data").exists():
+        raise FileNotFoundError(f"Không tìm thấy thư mục {repo_dir / 'data'} sau khi pull repo.")
+    return repo_dir
 
 
 def resolve_run_output_dir(
@@ -526,46 +525,13 @@ class GeminiAuditorClient:
             return "rate_limit"
         return "transient"
 
-    def audit_article_multilingual(
+    def _call_with_fallback(
         self,
-        route: str,
-        payload: dict[str, Any],
+        label: str,
+        system_instruction: str,
+        user_content: str,
         active_locales: list[str],
     ) -> tuple[dict[str, Any], str]:
-        """Gửi 1 request duy nhất chứa bản VI + toàn bộ ngôn ngữ cần check của 1 bài viết."""
-        lang_desc = ", ".join(f"{loc} ({LOCALE_NAMES.get(loc, loc)})" for loc in active_locales)
-        system_instruction = (
-            "Bạn là chuyên gia QA bản địa hóa (Localization QA) cho website di sản văn hóa Việt Nam "
-            "(Deep Culture - PTIT). Bạn sẽ nhận 1 bài viết gồm bản gốc Tiếng Việt (`source_vi`) và "
-            f"các bản dịch sang nhiều ngôn ngữ: {lang_desc}.\n\n"
-            "Nhiệm vụ: Đối chiếu từng ngôn ngữ trong `translations` so với `source_vi` (gồm `title`, "
-            "`description`, `h1`, và toàn bộ `blocks`) và CHỈ báo cáo những chỗ CÓ LỖI vào mảng `issues`.\n\n"
-            "Quy tắc căn chỉnh đoạn (RẤT QUAN TRỌNG):\n"
-            "- Một số ngôn ngữ có `block_count` khác `source_vi` do tách/gộp đoạn khi dịch. "
-            "Hãy đối chiếu theo Ý NGHĨA trên toàn bài, KHÔNG mặc định `block[i]` của ngôn ngữ đích "
-            "phải khớp đúng số thứ tự `block[i]` của tiếng Việt. Chỉ báo `missing_content` khi ý đó "
-            "thực sự biến mất khỏi toàn bộ bản dịch.\n"
-            "- Tên riêng tiếng Việt (địa danh, nhân vật, di tích, món ăn như Hà Nội, Huế, Phở, Áo dài...) "
-            "được giữ nguyên hoặc chuyển tự hợp lý là ĐÚNG, không báo lỗi `untranslated`.\n\n"
-            "Quy tắc chấm mức độ sai (`severity`):\n"
-            "- CRITICAL: Chưa dịch / còn sót nguyên câu tiếng Việt, thiếu đoạn nội dung quan trọng, hoặc dịch sai hoàn toàn ý nghĩa lịch sử/văn hóa.\n"
-            "- HIGH: Dịch sai nghĩa rõ rệt, sai thuật ngữ di sản/tôn giáo/triều đại Việt Nam (đình, chùa, đền, lễ hội, làng nghề...), hoặc sai địa danh.\n"
-            "- MEDIUM: Đúng ý chính nhưng diễn đạt gượng gạo kiểu máy dịch, câu cụt/vỡ ngữ pháp, hoặc lặp từ bất thường.\n"
-            "- LOW: Lỗi nhỏ về sắc thái, viết hoa, dấu câu, hoặc cách gọi tên riêng chưa đồng nhất.\n\n"
-            "Lưu ý bắt buộc:\n"
-            "- Nếu đoạn dịch ĐÃ KHỚP và TỰ NHIÊN, KHÔNG đưa vào `issues`.\n"
-            "- Ghi rõ `field` là `title`, `description`, `h1`, hoặc `block[i]` (theo `idx` của bản dịch).\n"
-            "- `vi_text` và `target_text` trích NGUYÊN VĂN ngắn gọn đúng câu/cụm bị lỗi (<= 220 ký tự).\n"
-            "- `reason` viết bằng Tiếng Việt ngắn gọn (<= 25 từ). `suggestion` là bản dịch đề xuất bằng đúng ngôn ngữ đích của lỗi đó.\n"
-            "- Trả về JSON đúng schema."
-        )
-
-        user_content = (
-            f"Route bài viết: {route}\n"
-            f"Dữ liệu đối chiếu (JSON):\n"
-            f"{json.dumps(payload, ensure_ascii=False)}"
-        )
-
         schema = build_response_schema(active_locales)
         saw_quota_error = False
         last_err: Exception | None = None
@@ -629,7 +595,7 @@ class GeminiAuditorClient:
                     )
                     time.sleep(wait_s)
 
-            # Fallback sang model tiếp theo khi model hiện tại hết quota / 404 / lỗi liên tiếp
+            # Fallback sang model tiếp theo khi model hiện tại hết quota / 404
             if self.current_idx + 1 < len(self.models) and (model_quota_hit or model_not_found):
                 next_model = self.models[self.current_idx + 1]
                 print(f"    >>> Tự động fallback từ `{model_name}` sang `{next_model}`!")
@@ -642,11 +608,86 @@ class GeminiAuditorClient:
                     "Tiến độ đã được lưu, bạn có thể chạy lại sau để tiếp tục."
                 )
 
-            # Lỗi tạm thời/parse JSON riêng bài này -> không hủy cả batch như hết quota
-            print(f"    ! Bỏ qua kết quả LLM bài `{route}` do lỗi sau {self.max_retries_per_model} lần thử: {last_err}")
+            # Lỗi tạm thời/parse JSON riêng mục này -> không hủy cả batch như hết quota
+            print(f"    ! Bỏ qua kết quả LLM mục `{label}` do lỗi sau {self.max_retries_per_model} lần thử: {last_err}")
             return {"issues": []}, f"{model_name} (error)"
 
         raise AllModelsExhaustedError("Không còn model nào khả dụng.")
+
+    def audit_article_multilingual(
+        self,
+        route: str,
+        payload: dict[str, Any],
+        active_locales: list[str],
+    ) -> tuple[dict[str, Any], str]:
+        """Gửi 1 request duy nhất chứa bản VI + toàn bộ ngôn ngữ cần check của 1 bài viết / trang."""
+        lang_desc = ", ".join(f"{loc} ({LOCALE_NAMES.get(loc, loc)})" for loc in active_locales)
+        system_instruction = (
+            "Bạn là chuyên gia QA bản địa hóa (Localization QA) cho website di sản văn hóa Việt Nam "
+            "(Deep Culture - PTIT). Bạn sẽ nhận 1 trang/bài viết gồm bản gốc Tiếng Việt (`source_vi`) và "
+            f"các bản dịch sang nhiều ngôn ngữ: {lang_desc}.\n\n"
+            "Nhiệm vụ: Đối chiếu từng ngôn ngữ trong `translations` so với `source_vi` (gồm `title`, "
+            "`description`, `h1`, và toàn bộ `blocks`) và CHỈ báo cáo những chỗ CÓ LỖI vào mảng `issues`.\n\n"
+            "Quy tắc căn chỉnh đoạn (RẤT QUAN TRỌNG):\n"
+            "- Một số ngôn ngữ có `block_count` khác `source_vi` do tách/gộp đoạn khi dịch. "
+            "Hãy đối chiếu theo Ý NGHĨA trên toàn bài, KHÔNG mặc định `block[i]` của ngôn ngữ đích "
+            "phải khớp đúng số thứ tự `block[i]` của tiếng Việt. Chỉ báo `missing_content` khi ý đó "
+            "thực sự biến mất khỏi toàn bộ bản dịch.\n"
+            "- Tên riêng tiếng Việt (địa danh, nhân vật, di tích, món ăn như Hà Nội, Huế, Phở, Áo dài...) "
+            "được giữ nguyên hoặc chuyển tự hợp lý là ĐÚNG, không báo lỗi `untranslated`.\n\n"
+            "Quy tắc chấm mức độ sai (`severity`):\n"
+            "- CRITICAL: Chưa dịch / còn sót nguyên câu tiếng Việt, thiếu đoạn nội dung quan trọng, hoặc dịch sai hoàn toàn ý nghĩa lịch sử/văn hóa.\n"
+            "- HIGH: Dịch sai nghĩa rõ rệt, sai thuật ngữ di sản/tôn giáo/triều đại Việt Nam (đình, chùa, đền, lễ hội, làng nghề...), hoặc sai địa danh.\n"
+            "- MEDIUM: Đúng ý chính nhưng diễn đạt gượng gạo kiểu máy dịch, câu cụt/vỡ ngữ pháp, hoặc lặp từ bất thường.\n"
+            "- LOW: Lỗi nhỏ về sắc thái, viết hoa, dấu câu, hoặc cách gọi tên riêng chưa đồng nhất.\n\n"
+            "Lưu ý bắt buộc:\n"
+            "- Nếu đoạn dịch ĐÃ KHỚP và TỰ NHIÊN, KHÔNG đưa vào `issues`.\n"
+            "- Ghi rõ `field` là `title`, `description`, `h1`, hoặc `block[i]` (theo `idx` của bản dịch).\n"
+            "- `vi_text` và `target_text` trích NGUYÊN VĂN ngắn gọn đúng câu/cụm bị lỗi (<= 220 ký tự).\n"
+            "- `reason` viết bằng Tiếng Việt ngắn gọn (<= 25 từ). `suggestion` là bản dịch đề xuất bằng đúng ngôn ngữ đích của lỗi đó.\n"
+            "- Trả về JSON đúng schema."
+        )
+        user_content = (
+            f"Route: {route}\n"
+            f"Dữ liệu đối chiếu (JSON):\n"
+            f"{json.dumps(payload, ensure_ascii=False)}"
+        )
+        return self._call_with_fallback(route, system_instruction, user_content, active_locales)
+
+    def audit_i18n_multilingual(
+        self,
+        section: str,
+        payload: dict[str, Any],
+        active_locales: list[str],
+    ) -> tuple[dict[str, Any], str]:
+        """Gửi 1 request chứa toàn bộ UI keys của 1 nhóm i18n trên cả 7 ngôn ngữ."""
+        lang_desc = ", ".join(f"{loc} ({LOCALE_NAMES.get(loc, loc)})" for loc in active_locales)
+        system_instruction = (
+            "Bạn là chuyên gia QA bản địa hóa giao diện (UI Localization QA) cho website di sản văn hóa Việt Nam "
+            "(Deep Culture - PTIT). Bạn sẽ nhận 1 nhóm chuỗi giao diện (`messages` i18n) gồm bản gốc Tiếng Việt "
+            f"(`source_vi`) và các bản dịch: {lang_desc}.\n\n"
+            "Nhiệm vụ: Đối chiếu từng `key` ở mỗi ngôn ngữ trong `translations` so với `source_vi` và CHỈ báo cáo "
+            "những key CÓ LỖI vào mảng `issues`.\n\n"
+            "Quy tắc đặc thù cho chuỗi UI:\n"
+            "- Tên thương hiệu (`Deep Culture`, `PTIT`, `AI`, `3D`, `VR`) hoặc tên riêng tiếng Việt giữ nguyên là ĐÚNG.\n"
+            "- Biến placeholder như `{count}`, `{name}`, `{year}` bắt buộc phải giữ nguyên tên biến; nếu bị dịch hoặc làm mất biến -> báo `CRITICAL` (`truncated_or_broken`).\n"
+            "- Còn sót tiếng Việt chưa dịch -> `CRITICAL` (`untranslated`).\n"
+            "- Dịch sai nghĩa UI / sai nút hành động / sai thuật ngữ văn hóa -> `HIGH`.\n"
+            "- Dịch cứng nhắc kiểu máy dịch, quá dài làm vỡ nút UI, hoặc không tự nhiên -> `MEDIUM`.\n"
+            "- Lỗi nhỏ về viết hoa / dấu câu / sắc thái -> `LOW`.\n\n"
+            "Lưu ý bắt buộc:\n"
+            "- Nếu bản dịch đã khớp và tự nhiên cho UI, KHÔNG đưa vào `issues`.\n"
+            "- `field` phải ghi chính xác tên key i18n (vd: `common.nav.home`).\n"
+            "- `vi_text` và `target_text` trích nguyên văn giá trị của key đó.\n"
+            "- `reason` viết bằng Tiếng Việt ngắn gọn (<= 25 từ). `suggestion` là bản dịch UI đề xuất bằng đúng ngôn ngữ đích.\n"
+            "- Trả về JSON đúng schema."
+        )
+        user_content = (
+            f"Nhóm i18n UI: {section}\n"
+            f"Dữ liệu đối chiếu (JSON):\n"
+            f"{json.dumps(payload, ensure_ascii=False)}"
+        )
+        return self._call_with_fallback(f"i18n:{section}", system_instruction, user_content, active_locales)
 
 
 def audit_single_article(
@@ -809,38 +850,223 @@ def render_article_markdown(report: dict[str, Any], target_locales: list[str]) -
     return "\n".join(lines)
 
 
+def flatten_i18n(obj: Any, prefix: str = "") -> dict[str, str]:
+    out: dict[str, str] = {}
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            out.update(flatten_i18n(v, f"{prefix}.{k}" if prefix else str(k)))
+    else:
+        out[prefix] = "" if obj is None else str(obj)
+    return out
+
+
+def audit_i18n_section(
+    section: str,
+    vi_flat: dict[str, str],
+    target_flats: dict[str, dict[str, str]],
+    target_locales: list[str],
+    auditor: GeminiAuditorClient,
+) -> dict[str, Any]:
+    all_issues: list[dict[str, str]] = []
+    translations_payload: dict[str, dict[str, str]] = {loc: {} for loc in target_locales}
+
+    for key, vi_val in vi_flat.items():
+        vi_norm = normalize_text(vi_val)
+        for loc in target_locales:
+            t_val = target_flats.get(loc, {}).get(key)
+            if t_val is None or not normalize_text(t_val):
+                all_issues.append(
+                    {
+                        "locale": loc,
+                        "field": key,
+                        "vi_text": vi_norm,
+                        "target_text": "(Thiếu key / trống)",
+                        "severity": "CRITICAL",
+                        "error_type": "missing_content",
+                        "reason": f"Thiếu bản dịch UI cho key `{key}` ở ngôn ngữ {loc.upper()}.",
+                        "suggestion": f"Bổ sung bản dịch UI sang {LOCALE_NAMES.get(loc, loc)}.",
+                    }
+                )
+            else:
+                translations_payload[loc][key] = normalize_text(t_val)
+
+    active_locs = [loc for loc in target_locales if translations_payload.get(loc)]
+    used_model = "rule-only (0 API call)"
+    if active_locs and vi_flat:
+        payload = {
+            "source_vi": {k: normalize_text(v) for k, v in vi_flat.items()},
+            "translations": {loc: translations_payload[loc] for loc in active_locs},
+        }
+        res, used_model = auditor.audit_i18n_multilingual(section, payload, active_locs)
+        all_issues.extend(res.get("issues", []))
+
+    formatted_issues: list[dict[str, str]] = []
+    seen_keys: set[tuple[str, str, str]] = set()
+    per_locale_counts: dict[str, dict[str, int]] = {
+        loc: {k: 0 for k in ("CRITICAL", "HIGH", "MEDIUM", "LOW")} for loc in target_locales
+    }
+
+    for iss in all_issues:
+        loc = iss.get("locale", "").lower()
+        if loc not in per_locale_counts:
+            continue
+        fld = normalize_text(iss.get("field", ""))
+        vi_txt = normalize_text(iss.get("vi_text", "")) or normalize_text(vi_flat.get(fld, ""))
+        tgt_txt = normalize_text(iss.get("target_text", ""))
+        dedup_key = (loc, fld, tgt_txt)
+        if dedup_key in seen_keys:
+            continue
+        seen_keys.add(dedup_key)
+
+        sev = iss.get("severity", "MEDIUM").upper()
+        if sev not in per_locale_counts[loc]:
+            sev = "MEDIUM"
+        per_locale_counts[loc][sev] += 1
+        formatted_issues.append(
+            {
+                "locale": loc,
+                "field": fld,
+                "vi_text": vi_txt,
+                "target_text": tgt_txt,
+                "severity": sev,
+                "error_type": iss.get("error_type", ""),
+                "reason": iss.get("reason", ""),
+                "suggestion": iss.get("suggestion", ""),
+            }
+        )
+
+    formatted_issues.sort(
+        key=lambda x: (SEVERITY_RANK.get(x["severity"], 9), x["locale"], x["field"])
+    )
+
+    per_locale_summary: dict[str, dict[str, Any]] = {}
+    for loc in target_locales:
+        counts = per_locale_counts[loc]
+        total_loc = sum(counts.values())
+        max_sev = "OK"
+        for sev in ("CRITICAL", "HIGH", "MEDIUM", "LOW"):
+            if counts[sev] > 0:
+                max_sev = sev
+                break
+        per_locale_summary[loc] = {
+            "counts": counts,
+            "total_issues": total_loc,
+            "max_severity": max_sev,
+        }
+
+    return {
+        "section": section,
+        "key_count": len(vi_flat),
+        "model": used_model,
+        "audited_at": now_vn().strftime("%Y-%m-%d %H:%M:%S +07"),
+        "per_locale": per_locale_summary,
+        "issues": formatted_issues,
+    }
+
+
+def render_i18n_markdown(report: dict[str, Any], target_locales: list[str]) -> str:
+    sec = report["section"]
+    lines: list[str] = [
+        f"# Báo cáo Audit Giao diện UI (i18n): `{sec}`",
+        "",
+        f"- **Nhóm key**: `{sec}` (`{report['key_count']}` keys)",
+        f"- **Nguồn dữ liệu**: `data/i18n/<locale>.json`",
+        f"- **Model kiểm tra**: `{report['model']}`",
+        f"- **Thời gian kiểm tra**: {report['audited_at']}",
+        f"- **Tổng số lỗi phát hiện**: `{len(report['issues'])}`",
+        "",
+        "## 1. Tổng quan theo ngôn ngữ",
+        "",
+        "| Ngôn ngữ | File i18n | Trạng thái | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi |",
+        "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
+    ]
+    for loc in target_locales:
+        info = report["per_locale"].get(loc, {})
+        c = info.get("counts", {})
+        badge = SEVERITY_BADGE.get(info.get("max_severity", "OK"), "🟢 OK")
+        lines.append(
+            f"| **{loc.upper()}** ({LOCALE_NAMES.get(loc, loc)}) | `data/i18n/{loc}.json` | {badge} | "
+            f"{c.get('CRITICAL', 0)} | {c.get('HIGH', 0)} | {c.get('MEDIUM', 0)} | {c.get('LOW', 0)} | "
+            f"**{info.get('total_issues', 0)}** |"
+        )
+
+    lines.extend(["", "## 2. Bảng chi tiết lỗi dịch UI cần sửa", ""])
+    if not report["issues"]:
+        lines.append("✅ Không phát hiện lỗi dịch UI đáng kể nào ở các ngôn ngữ đã kiểm tra.")
+    else:
+        lines.append(
+            "| Ngôn ngữ | Key i18n | Tiếng Việt (Gốc) | Bản dịch hiện tại | Mức độ sai | Loại lỗi | Lý do & Đề xuất sửa |"
+        )
+        lines.append("| :---: | :--- | :--- | :--- | :---: | :--- | :--- |")
+        for iss in report["issues"]:
+            badge = SEVERITY_BADGE.get(iss["severity"], iss["severity"])
+            fix_col = escape_md_cell(iss["reason"], 180)
+            if iss["suggestion"]:
+                fix_col += f" **→ Gợi ý:** {escape_md_cell(iss['suggestion'], 200)}"
+            lines.append(
+                f"| **{iss['locale'].upper()}** | `{escape_md_cell(iss['field'], 55)}` | "
+                f"{escape_md_cell(iss['vi_text'], 220)} | {escape_md_cell(iss['target_text'], 220)} | "
+                f"{badge} | `{iss['error_type']}` | {fix_col} |"
+            )
+
+    lines.append("")
+    return "\n".join(lines)
+
+
 def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], models: list[str]) -> None:
+    cat_order = {"i18n": 0, "functional": 1, "articles": 2}
     index_rows.sort(
         key=lambda r: (
+            cat_order.get(r.get("category", "articles"), 9),
             -r["critical"],
             -r["high"],
             -r["total_issues"],
             r["route"],
         )
     )
+    counts_by_cat: dict[str, int] = {}
+    issues_by_cat: dict[str, int] = {}
+    for r in index_rows:
+        cat = r.get("category", "articles")
+        counts_by_cat[cat] = counts_by_cat.get(cat, 0) + 1
+        issues_by_cat[cat] = issues_by_cat.get(cat, 0) + r["total_issues"]
+
     lines = [
-        "# Tổng hợp Audit Đa ngôn ngữ theo từng bài viết (Gemini API)",
+        "# Tổng hợp Audit Đa ngôn ngữ Toàn Website (Gemini API)",
         "",
         f"- **Model chain**: `{', '.join(models)}`",
-        f"- **Cập nhật lúc**: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-        f"- **Số bài viết đã kiểm tra**: `{len(index_rows)}`",
+        f"- **Cập nhật lúc**: {now_vn().strftime('%Y-%m-%d %H:%M:%S +07')}",
+        f"- **Tổng số mục đã kiểm tra**: `{len(index_rows)}` "
+        f"(UI i18n: `{counts_by_cat.get('i18n', 0)}` nhóm / `{issues_by_cat.get('i18n', 0)}` lỗi | "
+        f"Trang chức năng: `{counts_by_cat.get('functional', 0)}` trang / `{issues_by_cat.get('functional', 0)}` lỗi | "
+        f"Bài viết: `{counts_by_cat.get('articles', 0)}` bài / `{issues_by_cat.get('articles', 0)}` lỗi)",
         "",
-        "| # | Route | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Model | Báo cáo chi tiết |",
-        "| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |",
+        "| # | Loại | Route / Nhóm | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Model | Báo cáo chi tiết |",
+        "| :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |",
     ]
     for i, r in enumerate(index_rows, start=1):
+        cat = r.get("category", "articles")
+        rel = r["md_name"]
         lines.append(
-            f"| {i} | `{r['route']}` | {escape_md_cell(r['title'], 65)} | "
+            f"| {i} | `{cat}` | `{r['route']}` | {escape_md_cell(r['title'], 55)} | "
             f"{r['critical']} | {r['high']} | {r['medium']} | {r['low']} | "
-            f"**{r['total_issues']}** | `{r.get('model', '')}` | [{r['md_name']}](./{r['md_name']}) |"
+            f"**{r['total_issues']}** | `{r.get('model', '')}` | [{rel}](./{rel}) |"
         )
     lines.append("")
     (output_dir / "INDEX.md").write_text("\n".join(lines), encoding="utf-8")
 
 
+def parse_scopes(scope_str: str) -> list[str]:
+    raw = [s.strip().lower() for s in scope_str.split(",") if s.strip()]
+    if not raw or "all" in raw:
+        return ["i18n", "functional", "articles"]
+    valid = [s for s in ("i18n", "functional", "articles") if s in raw]
+    return valid or ["i18n", "functional", "articles"]
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Pull repo Audit-website-language, dùng Gemini 3.5/3.1 Flash-Lite xuất báo cáo .md vào subfolder theo thời gian chạy và push thẳng lên GitHub."
+        description="Pull repo Audit-website-language, dùng Gemini 3.5/3.1 Flash-Lite audit toàn site (i18n UI + 9 trang chức năng + 666 bài viết) và push thẳng lên GitHub."
     )
     parser.add_argument(
         "--repo-url",
@@ -886,10 +1112,15 @@ def parse_args() -> argparse.Namespace:
         ),
     )
     parser.add_argument(
+        "--scope",
+        default="all",
+        help="Phạm vi audit: `all` (mặc định: i18n + functional + articles) hoặc chọn riêng: `i18n`, `functional`, `articles`, `i18n,functional`.",
+    )
+    parser.add_argument(
         "--push-every",
         type=int,
         default=10,
-        help="Tự động commit & push lên GitHub sau mỗi N bài mới (mặc định: 10; 0 = chỉ push 1 lần lúc xong).",
+        help="Tự động commit & push lên GitHub sau mỗi N mục mới (mặc định: 10; 0 = chỉ push 1 lần lúc xong).",
     )
     parser.add_argument(
         "--no-push",
@@ -921,24 +1152,24 @@ def parse_args() -> argparse.Namespace:
         "--limit",
         type=int,
         default=0,
-        help="Giới hạn số bài viết chạy thử (0 = chạy toàn bộ).",
+        help="Giới hạn tổng số mục chạy thử (0 = chạy toàn bộ).",
     )
     parser.add_argument(
         "--start-from",
         type=int,
         default=0,
-        help="Bỏ qua N bài đầu tiên.",
+        help="Bỏ qua N mục đầu tiên trong hàng đợi.",
     )
     parser.add_argument(
         "--route-filter",
         default="",
-        help="Chỉ chạy các bài có route chứa chuỗi này (vd: /ke-chuyen/bai-viet/ hoặc /van-hoa/ha-noi).",
+        help="Chỉ chạy các mục có route/nhóm chứa chuỗi này (vd: common, /chat, /van-hoa/ha-noi).",
     )
     parser.add_argument(
         "--max-blocks",
         type=int,
         default=0,
-        help="Số đoạn văn tối đa mỗi bài đưa vào kiểm tra (mặc định: 0 = không giới hạn).",
+        help="Số đoạn văn tối đa mỗi trang/bài đưa vào kiểm tra (mặc định: 0 = không giới hạn).",
     )
     parser.add_argument(
         "--max-chars",
@@ -949,7 +1180,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Chạy lại và ghi đè cả những bài đã có file .md báo cáo.",
+        help="Chạy lại và ghi đè cả những mục đã có file .md báo cáo.",
     )
     return parser.parse_args()
 
@@ -976,6 +1207,7 @@ def main() -> int:
         for loc in args.locales.split(",")
         if loc.strip() and loc.strip().lower() != SOURCE_LOCALE
     ]
+    scopes = parse_scopes(args.scope)
 
     repo_dir = Path(args.repo_dir)
 
@@ -983,7 +1215,7 @@ def main() -> int:
     # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
     if not args.skip_pull:
         print("[1/2] Đang pull dữ liệu mới nhất từ GitHub...")
-        by_slug_dir = sync_repo(
+        sync_repo(
             repo_dir=repo_dir,
             repo_url=args.repo_url,
             branch=args.git_branch,
@@ -991,11 +1223,9 @@ def main() -> int:
             github_token=github_token,
             sparse=True,
         )
-    else:
-        by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
-        if not by_slug_dir.exists():
-            print(f"Không tìm thấy {by_slug_dir}")
-            return 1
+    elif not (repo_dir / "data").exists():
+        print(f"Không tìm thấy {repo_dir / 'data'}")
+        return 1
 
     output_dir, run_id = resolve_run_output_dir(
         repo_dir=repo_dir,
@@ -1006,20 +1236,48 @@ def main() -> int:
     output_dir.mkdir(parents=True, exist_ok=True)
     meta_cache_path = output_dir / "_index_state.json"
 
-    slug_files = sorted(by_slug_dir.glob("*.json"))
+    # Xây dựng hàng đợi thống nhất: i18n -> functional -> articles
+    tasks: list[dict[str, Any]] = []
+    i18n_vi_data: dict[str, Any] = {}
+    i18n_tgt_data: dict[str, dict[str, Any]] = {}
+
+    if "i18n" in scopes:
+        i18n_dir = repo_dir / "data" / "i18n"
+        vi_i18n_path = i18n_dir / f"{SOURCE_LOCALE}.json"
+        if vi_i18n_path.exists():
+            i18n_vi_data = json.loads(vi_i18n_path.read_text(encoding="utf-8"))
+            for loc in target_locales:
+                lp = i18n_dir / f"{loc}.json"
+                i18n_tgt_data[loc] = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
+            for sec in i18n_vi_data.keys():
+                tasks.append({"category": "i18n", "key": sec, "rel_md": f"i18n/{sec}.md"})
+
+    if "functional" in scopes:
+        func_dir = repo_dir / "data" / "functional" / "by-slug"
+        if func_dir.exists():
+            for fp in sorted(func_dir.glob("*.json")):
+                tasks.append({"category": "functional", "path": fp, "key": fp.stem, "rel_md": f"functional/{fp.stem}.md"})
+
+    if "articles" in scopes:
+        art_dir = repo_dir / "data" / "articles" / "by-slug"
+        if art_dir.exists():
+            for fp in sorted(art_dir.glob("*.json")):
+                tasks.append({"category": "articles", "path": fp, "key": fp.stem, "rel_md": f"articles/{fp.stem}.md"})
+
     if args.route_filter:
         flt = args.route_filter.strip("/")
-        slug_files = [p for p in slug_files if flt.replace("/", "__") in p.name or flt in p.name]
+        flt_slug = flt.replace("/", "__")
+        tasks = [t for t in tasks if flt in t["key"] or flt_slug in t["key"] or flt in t["rel_md"]]
     if args.start_from > 0:
-        slug_files = slug_files[args.start_from :]
+        tasks = tasks[args.start_from :]
     if args.limit > 0:
-        slug_files = slug_files[: args.limit]
+        tasks = tasks[: args.limit]
 
     auditor = GeminiAuditorClient(api_key=api_key, models=models, rpm=args.rpm)
     print(
-        f"[2/2] Đợt chạy: `{args.reports_root}/{run_id}` | {len(slug_files)} bài viết "
-        f"(gom {len(target_locales)} ngôn ngữ/request) | Models: {models} | "
-        f"Rate limit: {args.rpm} RPM | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} bài'}"
+        f"[2/2] Đợt chạy: `{args.reports_root}/{run_id}` | Phạm vi: {scopes} ({len(tasks)} mục) | "
+        f"Ngôn ngữ: {len(target_locales)}/request | Models: {models} | "
+        f"Rate limit: {args.rpm} RPM | Auto-push: {'OFF' if args.no_push else f'mỗi {args.push_every} mục'}"
     )
 
     index_state: dict[str, dict[str, Any]] = {}
@@ -1034,7 +1292,7 @@ def main() -> int:
         nonlocal unpushed
         if args.no_push or unpushed == 0:
             return
-        msg = f"chore(audit-gemini): {run_id} {reason} (+{unpushed} articles, total {len(index_state)})"
+        msg = f"chore(audit-gemini): {run_id} {reason} (+{unpushed} items, total {len(index_state)})"
         if git_commit_and_push(
             repo_dir=repo_dir,
             output_dir=output_dir,
@@ -1048,37 +1306,50 @@ def main() -> int:
             unpushed = 0
 
     try:
-        for i, fpath in enumerate(slug_files, start=1):
-            md_name = fpath.stem + ".md"
-            md_path = output_dir / md_name
+        for i, task in enumerate(tasks, start=1):
+            cat = task["category"]
+            rel_md = task["rel_md"]
+            md_path = output_dir / rel_md
 
-            if md_path.exists() and not args.force and md_name in index_state:
-                print(f"  [{i}/{len(slug_files)}] Bỏ qua (đã có): {md_name}")
+            if md_path.exists() and not args.force and rel_md in index_state:
+                print(f"  [{i}/{len(tasks)}] Bỏ qua (đã có): {rel_md}")
                 continue
 
-            article_data = json.loads(fpath.read_text(encoding="utf-8"))
-            route = article_data.get("route", fpath.stem)
+            md_path.parent.mkdir(parents=True, exist_ok=True)
             t_start = time.time()
 
-            report = audit_single_article(
-                article_data=article_data,
-                target_locales=target_locales,
-                auditor=auditor,
-                max_blocks=args.max_blocks,
-                max_chars_per_block=args.max_chars,
-            )
-
-            md_path.write_text(render_article_markdown(report, target_locales), encoding="utf-8")
+            if cat == "i18n":
+                sec = task["key"]
+                vi_flat = flatten_i18n(i18n_vi_data.get(sec, {}), sec)
+                tgt_flats = {loc: flatten_i18n(i18n_tgt_data.get(loc, {}).get(sec, {}), sec) for loc in target_locales}
+                report = audit_i18n_section(sec, vi_flat, tgt_flats, target_locales, auditor)
+                md_path.write_text(render_i18n_markdown(report, target_locales), encoding="utf-8")
+                route_label = f"i18n:{sec}"
+                title_label = f"UI i18n `{sec}` ({len(vi_flat)} keys)"
+            else:
+                fpath: Path = task["path"]
+                article_data = json.loads(fpath.read_text(encoding="utf-8"))
+                route_label = article_data.get("route", fpath.stem)
+                report = audit_single_article(
+                    article_data=article_data,
+                    target_locales=target_locales,
+                    auditor=auditor,
+                    max_blocks=args.max_blocks,
+                    max_chars_per_block=args.max_chars,
+                )
+                md_path.write_text(render_article_markdown(report, target_locales), encoding="utf-8")
+                title_label = report["vi_title"]
 
             c_crit = sum(1 for x in report["issues"] if x["severity"] == "CRITICAL")
             c_high = sum(1 for x in report["issues"] if x["severity"] == "HIGH")
             c_med = sum(1 for x in report["issues"] if x["severity"] == "MEDIUM")
             c_low = sum(1 for x in report["issues"] if x["severity"] == "LOW")
 
-            index_state[md_name] = {
-                "route": route,
-                "title": report["vi_title"],
-                "md_name": md_name,
+            index_state[rel_md] = {
+                "category": cat,
+                "route": route_label,
+                "title": title_label,
+                "md_name": rel_md,
                 "model": report["model"],
                 "critical": c_crit,
                 "high": c_high,
@@ -1096,7 +1367,7 @@ def main() -> int:
             unpushed += 1
             dt = time.time() - t_start
             print(
-                f"  [{i}/{len(slug_files)}] {route} [{report['model']}] -> {len(report['issues'])} lỗi "
+                f"  [{i}/{len(tasks)}] [{cat}] {route_label} [{report['model']}] -> {len(report['issues'])} lỗi "
                 f"(CRIT={c_crit}, HIGH={c_high}, MED={c_med}, LOW={c_low}) [{dt:.1f}s]"
             )
 
@@ -1112,7 +1383,7 @@ def main() -> int:
         write_index_markdown(output_dir, list(index_state.values()), models)
         flush_git("checkpoint before quota pause")
         print(
-            f"Đã lưu & push tiến độ ({processed} bài mới) vào `{args.reports_root}/{run_id}`.\n"
+            f"Đã lưu & push tiến độ ({processed} mục mới) vào `{args.reports_root}/{run_id}`.\n"
             f"Để chạy tiếp vào đúng thư mục này, chạy lại với: --run-id {run_id} (hoặc --run-id latest)"
         )
         return 2
@@ -1126,7 +1397,7 @@ def main() -> int:
     write_index_markdown(output_dir, list(index_state.values()), models)
     flush_git("completed batch")
     print(
-        f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
+        f"\nHoàn tất! Đã xử lý mới {processed} mục trong {time.time() - t0:.1f}s. "
         f"Số request theo model: {auditor.requests_by_model}. "
         f"Thư mục báo cáo: {output_dir.resolve()} (`{args.reports_root}/{run_id}`)"
     )

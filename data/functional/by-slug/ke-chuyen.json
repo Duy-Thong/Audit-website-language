@@ -1,0 +1,220 @@
+{
+  "route": "/ke-chuyen",
+  "locales": {
+    "vi": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/vi/ke-chuyen",
+      "status": "ok",
+      "title": "Kể chuyện văn hóa | Deep Culture",
+      "description": "Khám phá các bài viết, video và infographic kể chuyện chiều sâu văn hóa số và di sản Việt Nam.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "BÀI VIẾT MỚI NHẤT",
+        "BÀI VIẾT KHÁC",
+        "VIDEO"
+      ],
+      "blocks": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "BÀI VIẾT MỚI NHẤT",
+        "ĐỜI SỐNG VĂN HÓA Từ mái đình đến tình làng ở miền quê Bắc Bộ 03/12/2026",
+        "ĐỜI SỐNG VĂN HÓA Quan niệm về “An cư lạc nghiệp” 03/12/2026",
+        "ĐỜI SỐNG VĂN HÓA Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 02/12/2026",
+        "ĐỜI SỐNG VĂN HÓA Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 02/12/2026",
+        "ĐỜI SỐNG VĂN HÓA Phong tục cưới hỏi của người Việt 02/12/2026",
+        "ĐỜI SỐNG VĂN HÓA Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 02/12/2026",
+        "BÀI VIẾT KHÁC",
+        "VIDEO"
+      ]
+    },
+    "en": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/en/ke-chuyen",
+      "status": "ok",
+      "title": "Cultural Storytelling | Deep Culture",
+      "description": "Discover articles, videos, and infographics exploring digital culture and Vietnamese heritage.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "LATEST ARTICLES",
+        "OTHER ARTICLES",
+        "VIDEOS"
+      ],
+      "blocks": [
+        "Editorial articles, videos, and infographics in Cultural Storytelling are currently published in Vietnamese.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "LATEST ARTICLES",
+        "CULTURAL LIFE Từ mái đình đến tình làng ở miền quê Bắc Bộ 12/03/2026",
+        "CULTURAL LIFE Quan niệm về “An cư lạc nghiệp” 12/03/2026",
+        "CULTURAL LIFE Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 12/02/2026",
+        "CULTURAL LIFE Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 12/02/2026",
+        "CULTURAL LIFE Phong tục cưới hỏi của người Việt 12/02/2026",
+        "CULTURAL LIFE Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 12/02/2026",
+        "OTHER ARTICLES",
+        "VIDEOS"
+      ]
+    },
+    "ja": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/ja/ke-chuyen",
+      "status": "ok",
+      "title": "文化ストーリー | Deep Culture",
+      "description": "デジタル文化やベトナムの遺産を伝える記事・動画・インフォグラフィックをご覧ください。",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "最新記事",
+        "その他の記事",
+        "動画"
+      ],
+      "blocks": [
+        "文化ストーリーの記事・動画・インフォグラフィックは現在ベトナム語で公開されています。",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "最新記事",
+        "文化生活 Từ mái đình đến tình làng ở miền quê Bắc Bộ 2026/12/03",
+        "文化生活 Quan niệm về “An cư lạc nghiệp” 2026/12/03",
+        "文化生活 Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 2026/12/02",
+        "文化生活 Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 2026/12/02",
+        "文化生活 Phong tục cưới hỏi của người Việt 2026/12/02",
+        "文化生活 Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 2026/12/02",
+        "その他の記事",
+        "動画"
+      ]
+    },
+    "ko": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/ko/ke-chuyen",
+      "status": "ok",
+      "title": "문화 스토리텔링 | Deep Culture",
+      "description": "디지털 문화와 베트남 문화유산의 깊이를 담은 기사, 영상, 인포그래픽을 만나보세요.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "최신 기사",
+        "다른 기사",
+        "영상"
+      ],
+      "blocks": [
+        "문화 이야기 섹션의 기사, 영상, 인포그래픽은 현재 베트남어로 발행됩니다.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "최신 기사",
+        "문화 생활 Từ mái đình đến tình làng ở miền quê Bắc Bộ 2026. 12. 03.",
+        "문화 생활 Quan niệm về “An cư lạc nghiệp” 2026. 12. 03.",
+        "문화 생활 Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 2026. 12. 02.",
+        "문화 생활 Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 2026. 12. 02.",
+        "문화 생활 Phong tục cưới hỏi của người Việt 2026. 12. 02.",
+        "문화 생활 Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 2026. 12. 02.",
+        "다른 기사",
+        "영상"
+      ]
+    },
+    "zh": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/zh/ke-chuyen",
+      "status": "ok",
+      "title": "文化故事 | Deep Culture",
+      "description": "探索讲述数字文化与越南遗产深度的专题文章、视频与信息图。",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "最新文章",
+        "其他文章",
+        "视频"
+      ],
+      "blocks": [
+        "文化故事栏目中的文章、视频与信息图当前以越南语发布。",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "最新文章",
+        "文化生活 Từ mái đình đến tình làng ở miền quê Bắc Bộ 2026/12/03",
+        "文化生活 Quan niệm về “An cư lạc nghiệp” 2026/12/03",
+        "文化生活 Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 2026/12/02",
+        "文化生活 Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 2026/12/02",
+        "文化生活 Phong tục cưới hỏi của người Việt 2026/12/02",
+        "文化生活 Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 2026/12/02",
+        "其他文章",
+        "视频"
+      ]
+    },
+    "fr": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/fr/ke-chuyen",
+      "status": "ok",
+      "title": "Récits culturels | Deep Culture",
+      "description": "Découvrez des articles, vidéos et infographies explorant la culture numérique et le patrimoine vietnamien.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "DERNIERS ARTICLES",
+        "AUTRES ARTICLES",
+        "VIDÉOS"
+      ],
+      "blocks": [
+        "Les articles éditoriaux, vidéos et infographies de Récits culturels sont actuellement publiés en vietnamien.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "DERNIERS ARTICLES",
+        "VIE CULTURELLE Từ mái đình đến tình làng ở miền quê Bắc Bộ 03/12/2026",
+        "VIE CULTURELLE Quan niệm về “An cư lạc nghiệp” 03/12/2026",
+        "VIE CULTURELLE Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 02/12/2026",
+        "VIE CULTURELLE Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 02/12/2026",
+        "VIE CULTURELLE Phong tục cưới hỏi của người Việt 02/12/2026",
+        "VIE CULTURELLE Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 02/12/2026",
+        "AUTRES ARTICLES",
+        "VIDÉOS"
+      ]
+    },
+    "de": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/de/ke-chuyen",
+      "status": "ok",
+      "title": "Kulturgeschichten | Deep Culture",
+      "description": "Entdecken Sie Artikel, Videos und Infografiken rund um digitale Kultur und vietnamesisches Kulturerbe.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NEUESTE ARTIKEL",
+        "WEITERE ARTIKEL",
+        "VIDEOS"
+      ],
+      "blocks": [
+        "Redaktionelle Artikel, Videos und Infografiken in Kulturgeschichten werden derzeit auf Vietnamesisch veröffentlicht.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NEUESTE ARTIKEL",
+        "KULTURLEBEN Từ mái đình đến tình làng ở miền quê Bắc Bộ 03.12.2026",
+        "KULTURLEBEN Quan niệm về “An cư lạc nghiệp” 03.12.2026",
+        "KULTURLEBEN Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 02.12.2026",
+        "KULTURLEBEN Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 02.12.2026",
+        "KULTURLEBEN Phong tục cưới hỏi của người Việt 02.12.2026",
+        "KULTURLEBEN Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 02.12.2026",
+        "WEITERE ARTIKEL",
+        "VIDEOS"
+      ]
+    },
+    "es": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/es/ke-chuyen",
+      "status": "ok",
+      "title": "Relatos culturales | Deep Culture",
+      "description": "Descubre artículos, videos e infografías que exploran la cultura digital y el patrimonio vietnamita.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ÚLTIMOS ARTÍCULOS",
+        "OTROS ARTÍCULOS",
+        "VIDEOS"
+      ],
+      "blocks": [
+        "Los artículos editoriales, videos e infografías de Relatos culturales se publican actualmente en vietnamita.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ÚLTIMOS ARTÍCULOS",
+        "VIDA CULTURAL Từ mái đình đến tình làng ở miền quê Bắc Bộ 03/12/2026",
+        "VIDA CULTURAL Quan niệm về “An cư lạc nghiệp” 03/12/2026",
+        "VIDA CULTURAL Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời 02/12/2026",
+        "VIDA CULTURAL Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam 02/12/2026",
+        "VIDA CULTURAL Phong tục cưới hỏi của người Việt 02/12/2026",
+        "VIDA CULTURAL Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt 02/12/2026",
+        "OTROS ARTÍCULOS",
+        "VIDEOS"
+      ]
+    }
+  }
+}

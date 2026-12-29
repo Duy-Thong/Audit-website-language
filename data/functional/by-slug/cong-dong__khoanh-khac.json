@@ -1,0 +1,85 @@
+{
+  "route": "/cong-dong/khoanh-khac",
+  "locales": {
+    "vi": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/vi/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "en": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/en/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "ja": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/ja/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "ko": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/ko/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "zh": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/zh/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "fr": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/fr/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "de": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/de/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    },
+    "es": {
+      "route": "/cong-dong/khoanh-khac",
+      "url": "https://v3-deepculture.vercel.app/es/cong-dong/khoanh-khac",
+      "status": "ok",
+      "title": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "description": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "h1": "",
+      "headings": [],
+      "blocks": []
+    }
+  }
+}
