@@ -29,3 +29,22 @@ python3 scripts/audit_languages.py
 | 4 | `scan_js_chunks.py` | Quét toàn bộ JS chunks để tìm các chuỗi tiếng Việt bị **hardcode** trực tiếp trong code frontend mà không đi qua `messages` JSON. | `data/chunks/*.js`, `data/i18n/vi.json` | `data/hardcoded_js_strings.json` |
 | 5 | `extract_articles.py` | Bóc tách nội dung sạch (`url`, `title`, `description`, `h1`, `headings`, `blocks`) từ thẻ `<main>` của toàn bộ `666` bài viết (`/van-hoa/*` và `/ke-chuyen/bai-viet/*`) trên cả 8 ngôn ngữ. | `data/pages/<locale>/...`, `data/routes.json` | `data/articles/by-locale/<locale>.json` (8 files) và `data/articles/by-slug/<slug>.json` (666 files) |
 | 6 | `audit_languages.py` | Đối chiếu từ điển i18n (`vi` vs `<locale>`), kiểm tra metadata (`<html lang>`, `<title>`, `<meta description>`), phát hiện text tiếng Việt bị sót trên cả trang chức năng lẫn `/van-hoa/*`, và xuất báo cáo Markdown chi tiết kèm URL thực tế. | `data/i18n/*.json`, `data/pages/`, `data/routes.json`, `data/hardcoded_js_strings.json`, `data/download_manifest.json` | `reports/summary.md` và 8 file `reports/<locale>.md` |
+| 7 | `colab_llm_audit_articles.py` | Chạy trên Google Colab (GPU) kết hợp Ollama Local LLM để audit sâu chất lượng bản dịch từng bài viết (`vi` vs 7 ngôn ngữ `en, ja, ko, zh, fr, de, es`): tự chọn model theo VRAM (`qwen2.5:32b` / `14b` / `7b`), xử lý lệch số block bằng `segments` có overlap, hỗ trợ resume qua Google Drive. | `data/articles/by-slug/*.json` (tự động `git sparse-checkout` từ repo) | `reports/articles_llm/<slug>.md` và `reports/articles_llm/INDEX.md` |
+
+---
+
+## Chạy Audit sâu bằng Local LLM trên Google Colab (`colab_llm_audit_articles.py`)
+
+```bash
+# 1. Cài & bật Ollama trong cell Colab (Runtime GPU T4 / L4 / A100)
+!curl -fsSL https://ollama.com/install.sh | sh
+!nohup ollama serve > /tmp/ollama.log 2>&1 &
+!sleep 3
+
+# 2. Chạy thử 5 bài đầu (tự chọn qwen2.5:14b trên T4/L4, qwen2.5:32b trên A100)
+!python3 colab_llm_audit_articles.py --limit 5
+
+# 3. Chạy full và lưu kết quả lên Google Drive để tránh mất dữ liệu khi Colab ngắt kết nối (có resume)
+!python3 colab_llm_audit_articles.py --output-dir /content/drive/MyDrive/audit_llm_reports
+```
+

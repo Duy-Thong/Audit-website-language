@@ -1,0 +1,871 @@
+#!/usr/bin/env python3
+"""
+Colab Local LLM Article Translation Auditor (Ollama: Qwen2.5 / Qwen3 / GLM-4)
+=============================================================================
+Tự động `git clone` / `git pull` dữ liệu bài viết từ repo:
+    https://github.com/Duy-Thong/Audit-website-language
+(chỉ sparse-checkout `data/articles/by-slug/` để pull cực nhanh), sau đó dùng
+LLM local chạy trên GPU Google Colab (qua Ollama: `qwen2.5:7b`, `qwen2.5:14b`,
+`qwen3:8b`, `glm4:9b`...) để đối chiếu từng bài viết giữa bản gốc `vi` và
+7 ngôn ngữ (`en`, `ja`, `ko`, `zh`, `fr`, `de`, `es`).
+
+Với mỗi bài viết, script xuất ra **1 file Markdown báo cáo riêng** dạng bảng
+(`reports/articles_llm/<slug>.md`) có đủ: Route, URL, cặp Tiếng Việt – Ngôn ngữ đích,
+Mức độ sai (`CRITICAL`, `HIGH`, `MEDIUM`, `LOW`), Loại lỗi và Đề xuất sửa, kèm file
+tổng hợp `reports/articles_llm/INDEX.md`.
+
+-----------------------------------------------------------------------------
+CÁCH CHẠY TRÊN GOOGLE COLAB (Chọn Runtime -> Change runtime type -> T4 / L4 GPU)
+-----------------------------------------------------------------------------
+# Cell 1: Cài Ollama & khởi động server
+!curl -fsSL https://ollama.com/install.sh | sh
+!pip -q install requests
+import subprocess, time
+subprocess.Popen(["ollama", "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(3)
+# Model mặc định `--model auto` sẽ tự chọn & tự pull theo VRAM:
+#   T4 (15GB) / L4 (24GB) -> qwen2.5:14b  (khuyên dùng, chất lượng dịch tốt cho cả 7 ngôn ngữ)
+#   A100 (40/80GB)        -> qwen2.5:32b  (tốt nhất)
+# Có thể pull trước để tiết kiệm thời gian:
+!ollama pull qwen2.5:14b
+
+# Cell 2 (Khuyên dùng): Mount Google Drive để lưu báo cáo không bị mất khi Colab ngắt
+from google.colab import drive
+drive.mount('/content/drive')
+
+# Cell 3: Chạy audit (tự pull repo, tự resume nếu bị ngắt giữa chừng)
+!python colab_llm_audit_articles.py \
+    --output-dir /content/drive/MyDrive/deepculture_audit_reports \
+    --locales en,ja,ko,zh,fr,de,es
+
+# (Tùy chọn) Test nhanh 5 bài đầu tiên trước khi chạy hết:
+# !python colab_llm_audit_articles.py --limit 5
+# (Tùy chọn) Chỉ định model tay: --model qwen2.5:32b | qwen3:14b | gemma3:12b
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+from typing import Any
+
+import requests
+
+REPO_URL = "https://github.com/Duy-Thong/Audit-website-language.git"
+BASE_SITE_URL = "https://v3-deepculture.vercel.app"
+SOURCE_LOCALE = "vi"
+
+LOCALE_NAMES: dict[str, str] = {
+    "vi": "Tiếng Việt",
+    "en": "English",
+    "ja": "Japanese (日本語)",
+    "ko": "Korean (한국어)",
+    "zh": "Chinese Simplified (中文)",
+    "fr": "French (Français)",
+    "de": "German (Deutsch)",
+    "es": "Spanish (Español)",
+}
+
+DEFAULT_TARGET_LOCALES = ["en", "ja", "ko", "zh", "fr", "de", "es"]
+
+SEVERITY_RANK = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3, "OK": 4}
+SEVERITY_BADGE = {
+    "CRITICAL": "🔴 CRITICAL",
+    "HIGH": "🟠 HIGH",
+    "MEDIUM": "🟡 MEDIUM",
+    "LOW": "🔵 LOW",
+    "OK": "🟢 OK",
+}
+
+# Dấu tiếng Việt đặc trưng để phát hiện nhanh đoạn văn bị fallback chưa dịch
+VI_STRICT_RE = re.compile(
+    r"[ăĂđĐơƠưƯảãạấầẩẫậắằẳẵặẻẽẹếềểễệỉĩịỏõọốồổỗộớờởỡợủũụứừửữựỷỹỵ"
+    r"ẢÃẠẤẦẨẪẬẮẰẲẴẶẺẼẸẾỀỂỄỆỈĨỊỎÕỌỐỒỔỖỘỚỜỞỠỢỦŨỤỨỪỬỮỰỶỸỴ]"
+)
+
+OLLAMA_RESPONSE_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "issues": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "field": {"type": "string"},
+                    "vi_text": {"type": "string"},
+                    "target_text": {"type": "string"},
+                    "severity": {
+                        "type": "string",
+                        "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"],
+                    },
+                    "error_type": {
+                        "type": "string",
+                        "enum": [
+                            "untranslated",
+                            "missing_content",
+                            "mistranslated",
+                            "cultural_term_error",
+                            "unnatural_phrasing",
+                            "truncated_or_broken",
+                        ],
+                    },
+                    "reason": {"type": "string"},
+                    "suggestion": {"type": "string"},
+                },
+                "required": [
+                    "field",
+                    "vi_text",
+                    "target_text",
+                    "severity",
+                    "error_type",
+                    "reason",
+                    "suggestion",
+                ],
+            },
+        },
+        "overall_note": {"type": "string"},
+    },
+    "required": ["issues", "overall_note"],
+}
+
+
+def run_cmd(cmd: list[str], cwd: Path | None = None) -> None:
+    print(f"$ {' '.join(cmd)}")
+    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
+
+
+def sync_repo(repo_dir: Path, sparse: bool = True) -> Path:
+    """Clone hoặc pull bản mới nhất từ GitHub (mặc định sparse-checkout data/articles/by-slug)."""
+    if not (repo_dir / ".git").exists():
+        repo_dir.parent.mkdir(parents=True, exist_ok=True)
+        if sparse:
+            run_cmd(
+                [
+                    "git",
+                    "clone",
+                    "--depth",
+                    "1",
+                    "--filter=blob:none",
+                    "--sparse",
+                    REPO_URL,
+                    str(repo_dir),
+                ]
+            )
+            # Cone mode chỉ nhận thư mục (git >= 2.36 báo lỗi nếu truyền file như data/routes.json)
+            run_cmd(
+                ["git", "sparse-checkout", "set", "data/articles/by-slug"],
+                cwd=repo_dir,
+            )
+        else:
+            run_cmd(["git", "clone", "--depth", "1", REPO_URL, str(repo_dir)])
+    else:
+        run_cmd(["git", "pull", "--ff-only"], cwd=repo_dir)
+
+    by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
+    if not by_slug_dir.exists():
+        raise FileNotFoundError(f"Không tìm thấy thư mục {by_slug_dir} sau khi pull repo.")
+    return by_slug_dir
+
+
+def pick_best_model() -> str:
+    """
+    Chọn model đa ngôn ngữ tốt nhất vừa VRAM GPU (bản quantize Q4_K_M mặc định của Ollama).
+
+    Qwen2.5 được chọn vì: hỗ trợ chính thức 29+ ngôn ngữ gồm đủ vi/en/ja/ko/zh/fr/de/es,
+    mạnh nhất nhóm open-weight ở CJK, bám JSON schema ổn định, không có "thinking" làm chậm.
+    - >= 40GB (A100/H100): qwen2.5:32b (~20GB) — chất lượng gần GPT-4o-mini cho QA dịch.
+    - >= 14GB (T4 15GB, L4 24GB): qwen2.5:14b (~9GB) — cân bằng tốt nhất cho Colab.
+    - < 14GB / không có GPU: qwen2.5:7b (~4.7GB).
+    """
+    vram_mb = 0
+    try:
+        out = subprocess.run(
+            ["nvidia-smi", "--query-gpu=memory.total", "--format=csv,noheader,nounits"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout
+        vram_mb = max(int(x.strip()) for x in out.splitlines() if x.strip())
+    except Exception:
+        pass
+
+    if vram_mb >= 40000:
+        model = "qwen2.5:32b"
+    elif vram_mb >= 14000:
+        model = "qwen2.5:14b"
+    else:
+        model = "qwen2.5:7b"
+    print(f"GPU VRAM phát hiện: {vram_mb} MB -> tự chọn model `{model}`")
+    return model
+
+
+def check_ollama_ready(ollama_url: str, model: str) -> None:
+    """Kiểm tra server Ollama đang chạy và đã pull model chưa."""
+    try:
+        r = requests.get(f"{ollama_url.rstrip('/')}/api/tags", timeout=10)
+        r.raise_for_status()
+    except Exception as exc:
+        raise RuntimeError(
+            f"Không kết nối được Ollama tại {ollama_url}. "
+            f"Hãy chạy `ollama serve &` trước. Chi tiết: {exc}"
+        ) from exc
+
+    models = [m.get("name", "") for m in r.json().get("models", [])]
+    if not any(m == model or m.startswith(f"{model}:") for m in models):
+        print(f"Model '{model}' chưa có sẵn trong Ollama, đang tự động pull...")
+        run_cmd(["ollama", "pull", model])
+
+
+def normalize_text(text: str) -> str:
+    return re.sub(r"\s+", " ", (text or "")).strip()
+
+
+def escape_md_cell(text: str, max_len: int = 260) -> str:
+    s = normalize_text(text)
+    if len(s) > max_len:
+        s = s[: max_len - 1] + "…"
+    return s.replace("|", "\\|").replace("\n", " ")
+
+
+def detect_fast_rule_issues(
+    vi_art: dict[str, Any],
+    tgt_art: dict[str, Any],
+    locale: str,
+) -> tuple[list[dict[str, str]], bool]:
+    """
+    Kiểm tra nhanh lỗi cứng trước khi gọi LLM.
+    Trả về (danh_sách_lỗi, skip_llm):
+    - Nếu trang thiếu/redirect hoặc toàn bộ blocks đều chưa dịch (y hệt VI) -> skip_llm = True để tiết kiệm GPU.
+    """
+    issues: list[dict[str, str]] = []
+    status = tgt_art.get("status", "missing")
+    if status != "ok":
+        issues.append(
+            {
+                "field": "page_status",
+                "vi_text": f"status={vi_art.get('status', 'ok')}",
+                "target_text": f"status={status}",
+                "severity": "CRITICAL",
+                "error_type": "missing_content",
+                "reason": f"Trang ngôn ngữ {locale.upper()} không khả dụng (status={status}).",
+                "suggestion": "Kiểm tra lại route/build bản dịch của bài viết này.",
+            }
+        )
+        return issues, True
+
+    vi_blocks = [normalize_text(b) for b in vi_art.get("blocks", []) if normalize_text(b)]
+    tgt_blocks = [normalize_text(b) for b in tgt_art.get("blocks", []) if normalize_text(b)]
+
+    if vi_blocks and not tgt_blocks:
+        issues.append(
+            {
+                "field": "blocks",
+                "vi_text": f"{len(vi_blocks)} đoạn nội dung",
+                "target_text": "(Trống)",
+                "severity": "CRITICAL",
+                "error_type": "missing_content",
+                "reason": "Nội dung chính của bài viết bị trống hoàn toàn.",
+                "suggestion": "Bổ sung bản dịch nội dung bài viết.",
+            }
+        )
+        return issues, True
+
+    # Kiểm tra xem có phải toàn bộ bài viết đang fallback nguyên văn tiếng Việt không
+    vi_set = set(vi_blocks)
+    long_tgt = [b for b in tgt_blocks if len(b) >= 25]
+    same_as_vi = [b for b in long_tgt if b in vi_set]
+    vi_diacritic_blocks = [b for b in long_tgt if len(VI_STRICT_RE.findall(b)) >= 3]
+
+    if long_tgt and (len(same_as_vi) / len(long_tgt) >= 0.7 or len(vi_diacritic_blocks) / len(long_tgt) >= 0.7):
+        sample_vi = vi_blocks[0] if vi_blocks else ""
+        sample_tgt = same_as_vi[0] if same_as_vi else vi_diacritic_blocks[0]
+        issues.append(
+            {
+                "field": "full_article",
+                "vi_text": sample_vi,
+                "target_text": sample_tgt,
+                "severity": "CRITICAL",
+                "error_type": "untranslated",
+                "reason": (
+                    f"Toàn bộ hoặc phần lớn bài viết ({len(same_as_vi)}/{len(long_tgt)} đoạn dài) "
+                    f"vẫn đang hiển thị nguyên văn tiếng Việt (fallback chưa có bản dịch {locale.upper()})."
+                ),
+                "suggestion": f"Cần dịch toàn bộ nội dung bài viết sang {LOCALE_NAMES.get(locale, locale)}.",
+            }
+        )
+        return issues, True
+
+    return issues, False
+
+
+def build_llm_chunks(
+    vi_art: dict[str, Any],
+    tgt_art: dict[str, Any],
+    max_blocks: int,
+    max_chars_per_block: int,
+    chunk_size: int,
+    overlap: int = 2,
+) -> list[dict[str, Any]]:
+    """
+    Tạo các chunk gửi LLM, chống lệch index giữa bản VI và bản dịch.
+
+    - Metadata (title/description/h1) luôn ghép cặp 1-1 trong chunk đầu tiên.
+    - Nếu số đoạn VI == số đoạn bản dịch: ghép cặp 1-1 theo thứ tự (mode="pairs").
+    - Nếu số đoạn khác nhau (thực tế nhiều bài lệch ±1 do caption ảnh, breadcrumb...):
+      KHÔNG ép 1-1 theo index (sẽ làm lệch dây chuyền toàn bộ đoạn phía sau), mà gửi
+      2 danh sách đoạn VI và đoạn dịch tương ứng theo tỷ lệ vị trí, có chồng lấn
+      `overlap` đoạn ở 2 đầu, để LLM tự căn theo ngữ nghĩa (mode="segments").
+    """
+    chunks: list[dict[str, Any]] = []
+
+    meta_pairs: list[dict[str, str]] = []
+    for field in ("title", "description", "h1"):
+        v = normalize_text(vi_art.get(field, ""))
+        t = normalize_text(tgt_art.get(field, ""))
+        if v or t:
+            meta_pairs.append({"field": field, "vi": v[:max_chars_per_block], "target": t[:max_chars_per_block]})
+    if meta_pairs:
+        chunks.append({"mode": "pairs", "pairs": meta_pairs})
+
+    vi_blocks = [normalize_text(b) for b in vi_art.get("blocks", []) if normalize_text(b)]
+    tgt_blocks = [normalize_text(b) for b in tgt_art.get("blocks", []) if normalize_text(b)]
+    if max_blocks > 0 and len(vi_blocks) > max_blocks:
+        keep_tgt = round(max_blocks * len(tgt_blocks) / len(vi_blocks))
+        vi_blocks = vi_blocks[:max_blocks]
+        tgt_blocks = tgt_blocks[:keep_tgt]
+
+    def cut(s: str) -> str:
+        return s[:max_chars_per_block]
+
+    if len(vi_blocks) == len(tgt_blocks):
+        for start in range(0, len(vi_blocks), chunk_size):
+            pairs = [
+                {"field": f"block[{i + 1}]", "vi": cut(vi_blocks[i]), "target": cut(tgt_blocks[i])}
+                for i in range(start, min(start + chunk_size, len(vi_blocks)))
+            ]
+            chunks.append({"mode": "pairs", "pairs": pairs})
+        return chunks
+
+    n_vi, n_tgt = len(vi_blocks), len(tgt_blocks)
+    ratio = n_tgt / max(n_vi, 1)
+    for start in range(0, n_vi, chunk_size):
+        end = min(start + chunk_size, n_vi)
+        t_start = max(0, int(start * ratio) - overlap)
+        t_end = min(n_tgt, int(round(end * ratio)) + overlap)
+        chunks.append(
+            {
+                "mode": "segments",
+                "vi_segment": [{"field": f"vi_block[{i + 1}]", "text": cut(vi_blocks[i])} for i in range(start, end)],
+                "target_segment": [
+                    {"field": f"target_block[{j + 1}]", "text": cut(tgt_blocks[j])} for j in range(t_start, t_end)
+                ],
+                "is_first": start == 0,
+                "is_last": end == n_vi,
+            }
+        )
+    return chunks
+
+
+def call_ollama_audit(
+    ollama_url: str,
+    model: str,
+    route: str,
+    locale: str,
+    chunk: dict[str, Any],
+    num_ctx: int = 8192,
+    timeout: int = 600,
+) -> dict[str, Any]:
+    """Gọi Ollama local LLM trả về danh sách lỗi chuẩn JSON schema."""
+    lang_label = LOCALE_NAMES.get(locale, locale)
+    system_prompt = (
+        "Bạn là chuyên gia QA bản địa hóa (Localization QA) cho website di sản văn hóa Việt Nam "
+        "(Deep Culture - PTIT). Nhiệm vụ của bạn là đối chiếu bản gốc Tiếng Việt (vi) với bản dịch "
+        f"sang {lang_label} ({locale}) cho từng đoạn trong bài viết và CHỈ báo cáo những đoạn CÓ LỖI.\n\n"
+        "Quy tắc chấm mức độ sai (severity):\n"
+        "- CRITICAL: Chưa dịch / còn sót nguyên câu tiếng Việt, thiếu nội dung quan trọng, hoặc dịch sai hoàn toàn ý nghĩa lịch sử/văn hóa.\n"
+        "- HIGH: Dịch sai nghĩa rõ rệt, sai thuật ngữ di sản/tôn giáo/triều đại Việt Nam, hoặc sai tên địa danh gây hiểu nhầm.\n"
+        "- MEDIUM: Đúng ý chính nhưng diễn đạt gượng gạo kiểu dịch máy, câu cụt/vỡ ngữ pháp, hoặc lặp từ bất thường.\n"
+        "- LOW: Lỗi nhỏ về sắc thái, viết hoa, dấu câu, hoặc cách gọi tên riêng chưa đồng nhất.\n\n"
+        "Lưu ý quan trọng:\n"
+        "- Tên riêng địa danh/di tích Việt Nam giữ nguyên tiếng Việt (có thể kèm phiên âm/dịch nghĩa) là CHẤP NHẬN ĐƯỢC, không tính là chưa dịch.\n"
+        "- Nếu một cặp dịch ĐÃ KHỚP và TỰ NHIÊN, KHÔNG đưa vào mảng `issues`.\n"
+        "- Nếu toàn bộ bài dịch tốt, trả về `issues: []`.\n"
+        "- `vi_text` và `target_text` phải trích NGUYÊN VĂN từ dữ liệu đầu vào; `field` ghi đúng nhãn field tương ứng.\n"
+        "- Trường `reason` viết bằng Tiếng Việt ngắn gọn (<= 30 từ). Trường `suggestion` là câu dịch đề xuất bằng "
+        f"{lang_label}.\n"
+        "- Trả về đúng JSON hợp lệ theo schema."
+    )
+
+    if chunk.get("mode") == "segments":
+        edge_note = []
+        if not chunk.get("is_first"):
+            edge_note.append("đầu")
+        if not chunk.get("is_last"):
+            edge_note.append("cuối")
+        user_prompt = (
+            f"Route bài viết: {route}\n"
+            f"Ngôn ngữ cần kiểm tra: {locale} ({lang_label})\n\n"
+            "CHÚ Ý: Số đoạn của bản VI và bản dịch KHÔNG bằng nhau, nên hai danh sách dưới đây KHÔNG "
+            "tương ứng 1-1 theo thứ tự. Hãy tự căn từng đoạn VI với đoạn dịch có CÙNG NGHĨA rồi mới đánh giá. "
+            "Một đoạn VI có thể tương ứng với 0, 1 hoặc nhiều đoạn dịch (và ngược lại). "
+            "Đoạn dịch thừa không có trong VI (vd caption ảnh) thì bỏ qua.\n"
+            + (
+                f"Đoạn dịch ở phần {' và '.join(edge_note)} danh sách là phần chồng lấn với chunk khác; "
+                "KHÔNG báo `missing_content` cho các đoạn VI ở sát mép đó nếu không thấy bản dịch.\n"
+                if edge_note
+                else ""
+            )
+            + "Chỉ báo `missing_content` khi chắc chắn một đoạn VI ở giữa danh sách hoàn toàn không có bản dịch.\n\n"
+            f"Danh sách đoạn Tiếng Việt (JSON):\n{json.dumps(chunk['vi_segment'], ensure_ascii=False)}\n\n"
+            f"Danh sách đoạn {lang_label} (JSON):\n{json.dumps(chunk['target_segment'], ensure_ascii=False)}"
+        )
+    else:
+        user_prompt = (
+            f"Route bài viết: {route}\n"
+            f"Ngôn ngữ cần kiểm tra: {locale} ({lang_label})\n"
+            f"Các cặp nội dung đã căn 1-1 (JSON):\n"
+            f"{json.dumps(chunk['pairs'], ensure_ascii=False)}"
+        )
+
+    payload: dict[str, Any] = {
+        "model": model,
+        "stream": False,
+        "format": OLLAMA_RESPONSE_SCHEMA,
+        "options": {
+            "temperature": 0.1,
+            "num_ctx": num_ctx,
+        },
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+    }
+    if model.startswith("qwen3"):
+        # Tắt chế độ thinking của Qwen3 để output JSON gọn, nhanh hơn
+        payload["think"] = False
+
+    for attempt in range(1, 4):
+        try:
+            resp = requests.post(
+                f"{ollama_url.rstrip('/')}/api/chat",
+                json=payload,
+                timeout=timeout,
+            )
+            resp.raise_for_status()
+            content = resp.json()["message"]["content"]
+            parsed = json.loads(content)
+            if isinstance(parsed, dict) and "issues" in parsed:
+                return parsed
+        except Exception as exc:
+            if attempt == 3:
+                return {
+                    "issues": [
+                        {
+                            "field": "llm_error",
+                            "vi_text": "",
+                            "target_text": "",
+                            "severity": "LOW",
+                            "error_type": "truncated_or_broken",
+                            "reason": f"Lỗi khi gọi model {model}: {exc}",
+                            "suggestion": "Chạy lại bài viết này với --force.",
+                        }
+                    ],
+                    "overall_note": f"LLM call failed: {exc}",
+                }
+            time.sleep(attempt * 2)
+
+    return {"issues": [], "overall_note": ""}
+
+
+def audit_single_article(
+    article_data: dict[str, Any],
+    target_locales: list[str],
+    ollama_url: str,
+    model: str,
+    max_blocks: int,
+    max_chars_per_block: int,
+    chunk_size: int,
+    num_ctx: int,
+    timeout: int = 600,
+) -> dict[str, Any]:
+    route = article_data.get("route", "")
+    locales_map = article_data.get("locales", {})
+    vi_art = locales_map.get(SOURCE_LOCALE, {})
+
+    all_issues: list[dict[str, str]] = []
+    per_locale_summary: dict[str, dict[str, Any]] = {}
+
+    for loc in target_locales:
+        tgt_art = locales_map.get(loc, {"status": "missing"})
+        tgt_url = tgt_art.get("url") or f"{BASE_SITE_URL}/{loc}{route}"
+
+        rule_issues, skip_llm = detect_fast_rule_issues(vi_art, tgt_art, loc)
+        loc_issues = list(rule_issues)
+        notes: list[str] = []
+
+        if not skip_llm:
+            chunks = build_llm_chunks(vi_art, tgt_art, max_blocks, max_chars_per_block, chunk_size)
+            seen: set[tuple[str, str]] = set()
+            for chunk in chunks:
+                res = call_ollama_audit(
+                    ollama_url=ollama_url,
+                    model=model,
+                    route=route,
+                    locale=loc,
+                    chunk=chunk,
+                    num_ctx=num_ctx,
+                    timeout=timeout,
+                )
+                for iss in res.get("issues", []):
+                    # Các chunk "segments" chồng lấn nhau -> loại lỗi trùng
+                    key = (normalize_text(iss.get("vi_text", ""))[:120], normalize_text(iss.get("target_text", ""))[:120])
+                    if key != ("", "") and key in seen:
+                        continue
+                    seen.add(key)
+                    loc_issues.append(iss)
+                note = normalize_text(res.get("overall_note", ""))
+                if note:
+                    notes.append(note)
+
+        # Gắn thêm locale và route/url cụ thể cho từng dòng lỗi
+        for iss in loc_issues:
+            all_issues.append(
+                {
+                    "locale": loc,
+                    "route": f"/{loc}{route}",
+                    "url": tgt_url,
+                    "field": iss.get("field", ""),
+                    "vi_text": iss.get("vi_text", ""),
+                    "target_text": iss.get("target_text", ""),
+                    "severity": iss.get("severity", "MEDIUM").upper(),
+                    "error_type": iss.get("error_type", ""),
+                    "reason": iss.get("reason", ""),
+                    "suggestion": iss.get("suggestion", ""),
+                }
+            )
+
+        counts = {k: 0 for k in ("CRITICAL", "HIGH", "MEDIUM", "LOW")}
+        for iss in loc_issues:
+            sev = iss.get("severity", "MEDIUM").upper()
+            if sev in counts:
+                counts[sev] += 1
+
+        max_sev = "OK"
+        for sev in ("CRITICAL", "HIGH", "MEDIUM", "LOW"):
+            if counts[sev] > 0:
+                max_sev = sev
+                break
+
+        per_locale_summary[loc] = {
+            "url": tgt_url,
+            "counts": counts,
+            "total_issues": len(loc_issues),
+            "max_severity": max_sev,
+            "note": " ".join(notes)[:200],
+        }
+
+    all_issues.sort(key=lambda x: (SEVERITY_RANK.get(x["severity"], 9), x["locale"], x["field"]))
+
+    return {
+        "route": route,
+        "vi_title": normalize_text(vi_art.get("title", "") or vi_art.get("h1", "")),
+        "vi_url": vi_art.get("url") or f"{BASE_SITE_URL}/vi{route}",
+        "model": model,
+        "audited_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "per_locale": per_locale_summary,
+        "issues": all_issues,
+    }
+
+
+def render_article_markdown(report: dict[str, Any], target_locales: list[str]) -> str:
+    route = report["route"]
+    vi_title = report["vi_title"] or route
+    lines: list[str] = [
+        f"# Báo cáo Audit Đa ngôn ngữ: {vi_title}",
+        "",
+        f"- **Route gốc**: `{route}`",
+        f"- **URL Tiếng Việt**: {report['vi_url']}",
+        f"- **Model LLM**: `{report['model']}`",
+        f"- **Thời gian kiểm tra**: {report['audited_at']}",
+        f"- **Tổng số lỗi phát hiện**: `{len(report['issues'])}`",
+        "",
+        "## 1. Tổng quan theo ngôn ngữ",
+        "",
+        "| Ngôn ngữ | Route | Trạng thái | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi |",
+        "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
+    ]
+
+    for loc in target_locales:
+        info = report["per_locale"].get(loc, {})
+        c = info.get("counts", {})
+        badge = SEVERITY_BADGE.get(info.get("max_severity", "OK"), "🟢 OK")
+        lines.append(
+            f"| **{loc.upper()}** ({LOCALE_NAMES.get(loc, loc)}) | `/{loc}{route}` | {badge} | "
+            f"{c.get('CRITICAL', 0)} | {c.get('HIGH', 0)} | {c.get('MEDIUM', 0)} | {c.get('LOW', 0)} | "
+            f"**{info.get('total_issues', 0)}** |"
+        )
+
+    lines.extend(["", "## 2. Bảng chi tiết lỗi dịch cần sửa", ""])
+    if not report["issues"]:
+        lines.append("✅ Không phát hiện lỗi dịch đáng kể nào ở các ngôn ngữ đã kiểm tra.")
+    else:
+        lines.append(
+            "| Ngôn ngữ | Route cụ thể | Vị trí | Tiếng Việt (Gốc) | Bản dịch hiện tại | Mức độ sai | Loại lỗi | Lý do & Đề xuất sửa |"
+        )
+        lines.append("| :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |")
+        for iss in report["issues"]:
+            badge = SEVERITY_BADGE.get(iss["severity"], iss["severity"])
+            fix_col = escape_md_cell(iss["reason"], 180)
+            if iss["suggestion"]:
+                fix_col += f" **→ Gợi ý:** {escape_md_cell(iss['suggestion'], 200)}"
+            lines.append(
+                f"| **{iss['locale'].upper()}** | `{iss['route']}` | `{escape_md_cell(iss['field'], 40)}` | "
+                f"{escape_md_cell(iss['vi_text'], 220)} | {escape_md_cell(iss['target_text'], 220)} | "
+                f"{badge} | `{iss['error_type']}` | {fix_col} |"
+            )
+
+    lines.append("")
+    return "\n".join(lines)
+
+
+def write_index_markdown(output_dir: Path, index_rows: list[dict[str, Any]], model: str) -> None:
+    index_rows.sort(
+        key=lambda r: (
+            -r["critical"],
+            -r["high"],
+            -r["total_issues"],
+            r["route"],
+        )
+    )
+    lines = [
+        "# Tổng hợp Audit Đa ngôn ngữ theo từng bài viết (Local LLM)",
+        "",
+        f"- **Model**: `{model}`",
+        f"- **Cập nhật lúc**: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        f"- **Số bài viết đã kiểm tra**: `{len(index_rows)}`",
+        "",
+        "| # | Route | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Báo cáo chi tiết |",
+        "| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |",
+    ]
+    for i, r in enumerate(index_rows, start=1):
+        lines.append(
+            f"| {i} | `{r['route']}` | {escape_md_cell(r['title'], 70)} | "
+            f"{r['critical']} | {r['high']} | {r['medium']} | {r['low']} | "
+            f"**{r['total_issues']}** | [{r['md_name']}](./{r['md_name']}) |"
+        )
+    lines.append("")
+    (output_dir / "INDEX.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Pull repo Audit-website-language và dùng local LLM (Ollama: Qwen/GLM) xuất báo cáo .md từng bài viết."
+    )
+    parser.add_argument(
+        "--repo-dir",
+        default="./Audit-website-language",
+        help="Thư mục clone/pull repo GitHub (mặc định: ./Audit-website-language).",
+    )
+    parser.add_argument(
+        "--skip-pull",
+        action="store_true",
+        help="Bỏ qua bước git clone/pull nếu đã có sẵn dữ liệu ở --repo-dir.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        default="./Audit-website-language/reports/articles_llm",
+        help="Thư mục lưu các file .md báo cáo (mặc định: ./Audit-website-language/reports/articles_llm).",
+    )
+    parser.add_argument(
+        "--model",
+        default="auto",
+        help=(
+            "Tên model Ollama. Mặc định `auto`: tự chọn theo VRAM GPU "
+            "(>=40GB: qwen2.5:32b | >=14GB (T4/L4): qwen2.5:14b | thấp hơn: qwen2.5:7b). "
+            "Có thể chỉ định tay: qwen2.5:14b, qwen3:14b, gemma3:12b..."
+        ),
+    )
+    parser.add_argument(
+        "--ollama-url",
+        default="http://127.0.0.1:11434",
+        help="Endpoint Ollama server (mặc định: http://127.0.0.1:11434).",
+    )
+    parser.add_argument(
+        "--locales",
+        default=",".join(DEFAULT_TARGET_LOCALES),
+        help="Các ngôn ngữ cần đối chiếu với vi, cách nhau bởi dấu phẩy (mặc định: en,ja,ko,zh,fr,de,es).",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="Giới hạn số bài viết chạy thử (0 = chạy toàn bộ).",
+    )
+    parser.add_argument(
+        "--start-from",
+        type=int,
+        default=0,
+        help="Bỏ qua N bài đầu tiên (hữu ích khi chia batch chạy nhiều phiên Colab).",
+    )
+    parser.add_argument(
+        "--route-filter",
+        default="",
+        help="Chỉ chạy các bài viết có route chứa chuỗi này (vd: /ke-chuyen/bai-viet/ hoặc /van-hoa/ha-noi).",
+    )
+    parser.add_argument(
+        "--max-blocks",
+        type=int,
+        default=0,
+        help="Số đoạn VI tối đa kiểm tra mỗi bài (0 = không giới hạn, mặc định; bài dài nhất hiện ~30 đoạn).",
+    )
+    parser.add_argument(
+        "--chunk-size",
+        type=int,
+        default=10,
+        help="Số đoạn VI gửi mỗi lần gọi LLM (mặc định: 10).",
+    )
+    parser.add_argument(
+        "--max-chars",
+        type=int,
+        default=600,
+        help="Cắt ngắn tối đa số ký tự mỗi đoạn đưa vào LLM để tránh tràn context (mặc định: 600).",
+    )
+    parser.add_argument(
+        "--num-ctx",
+        type=int,
+        default=8192,
+        help="Context window cho Ollama (mặc định: 8192).",
+    )
+    parser.add_argument(
+        "--timeout",
+        type=int,
+        default=600,
+        help="Timeout (giây) mỗi lần gọi LLM (mặc định: 600, model 14B trên T4 có thể mất vài phút/chunk).",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Chạy lại và ghi đè cả những bài đã có file .md báo cáo.",
+    )
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    repo_dir = Path(args.repo_dir)
+    output_dir = Path(args.output_dir)
+
+    target_locales = [
+        loc.strip().lower()
+        for loc in args.locales.split(",")
+        if loc.strip() and loc.strip().lower() != SOURCE_LOCALE
+    ]
+
+    # Clone TRƯỚC khi tạo output_dir: output mặc định nằm trong repo_dir, nếu tạo trước
+    # thì `git clone` sẽ lỗi vì thư mục đích đã tồn tại và không rỗng.
+    if not args.skip_pull:
+        print("[1/3] Đang pull dữ liệu mới nhất từ GitHub...")
+        by_slug_dir = sync_repo(repo_dir, sparse=True)
+    else:
+        by_slug_dir = repo_dir / "data" / "articles" / "by-slug"
+        if not by_slug_dir.exists():
+            print(f"Không tìm thấy {by_slug_dir}")
+            return 1
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    meta_cache_path = output_dir / "_index_state.json"
+
+    if args.model == "auto":
+        args.model = pick_best_model()
+    print(f"[2/3] Kiểm tra Ollama & model `{args.model}`...")
+    check_ollama_ready(args.ollama_url, args.model)
+
+    slug_files = sorted(by_slug_dir.glob("*.json"))
+    if args.route_filter:
+        flt = args.route_filter.strip("/")
+        slug_files = [p for p in slug_files if flt.replace("/", "__") in p.name or flt in p.name]
+    if args.start_from > 0:
+        slug_files = slug_files[args.start_from :]
+    if args.limit > 0:
+        slug_files = slug_files[: args.limit]
+
+    print(f"[3/3] Bắt đầu audit {len(slug_files)} bài viết trên {len(target_locales)} ngôn ngữ...")
+
+    index_state: dict[str, dict[str, Any]] = {}
+    if meta_cache_path.exists():
+        index_state = json.loads(meta_cache_path.read_text(encoding="utf-8"))
+
+    t0 = time.time()
+    processed = 0
+
+    for i, fpath in enumerate(slug_files, start=1):
+        md_name = fpath.stem + ".md"
+        md_path = output_dir / md_name
+
+        if md_path.exists() and not args.force and md_name in index_state:
+            print(f"  [{i}/{len(slug_files)}] Bỏ qua (đã có): {md_name}")
+            continue
+
+        article_data = json.loads(fpath.read_text(encoding="utf-8"))
+        route = article_data.get("route", fpath.stem)
+        t_start = time.time()
+        report = audit_single_article(
+            article_data=article_data,
+            target_locales=target_locales,
+            ollama_url=args.ollama_url,
+            model=args.model,
+            max_blocks=args.max_blocks,
+            max_chars_per_block=args.max_chars,
+            chunk_size=args.chunk_size,
+            num_ctx=args.num_ctx,
+            timeout=args.timeout,
+        )
+
+        md_content = render_article_markdown(report, target_locales)
+        md_path.write_text(md_content, encoding="utf-8")
+
+        c_crit = sum(1 for x in report["issues"] if x["severity"] == "CRITICAL")
+        c_high = sum(1 for x in report["issues"] if x["severity"] == "HIGH")
+        c_med = sum(1 for x in report["issues"] if x["severity"] == "MEDIUM")
+        c_low = sum(1 for x in report["issues"] if x["severity"] == "LOW")
+
+        index_state[md_name] = {
+            "route": route,
+            "title": report["vi_title"],
+            "md_name": md_name,
+            "critical": c_crit,
+            "high": c_high,
+            "medium": c_med,
+            "low": c_low,
+            "total_issues": len(report["issues"]),
+        }
+        meta_cache_path.write_text(
+            json.dumps(index_state, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        write_index_markdown(output_dir, list(index_state.values()), args.model)
+
+        processed += 1
+        dt = time.time() - t_start
+        print(
+            f"  [{i}/{len(slug_files)}] {route} -> {len(report['issues'])} lỗi "
+            f"(CRIT={c_crit}, HIGH={c_high}, MED={c_med}, LOW={c_low}) [{dt:.1f}s]"
+        )
+
+    write_index_markdown(output_dir, list(index_state.values()), args.model)
+    print(
+        f"\nHoàn tất! Đã xử lý mới {processed} bài trong {time.time() - t0:.1f}s. "
+        f"Báo cáo lưu tại: {output_dir.resolve()}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
