@@ -478,5 +478,29 @@
     "medium": 0,
     "low": 0,
     "total_issues": 0
+  },
+  "articles/van-hoa__an-giang__nha-tho-can-xay.md": {
+    "category": "articles",
+    "route": "/van-hoa/an-giang/nha-tho-can-xay",
+    "title": "Nhà thờ Cần Xây - An Giang | Deep Culture",
+    "md_name": "articles/van-hoa__an-giang__nha-tho-can-xay.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_issues": 0
+  },
+  "articles/van-hoa__an-giang__tay-an-co-tu.md": {
+    "category": "articles",
+    "route": "/van-hoa/an-giang/tay-an-co-tu",
+    "title": "Tây An Cổ Tự - An Giang | Deep Culture",
+    "md_name": "articles/van-hoa__an-giang__tay-an-co-tu.md",
+    "model": "gemini-3.5-flash-lite",
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 2,
+    "total_issues": 2
   }
 }
