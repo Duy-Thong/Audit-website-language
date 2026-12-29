@@ -395,6 +395,17 @@ def normalize_text(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
+def is_noop_suggestion(target_text: str, suggestion: str) -> bool:
+    """Trả về True nếu gợi ý sửa giống hệt bản gốc (lỗi ảo)."""
+    tgt = normalize_text(target_text).strip("`\"'")
+    sug = normalize_text(suggestion).strip("`\"'")
+    if not tgt or not sug:
+        return False
+    if tgt.startswith("(Thiếu "):
+        return False
+    return tgt == sug
+
+
 def escape_md_cell(text: str, max_len: int = 260) -> str:
     s = normalize_text(text)
     if len(s) > max_len:
@@ -570,6 +581,14 @@ def call_ollama_audit(
         f"{lang_label}.\n"
         "- Trả về đúng JSON hợp lệ theo schema."
     )
+    if route.startswith("i18n:"):
+        system_prompt += (
+            "\n\nQuy tắc riêng cho UI i18n:\n"
+            "- Key dạng `*Prefix`, `*Suffix`, `*Template` là mảnh ghép câu để nối chuỗi khi render; KHÔNG báo lỗi câu bị cụt hay dư giới từ cuối.\n"
+            "- Hậu tố `(VI)` trên tab media (vd: `Podcast (VI)`) là chủ ý UX báo nội dung gốc tiếng Việt; KHÔNG đề xuất xóa `(VI)`.\n"
+            "- Định dạng `100 %` ở FR/DE/ES là hợp lệ; KHÔNG báo lỗi nếu `suggestion` giống hệt `target_text`.\n"
+            "- Chỉ chấm `CRITICAL` khi sót tiếng Việt, thiếu key, hoặc mất/hỏng placeholder `{...}`."
+        )
 
     if chunk.get("mode") == "segments":
         edge_note = []
@@ -692,6 +711,8 @@ def audit_single_article(
                     timeout=timeout,
                 )
                 for iss in res.get("issues", []):
+                    if is_noop_suggestion(iss.get("target_text", ""), iss.get("suggestion", "")):
+                        continue
                     # Các chunk "segments" chồng lấn nhau -> loại lỗi trùng
                     key = (normalize_text(iss.get("vi_text", ""))[:120], normalize_text(iss.get("target_text", ""))[:120])
                     if key != ("", "") and key in seen:
@@ -862,6 +883,8 @@ def audit_i18n_section(
                 timeout=timeout,
             )
             for iss in llm_res.get("issues", []):
+                if is_noop_suggestion(iss.get("target_text", ""), iss.get("suggestion", "")):
+                    continue
                 fld = normalize_text(iss.get("field", ""))
                 tgt_txt = normalize_text(iss.get("target_text", ""))
                 dk = (fld, tgt_txt)

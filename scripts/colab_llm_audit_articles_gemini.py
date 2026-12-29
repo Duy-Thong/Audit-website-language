@@ -334,6 +334,17 @@ def normalize_text(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
+def is_noop_suggestion(target_text: str, suggestion: str) -> bool:
+    """Trả về True nếu gợi ý sửa giống hệt bản gốc (lỗi ảo)."""
+    tgt = normalize_text(target_text).strip("`\"'")
+    sug = normalize_text(suggestion).strip("`\"'")
+    if not tgt or not sug:
+        return False
+    if tgt.startswith("(Thiếu "):
+        return False
+    return tgt == sug
+
+
 def escape_md_cell(text: str, max_len: int = 240) -> str:
     s = normalize_text(text)
     if len(s) > max_len:
@@ -742,9 +753,12 @@ class GeminiAuditorClient:
             "Quy tắc đặc thù cho chuỗi UI:\n"
             "- Tên thương hiệu (`Deep Culture`, `PTIT`, `AI`, `3D`, `VR`) hoặc tên riêng tiếng Việt giữ nguyên là ĐÚNG.\n"
             "- Biến placeholder như `{count}`, `{name}`, `{year}` bắt buộc phải giữ nguyên tên biến; nếu bị dịch hoặc làm mất biến -> báo `CRITICAL` (`truncated_or_broken`).\n"
-            "- Còn sót tiếng Việt chưa dịch -> `CRITICAL` (`untranslated`).\n"
+            "- **Mảnh ghép câu (`*Prefix`, `*Suffix`, `*Template`, `countPrefix*`)**: Các key có tên chứa `Prefix`, `Suffix`, `Template` (vd: `seo.countPrefixWithTotal` = `Explore {count} places of `) là mảnh ghép để nối tiếp với chuỗi khác khi render; **KHÔNG** báo lỗi câu bị cụt hay dư giới từ cuối.\n"
+            "- **Nhãn `(VI)` trên tab media (vd: `Podcast (VI)`, `Audio (VI)`)**: Đây là **chủ ý UX** báo trước nội dung media chỉ có tiếng Việt; **KHÔNG** đề xuất xóa `(VI)`.\n"
+            "- **Định dạng khoảng trắng/đơn vị theo ngôn ngữ (vd: `100 %` ở FR/DE/ES)**: Hợp lệ theo quy ước typography từng nước; **KHÔNG** báo lỗi nếu `suggestion` giống hệt `target_text`.\n"
+            "- Chỉ chấm `CRITICAL` khi thật sự còn sót tiếng Việt chưa dịch (`untranslated`), thiếu key (`missing_content`), hoặc mất/hỏng placeholder `{...}` (`truncated_or_broken`).\n"
             "- Dịch sai nghĩa UI / sai nút hành động / sai thuật ngữ văn hóa -> `HIGH`.\n"
-            "- Dịch cứng nhắc kiểu máy dịch, quá dài làm vỡ nút UI, hoặc không tự nhiên -> `MEDIUM`.\n"
+            "- Dịch cứng nhắc kiểu máy dịch, quá dài làm vỡ nút UI, hoặc thiếu đồng nhất rõ rệt -> `MEDIUM`.\n"
             "- Lỗi nhỏ về viết hoa / dấu câu / sắc thái -> `LOW`.\n\n"
             "Lưu ý bắt buộc:\n"
             "- Nếu bản dịch đã khớp và tự nhiên cho UI, KHÔNG đưa vào `issues`.\n"
@@ -815,6 +829,9 @@ def audit_single_article(
             continue
         vi_txt = normalize_text(iss.get("vi_text", ""))
         tgt_txt = normalize_text(iss.get("target_text", ""))
+        sug_txt = iss.get("suggestion", "")
+        if is_noop_suggestion(tgt_txt, sug_txt):
+            continue
         dedup_key = (loc, vi_txt, tgt_txt)
         if dedup_key in seen_keys:
             continue
@@ -1030,6 +1047,9 @@ def audit_i18n_section(
         fld = normalize_text(iss.get("field", ""))
         vi_txt = normalize_text(iss.get("vi_text", "")) or normalize_text(vi_flat.get(fld, ""))
         tgt_txt = normalize_text(iss.get("target_text", ""))
+        sug_txt = iss.get("suggestion", "")
+        if is_noop_suggestion(tgt_txt, sug_txt):
+            continue
         dedup_key = (loc, fld, tgt_txt)
         if dedup_key in seen_keys:
             continue
