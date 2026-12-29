@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 4 | 0 | 3 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 10 | 0 | 9 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 9 | 0 | 8 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/chua-phap-hoa-long-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -32,7 +32,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức 선사 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đức) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Thiền viện Trúc Lâm Trí Đức | Trúc Lâm Trí Đức 선사 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền viện Trúc Lâm Trí Đức' \| Thực tế='Trúc Lâm Trí Đức 선사' \| Chuẩn H1='죽림 지덕 선원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[19]` | Tịnh xá Ngọc Đăng | Tịnh xá Ngọc Đăng | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Ngọc, Đăng) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Pháp Hoa tọa lạc tại xã An Phước, tỉnh Đồng Nai. Ngôi chùa được biết đến qua dấu ấn hành đạo của cố Hòa thượng Thíc | 파프호아 사는 동나이성 안프억 사에 자리하고 있습니다. 이 사찰은 고(故) 틱 티엔 탕(Thích Thiện Thắng) 화상의 수행과 포교의 흔적, 그리고 주민들을 위한 남약 치료 활동으로 잘 알려져 있습니다. 파 | `hanzi_in_ko` | Lẫn chữ Hán (故) trong văn bản tiếng Hàn. | Chuyển chữ Hán (故) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Chùa Pháp Hoa tọa lạc tại xã An Phước, tỉnh Đồng Nai. Ngôi chùa được biết đến qua dấu ấn hành đạo của cố Hòa thượng Thíc | 파프호아 사는 동나이성 안프억 사에 자리하고 있습니다. 이 사찰은 고(故) 틱 티엔 탕(Thích Thiện Thắng) 화상의 수행과 포교의 흔적, 그리고 주민들을 위한 남약 치료 활동으로 잘 알려져 있습니다. 파 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Thiện, Thắng) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `headings[12]` | Chùa Tịnh Nghiêm | 뚜이응이엠 사찰 | `mistranslation` | Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[21]). | Sửa '뚜이응이엠 사찰' thành '띤응이엠 사찰' hoặc '정엄사'. |
 | `zh` | 🟡 MEDIUM | `blocks[19]` | Tịnh xá Ngọc Đăng | Tịnh xá Ngọc Đăng | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Tịnh, Ngọc, Đăng) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |

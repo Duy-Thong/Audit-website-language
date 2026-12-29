@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 6 | 0 | 5 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 9 | 0 | 8 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 8 | 0 | 7 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/da-nang/chua-tam-thai | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -32,7 +32,6 @@
 | `ja` | 🟡 MEDIUM | `blocks[17]` | Chùa Linh Ứng - Ngũ Hành Sơn | Linh Ứng - Ngũ Hành Sơn寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Ứng, Ngũ, Sơn寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
 | `ja` | 🟡 MEDIUM | `blocks[17]` | Chùa Linh Ứng - Ngũ Hành Sơn | Linh Ứng - Ngũ Hành Sơn寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Ứng - Ngũ Hành Sơn' \| Thực tế='Linh Ứng - Ngũ Hành Sơn寺' \| Chuẩn H1='リンウン寺 - 五行山' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Thái Sơn | Thái Sơn寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Sơn寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[11]` | Tổng thể chùa Tam Thai được bố trí theo hình chữ “Vương” (王) trên địa hình núi Thủy Sơn. Từ hệ thống bậc đá men theo sườ | 땀타이 사찰 전체는 투이선 산의 지형에 따라 '왕(王)'자 형태로 배치되어 있습니다. 산비탈을 따라 이어지는 돌계단을 따라가면 삼관문을 지나 사찰 마당으로 들어서게 됩니다. 삼관문은 누각 구조와 기와지붕으로 주변 암 | `hanzi_in_ko` | Lẫn chữ Hán (王) trong văn bản tiếng Hàn. | Chuyển chữ Hán (王) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[16]` | Chùa Từ Tâm | Từ Tâm 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Từ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[16]` | Chùa Từ Tâm | Từ Tâm 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Từ Tâm' \| Thực tế='Từ Tâm 사찰' \| Chuẩn H1='뚜땀 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Linh Ứng - Ngũ Hành Sơn | Linh Ứng - Ngũ Hành Sơn 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Ứng, Ngũ, Sơn) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |

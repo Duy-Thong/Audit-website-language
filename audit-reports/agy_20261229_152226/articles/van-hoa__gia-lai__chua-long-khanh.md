@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-long-khanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-long-khanh | 🟠 HIGH | 7 | 1 | 5 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-khanh | 🟠 HIGH | 12 | 1 | 10 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-long-khanh | 🟠 HIGH | 10 | 1 | 8 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-long-khanh | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-long-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,8 +29,6 @@
 | `ja` | 🟡 MEDIUM | `blocks[17]` | Chùa Ông Nhiêu | Ông Nhiêu寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Nhiêu' \| Thực tế='Ông Nhiêu寺' \| Chuẩn H1='オンニエウ寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Nguyễn Huệ | Nguyễn Huệ寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Nguyễn, Huệ寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Nguyễn Huệ | Nguyễn Huệ寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nguyễn Huệ' \| Thực tế='Nguyễn Huệ寺' \| Chuẩn H1='グエン・フエ寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Kiến trúc chữ “Khẩu” và tượng Phật A Di Đà 17 m | '구(口)'자 구조와 17m 아미타불상 | `hanzi_in_ko` | Lẫn chữ Hán (口) trong văn bản tiếng Hàn. | Chuyển chữ Hán (口) sang Hangul tương ứng. |
-| `ko` | 🟡 MEDIUM | `blocks[11]` | Không gian Chùa Long Khánh được bố trí theo dạng chữ “Khẩu”, với các công trình sắp xếp bao quanh một khoảng không gian | 롱카인 사원의 공간은 '구(口)'자 형태로 배치되어 있으며, 건축물들이 중앙 공간을 둘러싸고 있습니다. 사원 건축은 전통적인 특징을 지니고 있으며, 암키와와 수키와로 된 기와지붕과 불교 예술의 흔적이 담긴 장식 세부 | `hanzi_in_ko` | Lẫn chữ Hán (口) trong văn bản tiếng Hàn. | Chuyển chữ Hán (口) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[16]` | Chùa Minh Tịnh | Minh Tịnh 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Tịnh) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[16]` | Chùa Minh Tịnh | Minh Tịnh 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Minh Tịnh' \| Thực tế='Minh Tịnh 사찰' \| Chuẩn H1='민찐 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Ông Nhiêu | Ông Nhiêu 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Nhiêu' \| Thực tế='Ông Nhiêu 사찰' \| Chuẩn H1='오 니에우 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |

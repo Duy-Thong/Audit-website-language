@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/chua-hai-ninh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/chua-hai-ninh | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-hai-ninh | 🟡 MEDIUM | 7 | 0 | 6 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-hai-ninh | 🟡 MEDIUM | 6 | 0 | 5 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/chua-hai-ninh | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/chua-hai-ninh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/chua-hai-ninh | 🟠 HIGH | 1 | 1 | 0 | 0 |
@@ -28,7 +28,6 @@
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Dư Hàng | Dư Hàng寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Dư) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Dư Hàng | Dư Hàng寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Dư Hàng' \| Thực tế='Dư Hàng寺' \| Chuẩn H1='ズーハン寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[19]` | Đình Hàng Kênh | Hàng Kênh亭 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh亭' \| Chuẩn H1='ハンケン亭' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Tòa Phật điện của Chùa Hải Ninh được xây dựng theo bố cục hình chữ Công truyền thống, gồm 7 gian tiền đường, 3 gian ống | 하이닌 사원의 불전은 전통적인 공(工)자 형태의 배치로 지어졌으며, 7칸의 전당, 3칸의 통랑, 3칸의 후궁으로 구성되어 있습니다. 각 항목은 균형 있게 배치되어 웅장하고 장엄한 건축 전체를 이루고 있습니다. 기와지 | `hanzi_in_ko` | Lẫn chữ Hán (工) trong văn bản tiếng Hàn. | Chuyển chữ Hán (工) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Phổ Chiếu | Phổ Chiếu 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phổ, Chiếu) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Phổ Chiếu | Phổ Chiếu 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phổ Chiếu' \| Thực tế='Phổ Chiếu 사찰' \| Chuẩn H1='포찌에우 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[18]` | Chùa Dư Hàng | Dư Hàng 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Dư) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |

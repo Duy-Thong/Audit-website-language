@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟡 MEDIUM | 4 | 0 | 3 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟠 HIGH | 6 | 1 | 4 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟠 HIGH | 5 | 1 | 3 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟠 HIGH | 4 | 1 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/an-giang/chua-ong-bac-bac-de-mieu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -31,7 +31,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[13]` | Miếu Bà Chúa Xứ Núi Sam | Miếu Bà Chúa Xứ Núi Sam | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Miếu, Xứ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[14]` | Chùa Hang | 항 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' \| Thực tế='항 사찰' \| Chuẩn H1='축항 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[15]` | Tây An Cổ Tự | Tây An Cổ Tự | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Cổ, Tự) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[9]` | Chùa Ông Bắc có diện tích khoảng 400 m², được xây dựng theo bố cục hình chữ “Quốc” (国), đặc trưng của kiến trúc hội quán | 오우 북 사원은 약 400m²의 면적으로, 화교 회관 건축의 특징인 '국(国)'자 형태의 배치로 지어졌습니다. 이 건축물은 기와지붕이 특징이며, 지붕 위에는 용, 봉황, 물고기, 코끼리, 팔선이 장식되어 있고, 광둥 | `hanzi_in_ko` | Lẫn chữ Hán (国) trong văn bản tiếng Hàn. | Chuyển chữ Hán (国) sang Hangul tương ứng. |
 | `zh` | 🟡 MEDIUM | `blocks[13]` | Miếu Bà Chúa Xứ Núi Sam | Miếu Bà Chúa Xứ Núi Sam | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Miếu, Xứ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[14]` | Chùa Hang | 洞寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' \| Thực tế='洞寺' \| Chuẩn H1='杭寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `zh` | 🟡 MEDIUM | `blocks[15]` | Tây An Cổ Tự | Tây An Cổ Tự | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Cổ, Tự) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |

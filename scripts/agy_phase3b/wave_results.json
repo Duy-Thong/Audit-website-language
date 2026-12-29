@@ -131,16 +131,6 @@
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
     },
     {
-      "locale": "ja",
-      "field": "blocks[17]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
       "locale": "ko",
       "field": "blocks[7]",
       "vi_text": "Mùa thu ở Hà Nội gắn với hương hoa sữa trên các tuyến phố như Phan Đình Phùng, Quán Thánh, Quang Trung và hương vị cốm m",
@@ -158,16 +148,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Văn) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[17]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
@@ -259,16 +239,6 @@
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Quốc渔村的生活，每一片土地都有值得探索的文化体验。与Vietnamese) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[17]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     }
   ],
   "van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi": [
@@ -293,46 +263,6 @@
       "suggestion": "영웅 및 모범 전사 대표단이"
     },
     {
-      "locale": "ja",
-      "field": "blocks[25]",
-      "vi_text": "Cũng theo số liệu công bố trong tháng 12/2026, Khu Di tích đã đón hơn 3,1 triệu lượt khách trong năm, trong đó hơn 441.5",
-      "target_text": "2026年12月19日付の決定第2499/QĐ-TTgにより、遺跡地区は2027年1月15日から文化・スポーツ・観光省から政府官房の直接管理下に移管される。引き継ぎは本来の要素を確保し、継続的な運営を維持しなければならない。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2026年12月19日付の決定第2499/QĐ-TTgにより、遺跡地区は2027年1月15日から文化・スポーツ・観光省から政府官房の直接管理下に移管される。引き継ぎは本来の要素を確保し、継続的な運営を維持しなければならない。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
-      "field": "blocks[29]",
-      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[25]",
-      "vi_text": "Cũng theo số liệu công bố trong tháng 12/2026, Khu Di tích đã đón hơn 3,1 triệu lượt khách trong năm, trong đó hơn 441.5",
-      "target_text": "2026년 12월 19일자 결정 제2499/QĐ-TTg에 따라, 유적구역은 2027년 1월 15일부터 문화체육관광부에서 정부사무처로 이관되어 직접 관리된다. 이관은 원형을 보존하고 운영이 연속적으로 유지되도록 보장해",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제2499/QĐ-TTg에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[29]",
-      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
       "locale": "ko",
       "field": "title",
       "vi_text": "72 năm ngày Bác Hồ về Phủ Chủ tịch: Gìn giữ di sản của Người - Toàn quốc | Deep Culture",
@@ -341,26 +271,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[25]",
-      "vi_text": "Cũng theo số liệu công bố trong tháng 12/2026, Khu Di tích đã đón hơn 3,1 triệu lượt khách trong năm, trong đó hơn 441.5",
-      "target_text": "根据2026年12月19日第2499/QĐ-TTg号决定，该遗迹区将自2027年1月15日起从文化、体育与旅游部移交政府办公厅直接管理。移交工作必须确保原真性要素并维持各项活动的持续运行。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (根据2026年12月19日第2499/QĐ-TTg号决定，该遗迹区将自2027年1月15日起从文化、体育与旅游部移交政府办公厅直接管理。移交工作必须确保原真性要素并维持各项活动的持续运行。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[29]",
-      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     }
   ],
   "van-hoa__an-giang__bao-tang-an-giang": [
@@ -1029,16 +939,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='ハン寺（洞窟寺院）' | Chuẩn H1='ハン寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[9]",
-      "vi_text": "Chùa Ông Bắc có diện tích khoảng 400 m², được xây dựng theo bố cục hình chữ “Quốc” (国), đặc trưng của kiến trúc hội quán",
-      "target_text": "오우 북 사원은 약 400m²의 면적으로, 화교 회관 건축의 특징인 '국(国)'자 형태의 배치로 지어졌습니다. 이 건축물은 기와지붕이 특징이며, 지붕 위에는 용, 봉황, 물고기, 코끼리, 팔선이 장식되어 있고, 광둥",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (国) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (国) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -3997,16 +3897,6 @@
       "suggestion": "Bánh pía Sóc Trăng: Der Charme von Triều Châu in der Süße des Mekong-Deltas"
     },
     {
-      "locale": "ja",
-      "field": "blocks[25]",
-      "vi_text": "Du khách tìm hiểu về nghề làm bánh pía tại Tân Huê Viên. (Nguồn: Internet)",
-      "target_text": "2020年9月30日、文化・スポーツ・観光省は決定第2728/QĐ-BVHTTDL号を公布し、ソクチャンのピアー菓子作りを国家無形文化遺産の目録に、伝統工芸の職種として登録した。家庭の菓子窯から始まり、ヴン・トムの多くの施設は生産規模を拡大",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2020年9月30日、文化・スポーツ・観光省は決定第2728/QĐ-BVHTTDL号を公布し、ソクチャンのピアー菓子作りを国家無形文化遺産の目録に、伝統工芸の職種として登録した。家庭の菓子窯から始まり、ヴン・トムの多くの施設は生産規模を拡大し、生地の混練、餡の分割、焼成、包装の各工程に機械を導入した。それに伴い、菓子作りは地域の観光活動とも結びついている。観光スポットのタン・フエ・ヴィエンでは、観光客が村の歴史を学び、特産の菓子を味わう機会がある。一般的な菓子の数々に加え、ヴン・トムには今も昔ながらの製法で作られるカン・サイ菓子の一釜がある。特にカイザイ菜の部分は慎重に選び、程よく乾燥させ、調味料で味付けし、数週間熟成させて初めて菓子の餡として使うことができる。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
       "locale": "ko",
       "field": "blocks[5]",
       "vi_text": "Bánh pía Sóc Trăng thơm nồng vị sầu riêng, béo bùi nhân đậu xanh trứng muối. (Nguồn: Internet)",
@@ -4074,16 +3964,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (띠에우(Tiều) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[25]",
-      "vi_text": "Du khách tìm hiểu về nghề làm bánh pía tại Tân Huê Viên. (Nguồn: Internet)",
-      "target_text": "2020년 9월 30일, 문화체육관광부는 결정 제2728/QĐ-BVHTTDL호를 반포하여 Sóc Trăng의 피아(Pía) 제조를 국가 무형문화유산 목록에 전통 공예 직업 유형으로 등재했다. 가내 제과점에서 출발한 ",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제2728/QĐ-BVHTTDL호를, Trăng의, Vũng, Thơm의, Vũng, Thơm에는, xại) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
@@ -4194,16 +4074,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Trăng人的记忆中，潮州月饼的风味与家人围坐在饼糖果盘旁、一起喝茶聊天的日子紧密相连。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[25]",
-      "vi_text": "Du khách tìm hiểu về nghề làm bánh pía tại Tân Huê Viên. (Nguồn: Internet)",
-      "target_text": "2020年9月30日，文化、体育与旅游部颁布第2728/QĐ-BVHTTDL号决定，将朔庄的皮亚饼制作技艺列入国家非物质文化遗产名录，属传统手工艺类。从家庭作坊起步，Vũng Thơm的许多作坊已扩大生产规模，在拌粉、分馅、烤饼和包装等环节",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2020年9月30日，文化、体育与旅游部颁布第2728/QĐ-BVHTTDL号决定，将朔庄的皮亚饼制作技艺列入国家非物质文化遗产名录，属传统手工艺类。从家庭作坊起步，Vũng, Thơm的许多作坊已扩大生产规模，在拌粉、分馅、烤饼和包装等环节引入机器。与此同时，制饼技艺还与当地旅游活动相结合。在Tân, Viên旅游点，游客有机会了解饼村的历史并品尝各种特色饼。除了常见的饼类，Vũng, Thơm仍保留着按旧法制作的can, xại饼。其中，芥菜叶部分必须精心挑选，晾晒至恰到好处，调味后腌制数周，才能用作饼馅。) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
@@ -4400,16 +4270,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[19]",
-      "vi_text": "Hiện nay, thách thức đặt ra là tình trạng sử dụng tên gọi “bún bò Huế” cho những sản phẩm có cách chế biến sai lệch so v",
-      "target_text": "Huếの人々が南へ北へ、そして海外へと移り住むにつれ、bún bò Huếはベトナム料理を広く伝える代表的な料理となった。国内の食通はその濃厚な味わいを愛し、海外からの観光客は辛味の強さ、レモングラスの香り、深い旨みのスープの組み合わせに感",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (Huếの人々が南へ北へ、そして海外へと移り住むにつれ、bún, Huếはベトナム料理を広く伝える代表的な料理となった。国内の食通はその濃厚な味わいを愛し、海外からの観光客は辛味の強さ、レモングラスの香り、深い旨みのスープの組み合わせに感銘を受ける。地域の好みに合わせて調味料が調整されることはあっても、レモングラスとmắm, ruốcは重要な識別要素であり続けている。2025年6月27日、文化スポーツ観光大臣は決定番号2203/QĐ-BVHTTDLに署名し、「Bún, Huếに関する民俗的知識」を国家無形文化遺産目録に登録した。これは知識、労働、そして実践する共同体を称えるものである。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[20]",
       "vi_text": "Lễ đón nhận danh hiệu Di sản văn hóa phi vật thể quốc gia Tri thức dân gian “Bún bò Huế”",
       "target_text": "現在、課題となっているのは、本来の特色とは異なる製法の製品に「bún bò Huế」という名称が使われている状況である。遺産を保存するためには、研修や伝承、職人の顕彰、生産集落への支援、食品衛生安全の確保、そして清潔な生産環境の維持に重点を",
@@ -4450,16 +4310,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[19]",
-      "vi_text": "Hiện nay, thách thức đặt ra là tình trạng sử dụng tên gọi “bún bò Huế” cho những sản phẩm có cách chế biến sai lệch so v",
-      "target_text": "후에 사람들이 남과 북, 그리고 해외로 나아간 길을 따라, 분보후에는 베트남 음식을 알리는 데 기여하는 대표적인 음식이 되었다. 국내 미식가들은 진한 풍미를 사랑하고, 국제 관광객들은 매콤한 맛, 레몬그라스 향, 진",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제2203/QĐ-BVHTTDL호에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "blocks/headings",
       "vi_text": "blocks/headings",
       "target_text": "blocks 22/21, headings 5/4",
@@ -4476,16 +4326,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (HUẾ, ẨM, THỰC, ĐẤT, CỐ, ĐÔ) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[19]",
-      "vi_text": "Hiện nay, thách thức đặt ra là tình trạng sử dụng tên gọi “bún bò Huế” cho những sản phẩm có cách chế biến sai lệch so v",
-      "target_text": "随着顺化人南下、北上及走出国门，顺化牛肉粉成为代表性美食，为推广越南饮食文化作出贡献。国内食客喜爱其浓郁风味，而国际游客则对辛辣、香茅香气与醇厚汤底的结合印象深刻。尽管各地可依口味调整调料，香茅和虾酱仍是重要的识别标志。2025年6月27日",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (随着顺化人南下、北上及走出国门，顺化牛肉粉成为代表性美食，为推广越南饮食文化作出贡献。国内食客喜爱其浓郁风味，而国际游客则对辛辣、香茅香气与醇厚汤底的结合印象深刻。尽管各地可依口味调整调料，香茅和虾酱仍是重要的识别标志。2025年6月27日，文化、体育与旅游部部长签署第2203/QĐ-BVHTTDL号决定，将“顺化牛肉粉民间知识”列入国家非物质文化遗产名录，以表彰相关知识、劳动与实践社群。) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
@@ -5908,16 +5748,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[6]",
-      "vi_text": "Trải qua những biến động của thời gian, công trình ban đầu không còn tồn tại nguyên vẹn. Để đáp ứng nhu cầu sinh hoạt tí",
-      "target_text": "時の流れと変遷を経て、当初の建造物はそのままの姿では残っていません。信仰生活の需要に応えるため、人々は労力と資金を捧げ、1993年と2005年に祠を修復・整備しました。2004年12月17日、カオバン省人民委員会は、総面積1,008平方メー",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (時の流れと変遷を経て、当初の建造物はそのままの姿では残っていません。信仰生活の需要に応えるため、人々は労力と資金を捧げ、1993年と2005年に祠を修復・整備しました。2004年12月17日、カオバン省人民委員会は、総面積1,008平方メートルの玉清祠の管理・使用のための土地譲渡に関する決定第3273/QĐ-UBND号を公布しました。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[11]",
       "vi_text": "Chùa Phố Cũ",
       "target_text": "Phố Cũ寺",
@@ -5968,16 +5798,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[6]",
-      "vi_text": "Trải qua những biến động của thời gian, công trình ban đầu không còn tồn tại nguyên vẹn. Để đáp ứng nhu cầu sinh hoạt tí",
-      "target_text": "시간의 변화를 겪으면서 원래의 건축물은 온전히 남아 있지 않습니다. 신앙 생활의 필요를 충족하기 위해 주민들은 1993년과 2005년에 사원을 중수하고 보수하는 데 힘과 비용을 기부했습니다. 2004년 12월 17일",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제3273/QĐ-UBND를) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[11]",
       "vi_text": "Chùa Phố Cũ",
       "target_text": "Phố Cũ 사찰",
@@ -6025,16 +5845,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phố Cũ' | Thực tế='Phố Cũ 사찰' | Chuẩn H1='쭈아 포 꾸'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[6]",
-      "vi_text": "Trải qua những biến động của thời gian, công trình ban đầu không còn tồn tại nguyên vẹn. Để đáp ứng nhu cầu sinh hoạt tí",
-      "target_text": "历经时代变迁，最初的建筑已不复完整。为满足信仰活动需求，民众于1993年和2005年捐资出力对祠庙进行了修缮和重建。2004年12月17日，高平省人民委员会颁布第3273/QĐ-UBND号决定，涉及玉清祠管理使用土地划拨事宜，总面积为1,0",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (历经时代变迁，最初的建筑已不复完整。为满足信仰活动需求，民众于1993年和2005年捐资出力对祠庙进行了修缮和重建。2004年12月17日，高平省人民委员会颁布第3273/QĐ-UBND号决定，涉及玉清祠管理使用土地划拨事宜，总面积为1,008平方米。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -6434,26 +6244,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[17]",
-      "vi_text": "Ngày 12/12/2013, Cục Sở hữu trí tuệ ban hành Quyết định số 3321/QĐ-SHTT, đăng ký chỉ dẫn địa lý “Hạ Long” số 00037 cho s",
-      "target_text": "2013年12月12日、知的財産局は決定第3321/QĐ-SHTT号を公布し、イカのすり身揚げ製品に地理的表示「ハロン」第00037号を登録した。これは、産地に結びついた名声と製品の品質を保護するための重要な法的根拠である。イカから作られた",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2013年12月12日、知的財産局は決定第3321/QĐ-SHTT号を公布し、イカのすり身揚げ製品に地理的表示「ハロン」第00037号を登録した。これは、産地に結びついた名声と製品の品質を保護するための重要な法的根拠である。イカから作られたすり身、あるいはクアンニン省で販売されるすり身がすべて当然にこの地理的表示を使用できるわけではなく、管理資料に定められた条件をすべて満たさなければならない。同じ2013年、ハロン産イカのすり身揚げはアジアの食の記録を達成し、ベトナムの名物地図におけるこの料理の地位を確かなものにする一助となった。n) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
-      "field": "blocks[19]",
-      "vi_text": "Những miếng chả mực vàng ruộm sau công đoạn chiên",
-      "target_text": "2013年12月12日、知的財産局は決定第3321/QĐ-SHTT号を公布し、すり身製品に対して地理的表示「ハロン」第00037号を登録した。これは産地に結びついた評判と製品品質を保護するための重要な法的根拠である。イカから作られたすり身、",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2013年12月12日、知的財産局は決定第3321/QĐ-SHTT号を公布し、すり身製品に対して地理的表示「ハロン」第00037号を登録した。これは産地に結びついた評判と製品品質を保護するための重要な法的根拠である。イカから作られたすり身、あるいはクアンニン省で販売されるすべてのすり身が当然にこの地理的表示を使用できるわけではなく、管理文書に定められた条件をすべて満たさなければならない。同じ2013年、ハロンのイカのすり身揚げはアジアの食の記録を達成し、ベトナムの特産品の地図におけるこの料理の地位を確固たるものにする一助となった。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks/headings",
       "vi_text": "blocks/headings",
       "target_text": "blocks 25/24, headings 6/6",
@@ -6474,26 +6264,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[17]",
-      "vi_text": "Ngày 12/12/2013, Cục Sở hữu trí tuệ ban hành Quyết định số 3321/QĐ-SHTT, đăng ký chỉ dẫn địa lý “Hạ Long” số 00037 cho s",
-      "target_text": "2013년 12월 12일, 지식재산청은 결정 제3321/QĐ-SHTT호를 발표하여 차무억 제품에 대해 \"하롱\" 지리적 표시 제00037호를 등록하였다. 이는 생산 지역과 결부된 명성 및 제품 품질을 보호하기 위한 중",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제3321/QĐ-SHTT호를) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[19]",
-      "vi_text": "Những miếng chả mực vàng ruộm sau công đoạn chiên",
-      "target_text": "2013년 12월 12일, 지식재산국은 결정 제3321/QĐ-SHTT호를 발표하여 차 머억 제품에 지리적 표시 “하롱” 제00037호를 등록했다. 이는 생산 지역과 결부된 명성과 제품 품질을 보호하기 위한 중요한 법",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제3321/QĐ-SHTT호를) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "blocks/headings",
       "vi_text": "blocks/headings",
       "target_text": "blocks 25/24, headings 6/6",
@@ -6510,26 +6280,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Lễ老先生有关。其家族传承的作坊至今仍保留着关于这一行业的记忆。随着时间推移，制作技艺传播到许多家庭和店铺。1993年鸿基市镇成为下龙市后，这道美食更加商业化，并与旅游业紧密结合进行推广。经过两级政府调整后，如今的地址按坊和省份记录，典型如广宁省鸿基坊、白斋坊。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[16]",
-      "vi_text": "Chả mực Hạ Long thể hiện cách người dân vùng biển tận dụng sản vật địa phương thành một món ăn tinh tế. Nghề làm chả đòi",
-      "target_text": "2013年12月12日，知识产权局颁布第3321/QĐ-SHTT号决定，为墨鱼饼产品注册第00037号“下龙”地理标志。这是保护产区声誉和产品质量的重要法律依据。并非所有用墨鱼制作或在广宁销售的墨鱼饼都理所当然可以使用这一地理标志，而必须完",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2013年12月12日，知识产权局颁布第3321/QĐ-SHTT号决定，为墨鱼饼产品注册第00037号“下龙”地理标志。这是保护产区声誉和产品质量的重要法律依据。并非所有用墨鱼制作或在广宁销售的墨鱼饼都理所当然可以使用这一地理标志，而必须完全满足管理档案中的各项条件。同样在2013年，下龙墨鱼饼获得亚洲饮食纪录，进一步确立了这道美食在越南特产版图中的地位。n) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[18]",
-      "vi_text": "Ngày 12/12/2013, Cục Sở hữu trí tuệ ban hành Quyết định số 3321/QĐ-SHTT, đăng ký chỉ dẫn địa lý “Hạ Long” số 00037 cho s",
-      "target_text": "2013年12月12日，知识产权局颁布第3321/QĐ-SHTT号决定，为炸墨鱼饼产品注册第00037号“下龙”地理标志。这是保护与产区及产品质量相关声誉的重要法律依据。并非所有由墨鱼制成或在广宁销售的炸墨鱼饼都理所当然可以使用这一地理标志",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (2013年12月12日，知识产权局颁布第3321/QĐ-SHTT号决定，为炸墨鱼饼产品注册第00037号“下龙”地理标志。这是保护与产区及产品质量相关声誉的重要法律依据。并非所有由墨鱼制成或在广宁销售的炸墨鱼饼都理所当然可以使用这一地理标志，而必须完全满足管理档案中的各项条件。同样在2013年，下龙炸墨鱼饼获得亚洲饮食纪录，有助于巩固这道菜在越南特产版图中的地位。) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     }
   ],
@@ -6862,16 +6612,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[8]",
-      "vi_text": "Nhiều năm sau, cố Hòa thượng Thích Thiện Nguyên – vị khai sơn Chùa Linh Ứng Bãi Bụt – có dịp đi qua khu vực này bằng đườ",
-      "target_text": "여러 해 후, 린응 바이붓 사원의 개산조인 고(故) 틱티엔응우옌 화상이 해로로 이 지역을 지나다 선짜의 경관이 가람을 세우기에 적합하다고 여겼습니다. 그 염원은 2004년 다낭시가 사원 건립을 허가하면서 실현되었습니",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[16]",
       "vi_text": "Chùa Mỹ Khê",
       "target_text": "Mỹ Khê 사찰",
@@ -7051,16 +6791,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Từ Tâm' | Thực tế='Từ Tâm寺' | Chuẩn H1='慈心寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[11]",
-      "vi_text": "Phía sau chùa là Động Tàng Chơn, rộng khoảng 7m, dài 10m, tạo thành một không gian tự nhiên liền kề với khu chùa. Chính ",
-      "target_text": "사원 뒤편에는 탕쩐 동굴이 있으며, 너비 약 7m, 길이 10m로 사원 구역과 인접한 자연 공간을 이룹니다. 린응 사원의 정전은 일(一)자형 구조이며, 옆에는 조사당, 강당, 객실, 선방이 있습니다. 앞과 주변에는 ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (一) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (一) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -7627,16 +7357,6 @@
       "error_type": "hanzi_in_ko",
       "reason": "Lẫn chữ Hán (六吉命年日明造) trong văn bản tiếng Hàn.",
       "suggestion": "Chuyển chữ Hán (六吉命年日明造) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[11]",
-      "vi_text": "Tổng thể chùa Tam Thai được bố trí theo hình chữ “Vương” (王) trên địa hình núi Thủy Sơn. Từ hệ thống bậc đá men theo sườ",
-      "target_text": "땀타이 사찰 전체는 투이선 산의 지형에 따라 '왕(王)'자 형태로 배치되어 있습니다. 산비탈을 따라 이어지는 돌계단을 따라가면 삼관문을 지나 사찰 마당으로 들어서게 됩니다. 삼관문은 누각 구조와 기와지붕으로 주변 암",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (王) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (王) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -8505,16 +8225,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[28]",
-      "vi_text": "Nam nữ người Cơ Tu múa Tung tung da dá trên sân làng",
-      "target_text": "축제 기간에 두드러지는 것은 뚱뚱 다 다(Tung tung da dá) 춤으로, 하늘에 바치는 춤이라고도 불린다. 그중 뚱뚱(Tung tung)은 남성의 춤으로 강한 동작을 특징으로 하고, 다 다(Da dá)는 여성",
-      "severity": "MEDIUM",
-      "error_type": "en_phrase_in_ko",
-      "reason": "Lẫn cụm chữ Latin/tiếng Anh (tung da) trong văn bản tiếng Hàn.",
-      "suggestion": "Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ."
     },
     {
       "locale": "ko",
@@ -10454,16 +10164,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[21]",
-      "vi_text": "Vòng đời rộn ràng trong tiếng chiêng và những mùa lễ thiêng",
-      "target_text": "에데족의 정신생활은 농사철과 사람의 생애 주기에 단단히 묶인 축제의 연속이다. 새해 초나 새 부락을 세울 때면 온 마을이 물가 제사( H'ma ngi bi êa )에 모여 물의 신에게 감사하고 공동 수원을 깨끗이 하",
-      "severity": "MEDIUM",
-      "error_type": "en_phrase_in_ko",
-      "reason": "Lẫn cụm chữ Latin/tiếng Anh (ngi bi) trong văn bản tiếng Hàn.",
-      "suggestion": "Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[5]",
       "vi_text": "Hành trình từ biển lớn lên đất đỏ bazan",
       "target_text": "에데족( Anăk Ea Đê, Ra Đê, Rhađê, Đê, Êgar )을 언급하는 것은 옛날의 아름다운 전설, 곧 한 편의 서사시를 떠올리게 한다. 추장 Radaya (Y-Đê)가 이 땅의 어머니인 공주 Naga",
@@ -11280,16 +10980,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[15]",
-      "vi_text": "Trang phục truyền thống là một trong những dấu ấn dễ nhận biết của người Lào, đặc biệt là trang phục phụ nữ. Một bộ tran",
-      "target_text": "짧은 상의 외에도 라오족 여성은 쪽빛으로 염색한 천으로 만든 긴 상의를 입는데, 사방(四旁)형 디자인으로 가슴이 트여 있고 단추로 여민다. 피에우 수건, 목도리, 은비녀는 의복의 아름다움을 완성하는 장신구들이다. 특",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (四旁) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (四旁) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[16]",
       "vi_text": "Bên cạnh kiểu áo ngắn, phụ nữ Lào còn có loại áo dài bằng vải nhuộm chàm, dáng áo kiểu tứ thân, mở ngực và cài cúc. Khăn",
       "target_text": "남성 의복은 다소 간소하며, 주로 쪽빛으로 염색한 면직물을 사용한다. 한 벌의 의복은 머리수건, 상의, 라좌(羅坐)형 바지로 구성되며, 입을 때는 허리띠를 바깥에서 묶는다. 오늘날 전통 의복은 주로 축제, 문화 행사",
@@ -11896,16 +11586,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[15]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "title",
       "vi_text": "Bản Lồng - Điện Biên | Deep Culture",
       "target_text": "バン・ロン - ディエンビエン省 | Deep Culture",
@@ -11926,16 +11606,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[15]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "title",
       "vi_text": "Bản Lồng - Điện Biên | Deep Culture",
       "target_text": "반롱 - 디엔비엔 | Deep Culture",
@@ -11953,16 +11623,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Che Căn' | Thực tế='체깐 마을' | Chuẩn H1='반 체 껀'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[15]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -12048,16 +11708,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[19]",
       "vi_text": "Đồi Him Lam",
       "target_text": "Đồi Him Lam",
@@ -12088,16 +11738,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[19]",
       "vi_text": "Đồi Him Lam",
       "target_text": "Đồi Him Lam",
@@ -12125,16 +11765,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='Linh Quang 사찰' | Chuẩn H1='린광 사원'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -12190,16 +11820,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[18]",
       "vi_text": "Trận địa Pháo 105mm",
       "target_text": "Trận địa Pháo 105mm",
@@ -12237,16 +11857,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
       "locale": "ko",
@@ -12297,16 +11907,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='린꽝 사원' | Chuẩn H1='린광 사원'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[14]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -12825,16 +12425,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[8]",
-      "vi_text": "Khép lại những tháng năm khói lửa, Đền thờ tại Đồi F được cất lên như một nén tâm hương thành kính, ôm trọn lấy một khôn",
-      "target_text": "전화(戰火)의 세월을 마감하며, F 언덕의 사당은 쓰러진 영웅들을 위한 엄숙한 추모 공간을 품은 경건한 마음의 향으로 세워졌습니다.",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (戰火) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (戰火) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -13505,16 +13095,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Nhà tưởng niệm được thiết kế theo kiến trúc truyền thống Việt Nam, có diện tích khoảng 160m², mặt bằng hình chữ “nhất”, ",
-      "target_text": "추모관은 베트남 전통 건축 양식으로 설계되었으며, 면적은 약 160m²이고 평면은 '일(一)'자 형태로 5칸, 2층 지붕 구조이며 철근 콘크리트 구조와 전통 목재 세부 장식이 결합되어 있다. 경내에는 석조 삼문, 좌",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (一) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (一) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -15690,16 +15270,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Chùa Đại Phước được khai sơn vào năm 1930 bởi cố Hòa thượng Thích Thiện Trạch, theo thông tin được công bố trên trang Ph",
-      "target_text": "다이프억 사원은 동나이 불교 페이지에 공개된 정보에 따르면, 고(故) 틱티엔짝 스님이 1930년에 개산하였습니다. 다이프억이라는 이름은 비엔호아에 이 사원이 형성된 땅과 과정과도 연결되어 있습니다.",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[15]",
       "vi_text": "Hoàng Ân Cổ Tự",
       "target_text": "Hoàng Ân Cổ Tự",
@@ -16108,16 +15678,6 @@
       "vi_text": "Chùa Pháp Bảo được cố Hòa thượng Thích Chơn Diệu khai sơn vào năm 1972. Chùa thuộc hệ phái Bắc tông, tông phong Lâm Tế v",
       "target_text": "파프바오 사원은 1972년 고(故) 틱쩐지에우(Thích Chơn Diệu) 화상이 개산하였습니다. 사원은 북종 계통, 임제 종풍에 속하며 베트남 불교 교단과 국가로부터 사원 시설로 인정받았습니다.",
       "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Chùa Pháp Bảo được cố Hòa thượng Thích Chơn Diệu khai sơn vào năm 1972. Chùa thuộc hệ phái Bắc tông, tông phong Lâm Tế v",
-      "target_text": "파프바오 사원은 1972년 고(故) 틱쩐지에우(Thích Chơn Diệu) 화상이 개산하였습니다. 사원은 북종 계통, 임제 종풍에 속하며 베트남 불교 교단과 국가로부터 사원 시설로 인정받았습니다.",
-      "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Chơn, Diệu) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
@@ -16223,16 +15783,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[5]",
-      "vi_text": "Chùa Pháp Hoa tọa lạc tại xã An Phước, tỉnh Đồng Nai. Ngôi chùa được biết đến qua dấu ấn hành đạo của cố Hòa thượng Thíc",
-      "target_text": "파프호아 사는 동나이성 안프억 사에 자리하고 있습니다. 이 사찰은 고(故) 틱 티엔 탕(Thích Thiện Thắng) 화상의 수행과 포교의 흔적, 그리고 주민들을 위한 남약 치료 활동으로 잘 알려져 있습니다. 파",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -16924,16 +16474,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Chùa Tịnh Nghiêm do cố Hòa thượng Thích Độ Lượng khai sơn vào năm 1964. Từ một cơ sở tu học được hình thành trong giai đ",
-      "target_text": "뚜이응이엠 사찰은 1964년 고(故) 틱 도르엉 화상에 의해 창건되었습니다. 비엔호아가 인구와 도시 측면에서 발전하던 시기에 형성된 수행 시설에서 시작하여, 이 사찰은 점차 지역 불자들의 종교 활동 장소가 되었습니다",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[18]",
       "vi_text": "Tịnh xá Ngọc Đăng",
       "target_text": "Tịnh xá Ngọc Đăng",
@@ -17023,16 +16563,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Chùa Viên Giác được cố Hòa thượng Thích Giải Chương khai sơn vào năm 1956. Ngôi chùa thuộc hệ phái Bắc tông và tông phon",
-      "target_text": "비엔자크 사원은 고(故) 틱 자이 쯔엉 화상에 의해 1956년 개산되었습니다. 이 사원은 북종 계통과 빈응히엠 종풍에 속하며, 이 전통은 북부에서 기원하여 전국 여러 지역에서 유지되고 있습니다.",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -17155,16 +16685,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[8]",
-      "vi_text": "Kiến trúc hiện tồn của đền theo dạng chữ Nhị. Chánh điện có hình vuông, tường xây bằng gạch, nền lát gạch tàu và mái lợp",
-      "target_text": "현존하는 사당의 건축은 '이(二)'자 형태이다. 정전은 정사각형으로 벽은 벽돌로 쌓았고 바닥은 타우 타일을 깔았으며 지붕은 기와로 덮었다. 내부에는 목재 기둥과 전통 건축 양식으로 조각된 현판, 주련, 보람, 향안이",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (二) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (二) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -18259,26 +17779,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='Thanh Lương寺' | Chuẩn H1='タインレオン寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Kiến trúc chữ Tam và những dấu tích còn lưu giữ",
-      "target_text": "'삼(三)'자 건축과 남아 있는 흔적들",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (三) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (三) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[11]",
-      "vi_text": "Tổ đình Long Thiền mang kiểu kiến trúc truyền thống chữ Tam, với các không gian chính được bố trí nối tiếp nhau. Qua nhi",
-      "target_text": "조당 롱티엔은 전통적인 '삼(三)'자 건축 양식으로, 주요 공간들이 연속적으로 배치되어 있다. 여러 차례의 중수를 거치면서도 이 사찰은 남부 고찰의 건축 및 장식 예술 요소를 간직하고 있다.",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (三) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (三) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -21604,16 +21104,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Kiến An Cung gồm ba gian, với gian giữa là điện thờ, hai bên trước đây lần lượt dành cho hoạt động tập hiền và giáo dục ",
-      "target_text": "끼엔안궁은 세 칸으로 구성되어 있으며, 가운데 칸은 제당이고 양쪽 칸은 과거에 각각 집현과 자녀 교육 활동을 위해 사용되었습니다. 전체 건축물은 '공(工)'자 형태로 배치되어 있습니다. 특히 지붕 구조가 3층으로 되",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (工) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (工) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[14]",
       "vi_text": "Chùa Hương Sa Đéc",
       "target_text": "Hương Sa Đéc 사찰",
@@ -23544,16 +23034,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[12]",
-      "vi_text": "Trên cổng chùa có dòng chữ “Duy tuệ thị nghiệp”, thể hiện quan niệm lấy trí tuệ làm nền tảng trên con đường tu học. Tinh",
-      "target_text": "사원 문에는 “유혜시업(唯慧是業)”이라는 글귀가 있는데, 이는 수행의 길에서 지혜를 근본으로 삼는다는 관념을 나타냅니다. 이러한 정신은 불자 공동체의 생활과 수행 공간으로서 사원의 역할과도 부합합니다.",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (唯慧是業) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (唯慧是業) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[17]",
       "vi_text": "Chùa Thiên Hưng",
       "target_text": "Thiên Hưng 사찰",
@@ -24634,26 +24114,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Kiến trúc chữ “Khẩu” và tượng Phật A Di Đà 17 m",
-      "target_text": "'구(口)'자 구조와 17m 아미타불상",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (口) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (口) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[11]",
-      "vi_text": "Không gian Chùa Long Khánh được bố trí theo dạng chữ “Khẩu”, với các công trình sắp xếp bao quanh một khoảng không gian ",
-      "target_text": "롱카인 사원의 공간은 '구(口)'자 형태로 배치되어 있으며, 건축물들이 중앙 공간을 둘러싸고 있습니다. 사원 건축은 전통적인 특징을 지니고 있으며, 암키와와 수키와로 된 기와지붕과 불교 예술의 흔적이 담긴 장식 세부",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (口) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (口) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[16]",
       "vi_text": "Chùa Minh Tịnh",
       "target_text": "Minh Tịnh 사찰",
@@ -25055,16 +24515,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nguyễn Huệ' | Thực tế='Nguyễn Huệ寺' | Chuẩn H1='グエン・フエ寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[11]",
-      "vi_text": "Chùa Minh Tịnh được xây dựng theo bố cục hình chữ “Khẩu”, gồm chánh điện, nhà tổ và hai dãy đông đường, tây đường. Các c",
-      "target_text": "민찐 사원은 ‘구(口)’자 형태의 배치로 지어졌으며, 대웅전, 조사당, 동랑과 서랑 두 채로 구성되어 있습니다. 건축물들은 같은 공간 안에 서로 연결되도록 배치되어 있어, 이 지역의 여러 다른 사원들과 비교해도 상당",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (口) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (口) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -26552,16 +26002,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Lịch sử Chùa Thập Tháp gắn với thiền sư Nguyên Thiều Hoán Bích, một cao tăng người Quảng Đông, Trung Quốc, sang Đàng Tro",
-      "target_text": "탑사의 역사는 17세기에 당내(Đàng Trong)로 건너온 중국 광둥 출신의 고승인 원소(元韶) 선사 호안비치(Hoán Bích)와 깊이 연결되어 있다. 사찰에 보관된 비문과 연구 자료에 따르면, 1665년 원소 ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (元韶) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (元韶) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[11]",
       "vi_text": "Quần thể Chùa Thập Tháp gồm các công trình chính như chính điện, nhà phương trượng, Đông đường và Tây đường, tạo thành t",
       "target_text": "탑사(Thập Tháp)의 건축군은 본전, 방장실, 동당과 서당 등의 주요 건축물로 이루어져 있으며, 중앙에 안뜰을 둔 전체적인 건축 구조를 이루고 있다. 사찰은 여러 차례 중수를 거쳤지만, 고건축의 특징과 불상 봉",
@@ -26569,16 +26009,6 @@
       "error_type": "hanzi_in_ko",
       "reason": "Lẫn chữ Hán (園塔) trong văn bản tiếng Hàn.",
       "suggestion": "Chuyển chữ Hán (園塔) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[12]",
-      "vi_text": "Giá trị nổi bật của Thập Tháp còn nằm ở di sản tư liệu Phật giáo được lưu giữ tại đây. Chùa hiện bảo tồn bộ Đại tạng kin",
-      "target_text": "탑사(Thập Tháp)의 뛰어난 가치는 이곳에 보관된 불교 문서 유산에도 있다. 사찰은 현재 1,377권으로 이루어진 가흥(嘉興) 대장경과 조사 사찰의 불교 역사 및 활동과 관련된 많은 자료와 목판을 보존하고 있다",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (嘉興) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (嘉興) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -29017,26 +28447,6 @@
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
     },
     {
-      "locale": "ja",
-      "field": "blocks[24]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[24]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
       "locale": "ko",
       "field": "title",
       "vi_text": "Hà Nội, TP.HCM vào top 50 thành phố tốt nhất năm 2026 - Toàn quốc | Deep Culture",
@@ -29045,16 +28455,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[24]",
-      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
-      "target_text": "Quan niệm về “An cư lạc nghiệp”",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (niệm, về, cư, lạc, nghiệp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     }
   ],
   "van-hoa__ha-noi__chua-chu-quyen": [
@@ -29593,16 +28993,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Tây Đằng' | Thực tế='Tây Đằng亭' | Chuẩn H1='タイダン亭'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[5]",
-      "vi_text": "Quần thể chùa được xây dựng theo thế đất cao, để lên chùa phải đi qua hệ thống 239 bậc đá ong. Công trình gồm ba tòa chí",
-      "target_text": "사원 건축군은 높은 지형에 조성되었으며, 사원에 오르려면 239개의 라테라이트 돌계단을 지나야 합니다. 건축물은 상전, 중전, 하전의 세 채가 '삼(三)'자 형태로 나란히 배치되어 있으며, 자단나무 골조 구조, 여러",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (三) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (三) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -30202,16 +29592,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[9]",
-      "vi_text": "Trong hệ thống di sản của Hà Nội, Đền Kim Liên giữ vị trí đặc biệt bởi đây là trấn phía Nam của Thăng Long Tứ Trấn, cùng",
-      "target_text": "ハノイの遺産システムにおいて、キムリエン祠は特別な位置を占めています。なぜなら、ここはタンロン四鎮の南の鎮であり、バクマー祠、ヴォイフック祠、クアンタイン祠とともに、伝統的な概念に従ってタンロン王城の四方を守る神聖な祠のシステムを形成してい",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (ハノイの遺産システムにおいて、キムリエン祠は特別な位置を占めています。なぜなら、ここはタンロン四鎮の南の鎮であり、バクマー祠、ヴォイフック祠、クアンタイン祠とともに、伝統的な概念に従ってタンロン王城の四方を守る神聖な祠のシステムを形成しているからです。この遺跡の歴史的、建築的、信仰的価値は、タンロン四鎮の一部としてキムリエン祠が政府首相の2022年1月18日付決定第93/QĐ-TTgにより特別国家遺跡に指定されたことで国家に認められました。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[14]",
       "vi_text": "Nhà tù Hỏa Lò",
       "target_text": "Nhà tù Hỏa Lò",
@@ -30229,16 +29609,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='ホアンキエム湖・玉山祠' | Chuẩn H1='ホアンキエム湖 - 玉山祠'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[9]",
-      "vi_text": "Trong hệ thống di sản của Hà Nội, Đền Kim Liên giữ vị trí đặc biệt bởi đây là trấn phía Nam của Thăng Long Tứ Trấn, cùng",
-      "target_text": "하노이 유산 체계에서 낌리엔 사당은 탕롱 사진의 남쪽 진을 담당하고 있어 특별한 위치를 차지합니다. 백마 사당, 보이푹 사당, 꽌타인 사당과 함께 전통 관념에 따라 탕롱 왕도의 사방을 보호하는 신성한 사당 체계를 형",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제93/QĐ-TTg호에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
       "locale": "ko",
@@ -30269,16 +29639,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='호안끼엠 호수·응옥썬 사당' | Chuẩn H1='호안끼엠 호수 - 응옥선 사당'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[9]",
-      "vi_text": "Trong hệ thống di sản của Hà Nội, Đền Kim Liên giữ vị trí đặc biệt bởi đây là trấn phía Nam của Thăng Long Tứ Trấn, cùng",
-      "target_text": "在河内的遗产体系中，金莲祠占有特殊地位，因为它是升龙四镇的南方镇守祠，与白马祠、伏象祠和真武祠共同构成了按照传统观念保护升龙京城四方的神圣祠庙体系。该遗迹的历史、建筑和信仰价值已获得国家认可，升龙四镇（包括金莲祠）根据政府总理2022年1月",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (在河内的遗产体系中，金莲祠占有特殊地位，因为它是升龙四镇的南方镇守祠，与白马祠、伏象祠和真武祠共同构成了按照传统观念保护升龙京城四方的神圣祠庙体系。该遗迹的历史、建筑和信仰价值已获得国家认可，升龙四镇（包括金莲祠）根据政府总理2022年1月18日第93/QĐ-TTg号决定被列为国家特别遗迹。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -35222,16 +34582,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[6]",
-      "vi_text": "Chữ “Quả” và câu chuyện về một không gian tín ngưỡng đặc biệt",
-      "target_text": "‘과(果)’라는 글자와 특별한 신앙 공간에 관한 이야기",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (果) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (果) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[17]",
       "vi_text": "Khu di tích Đại thi hào Nguyễn Du",
       "target_text": "Khu di tích Đại thi hào Nguyễn Du",
@@ -36319,16 +35669,6 @@
       "error_type": "hanzi_in_ko",
       "reason": "Lẫn chữ Hán (母神) trong văn bản tiếng Hàn.",
       "suggestion": "Chuyển chữ Hán (母神) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[12]",
-      "vi_text": "Về kiến trúc, đền có cấu trúc chữ Tam, gồm Tam Quan, Hạ điện, Trung điện và Thượng điện. Những lớp mái, cấu kiện gỗ, hoà",
-      "target_text": "건축적으로 사당은 삼(三)자 구조로 되어 있으며, 삼관, 하전, 중전, 상전으로 구성됩니다. 여러 겹의 지붕, 목재 부재, 현판, 주련, 제기들은 수 세기를 거쳐온 신앙 건축물의 고풍스럽고 엄숙한 아름다움을 만들어냅",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (三) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (三) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -37514,16 +36854,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Điểm thu hút du khách thập phương là lối kiến trúc hình chữ Đinh, kết hợp nghệ thuật điêu khắc gỗ tinh xảo. Qua cổng Tam",
-      "target_text": "사방에서 찾아오는 방문객들을 끄는 점은 정(丁)자 모양의 건축 양식과 정교한 목조 조각 예술의 조화입니다. 삼관문을 지나면 5칸, 3층의 종루와 굽이치는 처마 끝을 가진 전통 건축의 흔적이 담긴 기와지붕 체계를 감상",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (丁) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (丁) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[17]",
       "vi_text": "Chùa Nam Hải",
       "target_text": "Nam Hải 사찰",
@@ -37703,16 +37033,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh亭' | Chuẩn H1='ハンケン亭'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Tòa Phật điện của Chùa Hải Ninh được xây dựng theo bố cục hình chữ Công truyền thống, gồm 7 gian tiền đường, 3 gian ống ",
-      "target_text": "하이닌 사원의 불전은 전통적인 공(工)자 형태의 배치로 지어졌으며, 7칸의 전당, 3칸의 통랑, 3칸의 후궁으로 구성되어 있습니다. 각 항목은 균형 있게 배치되어 웅장하고 장엄한 건축 전체를 이루고 있습니다. 기와지",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (工) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (工) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -38272,16 +37592,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Được xây dựng cách đây khoảng 7 thập kỷ, Chùa Nam Hải gắn liền với đạo nghiệp của cố Đại lão Hòa thượng Thích Trí Hải. N",
-      "target_text": "약 70년 전에 건립된 남하이 사원은 고(故) 대로화상 틱찌하이 스님의 도업과 깊이 연결되어 있습니다. 스님은 사원을 창건한 공로자이며, 동시에 하이퐁 불교 발전에 많은 기여를 하였습니다. 오랜 세월의 변화를 거치면",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[17]",
       "vi_text": "Chùa Dư Hàng",
       "target_text": "Dư Hàng 사찰",
@@ -38511,16 +37821,6 @@
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Từ, đường, họ, Mạc) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[8]",
-      "vi_text": "Quần thể chùa mang phong cách kiến trúc truyền thống, trong đó tòa Tam bảo được bố trí theo kiểu chữ Đinh. Không gian ki",
-      "target_text": "사원 건축군은 전통 건축 양식을 지니고 있으며, 그중 삼보전은 정(丁)자 형태로 배치되어 있습니다. 건축 공간은 예배 체계 및 시간을 거쳐 보존된 유물들과 결합되어 있습니다. 년짜이 사원의 주목할 만한 가치는 막 왕",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (丁) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (丁) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -38815,16 +38115,6 @@
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Từ, đường, họ, Mạc) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Điểm đáng chú ý của Chùa Vĩnh Đình nằm ở bố cục kiến trúc truyền thống. Công trình được xây dựng theo kiểu chữ Đinh quen",
-      "target_text": "빈딘 사원의 주목할 만한 점은 전통적인 건축 배치에 있습니다. 건축물은 베트남 사원 건축에서 익숙한 정(丁)자형으로 지어졌으며, 5칸의 전당과 3칸의 불전으로 구성되어 있습니다. 각 부분은 서로 연결되도록 배치되어 ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (丁) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (丁) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -39434,16 +38724,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Điểm cuốn hút du khách ở Đình Hàng Kênh là lối kiến trúc kết hợp phong cách thời Hậu Lê và triều Nguyễn. Đình tọa lạc tr",
-      "target_text": "딘 항껜이 방문객을 끄는 점은 후 레 시대와 응우옌 왕조의 양식을 결합한 건축 방식입니다. 정자는 약 6,000m²의 넓은 부지에 자리 잡고 있으며, 대정, 통무옹 건물, 후궁으로 구성된 공(工)자형 배치를 하고 있",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (工) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (工) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "title",
       "vi_text": "Đình Hàng Kênh - Hải Phòng | Deep Culture",
       "target_text": "딘 항껜 - 하이퐁 | Deep Culture",
@@ -39981,16 +39261,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nhân Trai' | Thực tế='Nhân Trai寺' | Chuẩn H1='ニャンチャイ寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Từ đường họ Mạc được xây dựng theo kiến trúc truyền thống, mang phong cách nghệ thuật thời Nguyễn. Công trình có bố cục ",
-      "target_text": "막씨 사당은 전통 건축으로 지어졌으며 응우옌 시대의 예술 양식을 지니고 있습니다. 건축물은 일(一)자형 배치로 3칸으로 이루어져 있으며, 철목 구조를 사용했습니다. 지붕은 비늘 기와로 이어져 있고, 문은 접이식 판자",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (一) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (一) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -40911,16 +40181,6 @@
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
     },
     {
-      "locale": "ja",
-      "field": "blocks[21]",
-      "vi_text": "Việc truyền dạy vẫn còn điều phải lo. Năm 2023, Báo Đại biểu Nhân dân ghi nhận các nghệ nhân đã cao tuổi, sức yếu. Lời c",
-      "target_text": "同じ年の2023年3月6日、hát dô は決定番号477/QĐ-BVHTTDL により国家無形文化遺産目録に登録された。『Kinh tế và Đô thị』紙によれば、認定証授与式は2024年2月19日に行われた。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (は決定番号477/QĐ-BVHTTDL, tế, Đô, thị』紙によれば、認定証授与式は2024年2月19日に行われた。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
       "locale": "ko",
       "field": "blocks[7]",
       "vi_text": "Đó là truyền thuyết được cộng đồng gìn giữ. Theo tư liệu đăng trên trang của Sở Văn hóa và Thể thao Hà Nội, hiện chưa rõ",
@@ -40991,16 +40251,6 @@
       "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
-      "locale": "ko",
-      "field": "blocks[21]",
-      "vi_text": "Việc truyền dạy vẫn còn điều phải lo. Năm 2023, Báo Đại biểu Nhân dân ghi nhận các nghệ nhân đã cao tuổi, sức yếu. Lời c",
-      "target_text": "같은 해 2023년 3월 6일, 핫 도(hát dô)는 결정 제477/QĐ-BVHTTDL호에 따라 국가 무형문화유산 목록에 등재되었다. 킨테와 도티(Kinh tế và Đô thị) 신문에 따르면, 증서 수여식은 2",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제477/QĐ-BVHTTDL호에, tế, Đô) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
       "locale": "zh",
       "field": "blocks[5]",
       "vi_text": "Khởi nguồn từ tín ngưỡng thờ Tản Viên Sơn Thánh",
@@ -41048,16 +40298,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (此前，1977年，两位作者Trần, Bảo, Hưng和Nguyễn, Đăng) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[21]",
-      "vi_text": "Việc truyền dạy vẫn còn điều phải lo. Năm 2023, Báo Đại biểu Nhân dân ghi nhận các nghệ nhân đã cao tuổi, sức yếu. Lời c",
-      "target_text": "同年，2023年3月6日，hát dô根据第477/QĐ-BVHTTDL号决定被列入国家级非物质文化遗产名录。据《经济与都市报》报道，证书迎接仪式于2024年2月19日举行。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (dô根据第477/QĐ-BVHTTDL号决定被列入国家级非物质文化遗产名录。据《经济与都市报》报道，证书迎接仪式于2024年2月19日举行。) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     }
   ],
@@ -41547,36 +40787,6 @@
       "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
     },
     {
-      "locale": "ja",
-      "field": "blocks[19]",
-      "vi_text": "Dạ Trạch, Đức Bác, Phúc Lâm trong hành trình bảo tồn di sản",
-      "target_text": "フン・イエン省チエウ・ヴィエト・ヴオン社イエン・ヴィン村には、ホア・ザ・チャック祠がある。『ニャン・ザン』紙によれば、ザ・チャック・チョン・クアンクラブは2011年に27人で設立され、後に34人に増えた。クラブは音楽教師と協力して小学生と中",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (フン・イエン省チエウ・ヴィエト・ヴオン社イエン・ヴィン村には、ホア・ザ・チャック祠がある。『ニャン・ザン』紙によれば、ザ・チャック・チョン・クアンクラブは2011年に27人で設立され、後に34人に増えた。クラブは音楽教師と協力して小学生と中学生に伝授している。2016年11月21日、フン・イエンのハット・チョン・クアンは決定番号4036/QĐ-BVHTTDLにより国家無形文化遺産目録に登録された。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
-      "field": "blocks[20]",
-      "vi_text": "Tại thôn Yên Vĩnh, xã Triệu Việt Vương, tỉnh Hưng Yên, có đền Hóa Dạ Trạch. Theo báo Nhân Dân, Câu lạc bộ Trống quân Dạ ",
-      "target_text": "フート省ソンロ社（以前はヴィンフック省に属していた）では、ドゥク・バックの共同体が開春祈男祭りでこの歌い方を守っている。ドゥク・バックのチョン・クアンは2019年12月20日に決定番号4581/QĐ-BVHTTDLにより国家レベルで登録され",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (フート省ソンロ社（以前はヴィンフック省に属していた）では、ドゥク・バックの共同体が開春祈男祭りでこの歌い方を守っている。ドゥク・バックのチョン・クアンは2019年12月20日に決定番号4581/QĐ-BVHTTDLにより国家レベルで登録された。地元では小学校と中学校で教室を開いている。祭りについて、VietnamPlusは旧暦正月の初めと記し、グエン・ドゥク・ホアンは旧暦2月1日から3日と記している。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[16]",
-      "vi_text": "Thành viên Câu lạc bộ Hát trống quân thôn Phúc Lâm cùng luyện tập",
-      "target_text": "의상은 곳마다 다르다. 득박 축제에는 다오 쏜(đào xoan)이 있다. 그들은 로(Lô) 강 건너편 쏜(xoan) 악단에서 축제에 참가하러 온 여성 가수들이다. 다오 쏜은 연한 갈색의 오신(五身) 옷, 검은 바지,",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (五身) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (五身) sang Hangul tương ứng."
-    },
-    {
       "locale": "ko",
       "field": "blocks[19]",
       "vi_text": "Dạ Trạch, Đức Bác, Phúc Lâm trong hành trình bảo tồn di sản",
@@ -41654,26 +40864,6 @@
       "severity": "MEDIUM",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (쏜(đào, 모꽈(mỏ, quạ) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[19]",
-      "vi_text": "Dạ Trạch, Đức Bác, Phúc Lâm trong hành trình bảo tồn di sản",
-      "target_text": "흥옌(Hưng Yên) 성 찌에우 비엣 브엉(Triệu Việt Vương) 사(社) 옌빈(Yên Vĩnh) 마을에는 호아 자착(Hóa Dạ Trạch) 사당이 있다. 《년전(Nhân Dân)》에 따르면 자착 뜨엉꾸",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (흥옌(Hưng, 브엉(Triệu, Việt, Vương, Vĩnh, Dạ, Trạch, 제4036/QĐ-BVHTTDL에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[20]",
-      "vi_text": "Tại thôn Yên Vĩnh, xã Triệu Việt Vương, tỉnh Hưng Yên, có đền Hóa Dạ Trạch. Theo báo Nhân Dân, Câu lạc bộ Trống quân Dạ ",
-      "target_text": "푸토(Phú Thọ) 성(이전에는 빈푹(Vĩnh Phúc) 성에 속함) 송로(Sông Lô) 사에서 득박 공동체는 카이 쑤언 꺼우 딘(Khai xuân cầu đinh) 축제에서 이 가창을 지킨다. 득박 뜨엉꾸언은 ",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (Thọ, 빈푹(Vĩnh, cầu, đinh, 제4581/QĐ-BVHTTDL에) bị giữ nguyên trong bản CJK.",
       "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
@@ -41808,26 +40998,6 @@
     },
     {
       "locale": "zh",
-      "field": "blocks[19]",
-      "vi_text": "Dạ Trạch, Đức Bác, Phúc Lâm trong hành trình bảo tồn di sản",
-      "target_text": "在 Hưng Yên 省 Triệu Việt Vương 乡 Yên Vĩnh 村，有 Hóa Dạ Trạch 祠。据《Nhân Dân》报报道，Dạ Trạch 鼓军歌俱乐部成立于2011年，有27人，后增至34名成员。俱乐部与音乐教",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (Triệu, Việt, Vương, Dạ, Trạch, Dân》报报道，Dạ, Trạch, 鼓军歌俱乐部成立于2011年，有27人，后增至34名成员。俱乐部与音乐教师合作，向小学和初中学生传授。2016年11月21日，Hưng, 鼓军歌根据第4036/QĐ-BVHTTDL号决定被列入国家非物质文化遗产名录。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[20]",
-      "vi_text": "Tại thôn Yên Vĩnh, xã Triệu Việt Vương, tỉnh Hưng Yên, có đền Hóa Dạ Trạch. Theo báo Nhân Dân, Câu lạc bộ Trống quân Dạ ",
-      "target_text": "在 Phú Thọ 省 Sông Lô 乡（以前属 Vĩnh Phúc 省），Đức Bác 社区在开春求丁庙会中守护这种歌唱形式。Đức Bác 鼓军歌于2019年12月20日根据第4581/QĐ-BVHTTDL号决定被列入国家级名录。当",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (省），Đức, 社区在开春求丁庙会中守护这种歌唱形式。Đức, 鼓军歌于2019年12月20日根据第4581/QĐ-BVHTTDL号决定被列入国家级名录。当地已在小学、初中开设课程。关于庙会日期，VietnamPlus, Nguyễn, Đức) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
-    },
-    {
-      "locale": "zh",
       "field": "blocks[22]",
       "vi_text": "Ở Hà Nội, Câu lạc bộ Hát trống quân thôn Phúc Lâm, nay thuộc xã Đại Xuyên, được thành lập năm 2016. Lối hát tại đây đã đ",
       "target_text": "共同的关切仍然是传承人。Phúc Lâm 的 Hoàng Thị Thoan 女士强调，要想长久保留这门技艺，就必须向年轻一代传授。",
@@ -41940,16 +41110,6 @@
     },
     {
       "locale": "ja",
-      "field": "blocks[24]",
-      "vi_text": "Con gái bà là Nguyễn Thị Mận đứng ra duy trì câu lạc bộ mang tên mẹ. Theo VietnamPlus, câu lạc bộ lập năm 2018 với 12 th",
-      "target_text": "ニンビンにおけるハットサム芸術は、2022年1月12日、決定番号76/QĐ-BVHTTDLにより国家無形文化遺産リストに登録された。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (ニンビンにおけるハットサム芸術は、2022年1月12日、決定番号76/QĐ-BVHTTDLにより国家無形文化遺産リストに登録された。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
-    },
-    {
-      "locale": "ja",
       "field": "blocks[25]",
       "vi_text": "Nghệ thuật hát xẩm ở Ninh Bình vào Danh mục di sản văn hóa phi vật thể quốc gia ngày 12/1/2022, theo Quyết định số 76/QĐ",
       "target_text": "ハノイでは、ベトナム無形文化遺産振興広報センターが2023年末から定期的にシン（Xẩm）の体験会を開催している。『ニャンザン』紙によると、会場はチャンカム通り9番地である。観客は芸術家と交流し、一緒に歌うことができる。",
@@ -41970,56 +41130,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[21]",
-      "vi_text": "Di sản Hà Thị Cầu và hành trình giữ nghề qua các thế hệ",
-      "target_text": "옌 뜨(Yen Tu)에서 나이 든 예술인이 젊은이들에게 호흡을 가다듬고 발음을 하는 법을 가르치고 있다. 이곳은 2013년에 별세한 고(故) 예술인 하 티 꺄(Ha Thi Cau)와 관련이 있다. 꽝 푹(Quang ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (故) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (故) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Người hát xẩm biểu diễn tại không gian công cộng. (Nguồn Internet)",
-      "target_text": "20세기 초, 삼(쌈)계에는 도시 환경과 관련된 '따우 디엔(tau dien)'이라는 새로운 곡조가 추가되었다. 1960년대부터 삼(쌈) 패거리, 협회, 공연장은 점차 해체되었다. 이러한 상황은 예술인이 몇 명만 남",
-      "severity": "MEDIUM",
-      "error_type": "en_phrase_in_ko",
-      "reason": "Lẫn cụm chữ Latin/tiếng Anh (tau dien) trong văn bản tiếng Hàn.",
-      "suggestion": "Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[14]",
-      "vi_text": "Một chiều đầu tháng Tám, tại nhà cụ Hà Thị Cầu, phóng viên Báo Pháp luật Việt Nam nghe tiếng nhị réo rắt đỡ cho lời ca m",
-      "target_text": "삼(쌈) 노래를 부르면서 생 쓰어(senh sua) 또는 만 조각 북으로 박자를 맞추는 예술인의 클로즈업. (출처 인터넷)",
-      "severity": "MEDIUM",
-      "error_type": "en_phrase_in_ko",
-      "reason": "Lẫn cụm chữ Latin/tiếng Anh (senh sua) trong văn bản tiếng Hàn.",
-      "suggestion": "Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[16]",
-      "vi_text": "Điểm giúp phân biệt xẩm là lối hát mang tính tự sự. Lời ca thuật lại câu chuyện, phận người hoặc việc đang diễn ra. Giai",
-      "target_text": "호아인 끼에(Hoang Kieu) 연구자에 따르면, 삼(쌈)에는 여덟 가지 주요 곡조가 있으며, 이는 2013년 응우옌 티 빅 응오안(Nguyen Thi Bich Ngoan) 저자가 인용했다. '삼(쌈) 쩌(xam ",
-      "severity": "MEDIUM",
-      "error_type": "en_phrase_in_ko",
-      "reason": "Lẫn cụm chữ Latin/tiếng Anh (xam cho) trong văn bản tiếng Hàn.",
-      "suggestion": "Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[24]",
-      "vi_text": "Con gái bà là Nguyễn Thị Mận đứng ra duy trì câu lạc bộ mang tên mẹ. Theo VietnamPlus, câu lạc bộ lập năm 2018 với 12 th",
-      "target_text": "닌빈(Ninh Binh)의 삼(쌈) 노래 예술은 2022년 1월 12일 결정 제76/QĐ-BVHTTDL에 따라 국가 무형 문화유산 목록에 등재되었다.",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제76/QĐ-BVHTTDL에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
-    },
-    {
-      "locale": "ko",
       "field": "title",
       "vi_text": "Hát xẩm Ninh Bình: Lối hát kể chuyện của người Việt miền Bắc - Toàn quốc | Deep Culture",
       "target_text": "Hát xẩm Ninh Bình: Lối hát kể chuyện của người Việt miền Bắc - 전국 | Deep Culture",
@@ -42027,16 +41137,6 @@
       "error_type": "nfd_unicode",
       "reason": "Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC).",
       "suggestion": "Chuẩn hóa chuỗi sang Unicode NFC."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[24]",
-      "vi_text": "Con gái bà là Nguyễn Thị Mận đứng ra duy trì câu lạc bộ mang tên mẹ. Theo VietnamPlus, câu lạc bộ lập năm 2018 với 12 th",
-      "target_text": "根据第76/QĐ-BVHTTDL号决定，宁平省的盲人歌艺术于2022年1月12日列入国家非物质文化遗产名录。",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (根据第76/QĐ-BVHTTDL号决定，宁平省的盲人歌艺术于2022年1月12日列入国家非物质文化遗产名录。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -42159,16 +41259,6 @@
       "error_type": "missing_block",
       "reason": "es.blocks has 24 items vs vi.blocks 25 items because the lead paragraph (vi.blocks[4]) was omitted.",
       "suggestion": "Insert the Spanish translation of vi.blocks[4] at es.blocks[4]."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[14]",
-      "vi_text": "Chặng cuối là hát hội, với những bài hát có nội dung giao duyên và trò diễn sinh động. Các bài như Bỏ bộ, Xin huê - Đố h",
-      "target_text": "공연 내내 노래와 춤은 항상 결합된다. 춤 동작은 노래를 시각적으로 설명하는 역할을 하며, 동시에 공연 대형에 움직임을 만든다. 북과 박(拍) 소리가 리듬을 유지하며, 가수가 각 곡목의 규범에 맞게 수행하도록 돕는다",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (拍) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (拍) sang Hangul tương ứng."
     }
   ],
   "van-hoa__ho-chi-minh__bao-tang-chung-tich-chien-tranh": [
@@ -42201,16 +41291,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng Pagoda' | Chuẩn H1='Ngoc Hoang Pagoda'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ja",
-      "field": "blocks[7]",
-      "vi_text": "Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy. Đến ngày 4/7/1997, theo Quyết định số 4",
-      "target_text": "戦争証跡博物館の前身は「米国・傀儡政権の罪悪展示館」でした。1997年7月4日、ホーチミン市人民委員会の決定第4879/QĐ-UBND号により、展示館は戦争証跡博物館に改組されました。運営の過程で、戦争証跡博物館は退役軍人、元政治犯、従軍記",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (戦争証跡博物館の前身は「米国・傀儡政権の罪悪展示館」でした。1997年7月4日、ホーチミン市人民委員会の決定第4879/QĐ-UBND号により、展示館は戦争証跡博物館に改組されました。運営の過程で、戦争証跡博物館は退役軍人、元政治犯、従軍記者、国内外の組織や個人から多くの資料を受け入れました。これらの収集資料には写真、文書、遺物、軍事車両が含まれ、戦争とこの時代の人々の生活に関する多様な視点を補完しています。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ."
     },
     {
       "locale": "ja",
@@ -42251,16 +41331,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng寺' | Chuẩn H1='玉皇寺'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy. Đến ngày 4/7/1997, theo Quyết định số 4",
-      "target_text": "전쟁 증거 박물관의 전신은 미-괴뢰 만행 전시관이었습니다. 1997년 7월 4일 호치민시 인민위원회의 결정 제4879/QĐ-UBND에 따라 전시관은 전쟁 증거 박물관으로 전환되었습니다. 운영 과정에서 전쟁 증거 박물",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (제4879/QĐ-UBND에) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ."
     },
     {
       "locale": "ko",
@@ -42311,16 +41381,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng 사찰' | Chuẩn H1='옥황사'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "zh",
-      "field": "blocks[7]",
-      "vi_text": "Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy. Đến ngày 4/7/1997, theo Quyết định số 4",
-      "target_text": "战争遗迹博物馆的前身是美伪罪行陈列馆。1997年7月4日，根据胡志明市人民委员会第4879/QĐ-UBND号决定，陈列馆改为战争遗迹博物馆。在运营过程中，战争遗迹博物馆接收了许多来自老兵、前政治犯、战地记者以及国内外组织和个人的资料。这些收",
-      "severity": "MEDIUM",
-      "error_type": "vi_diacritic_in_cjk",
-      "reason": "Từ/cụm tiếng Việt có dấu (战争遗迹博物馆的前身是美伪罪行陈列馆。1997年7月4日，根据胡志明市人民委员会第4879/QĐ-UBND号决定，陈列馆改为战争遗迹博物馆。在运营过程中，战争遗迹博物馆接收了许多来自老兵、前政治犯、战地记者以及国内外组织和个人的资料。这些收集来源包括图片、文件、实物和军事装备，有助于补充关于战争及这一时期人们生活的不同视角。) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ."
     },
     {
       "locale": "zh",
@@ -43036,16 +42096,6 @@
     },
     {
       "locale": "ko",
-      "field": "blocks[7]",
-      "vi_text": "Ban đầu, công trình là điện thờ Ngọc Hoàng Thượng Đế do Lưu Minh, người Quảng Đông, xây dựng vào khoảng năm 1900. Đây là",
-      "target_text": "처음에는 광둥 출신 류민(劉明)이 1900년경 세운 옥황상제 사당이었습니다. 이곳은 옥황상제와 도교 신앙의 여러 신을 모시는 곳으로, 당시 사이공 화교 공동체의 정신생활을 반영했습니다. 1906년에 완성되었고 점차 ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (劉明) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (劉明) sang Hangul tương ứng."
-    },
-    {
-      "locale": "ko",
       "field": "blocks[8]",
       "vi_text": "Năm 1984, Hòa thượng Thích Vĩnh Khương đổi tên công trình thành Phước Hải Tự. Tuy nhiên, người dân vẫn quen gọi là Chùa ",
       "target_text": "1984년 틱빈크엉(Thích Vĩnh Khương) 스님이 사찰 이름을 프억하이사(Phước Hải Tự)로 바꾸었습니다. 그러나 사람들은 여전히 주신의 이름을 따라 옥황사라고 부르는 데 익숙합니다. 사찰 안에는 ",
@@ -43297,16 +42347,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Chantarangsay' | Thực tế='Chantarangsay寺' | Chuẩn H1='チャンタランサイ寺院'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[10]",
-      "vi_text": "Công trình do kiến trúc sư Nguyễn Bá Lăng thiết kế, với tổng thể bố cục theo dạng chữ “Công”, gồm Tam quan, Phật điện và",
-      "target_text": "이 공사는 건축가 응우옌 바 랑이 설계했으며, 전체 배치는 '공(工)'자 형태로 삼관문, 불전, 그리고 보탑 시스템으로 구성되어 있습니다. 삼관문은 굽이치는 기와지붕이 돋보이고, 불전은 웅장하게 설계되어 전통 양식의",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (工) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (工) sang Hangul tương ứng."
     },
     {
       "locale": "ko",
@@ -43613,16 +42653,6 @@
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng Pagoda' | Chuẩn H1='Ngoc Hoang Pagoda'",
       "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích."
-    },
-    {
-      "locale": "ko",
-      "field": "blocks[8]",
-      "vi_text": "Công trình nổi bật với bố cục cân đối, hệ thống cửa, lam và ô thoáng được sắp xếp hài hòa. Mặt bằng dinh được tạo theo h",
-      "target_text": "건축물은 균형 잡힌 배치와 조화롭게 배열된 창호, 차양, 환기구가 돋보입니다. 궁의 평면은 길상(吉)자 형태로 조성되어 좋은 의미를 담고 있습니다. 내부에는 경축실, 대연회실, 내각 회의실, 대통령 집무실을 비롯해 ",
-      "severity": "MEDIUM",
-      "error_type": "hanzi_in_ko",
-      "reason": "Lẫn chữ Hán (吉) trong văn bản tiếng Hàn.",
-      "suggestion": "Chuyển chữ Hán (吉) sang Hangul tương ứng."
     },
     {
       "locale": "ko",

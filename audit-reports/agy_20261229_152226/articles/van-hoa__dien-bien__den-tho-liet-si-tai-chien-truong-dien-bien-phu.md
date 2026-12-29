@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟡 MEDIUM | 5 | 0 | 4 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟡 MEDIUM | 6 | 0 | 5 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟡 MEDIUM | 5 | 0 | 4 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/den-tho-liet-si-tai-chien-truong-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,7 +29,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[10]` | Công trình đền thờ được khởi công ngày 13/3/2021 và có tổng diện tích khu đất khoảng 49.534m², trong đó đền thờ chính rộ | 사당 건축물은 2021년 3월 13일에 착공되었으며, 총 대지 면적은 약 49,534m²이고, 그중 주 사당은 303m²로 베트남 전통 건축 양식에 따라 설계되었으며, 철근 콘크리트 구조와 목조 구조, 기와지붕을 결 | `hanzi_in_ko` | Lẫn chữ Hán (心靜) trong văn bản tiếng Hàn. | Chuyển chữ Hán (心靜) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[14]` | Đồi A1 | Đồi A1 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đồi) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[15]` | Nghĩa trang Liệt sĩ | Nghĩa trang Liệt sĩ | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Nghĩa, Liệt, sĩ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[8]` | Khép lại những tháng năm khói lửa, Đền thờ tại Đồi F được cất lên như một nén tâm hương thành kính, ôm trọn lấy một khôn | 전화(戰火)의 세월을 마감하며, F 언덕의 사당은 쓰러진 영웅들을 위한 엄숙한 추모 공간을 품은 경건한 마음의 향으로 세워졌습니다. | `hanzi_in_ko` | Lẫn chữ Hán (戰火) trong văn bản tiếng Hàn. | Chuyển chữ Hán (戰火) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `headings[9], blocks[15]` | Bảo tàng Chiến thắng | Chiến thắng 박물관 | `untranslated_fragment` | Sót từ tiếng Việt 'Chiến thắng' ghép với '박물관' trong mục Địa điểm gần đây. | 전승 박물관 |
 | `zh` | 🟡 MEDIUM | `blocks[14]` | Đồi A1 | Đồi A1 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đồi) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[15]` | Nghĩa trang Liệt sĩ | Nghĩa trang Liệt sĩ | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Nghĩa, Liệt, sĩ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |

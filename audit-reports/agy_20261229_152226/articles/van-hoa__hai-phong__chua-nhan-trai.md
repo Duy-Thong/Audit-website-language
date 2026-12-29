@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/chua-nhan-trai | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/chua-nhan-trai | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-nhan-trai | 🟡 MEDIUM | 8 | 0 | 7 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-nhan-trai | 🟡 MEDIUM | 7 | 0 | 6 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/chua-nhan-trai | 🟡 MEDIUM | 4 | 0 | 4 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/chua-nhan-trai | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/chua-nhan-trai | 🟠 HIGH | 2 | 2 | 0 | 0 |
@@ -32,7 +32,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[22]` | Từ đường họ Mạc | Từ đường họ Mạc | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Từ, đường, họ, Mạc) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[26]` | Chùa Hang | 쭈아 항 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' \| Thực tế='쭈아 항' \| Chuẩn H1='축항 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại thôn Nhân Trai, xã Kiến Hưng, thành phố Hải Phòng. | 하이퐁시 끼엔흥社 년짜이 마을에 위치해 있습니다. | `mixed_script` | Trộn chữ Hán (社) vào giữa câu tiếng Hàn. | 하이퐁시 끼엔흥사 년짜이 마을에 위치해 있습니다. |
-| `ko` | 🟡 MEDIUM | `blocks[8]` | Quần thể chùa mang phong cách kiến trúc truyền thống, trong đó tòa Tam bảo được bố trí theo kiểu chữ Đinh. Không gian ki | 사원 건축군은 전통 건축 양식을 지니고 있으며, 그중 삼보전은 정(丁)자 형태로 배치되어 있습니다. 건축 공간은 예배 체계 및 시간을 거쳐 보존된 유물들과 결합되어 있습니다. 년짜이 사원의 주목할 만한 가치는 막 왕 | `hanzi_in_ko` | Lẫn chữ Hán (丁) trong văn bản tiếng Hàn. | Chuyển chữ Hán (丁) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `description` | tại Xã Kiến Hưng, TP. Hải Phòng | 하이퐁시 끼엔흥社 | `mixed_script` | Trộn chữ Hán (社) vào giữa câu tiếng Hàn. | 하이퐁시 끼엔흥사 |
 | `ko` | 🟡 MEDIUM | `headings[8], blocks[20]` | Chùa Vĩnh Đình | Vĩnh Đình 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Vĩnh Đình) với Hangul (사찰). | 빈딘 사원 |
 | `zh` | 🟡 MEDIUM | `blocks[21]` | Khu tưởng niệm các Vua nhà Mạc | Khu tưởng niệm các Vua nhà Mạc | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (tưởng, niệm, Mạc) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |

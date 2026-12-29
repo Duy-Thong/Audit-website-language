@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 2 | 1 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 4 | 0 | 2 | 2 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 3 | 0 | 1 | 2 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 3 | 1 | 2 | 0 |
@@ -31,7 +31,6 @@
 | `fr` | 🟡 MEDIUM | `blocks[11]` | Từng bức cốn, đầu dư được chạm trổ công phu | Chaque cốn, đầu dư est finement sculpté | `untranslated_term` | Từ tiếng Việt 'cốn, đầu dư' sót giữa câu tiếng Pháp không dịch hay chú thích. | Chaque panneau de ferme (cốn) et console (đầu dư) est finement sculpté |
 | `fr` | 🟡 MEDIUM | `blocks[5]` | không gian linh thiêng thờ Quốc tổ trung hưng Ngô Quyền | un espace sacré dédié au Quốc tổ trung hưng Ngô Quyền | `untranslated_term` | Cụm từ tiếng Việt 'Quốc tổ trung hưng' bị giữ nguyên giữa câu tiếng Pháp. | un espace sacré dédié au Père fondateur de la restauration nationale, Ngô Quyền |
 | `ja` | 🟡 MEDIUM | `headings[8..10]` | Chùa Phổ Chiếu / Chùa Dư Hàng / Chùa Nam Hải | Phổ Chiếu寺 / Dư Hàng寺 / Nam Hải寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' trong mục địa điểm gần đây. | ポージエウ寺 / ズーハン寺 / ナムハイ寺 |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Điểm cuốn hút du khách ở Đình Hàng Kênh là lối kiến trúc kết hợp phong cách thời Hậu Lê và triều Nguyễn. Đình tọa lạc tr | 딘 항껜이 방문객을 끄는 점은 후 레 시대와 응우옌 왕조의 양식을 결합한 건축 방식입니다. 정자는 약 6,000m²의 넓은 부지에 자리 잡고 있으며, 대정, 통무옹 건물, 후궁으로 구성된 공(工)자형 배치를 하고 있 | `hanzi_in_ko` | Lẫn chữ Hán (工) trong văn bản tiếng Hàn. | Chuyển chữ Hán (工) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `headings[8..10]` | Chùa Phổ Chiếu / Chùa Dư Hàng / Chùa Nam Hải | Phổ Chiếu 사찰 / Dư Hàng 사찰 / Nam Hải 사찰 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hangul '사찰'. | 포찌에우 사찰 / 즈항 사찰 / 남하이 사찰 |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | kết hợp mái ngói mũi hài với đầu đao cong vút | 结合鱼尾瓦屋顶与翘起的飞檐 | `mistranslation` | 'ngói mũi hài' bị dịch sai thành '鱼尾瓦' (ngói đuôi cá). | 结合鞋头瓦屋顶与翘起的飞檐 |
 | `zh` | 🟡 MEDIUM | `headings[8..10]` | Chùa Phổ Chiếu / Chùa Dư Hàng / Chùa Nam Hải | Phổ Chiếu寺 / Dư Hàng寺 / Nam Hải寺 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺'. | 普照寺 / 余杭寺 / 南海寺 |

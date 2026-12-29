@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/tu-duong-ho-mac | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/tu-duong-ho-mac | 🟡 MEDIUM | 4 | 0 | 4 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/tu-duong-ho-mac | 🟡 MEDIUM | 6 | 0 | 5 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/tu-duong-ho-mac | 🟡 MEDIUM | 5 | 0 | 4 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/tu-duong-ho-mac | 🟡 MEDIUM | 5 | 0 | 4 | 1 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/tu-duong-ho-mac | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/tu-duong-ho-mac | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -27,7 +27,6 @@
 | `ja` | 🟡 MEDIUM | `blocks[17]` | Chùa Vĩnh Đình | Vĩnh Đình寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vĩnh Đình' \| Thực tế='Vĩnh Đình寺' \| Chuẩn H1='ヴィン・ディン寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Nhân Trai | Nhân Trai寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nhân Trai' \| Thực tế='Nhân Trai寺' \| Chuẩn H1='ニャンチャイ寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[19]` | Khu tưởng niệm các Vua nhà Mạc | Khu tưởng niệm các Vua nhà Mạc | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (tưởng, niệm, Mạc) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Từ đường họ Mạc được xây dựng theo kiến trúc truyền thống, mang phong cách nghệ thuật thời Nguyễn. Công trình có bố cục | 막씨 사당은 전통 건축으로 지어졌으며 응우옌 시대의 예술 양식을 지니고 있습니다. 건축물은 일(一)자형 배치로 3칸으로 이루어져 있으며, 철목 구조를 사용했습니다. 지붕은 비늘 기와로 이어져 있고, 문은 접이식 판자 | `hanzi_in_ko` | Lẫn chữ Hán (一) trong văn bản tiếng Hàn. | Chuyển chữ Hán (一) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Vĩnh Đình | Vĩnh Đình 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Vĩnh, Đình) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Vĩnh Đình | Vĩnh Đình 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vĩnh Đình' \| Thực tế='Vĩnh Đình 사찰' \| Chuẩn H1='빈딘 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[18]` | Chùa Nhân Trai | Nhân Trai 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nhân Trai' \| Thực tế='Nhân Trai 사찰' \| Chuẩn H1='년짜이 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |

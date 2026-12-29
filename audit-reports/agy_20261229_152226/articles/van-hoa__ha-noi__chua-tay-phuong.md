@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/chua-tay-phuong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/chua-tay-phuong | 🟡 MEDIUM | 6 | 0 | 6 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/chua-tay-phuong | 🟠 HIGH | 11 | 2 | 8 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/chua-tay-phuong | 🟠 HIGH | 10 | 2 | 7 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/chua-tay-phuong | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/chua-tay-phuong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/chua-tay-phuong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -35,7 +35,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[12]` | Đình Tây Đằng | Tây Đằng 정자 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đằng) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[12]` | Đình Tây Đằng | Tây Đằng 정자 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Tây Đằng' \| Thực tế='Tây Đằng 정자' \| Chuẩn H1='떠이당 사당' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[13]` | Thành cổ Sơn Tây | Thành cổ Sơn Tây | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (cổ, Sơn) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[5]` | Quần thể chùa được xây dựng theo thế đất cao, để lên chùa phải đi qua hệ thống 239 bậc đá ong. Công trình gồm ba tòa chí | 사원 건축군은 높은 지형에 조성되었으며, 사원에 오르려면 239개의 라테라이트 돌계단을 지나야 합니다. 건축물은 상전, 중전, 하전의 세 채가 '삼(三)'자 형태로 나란히 배치되어 있으며, 자단나무 골조 구조, 여러 | `hanzi_in_ko` | Lẫn chữ Hán (三) trong văn bản tiếng Hàn. | Chuyển chữ Hán (三) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[6]` | Giá trị nổi bật nhất của Chùa Tây Phương là bộ sưu tập 62 tượng Phật bằng gỗ được tạc chủ yếu vào thế kỷ XVIII. Trong đó | 떠이프엉 사원의 가장 뛰어난 가치는 주로 18세기에 조성된 62구의 목조 불상 컬렉션입니다. 그중 가장 유명한 것은 18구의 나한상으로, 생동감 있는 형태, 사실적인 표현, 각 인물의 내면 상태를 깊이 있게 묘사한 | `hanzi_in_ko` | Lẫn chữ Hán (外此) trong văn bản tiếng Hàn. | Chuyển chữ Hán (外此) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `headings[7], blocks[16]` | Làng cổ Đường Lâm | 동라암 고대 마을 | `mistranslated_proper_noun` | Phiên âm sai tên địa danh "Đường Lâm" thành "동라암" (Đông La Am). | 드엉럼 고대 마을 |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | Chùa Thầy | Thầy寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Thầy寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |

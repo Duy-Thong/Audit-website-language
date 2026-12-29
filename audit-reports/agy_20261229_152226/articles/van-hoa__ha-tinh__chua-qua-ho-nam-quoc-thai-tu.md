@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟡 MEDIUM | 7 | 0 | 6 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟠 HIGH | 10 | 1 | 8 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟠 HIGH | 9 | 1 | 7 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟡 MEDIUM | 6 | 0 | 6 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -36,7 +36,6 @@
 | `ko` | 🟡 MEDIUM | `blocks[21]` | Đền Chợ Củi | Chợ Củi 사당 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Chợ Củi' \| Thực tế='Chợ Củi 사당' \| Chuẩn H1='쩌꾸이 사당' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[22]` | Chùa Hang | 추아 항 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' \| Thực tế='추아 항' \| Chuẩn H1='축항 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[23]` | Đền Cả - Dinh Đô Quan Hoàng Mười | Cả 사당 - Quan Hoàng Mười 저택 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Cả, Mười) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[6]` | Chữ “Quả” và câu chuyện về một không gian tín ngưỡng đặc biệt | ‘과(果)’라는 글자와 특별한 신앙 공간에 관한 이야기 | `hanzi_in_ko` | Lẫn chữ Hán (果) trong văn bản tiếng Hàn. | Chuyển chữ Hán (果) sang Hangul tương ứng. |
 | `zh` | 🟡 MEDIUM | `blocks[17]` | Khu di tích Đại thi hào Nguyễn Du | Khu di tích Đại thi hào Nguyễn Du | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đại, Nguyễn) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[18]` | Chùa Thanh Lương | Thanh Lương寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Lương寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[18]` | Chùa Thanh Lương | Thanh Lương寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' \| Thực tế='Thanh Lương寺' \| Chuẩn H1='清凉寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |

@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/chua-du-hang | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/chua-du-hang | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-du-hang | 🟠 HIGH | 9 | 1 | 7 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-du-hang | 🟠 HIGH | 8 | 1 | 6 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/chua-du-hang | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/chua-du-hang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/chua-du-hang | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,7 +29,6 @@
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phổ, Chiếu寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
 | `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phổ Chiếu' \| Thực tế='Phổ Chiếu寺' \| Chuẩn H1='普照寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ja` | 🟡 MEDIUM | `blocks[19]` | Đình Hàng Kênh | Hàng Kênh亭 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh亭' \| Chuẩn H1='ハンケン亭' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Điểm thu hút du khách thập phương là lối kiến trúc hình chữ Đinh, kết hợp nghệ thuật điêu khắc gỗ tinh xảo. Qua cổng Tam | 사방에서 찾아오는 방문객들을 끄는 점은 정(丁)자 모양의 건축 양식과 정교한 목조 조각 예술의 조화입니다. 삼관문을 지나면 5칸, 3층의 종루와 굽이치는 처마 끝을 가진 전통 건축의 흔적이 담긴 기와지붕 체계를 감상 | `hanzi_in_ko` | Lẫn chữ Hán (丁) trong văn bản tiếng Hàn. | Chuyển chữ Hán (丁) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[11]` | như khánh, chuông đồng lớn | 큰 동경, 동종과 함께 | `mistranslation` | 'khánh' (nhạc khí bằng đá/đồng) bị dịch nhầm thành '동경' (đồng kính = gương đồng). | Đổi '동경' thành '경쇠'. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Nam Hải | Nam Hải 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Hải) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[17]` | Chùa Nam Hải | Nam Hải 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nam Hải' \| Thực tế='Nam Hải 사찰' \| Chuẩn H1='남하이 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
