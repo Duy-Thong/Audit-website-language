@@ -18,3 +18,25 @@
 1. **Lỗi hệ thống ở `fr`, `de`, `es` (nhóm `restore`, `home`, `common`, `chatbot`):** Các bản dịch tiếng Pháp, Đức, Tây Ban Nha vẫn giữ thuật ngữ cũ (*Restauration / Restaurierung / Restauración* — "phục chế bằng AI") trong khi bản gốc tiếng Việt (cùng `en`, `ja`, `ko`, `zh`) đã chuyển sang **"Dòng chảy thời gian / Đối chiếu ảnh xưa - nay"**.
 2. **`common.header.languageSoon` lệch nghĩa trên cả 7 ngôn ngữ:** Bản `vi` ghi *"Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm"*, nhưng cả 7 ngôn ngữ ngoại lại dịch thành *"Đã hỗ trợ đa ngôn ngữ qua bộ chuyển ngôn ngữ"*.
 3. **`vanHoa.detail.introPlaceHeading` (`fr`, `de`, `es`) & 2 `aria-label` (`ja`):** Thiếu đồng nhất nhẹ (`À propos de {name}` / `Über {name}` / `Acerca de {name}` so với `{name}` ở 5 ngôn ngữ còn lại).
+
+---
+
+## Giai đoạn 2: 9 Trang Chức Năng (`functional` × 7 ngôn ngữ)
+
+| Route | Tổng lỗi | CRITICAL | HIGH | MEDIUM | LOW | Chi tiết |
+|---|---:|---:|---:|---:|---:|---|
+| `/chat` | 3 | 0 | 3 | 0 | 0 | [functional/chat.md](functional/chat.md) |
+| `/van-hoa` | 0 | 0 | 0 | 0 | 0 | [functional/van-hoa.md](functional/van-hoa.md) |
+| `/cong-dong/khoanh-khac` | 14 | 14 | 0 | 0 | 0 | [functional/cong-dong__khoanh-khac.md](functional/cong-dong__khoanh-khac.md) |
+| `/hoc-tieng-viet` | 35 | 35 | 0 | 0 | 0 | [functional/hoc-tieng-viet.md](functional/hoc-tieng-viet.md) |
+| `/dong-chay-thoi-gian` | 45 | 0 | 45 | 0 | 0 | [functional/dong-chay-thoi-gian.md](functional/dong-chay-thoi-gian.md) |
+| `/ke-chuyen` | 28 | 28 | 0 | 0 | 0 | [functional/ke-chuyen.md](functional/ke-chuyen.md) |
+| `/` | 328 | 322 | 6 | 0 | 0 | [functional/home.md](functional/home.md) |
+| `/tet-viet-2027` | 231 | 231 | 0 | 0 | 0 | [functional/tet-viet-2027.md](functional/tet-viet-2027.md) |
+| `/cong-dong` | 258 | 231 | 27 | 0 | 0 | [functional/cong-dong.md](functional/cong-dong.md) |
+| **Tổng Giai đoạn 2** | **942** | **861** | **81** | **0** | **0** | |
+
+### Phát hiện chính ở Giai đoạn 2 (`functional`)
+1. **Chưa dịch nội dung SSR trên 5 trang chức năng (`CRITICAL`):** `/cong-dong`, `/cong-dong/khoanh-khac`, `/hoc-tieng-viet`, `/tet-viet-2027`, các tiêu đề bài viết trên `/ke-chuyen`, và các thẻ Tết / Kể chuyện ở nửa dưới trang chủ `/` vẫn hiển thị nguyên tiếng Việt ở cả 7 ngôn ngữ ngoại.
+2. **Fallback sai ngôn ngữ ở `/cong-dong` (`fr`, `de`, `es`):** 3 thẻ Tết (`Tết Nhà Mèo`, `Tết Nhà Bà`, `Sắc Việt`) bị rơi về tiếng Anh thay vì Pháp/Đức/Tây Ban Nha.
+3. **Lỗi thuật ngữ cũ ở `fr`, `de`, `es` (`HIGH`):** Trang `/dong-chay-thoi-gian`, `/chat`, và `/` vẫn giữ từ ngữ cũ (*Restauration / Restaurierung / Restauración* — "phục dựng 3D/AI") thay vì **Dòng chảy thời gian / Ảnh xưa - nay**.
