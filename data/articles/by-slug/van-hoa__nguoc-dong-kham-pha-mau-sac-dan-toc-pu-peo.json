@@ -1,0 +1,164 @@
+{
+  "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+  "locales": {
+    "vi": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/vi/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Toàn quốc | Deep Culture",
+      "description": "Khám phá NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO thuộc chủ đề các dân tộc việt nam tại Toàn quốc.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Thông tin"
+      ],
+      "blocks": [
+        "Toàn quốc",
+        "Các dân tộc Việt Nam",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Thông tin",
+        "Thông tin giới thiệu chi tiết về NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO đang được biên tập và cập nhật."
+      ]
+    },
+    "en": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/en/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Nationwide | Deep Culture",
+      "description": "Explore NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO (ethnic groups of vietnam) in Nationwide.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Information"
+      ],
+      "blocks": [
+        "Nationwide",
+        "Ethnic Groups of Vietnam",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Information",
+        "A full translation for this heritage site is not yet available in your selected language. Some fields are shown from the original Vietnamese record.",
+        "Detailed introduction for NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO is currently being curated and updated."
+      ]
+    },
+    "ja": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/ja/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - 全国 | Deep Culture",
+      "description": "全国のNGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO（ベトナムの民族）を探索。",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "詳細情報"
+      ],
+      "blocks": [
+        "全国",
+        "ベトナムの民族",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "詳細情報",
+        "このスポットの詳細情報は現在選択中の言語への翻訳が未対応のため、一部ベトナム語原文で表示されています。",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉOの詳細紹介は現在編集・更新中です。"
+      ]
+    },
+    "ko": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/ko/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - 전국 | Deep Culture",
+      "description": "전국의 NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO(베트남의 민족) 탐색하기.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "정보"
+      ],
+      "blocks": [
+        "전국",
+        "베트남의 민족",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "정보",
+        "선택하신 언어로 된 이 유적지의 전체 번역이 아직 준비되지 않아 일부 항목이 베트남어 원문으로 표시됩니다.",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO에 대한 상세 소개를 현재 편집 및 업데이트 중입니다."
+      ]
+    },
+    "zh": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/zh/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - 全国 | Deep Culture",
+      "description": "探索位于全国的NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO（越南各民族）。",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "详细介绍"
+      ],
+      "blocks": [
+        "全国",
+        "越南各民族",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "详细介绍",
+        "该地点的完整多语言译文尚未上线，部分详细信息当前以越南语原文展示。",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO的详细介绍正在整理与更新中。"
+      ]
+    },
+    "fr": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/fr/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Tout le pays | Deep Culture",
+      "description": "Découvrez NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO (ethnies du vietnam) à Tout le pays.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Informations"
+      ],
+      "blocks": [
+        "Tout le pays",
+        "Ethnies du Vietnam",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Informations",
+        "Une traduction complète de ce site patrimonial n'est pas encore disponible dans la langue sélectionnée. Certains champs proviennent de la fiche originale en vietnamien.",
+        "La présentation détaillée de NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO est actuellement en cours de rédaction et de mise à jour."
+      ]
+    },
+    "de": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/de/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Landesweit | Deep Culture",
+      "description": "Entdecken Sie NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO (volksgruppen vietnams) in Landesweit.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Informationen"
+      ],
+      "blocks": [
+        "Landesweit",
+        "Volksgruppen Vietnams",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Informationen",
+        "Eine vollständige Übersetzung für diese Kulturerbestätte ist in Ihrer gewählten Sprache noch nicht verfügbar. Einige Felder stammen aus dem vietnamesischen Originaleintrag.",
+        "Die ausführliche Beschreibung zu NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO wird derzeit redaktionell erstellt und aktualisiert."
+      ]
+    },
+    "es": {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "url": "https://v3-deepculture.vercel.app/es/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "status": "ok",
+      "title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Todo el pais | Deep Culture",
+      "description": "Explora NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO (grupos étnicos de vietnam) en Todo el pais.",
+      "h1": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+      "headings": [
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Información"
+      ],
+      "blocks": [
+        "Todo el país",
+        "Grupos étnicos de Vietnam",
+        "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO",
+        "Información",
+        "Aún no disponemos de una traducción completa de este sitio patrimonial en el idioma seleccionado. Algunos campos se muestran desde la ficha original en vietnamita.",
+        "La presentación detallada de NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO se está editando y actualizando actualmente."
+      ]
+    }
+  }
+}
