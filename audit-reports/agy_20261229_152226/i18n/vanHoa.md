@@ -17,10 +17,10 @@
 
 ## Chi tiết lỗi cần rà soát
 
-| Locale | Mức độ | Key i18n | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
-|---|---|---|---|---|---|---|
-| `de` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | {name} | Über {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng DE thêm 'Über'. **→ Gợi ý:** {name} |
-| `es` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | {name} | Acerca de {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng ES thêm 'Acerca de'. **→ Gợi ý:** {name} |
-| `fr` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | {name} | À propos de {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng FR thêm 'À propos de'. **→ Gợi ý:** {name} |
-| `ja` | 🔵 LOW | `vanHoa.explorer.collapseFiltersAria` | Thu gọn bộ lọc | フィルターを閉じる | `unnatural_phrasing` | Dùng '閉じる' (đóng) thay vì '折りたたむ' (thu gọn). **→ Gợi ý:** フィルターを折りたたむ |
-| `ja` | 🔵 LOW | `vanHoa.explorer.expandFiltersAria` | Mở rộng bộ lọc chủ đề và địa phương | フィルターを開く | `unnatural_phrasing` | Aria-label hơi ngắn, thiếu ý 'chủ đề và địa phương'. **→ Gợi ý:** トピックと地域のフィルターを展開 |
+| Locale | Mức độ | Key i18n | Vị trí / Route | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
+|---|---|---|---|---|---|---|---|
+| `de` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | Trang chi tiết `/van-hoa/<slug>` | {name} | Über {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng DE thêm 'Über'. **→ Gợi ý:** {name} |
+| `es` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | Trang chi tiết `/van-hoa/<slug>` | {name} | Acerca de {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng ES thêm 'Acerca de'. **→ Gợi ý:** {name} |
+| `fr` | 🟡 MEDIUM | `vanHoa.detail.introPlaceHeading` | Trang chi tiết `/van-hoa/<slug>` | {name} | À propos de {name} | `inconsistent_ui` | Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng FR thêm 'À propos de'. **→ Gợi ý:** {name} |
+| `ja` | 🔵 LOW | `vanHoa.explorer.collapseFiltersAria` | Trang `/van-hoa` (thanh bộ lọc) | Thu gọn bộ lọc | フィルターを閉じる | `unnatural_phrasing` | Dùng '閉じる' (đóng) thay vì '折りたたむ' (thu gọn). **→ Gợi ý:** フィルターを折りたたむ |
+| `ja` | 🔵 LOW | `vanHoa.explorer.expandFiltersAria` | Trang `/van-hoa` (thanh bộ lọc) | Mở rộng bộ lọc chủ đề và địa phương | フィルターを開く | `unnatural_phrasing` | Aria-label hơi ngắn, thiếu ý 'chủ đề và địa phương'. **→ Gợi ý:** トピックと地域のフィルターを展開 |
