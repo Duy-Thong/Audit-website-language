@@ -1,0 +1,952 @@
+{
+  "van-hoa__5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam": [
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "Mùa thu ở Hà Nội gắn với hương hoa sữa trên các tuyến phố",
+      "target_text": "ハノイの秋は、Phan Đình Phùng、Quán Thánh、Quang Trung などの通りに漂うキンモクセイの香り",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch sai loài hoa đặc trưng: hoa sữa bị dịch thành hoa mộc tê (キンモクセイ).",
+      "suggestion": "ホアスア（ミルクウッド）の花の香り"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "thói quen thưởng thức quà theo mùa của người Hà Nội",
+      "target_text": "季節の贈り物を味わう習慣",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'quà' (thức quà/đặc sản ăn vặt) thành 'quà tặng' (贈り物).",
+      "suggestion": "旬の味覚（季節の菓子・軽食）を味わう習慣"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[14]",
+      "vi_text": "Từ thức quà mùa thu Hà Nội đến đời sống làng chài Phú Quốc",
+      "target_text": "ハノイの秋の贈り物からフーコックの漁村の暮らしまで",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'thức quà' thành 'quà tặng' (贈り物).",
+      "suggestion": "ハノイの秋の味覚からフーコックの漁村の暮らしまで"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "thói quen thưởng thức quà theo mùa của người Hà Nội",
+      "target_text": "계절 선물을 즐기는 습관",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'quà' thành 'quà tặng' (선물).",
+      "suggestion": "제철 별미를 즐기는 습관"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "Ở Đà Lạt (Lâm Đồng), hoa dã quỳ thường nở từ cuối tháng 10",
+      "target_text": "Đà Lạt(Lâm Đồng)에서는 양키풀꽃이 대개 10월 말부터 피어",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai tên loài hoa dã quỳ thành '양키풀꽃'.",
+      "suggestion": "들해바라기(멕시코해바라기) 꽃이"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[13]",
+      "vi_text": "Những làng chài, nhà thùng sản xuất nước mắm và vườn tiêu",
+      "target_text": "어촌, 액젓을 생산하는 통염장고, 후추 농장은",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Từ ghép Hán-Hàn tự chế '통염장고' không tự nhiên cho nhà thùng nước mắm.",
+      "suggestion": "어촌, 피시소스 숙성고(양조장), 후추 농장은"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "thói quen thưởng thức quà theo mùa của người Hà Nội",
+      "target_text": "按时令品尝礼物的习惯",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'quà' thành '礼物' (quà tặng).",
+      "suggestion": "按时令品尝风味小吃的习惯"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[14]",
+      "vi_text": "Từ thức quà mùa thu Hà Nội đến đời sống làng chài Phú Quốc",
+      "target_text": "从河内秋天的时令礼物到Phú Quốc渔村的生活",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'thức quà' thành '时令礼物' (quà tặng).",
+      "suggestion": "从河内秋天的时令美食到Phú Quốc渔村的生活"
+    },
+    {
+      "locale": "es",
+      "field": "title",
+      "vi_text": "5 điểm đến mùa thu... - Toàn quốc | Deep Culture",
+      "target_text": "5 điểm đến mùa thu... - Todo el pais | Deep Culture",
+      "severity": "LOW",
+      "error_type": "unnatural_phrasing",
+      "reason": "Thiếu dấu sắc trên chữ 'í' trong 'Todo el país'.",
+      "suggestion": "Todo el país"
+    }
+  ],
+  "van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi": [
+    {
+      "locale": "ja",
+      "field": "blocks[26]",
+      "vi_text": "Từ nhà sàn, ao cá đến những kỷ vật giản dị, di sản tại khu Phủ Chủ tịch",
+      "target_text": "高床式住居や鯉の池から素朴な遺品に至るまで、主席宮殿地区の遺産は",
+      "severity": "LOW",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch 'ao cá' thành 'hồ cá koi' (鯉の池) và không nhất quán tên '主席府'.",
+      "suggestion": "高床式住居や魚の池から素朴な遺品に至るまで、主席府地区の遺産は"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[16]",
+      "vi_text": "đoàn đại biểu anh hùng, chiến sĩ thi đua các lực lượng vũ trang",
+      "target_text": "남부 해방 인민무장세력의 영웅, 전투 영웅 대표단이",
+      "severity": "LOW",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'chiến sĩ thi đua' thành '전투 영웅' (anh hùng chiến đấu).",
+      "suggestion": "영웅 및 모범 전사 대표단이"
+    }
+  ],
+  "van-hoa__an-giang__bao-tang-an-giang": [
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "đáp ứng tốt nhu cầu nghiên cứu và học tập trực quan.",
+      "target_text": "연구와 시각적 학습的수요를 잘 충족시킵니다.",
+      "severity": "HIGH",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn ký tự chữ Hán '的' vào giữa câu tiếng Hàn.",
+      "suggestion": "연구와 시각적 학습의 수요를 잘 충족시킵니다."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "giá trị lịch sử và nghệ thuật chế tác độc bản của quốc gia cổ Phù Nam.",
+      "target_text": "이들은 푸남 고국의 독창적인 역사적, 예술적 가치를 지닌 원형 유물입니다.",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "'푸남 고국' mang nghĩa 'quê hương Phù Nam' thay vì 'quốc gia cổ đại Phù Nam'.",
+      "suggestion": "고대 국가 푸남의"
+    }
+  ],
+  "van-hoa__an-giang__chua-hang": [
+    {
+      "locale": "ja",
+      "field": "blocks[5]",
+      "vi_text": "tọa lạc trên sườn phía Tây Núi Sam, thuộc phường Vĩnh Tế, tỉnh An Giang.",
+      "target_text": "アンザン省ヴィンテー坊に属するサム山の西側斜面に位置する。",
+      "severity": "HIGH",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lỗi ký tự hỏng mã hóa trong tên phường Vĩnh Tế.",
+      "suggestion": "アンザン省ヴィン・テー坊に属する"
+    },
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Chùa Hang - An Giang | Deep Culture",
+      "target_text": "축항 사원 - 안장 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên 'Chùa Hang' thành '축항 사원' (lặp lại ở h1 và nội dung).",
+      "suggestion": "항 사원 - 안장 | Deep Culture"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "thuộc phường Vĩnh Tế, tỉnh An Giang.",
+      "target_text": "안장성 빈테坊에 속한 삼산 서쪽 기슭에 자리하고 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "안장성 빈테 방에 속한"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "câu chuyện về Ni sư Diệu Thiện, hay Bà Thợ",
+      "target_text": "这座古寺因妙善尼师（又称“工匠婆”）的故事",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nghĩa đen danh xưng riêng 'Bà Thợ' thành '工匠婆' (bà thợ thủ công).",
+      "suggestion": "又称“婆诗”或“Bà Thợ”"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "diện mạo của một ngôi cổ tự",
+      "target_text": "d'un pagode ancien",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Sai giống ngữ pháp ('pagode' là giống cái: une/la pagode).",
+      "suggestion": "d'une pagode ancienne"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[11]",
+      "vi_text": "Cùng với Miếu Bà Chúa Xứ Núi Sam",
+      "target_text": "Zusammen mit dem Schrein der Heiligen Mutter des Sam-Berges",
+      "severity": "LOW",
+      "error_type": "cultural_term_error",
+      "reason": "'Heilige Mutter' mang sắc thái Thánh Mẫu Công giáo.",
+      "suggestion": "Schrein der Bà Chúa Xứ des Sam-Berges"
+    }
+  ],
+  "van-hoa__an-giang__chua-huynh-dao": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Huỳnh Đạo tọa lạc tại phường Vĩnh Tế, tỉnh An Giang",
+      "target_text": "후인다오 사원은 안장성 빈테坊, 삼산 기슭에 자리하고 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "안장성 빈테 방"
+    }
+  ],
+  "van-hoa__an-giang__chua-ong-bac-bac-de-mieu": [
+    {
+      "locale": "zh",
+      "field": "title",
+      "vi_text": "Chùa Ông Bắc (Bắc Đế Miếu) - An Giang | Deep Culture",
+      "target_text": "北帝庙（关帝庙） - 安江 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch sai Chùa Ông Bắc (Bắc Đế Miếu) thành '关帝庙' (Miếu Quan Công).",
+      "suggestion": "翁北庙（北帝庙） - 安江 | Deep Culture"
+    },
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Chùa Ông Bắc (Bắc Đế Miếu) - An Giang | Deep Culture",
+      "target_text": "오우 북 사원 (북제묘) - 안장 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên 'Ông Bắc' thành '오우 북'.",
+      "suggestion": "옹박 사원 (북제묘) - 안장 | Deep Culture"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[6]",
+      "vi_text": "Dấu ấn hội quán của cộng đồng người Hoa",
+      "target_text": "L'empreinte de la maison de commerce de la communauté chinoise",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch 'hội quán' thành 'maison de commerce' (nhà buôn).",
+      "suggestion": "L'empreinte de la salle d'assemblée (hội quán) de la communauté chinoise"
+    }
+  ],
+  "van-hoa__an-giang__chua-phap-hoa": [
+    {
+      "locale": "ja",
+      "field": "blocks[5]",
+      "vi_text": "nay là phường Long Xuyên, tỉnh An Giang",
+      "target_text": "ファップホア寺はアンヤン省ロンスエン坊（旧ドンスエン坊）",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên tỉnh An Giang thành 'アンヤン省'.",
+      "suggestion": "アンザン省ロンスエン坊"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "phường Đông Xuyên, thành phố Long Xuyên",
+      "target_text": "안장성 롱쑤옌시(구 동쑤옌坊)",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn chữ Hán '坊' vào văn bản tiếng Hàn.",
+      "suggestion": "(구 동쑤옌 방)"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[9]",
+      "vi_text": "phía sau điểm xuyết phù điêu tòa sen",
+      "target_text": "dahinter schmücken ein Lotusteppich-Relief",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'tòa sen' thành 'thảm sen' (Lotusteppich).",
+      "suggestion": "ein Lotusthron-Relief"
+    }
+  ],
+  "van-hoa__an-giang__chua-phat-quang": [
+    {
+      "locale": "zh",
+      "field": "blocks[10]",
+      "vi_text": "hệ thống cột lớn sơn màu trầm ấm",
+      "target_text": "以涂有温暖深色的大型柱柱系统",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lỗi lặp chữ '柱柱' trong tiếng Trung.",
+      "suggestion": "大型立柱系统"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "gửi gắm niềm tin tâm linh của người dân Nam Bộ",
+      "target_text": "这里不仅是南圻人民寄托精神信仰之地",
+      "severity": "LOW",
+      "error_type": "cultural_term_error",
+      "reason": "Dùng từ cổ thời Pháp thuộc '南圻' thay cho '南部'.",
+      "suggestion": "越南南部人民"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "Nghệ thuật kiến trúc mái đao cong và không gian thiền cảnh",
+      "target_text": "L'art architectural des toits à cornes et l'espace de méditation",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'mái đao cong' thành 'mái có sừng' (toits à cornes).",
+      "suggestion": "L'art architectural des toits aux avant-toits recourbés"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[10]",
+      "vi_text": "cùng những bức hoành phi, câu đối trang nghiêm",
+      "target_text": "dahinter sind feierliche Querbänder und Spruchpaare angebracht",
+      "severity": "LOW",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch 'hoành phi' thành 'Querbänder' (dải băng ngang).",
+      "suggestion": "Horizontaltafeln und Spruchpaare"
+    }
+  ],
+  "van-hoa__an-giang__chua-phuoc-thanh": [
+    {
+      "locale": "ja",
+      "field": "blocks[9]",
+      "vi_text": "tái hiện Tháp Rùa, chùa Một Cột, vịnh Hạ Long và hòn Phụ Tử.",
+      "target_text": "亀塔、一柱寺、ハロン湾、夫婦岩を再現した白い石の模型も製作されています。",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch sai địa danh Hòn Phụ Tử (cha con) thành '夫婦岩' (đá vợ chồng).",
+      "suggestion": "父子岩（ホン・フー・トゥ）"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "trước thuộc xã Bình Phước Xuân, huyện Chợ Mới",
+      "target_text": "此前属新市县的平福春社",
+      "severity": "LOW",
+      "error_type": "mistranslated",
+      "reason": "Dịch nghĩa đen địa danh 'huyện Chợ Mới' thành '新市县'.",
+      "suggestion": "此前属Chợ Mới县的平福春社"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[9]",
+      "vi_text": "tái hiện Tháp Rùa, chùa Một Cột",
+      "target_text": "탑거북, 일주사, 하롱베이, 부자섬을 재현한",
+      "severity": "LOW",
+      "error_type": "unnatural_phrasing",
+      "reason": "Ngược trật tự từ tiếng Hàn ('탑거북' thay vì '거북탑').",
+      "suggestion": "거북탑"
+    }
+  ],
+  "van-hoa__an-giang__chua-quang-te": [
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "tượng Bồ Tát Quan Thế Âm và khu tháp Bát Nhã phía sau",
+      "target_text": "경내에는 관세음보살상과 뒤편의 팔야 탑 구역도 있습니다.",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Phiên âm sai thuật ngữ Phật giáo 'Bát Nhã' thành '팔야' thay vì '반야'.",
+      "suggestion": "반야탑 구역"
+    }
+  ],
+  "van-hoa__an-giang__chua-serey-meang-kolsakor": [
+    {
+      "locale": "ja",
+      "field": "blocks[10]",
+      "vi_text": "với nghi thức tắm Phật, thả đèn gió và biểu diễn nhạc dân gian",
+      "target_text": "仏を沐浴する儀式、風灯籠を流す行事、豊かな民族音楽の演奏",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dùng động từ '流す' (thả trôi sông) cho 'đèn gió' (đèn trời).",
+      "suggestion": "風灯籠を上げる行事"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "Chùa Serey Meang Kolsakor (chùa Vĩnh Thành) tọa lạc tại xã An Châu",
+      "target_text": "Serey Meang Kolsakor寺（永成寺）位于安江省安州县。",
+      "severity": "LOW",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai cấp hành chính 'xã An Châu' thành '安州县' (huyện).",
+      "suggestion": "安江省安州社"
+    }
+  ],
+  "van-hoa__an-giang__chua-van-duc": [
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "khu vực xã An Thạnh Trung, huyện Chợ Mới cũ",
+      "target_text": "原新安市社安盛中社、新市县委地区",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Bịa thêm thông tin sai sự thật '新安市社' và '新市县委' không có trong bản gốc.",
+      "suggestion": "原Chợ Mới县安盛中社地区"
+    }
+  ],
+  "van-hoa__an-giang__chua-van-phuoc": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "người dân xung quanh đến chiêm bái và cầu nguyện bình an",
+      "target_text": "인근 주민들이 참배와 기도을 위해 찾아오는",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lỗi chính tả tiểu từ tiếng Hàn: dùng '기도을' thay vì '기도를'.",
+      "suggestion": "인근 주민들이 참배와 기도를 위해 찾아오는"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "trước đây là xã An Thạnh Trung, huyện Chợ Mới",
+      "target_text": "此前为新洲县安盛中社",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai địa danh: huyện Chợ Mới bị dịch thành 新洲县 (huyện Tân Châu).",
+      "suggestion": "此前为新市县（Chợ Mới）安盛中社"
+    },
+    {
+      "locale": "en",
+      "field": "headings[7]",
+      "vi_text": "Nhà thờ Cần Xây",
+      "target_text": "Cần Xây Cathedral",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Nhà thờ Cần Xây là nhà thờ giáo xứ, dịch là Cathedral là sai cấp bậc.",
+      "suggestion": "Can Xay Church"
+    }
+  ],
+  "van-hoa__an-giang__den-phat-ngoc": [
+    {
+      "locale": "ja",
+      "field": "headings[10]",
+      "vi_text": "Tây An Cổ Tự",
+      "target_text": "西山古寺",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai địa danh: Tây An Cổ Tự bị dịch nhầm thành 西山古寺 (Tây Sơn).",
+      "suggestion": "西安古寺"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "thuộc phường Vĩnh Tế, tỉnh An Giang",
+      "target_text": "안장성 빈테坊에 속한",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn ký tự Hán tự '坊' trong văn bản tiếng Hàn.",
+      "suggestion": "안장성 빈테방(프엉)에 속한"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "thuộc phường Vĩnh Tế, tỉnh An Giang",
+      "target_text": "in der Vinh-Te-Ward, Provinz An Giang",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Để nguyên từ tiếng Anh 'Ward' chưa dịch trong câu tiếng Đức.",
+      "suggestion": "im Stadtbezirk Vĩnh Tế, Provinz An Giang"
+    }
+  ],
+  "van-hoa__an-giang__dien-preah-vihear": [
+    {
+      "locale": "zh",
+      "field": "headings[10]",
+      "vi_text": "Chùa Ông Bắc (Bắc Đế Miếu)",
+      "target_text": "北帝庙（关帝庙）",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Nhầm lẫn đối tượng thờ tự: Bắc Đế Miếu bị chú thích thành 关帝庙 (Quan Đế Miếu).",
+      "suggestion": "北帝庙（翁北寺）"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11]",
+      "vi_text": "Miếu Bà Chúa Xứ Núi Sam",
+      "target_text": "사미산 바쭈아쓰 사당",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên Núi Sam thành '사미산' (Sami).",
+      "suggestion": "삼산 바쭈아쓰 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[12]",
+      "vi_text": "Chùa Hang",
+      "target_text": "축항 사원",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai 'Chùa Hang' thành '축항 사원'.",
+      "suggestion": "항 사원 (동굴 사찰)"
+    },
+    {
+      "locale": "ja",
+      "field": "description",
+      "vi_text": "người dân vùng Bảy Núi tìm đến chiêm bái",
+      "target_text": "ここはバインヌイ山地域の人々が巡礼や参拝",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai địa danh Bảy Núi thành バインヌイ.",
+      "suggestion": "ここはバイヌイ（七山）地域の人々が"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "nằm trong khuôn viên chùa Serey Meang Kolsakor",
+      "target_text": "쩌우 세레이 미앙 꼴사꼬 사찰 경내에 있으며",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Từ 'chùa' bị phiên âm sai thành '쩌우' (Châu) và lặp thêm '사찰'.",
+      "suggestion": "세레이 메앙 콜사코르 사찰 경내에 있으며"
+    }
+  ],
+  "van-hoa__an-giang__mieu-ba-chua-xu-nui-sam": [
+    {
+      "locale": "ko",
+      "field": "title",
+      "vi_text": "Miếu Bà Chúa Xứ Núi Sam - An Giang | Deep Culture",
+      "target_text": "사미산 바쭈아쓰 사당 - 안장 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên Núi Sam thành '사미산' xuyên suốt bài viết.",
+      "suggestion": "삼산 바쭈아쓰 사당 - 안장 | Deep Culture"
+    },
+    {
+      "locale": "en",
+      "field": "blocks[10]",
+      "vi_text": "lễ Thỉnh sắc, lễ Túc yết – Xây chầu, lễ Chánh tế và lễ Hồi sắc",
+      "target_text": "the Invocation of the Spirit Tablet, the Túc yết – Xây chầu ceremonies",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "'Thỉnh sắc' là lễ rước sắc phong của vua, dịch thành 'Invocation of the Spirit Tablet' là sai.",
+      "suggestion": "the Procession of the Royal Decree (Thỉnh sắc)"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "lễ Thỉnh sắc, lễ Túc yết – Xây chầu, lễ Chánh tế và lễ Hồi sắc",
+      "target_text": "l'invocation des esprits, les rites de Túc yết – Xây chầu, la grande cérémonie et le retour des esprits",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'Thỉnh sắc / Hồi sắc' thành triệu hồi/đưa linh hồn.",
+      "suggestion": "la procession du décret royal (Thỉnh sắc) ... le retour du décret royal (Hồi sắc)"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[10]",
+      "vi_text": "lễ Thỉnh sắc, lễ Túc yết – Xây chầu, lễ Chánh tế và lễ Hồi sắc",
+      "target_text": "die Anrufung der Geister, die Rituale Túc yết – Xây chầu, die Hauptzeremonie und die Rückführung der Geister",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'Thỉnh sắc / Hồi sắc' thành gọi/đưa hồn ma.",
+      "suggestion": "die Einholung des kaiserlichen Dekrets (Thỉnh sắc) ... Rückführung des Dekrets (Hồi sắc)"
+    }
+  ],
+  "van-hoa__an-giang__nha-tho-can-xay": [
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "thuộc Giáo xứ Năng Gù, địa phận Nam Vang",
+      "target_text": "남방 교구 소속 나응구 교구의",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm địa danh Nam Vang (Phnom Penh) thành '남방' (phương Nam).",
+      "suggestion": "프놈펜(남방) 교구 소속 나응구 교구의"
+    }
+  ],
+  "van-hoa__an-giang__tay-an-co-tu": [
+    {
+      "locale": "ja",
+      "field": "title",
+      "vi_text": "Tây An Cổ Tự - An Giang | Deep Culture",
+      "target_text": "西山古寺 - アンザン省 | Deep Culture",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai tên chùa Tây An Cổ Tự thành 西山古寺 (Tây Sơn).",
+      "suggestion": "西安古寺 - アンザン省 | Deep Culture"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "nằm dưới chân núi Sam",
+      "target_text": "사우산 기슭에 위치한",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai tên Núi Sam thành '사우산'.",
+      "suggestion": "삼산 기슭에 위치한"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "vào năm 1847 dưới thời vua Thiệu Trị",
+      "target_text": "1847年、嗣徳帝の治世下で建立されました",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Nhầm lẫn lịch sử: dịch vua Thiệu Trị thành 嗣徳帝 (vua Tự Đức).",
+      "suggestion": "1847年、紹治帝の治世下で建立されました"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "vào năm 1847 dưới thời vua Thiệu Trị",
+      "target_text": "建于1847年嗣德帝时期",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Nhầm lẫn lịch sử: dịch vua Thiệu Trị thành 嗣德帝 (vua Tự Đức).",
+      "suggestion": "建于1847年绍治帝时期"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "chùa do Tổng đốc An Hà Doãn Uẩn cho xây dựng",
+      "target_text": "该寺由安河总督阮文知在出差后主持修建",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Sai nghiêm trọng nhân vật lịch sử: biến Tổng đốc Doãn Uẩn thành 阮文知 (Nguyễn Văn Tri).",
+      "suggestion": "该寺由安河总督尹蕴（Doãn Uẩn）主持修建"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "Hòa thượng Hoàng Ân sửa sang khu hậu tổ và chánh điện",
+      "target_text": "el venerable Hoàng Ân reparó el área del patio trasero y la sala principal",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch sai 'khu hậu tổ' thành 'patio trasero' (sân sau).",
+      "suggestion": "el área de culto a los patriarcas (Hậu Tổ) y la sala principal"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[10]",
+      "vi_text": "còn phía Tây là nhà khói và khu thờ Quan Âm",
+      "target_text": "während sich im Westen das Rauchhaus und der Quan-Am-Verehrungsbereich befinden",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nghĩa đen 'nhà khói' (nhà bếp) thành 'Rauchhaus' (nhà hun khói).",
+      "suggestion": "die traditionelle Klosterküche (Nhà khói)"
+    }
+  ],
+  "van-hoa__an-giang__thien-vien-truc-lam-an-giang": [
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "bên lòng hồ Núi Sập thơ mộng",
+      "target_text": "禅院坐落于诗意的诺山湖畔",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai địa danh Núi Sập thành 诺山.",
+      "suggestion": "禅院坐落于诗意的努伊萨普山（Núi Sập）湖畔"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "bên lòng hồ Núi Sập thơ mộng",
+      "target_text": "그림처럼 아름다운 눼이삽 호수 바로 옆에",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Lỗi chính tả phiên âm Núi Sập thành '눼이삽'.",
+      "suggestion": "그림처럼 아름다운 누이삽 호수 바로 옆에"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[10]",
+      "vi_text": "không gian thiền môn lắng đọng",
+      "target_text": "un espacio de puerta zen sereno",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch máy 'thiền môn' thành 'puerta zen' (cánh cửa thiền).",
+      "suggestion": "un espacio monástico zen sereno"
+    }
+  ],
+  "van-hoa__an-giang__tinh-xa-ngoc-giang": [
+    {
+      "locale": "de",
+      "field": "description",
+      "vi_text": "Tịnh xá Ngọc Giang là chốn tu học an yên",
+      "target_text": "ist die Buddhistisches Kloster Ngọc Giang ein friedlicher Ort",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Sai giống ngữ pháp tiếng Đức: 'die Buddhistisches Kloster'.",
+      "suggestion": "ist das Buddhistische Kloster Ngọc Giang ein friedlicher Ort"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[11]",
+      "vi_text": "không gian tu học được duy trì qua nhiều thế hệ",
+      "target_text": "以及历经多代 maintained 的修行空间",
+      "severity": "HIGH",
+      "error_type": "unnatural_phrasing",
+      "reason": "Sót từ tiếng Anh 'maintained' trong câu tiếng Trung.",
+      "suggestion": "以及历经多代延续至今的修行空间"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "do Nhị Tổ Giác Chánh và Trưởng lão Giác Như dẫn đoàn",
+      "target_text": "이조 각찐과 장로 각니가 이끄는 유랑 승단이",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Phiên âm sai pháp danh Giác Chánh (각찐) và Giác Như (각니).",
+      "suggestion": "이조 각짜인(Giác Chánh)과 장로 각녀(Giác Như)가 이끄는"
+    }
+  ],
+  "van-hoa__an-giang__wat-kal-bo-pruk-chua-ba-the": [
+    {
+      "locale": "de",
+      "field": "blocks[7]",
+      "vi_text": "chỉ là một công trình đơn sơ với mái lá và vách tranh",
+      "target_text": "nur ein einfaches Bauwerk mit Blätterdach und Wänden aus bemalter Leinwand",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'vách tranh' (cỏ tranh) thành tường bằng vải vẽ tranh.",
+      "suggestion": "mit Blätterdach und Stroh-/Bambuswänden"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "chỉ là một công trình đơn sơ với mái lá và vách tranh",
+      "target_text": "un édifice simple avec un toit de chaume et des cloisons en toile",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'vách tranh' thành 'cloisons en toile' (vách vải).",
+      "suggestion": "un toit de chaume et des cloisons en torchis ou en bambou"
+    }
+  ],
+  "van-hoa__banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang": [
+    {
+      "locale": "ko",
+      "field": "blocks[15]",
+      "vi_text": "rủ đi ăn bánh đa cua cùng nem cua bể",
+      "target_text": "게 국수와 바다게 완자를 함께 먹으러 데려가",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'nem cua bể' thành '바다게 완자' (thịt viên cua biển).",
+      "suggestion": "게 국수와 바다게 튀김만두(넴 꾸어 베)를 함께 먹으러"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4]",
+      "vi_text": "Ký ức đô thị, kỷ lục và hành trình giữ nghề",
+      "target_text": "도시의 기억, 기록, 그리고 직업을 지키는 여정",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dịch 'nghề' (nghề truyền thống) thành '직업' (việc làm).",
+      "suggestion": "도시의 기억, 기록, 그리고 전통을 지키는 여정"
+    }
+  ],
+  "van-hoa__banh-dau-xanh-hai-duong-vi-ngot-xu-dong-ben-chen-tra": [
+    {
+      "locale": "ko",
+      "field": "blocks[16]",
+      "vi_text": "Thách thức của nghề là cạnh tranh với nhiều loại bánh kẹo mới",
+      "target_text": "이 직업의 도전은 여러 새로운 과자류와의 경쟁",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dịch 'nghề' thành '직업' (công việc cá nhân).",
+      "suggestion": "이 전통 업종의 과제는 여러 새로운 과자류와의 경쟁"
+    }
+  ],
+  "van-hoa__banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay": [
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây",
+      "target_text": "Sóc Trăng 潮州月饼：湄公河三角洲的甜蜜情缘",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Nhầm bánh pía thành '潮州月饼' (bánh trung thu Triều Châu).",
+      "suggestion": "朔庄皮亚饼：湄公河三角洲的潮州甜蜜情缘"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[9]",
+      "vi_text": "bánh được mang ra bán ở tiệm tạp hóa, quán nước, chợ quê",
+      "target_text": "이후 과자는 잡화점, 물집, 시골 시장에서 팔리게 되었다",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch máy 'quán nước' thành '물집' (mụn nước).",
+      "suggestion": "이후 과자는 잡화점, 찻집, 시골 시장에서 팔리게 되었다"
+    },
+    {
+      "locale": "fr",
+      "field": "headings[1]",
+      "vi_text": "Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây",
+      "target_text": "Bánh pía Sóc Trăng : Un gage d'amour Triều Châu dans la douceur de l'Ouest",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'gói duyên' thành 'gage d'amour' (tín vật tình yêu).",
+      "suggestion": "Bánh pía Sóc Trăng : Le charme Triều Châu dans la douceur du Delta"
+    },
+    {
+      "locale": "de",
+      "field": "headings[1]",
+      "vi_text": "Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây",
+      "target_text": "Bánh pía Sóc Trăng: Das Bündnis von Triều Châu in der Süße des Mekong-Deltas",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'gói duyên' thành 'Bündnis' (liên minh).",
+      "suggestion": "Bánh pía Sóc Trăng: Der Charme von Triều Châu in der Süße des Mekong-Deltas"
+    }
+  ],
+  "van-hoa__bun-bo-hue-tinh-hoa-am-thuc-dat-co-do": [
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "hấp dẫn bởi hương sả, vị mắm ruốc đặc trưng",
+      "target_text": "레몬그라스 향과 특유의 멸치젓 맛으로 매력적일 뿐만 아니라",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'mắm ruốc' thành '멸치젓' (mắm cá cơm).",
+      "suggestion": "레몬그라스 향과 특유의 맘루옥(새우젓 페이스트) 맛으로"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[2]",
+      "vi_text": "Dấu ấn ẩm thực từ những làng nghề truyền thống",
+      "target_text": "전통 마을 직업에서 비롯된 요리적 흔적",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dịch 'làng nghề truyền thống' thành '전통 마을 직업'.",
+      "suggestion": "전통 공예 마을에서 비롯된 요리적 흔적"
+    }
+  ],
+  "van-hoa__bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den": [
+    {
+      "locale": "ko",
+      "field": "blocks[26]",
+      "vi_text": "mới cảm nhận hết vị ngọt của cua đồng",
+      "target_text": "논우렁이의 단맛, 메추리알의 고소함",
+      "severity": "HIGH",
+      "error_type": "mistranslated",
+      "reason": "Dịch nhầm 'cua đồng' thành '논우렁이' (ốc bươu/ốc ruộng).",
+      "suggestion": "민물게(논게)의 단맛, 메추리알의 고소함"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[17]",
+      "vi_text": "Bí quyết tạo màu nằm ở những hạt điều màu được đun cùng dầu ăn",
+      "target_text": "色をつける秘訣は、食用油とともに煮るクチナシの実にある",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch nhầm 'hạt điều màu' thành 'クチナシの実' (hạt dành dành).",
+      "suggestion": "色をつける秘訣は、食用油とともに煮るアナトー（ベニノキ）の実にある"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[28]",
+      "vi_text": "những hàng bún ven đường mới lục tục dọn hàng",
+      "target_text": "道端のブン屋台がようやくのろのろと店を出し",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Hiểu nhầm 'lục tục' thành 'のろのろと' (chậm chạp).",
+      "suggestion": "道端のブン屋台が次々と店を出し始め"
+    }
+  ],
+  "van-hoa__ca-hue-net-thanh-tao-trong-tieng-dan-giong-ca-dat-co-do": [
+    {
+      "locale": "de",
+      "field": "blocks[16]",
+      "vi_text": "Nếu xưa kia, tiếng đàn lời ca thường vang lên trong những không gian thính phòng ấm cúng",
+      "target_text": "erklangen Saitenspiel und Gesang einst in den behaglichen Räumen der Kammermusik",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Thiếu liên từ đầu câu ('Wenn/Während').",
+      "suggestion": "Während Saitenspiel und Gesang einst in den behaglichen Räumen..."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "Ca sĩ đang trình bày làn điệu Ca Huế",
+      "target_text": "Ca Huế 가락을 연주하는 가수와 함께",
+      "severity": "LOW",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dùng động từ '연주하는' (chơi nhạc cụ) cho ca sĩ hát.",
+      "suggestion": "Ca Huế 가락을 부르는 가수와 함께"
+    }
+  ],
+  "van-hoa__ca-tru-nghe-thuat-hat-tho-dac-sac-cua-nguoi-viet": [
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "người sử dụng đàn đáy để đệm cho giọng hát",
+      "target_text": "껩 단으로, 단 바우를 사용해 노래에 반주한다",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Nhầm nhạc cụ: dịch 'đàn đáy' thành '단 바우' (đàn bầu).",
+      "suggestion": "껩 단으로, 단 다이(đàn đáy)를 사용해 노래에 반주한다"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "thể hiện sự tán thưởng đối với người diễn",
+      "target_text": "연주자에 대한赞赏을 표현하는 역할을 맡는다",
+      "severity": "HIGH",
+      "error_type": "unnatural_phrasing",
+      "reason": "Lẫn chữ Hán giản thể '赞赏' vào văn bản tiếng Hàn.",
+      "suggestion": "연주자에 대한 찬사를 표현하는 역할을 맡는다"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "tạo nên đặc trưng âm nhạc của ca trù.để đệ",
+      "target_text": "confère au ca trù sa caractéristique musicale.để đệ",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Sót mảnh ký tự lỗi 'để đệ' từ bản gốc.",
+      "suggestion": "confère au ca trù sa caractéristique musicale."
+    }
+  ],
+  "van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co": [
+    {
+      "locale": "ko",
+      "field": "headings[1]",
+      "vi_text": "Cải lương thuở ban đầu",
+      "target_text": "개량(깨량) 초창기",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dịch 'Cải lương' thành '개량' (cải tiến).",
+      "suggestion": "까이르엉(Cải lương) 초창기"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[2]",
+      "vi_text": "Câu vọng cổ và nỗi lòng của nhân vật",
+      "target_text": "꼬 봉 꼬와 인물의 마음",
+      "severity": "MEDIUM",
+      "error_type": "unnatural_phrasing",
+      "reason": "Phiên âm sai từ 'câu' thành '꼬'.",
+      "suggestion": "봉꼬 가락과 인물의 마음"
+    }
+  ],
+  "van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc": [
+    {
+      "locale": "ko",
+      "field": "headings[6]",
+      "vi_text": "Bảo tồn bánh cuốn canh Cao Bằng",
+      "target_text": "Cao Bằng 반쭈언까인 보존",
+      "severity": "MEDIUM",
+      "error_type": "mistranslated",
+      "reason": "Lỗi chính tả tên món ăn: '반쭈언까인' thay vì '반꾸온까인'.",
+      "suggestion": "까오방 반꾸온까인 보존"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6]",
+      "vi_text": "Bảo tồn bánh cuốn canh Cao Bằng",
+      "target_text": "保护高平汤粉卷",
+      "severity": "LOW",
+      "error_type": "unnatural_phrasing",
+      "reason": "Không nhất quán tên gọi món ăn trong bài.",
+      "suggestion": "保护高平卷粉汤"
+    }
+  ]
+}
