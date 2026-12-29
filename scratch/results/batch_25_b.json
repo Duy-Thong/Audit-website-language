@@ -1,0 +1,185 @@
+{
+  "batch": 25,
+  "part": "b",
+  "articles": {
+    "van-hoa__ninh-binh__chua-phuc-chi": [
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "các cấu kiện bằng gỗ lim và mái lợp ngói nam.",
+        "target_text": "ironwood components and roofs covered with male tiles.",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "'ngói nam' (traditional southern terracotta tiles) was mistranslated as 'male tiles' (confusing nam=south with nam=male).",
+        "suggestion": "ironwood components and roofs covered with traditional southern tiles (ngói nam)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "khu vực Phúc Chỉ cùng Tân Thịnh được tổ chức thành thôn Yên Thắng.",
+        "target_text": "福址地区与新春被组织为安胜村。",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Place name 'Tân Thịnh' (新盛) was mistranslated as '新春' (Tân Xuân).",
+        "suggestion": "福址地区与新盛被组织为安胜村。"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "Phía trước là cánh đồng, phía sau hướng về khu vực núi Gôi.",
+        "target_text": "前面是田野，后面朝向伞山地区。",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "'núi Gôi' was mistranslated as '伞山' (Mount Tản), a completely different mountain.",
+        "suggestion": "前面是田野，后面朝向Gôi山地区。"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[9]",
+        "vi_text": "tổ chức Việt Nam Thanh niên Cách mạng Đồng chí Hội; ... Chi bộ Đông Dương Cộng sản Đảng",
+        "target_text": "Organisation der Việt Nam Thanh niên Cách mạng Đồng chí Hội ... Zelle der Đông Dương Cộng sản Đảng",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Vietnamese historical organization names were left untranslated inside the German sentence.",
+        "suggestion": "Translate to 'Vereinigung der Revolutionären Jugend Vietnams' and 'Indochinesischen Kommunistischen Partei'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "các cấu kiện bằng gỗ lim và mái lợp ngói nam.",
+        "target_text": "자단나무 부재와 남쪽 기와로 덮인 지붕이 있다.",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'gỗ lim' (ironwood) was mistranslated as '자단나무' (red sandalwood/rosewood).",
+        "suggestion": "철목(림나무) 부재와 남쪽 기와로 덮인 지붕이 있다."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-tam-chuc": [
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Tam Quan, Vườn cột kinh, Điện Quan Âm",
+        "target_text": "삼관문, 경당 정원, 관음전",
+        "severity": "LOW",
+        "error_type": "wrong_cultural_term",
+        "reason": "'Vườn cột kinh' (Sutra Pillar Garden) was mistranslated as '경당 정원' (sutra hall garden).",
+        "suggestion": "삼관문, 경주(經柱) 정원, 관음전"
+      }
+    ],
+    "van-hoa__ninh-binh__den-lanh-giang": [
+      {
+        "locale": "en",
+        "field": "headings[4]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá Village",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vi_word",
+        "reason": "Vietnamese common noun 'lụa' (silk) was left untranslated in lowercase while 'Làng' was translated to 'Village'.",
+        "suggestion": "Nha Xa Silk Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vi_word",
+        "reason": "Vietnamese common noun 'lụa' (silk) was left untranslated in lowercase while 'Làng' was translated to '村'.",
+        "suggestion": "ニャサー絹織物村"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "những đặc điểm của bố cục “nội công ngoại quốc”.",
+        "target_text": "「内 công 外 quốc」の配置の特徴を持って組織されている。",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Architectural term mixes CJK characters with untranslated accented Vietnamese words ('công', 'quốc').",
+        "suggestion": "「内工外国」の配置の特徴を持って組織されている。"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "tổ dân phố Yên Lạc, phường Duy Tân, tỉnh Ninh Bình",
+        "target_text": "닌빈성 주이떤坊 옌락 주거구역",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Hanja character '坊' is mixed directly after Hangul '주이떤' instead of using Hangul '방'.",
+        "suggestion": "닌빈성 주이떤 방 옌락 주거구역"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "phò tá Hùng Duệ Vương chống quân Thục",
+        "target_text": "쭉(蜀)군에 맞서 싸운 훙주에브엉(雄睿王)을 도운",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "Sino-Korean reading of 蜀 (Thục) is '촉', not '쭉'.",
+        "suggestion": "촉(蜀)군에 맞서 싸운 훙주에브엉(雄睿王)을 도운"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá 마을",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vi_word",
+        "reason": "Vietnamese common noun 'lụa' (silk) was left untranslated in lowercase while 'Làng' was translated to '마을'.",
+        "suggestion": "나사 비단 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "những đặc điểm của bố cục “nội công ngoại quốc”.",
+        "target_text": "'내공외국(內公外國)' 배치의 특징을 보인다.",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Wrong Hanja '公' used for 'công' in 'nội công ngoại quốc'; the architectural layout refers to the character '工'.",
+        "suggestion": "'내공외국(內工外國)' 배치의 특징을 보인다."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Đền còn được dân gian gọi là Đền Lảnh hay Đền Quan Lớn Đệ Tam.",
+        "target_text": "民间又称冷祠或三官大祠。",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "'Quan Lớn Đệ Tam' (Third Mandarin) was mistranslated as '三官大', which is garbled/truncated in Chinese.",
+        "suggestion": "民间又称冷祠或第三大官祠。"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "hệ thống thần điện thờ Mẫu của người Việt.",
+        "target_text": "越南人母神神电体系之间涵化过程的典型例证。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'thần điện' (pantheon/shrine) was mistranslated as '神电' (divine lightning/electricity) due to a homophone error.",
+        "suggestion": "越南人母神神殿体系之间涵化过程的典型例证。"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá村",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vi_word",
+        "reason": "Vietnamese common noun 'lụa' (silk) was left untranslated in lowercase while 'Làng' was translated to '村'.",
+        "suggestion": "芽舍丝绸村"
+      }
+    ],
+    "van-hoa__ninh-binh__den-thai-vi": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "không gian lịch sử Hành cung Vũ Lâm và Quần thể danh thắng Tràng An.",
+        "target_text": "쭝안 명승지와 하인궁 부럼 역사 공간 내에 위치한다.",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "'Tràng An' was mistransliterated as '쭝안' (Trung An) instead of '짱안' (also in blocks[4]).",
+        "suggestion": "짱안 명승지와 하인궁 부럼 역사 공간 내에 위치한다."
+      }
+    ],
+    "van-hoa__ninh-binh__den-tho-truong-han-sieu": []
+  }
+}

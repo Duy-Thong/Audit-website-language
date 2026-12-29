@@ -1,0 +1,306 @@
+{
+  "batch": 25,
+  "part": "a",
+  "articles": {
+    "van-hoa__ninh-binh__chua-keo-hanh-thien": [
+      {
+        "locale": "en",
+        "field": "blocks[12]",
+        "vi_text": "múa rối, chèo cạn, bơi trải, cờ tướng",
+        "target_text": "water puppetry, dry cheo, boat racing, Chinese chess",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Bản tiếng Việt ghi 'múa rối' (nói chung), bản tiếng Anh thêm thành 'water puppetry' (múa rối nước).",
+        "suggestion": "puppetry, dry cheo, boat racing, Chinese chess"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "Tam quan nội kiêm gác chuông, Phủ Mẫu, hai dãy hành lang",
+        "target_text": "종루를 겸한 내삼관문, 부모당, 두 줄의 행랑",
+        "severity": "HIGH",
+        "error_type": "cultural_term_error",
+        "reason": "'Phủ Mẫu' (điện thờ Thánh Mẫu) bị dịch nhầm thành '부모당' (Phụ mẫu đường - nhà thờ cha mẹ).",
+        "suggestion": "마우 사당 (또는 모신당)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "gắn với chùa Nghiêm Quang, được Dương Không Lộ dựng vào năm Tân Sửu 1061",
+        "target_text": "与原光寺相关，该寺由阳空路于李圣宗时期的新丑年（1061年）",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "'chùa Nghiêm Quang' bị viết sai chữ Hán thành '原光寺' (Nguyên Quang tự) thay vì '严光寺'.",
+        "suggestion": "严光寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[6]",
+        "vi_text": "Đền Thánh, nhà Ký đồ, nhà Tổ, nhà oản, nhà bếp",
+        "target_text": "圣殿、忌日房、祖堂、饼房、厨房",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'nhà Ký đồ' bị dịch nhầm thành '忌日房' (phòng ngày giỗ).",
+        "suggestion": "记图房 (hoặc giữ phiên âm kèm chú thích)"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "xây dựng Chùa Keo ở khu vực Thái Bình cũ",
+        "target_text": "construisit la pagode Keo dans la région de l'actuelle Thái Bình",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch ngược nghĩa 'Thái Bình cũ' thành 'l'actuelle Thái Bình' (Thái Bình hiện nay).",
+        "suggestion": "dans la région de l'ancienne Thái Bình"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[5]",
+        "vi_text": "xây dựng Chùa Keo ở khu vực Thái Bình cũ",
+        "target_text": "errichtete die Pagode Keo im Gebiet des heutigen Thái Bình",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch ngược nghĩa 'Thái Bình cũ' thành 'des heutigen Thái Bình' (Thái Bình ngày nay).",
+        "suggestion": "im Gebiet des ehemaligen Thái Bình"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "ba bia đá thời Lê Trung Hưng tại Chùa Keo Hành Thiện",
+        "target_text": "drei Steinsteine aus der Zeit der Lê Trung Hưng in der Pagode Keo Hành Thiện",
+        "severity": "MEDIUM",
+        "error_type": "typo_mistranslation",
+        "reason": "Lỗi đánh máy/dịch 'Steinsteine' (đá-đá) thay vì 'Steinstelen' (bia đá).",
+        "suggestion": "drei Steinstelen"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[9]",
+        "vi_text": "theo kiểu chồng diêm hai tầng tám mái",
+        "target_text": "según el estilo chồng diêm de dos pisos y ocho aleros",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt 'chồng diêm' (và 'nhà Tổ, nhà oản', 'thần đạo' ở các đoạn trên) giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "estilo de aleros superpuestos (chồng diêm)"
+      }
+    ],
+    "van-hoa__ninh-binh__chua-long-doi-son": [
+      {
+        "locale": "en",
+        "field": "headings[6], blocks[15]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ chung tiếng Việt 'lụa' chưa dịch trong tên làng nghề.",
+        "suggestion": "Nha Xa Silk Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[15]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ chung tiếng Việt 'lụa' chưa dịch trong tên làng nghề.",
+        "suggestion": "ニャーサー絹織物村"
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[4], blocks[6], blocks[7]",
+        "vi_text": "bảo tháp Sùng Thiện Diên Linh / Bia Sùng Thiện Diên Linh",
+        "target_text": "崇善延齢宝塔 / 崇善延齢碑",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Dùng sai chữ Hán '齢' (tuổi/niên) cho chữ 'Linh' thay vì '霊' (linh thiêng, như trong '延霊寺').",
+        "suggestion": "崇善延霊宝塔 / 崇善延霊碑"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[15]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ chung tiếng Việt 'lụa' chưa dịch trong tên làng nghề.",
+        "suggestion": "냐싸 비단 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[15]",
+        "vi_text": "Làng lụa Nha Xá",
+        "target_text": "lụa Nha Xá村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ chung tiếng Việt 'lụa' chưa dịch trong tên làng nghề.",
+        "suggestion": "牙舍丝绸村"
+      }
+    ],
+    "van-hoa__ninh-binh__chua-luong": [
+      {
+        "locale": "ja",
+        "field": "blocks[9], blocks[10]",
+        "vi_text": "Cầu Ngói chợ Lương và Đền thờ Thủy tổ",
+        "target_text": "ロイ橋（カウ・ゴイ・チョ・ルオン）、水祖祠",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Cầu Ngói' (Cầu mái ngói/瓦橋) bị dịch sai thành 'ロイ橋', và 'Thủy tổ' (始祖) bị dịch nhầm thành '水祖' (tổ nước).",
+        "suggestion": "ルオン市場の瓦橋（カウ・ゴイ・チョ・ルオン）、始祖祠"
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[4], blocks[10]",
+        "vi_text": "xã Hải Anh, tỉnh Ninh Bình",
+        "target_text": "닌빈성 하이안社",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '社' vào giữa câu tiếng Hàn ('하이안社').",
+        "suggestion": "하이안 면 (또는 하이안 사)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "cặp cây muỗm cổ thụ được công nhận là Cây di sản Việt Nam",
+        "target_text": "베트남 유산 나무로 인정된 한 쌍의 고목 멍게나무가 남아 있어",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'cây muỗm' bị dịch sai hoàn toàn thành '멍게나무' ('멍게' là con hải sâm/hải tiêu trong tiếng Hàn).",
+        "suggestion": "고목 무엄나무 (또는 야생 망고나무)"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "cặp cây muỗm cổ thụ",
+        "target_text": "一对古树（muỗm树）",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt chữ Latin 'muỗm' trong câu tiếng Trung.",
+        "suggestion": "一对古老的杧果属古树"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[9], blocks[10]",
+        "vi_text": "đời sống văn hóa của cư dân Hải Hậu / vùng Quần Anh – Hải Hậu",
+        "target_text": "海域居民的文化生活 / 群英—海域地区",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Tên địa danh 'Hải Hậu' (海后) bị dịch nhầm nghĩa thành '海域' (hải vực/vùng biển).",
+        "suggestion": "海后居民 / 群英—海后地区"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "cặp cây muỗm cổ thụ",
+        "target_text": "un par de árboles de mangostán centenarios",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cây muỗm' (cùng họ xoài) bị dịch nhầm thành 'mangostán' (cây măng cụt).",
+        "suggestion": "un par de árboles centenarios de muỗm (mango silvestre)"
+      }
+    ],
+    "van-hoa__ninh-binh__chua-non-nuoc": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Đền Thờ Trương Hán Siêu",
+        "target_text": "Thờ Trương Hán Siêu Temple",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót động từ tiếng Việt 'Thờ' chưa dịch trong tên đền.",
+        "suggestion": "Truong Han Sieu Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Đền Thờ Trương Hán Siêu",
+        "target_text": "Thờ Trương Hán Siêu祠",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót động từ tiếng Việt 'Thờ' chưa dịch trong tên đền.",
+        "suggestion": "チュオン・ハン・シエウ祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Đền Thờ Trương Hán Siêu",
+        "target_text": "Thờ Trương Hán Siêu 사당",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót động từ tiếng Việt 'Thờ' chưa dịch trong tên đền.",
+        "suggestion": "쯔엉한시에우 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[11]",
+        "vi_text": "Đền Thờ Trương Hán Siêu",
+        "target_text": "Thờ Trương Hán Siêu庙",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót động từ tiếng Việt 'Thờ' chưa dịch trong tên đền.",
+        "suggestion": "张汉超祠"
+      },
+      {
+        "locale": "zh",
+        "field": "description, blocks[4], blocks[6]",
+        "vi_text": "hợp lưu của sông Đáy và sông Vân",
+        "target_text": "沱江与云江汇流处",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "'sông Đáy' (底江) bị dịch nhầm thành '沱江' (sông Đà).",
+        "suggestion": "底江与云江汇流处"
+      },
+      {
+        "locale": "fr",
+        "field": "description, blocks[4], blocks[5], blocks[6], blocks[8]",
+        "vi_text": "Chùa Non Nước hiện tọa lạc...",
+        "target_text": "Le pagode Non Nước est actuellement situé...",
+        "severity": "HIGH",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Pháp: 'pagode' là giống cái ('la pagode ... située'), nhưng toàn bài dùng giống đực 'le pagode / du pagode'.",
+        "suggestion": "La pagode Non Nước est actuellement située..."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-pho-minh": [
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[16]",
+        "vi_text": "Phủ Giầy",
+        "target_text": "府鞋遗迹群",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Dịch máy theo nghĩa đen chữ 'Giầy' thành '鞋' (giày dép) trong tên di tích 'Phủ Giầy'.",
+        "suggestion": "府街 (hoặc 府ầy)"
+      },
+      {
+        "locale": "fr",
+        "field": "description, blocks[4], blocks[5], blocks[6], blocks[7], blocks[9], blocks[10], blocks[11], blocks[12]",
+        "vi_text": "Chùa Phổ Minh, còn gọi là Chùa Tháp...",
+        "target_text": "Le pagode Phổ Minh, également appelé Pagode de la Tour...",
+        "severity": "HIGH",
+        "error_type": "grammar_error",
+        "reason": "Sai giống danh từ tiếng Pháp: 'pagode' là giống cái ('la pagode ... appelée'), nhưng toàn bài dùng giống đực 'le pagode / du pagode / au pagode'.",
+        "suggestion": "La pagode Phổ Minh, également appelée Pagode de la Tour..."
+      },
+      {
+        "locale": "es",
+        "field": "description, blocks[4]",
+        "vi_text": "Chùa Phổ Minh, còn gọi là Chùa Tháp",
+        "target_text": "La Pagoda Phổ Minh, también llamada Pagoda del Templo",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Chùa Tháp' (Pagoda de la Estupa / de la Torre) bị dịch sai thành 'Pagoda del Templo'.",
+        "suggestion": "Pagoda de la Estupa (o Pagoda de la Torre)"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "một trong “An Nam Tứ Đại Khí” nổi tiếng của Đại Việt",
+        "target_text": "uno de los famosos \"Cuatro Grandes Objetos de Đại Việt\"",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_error",
+        "reason": "Sửa tên cụm danh từ lịch sử 'An Nam Tứ Đại Khí' thành 'Đại Việt' (bỏ mất 'An Nam').",
+        "suggestion": "\"Cuatro Grandes Tesoros de An Nam\" de Đại Việt"
+      }
+    ]
+  }
+}

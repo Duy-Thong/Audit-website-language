@@ -1,0 +1,875 @@
+{
+  "batch": 24,
+  "articles": {
+    "van-hoa__nghe-an__den-hong-son": [
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Đền Hồng Sơn - Nghệ An | Deep Culture",
+        "target_text": "ホンソン寺 - ゲアン省 | Deep Culture",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "Dùng hậu tố '寺' (chỉ chùa Phật giáo) cho 'Đền Hồng Sơn' (cơ sở thờ thần linh/tín ngưỡng dân gian), không đồng nhất với các đền khác trong cùng bài dùng '廟'.",
+        "suggestion": "ホンソン廟 - ゲアン省 | Deep Culture"
+      }
+    ],
+    "van-hoa__nghe-an__den-ong-hoang-muoi": [
+      {
+        "locale": "en",
+        "field": "headings[8]",
+        "vi_text": "Đền thờ Vua Quang Trung",
+        "target_text": "thờ Vua Quang Trung Temple",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Quang Trung' chưa dịch trong tên địa điểm gần đây (cũng lặp lại ở blocks[17]).",
+        "suggestion": "King Quang Trung Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền thờ Vua Quang Trung",
+        "target_text": "thờ Vua Quang Trung祠",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Quang Trung' chưa dịch ghép với chữ '祠' (cũng lặp lại ở blocks[17]).",
+        "suggestion": "クアン・チュン王廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Đền thờ Vua Quang Trung",
+        "target_text": "thờ Vua Quang Trung 사당",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Quang Trung' chưa dịch ghép với '사당' (cũng lặp lại ở blocks[17]).",
+        "suggestion": "꽝쭝 왕 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền thờ Vua Quang Trung",
+        "target_text": "thờ Vua Quang Trung庙",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm tiếng Việt 'thờ Vua Quang Trung' chưa dịch ghép với chữ '庙' (cũng lặp lại ở blocks[17]).",
+        "suggestion": "光中皇帝祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[13]",
+        "vi_text": "Phía sau khu vực đền là không gian núi Dũng Quyết và quần thể Phượng Hoàng Trung Đô",
+        "target_text": "廟の背後にはズンクエット山とフン王中都の建造物群があり",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Dịch sai tên địa danh lịch sử 'Phượng Hoàng Trung Đô' thành 'フン王中都' (Vua Hùng Trung Đô).",
+        "suggestion": "廟の背後にはズンクエット山とフェニックス中都（フオン・ホアン・チュン・ドー）の建造物群があり"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "tam quan, tắc môn, đài trung thiên, lầu cô, lầu cậu",
+        "target_text": "le tam quan, le tắc môn, l'đài trung thiên, le lầu cô, le lầu cậu",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Dùng mạo từ lược âm 'l'' trước phụ âm 'đ' trong 'l'đài trung thiên'.",
+        "suggestion": "le đài trung thiên"
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Đền Ông Hoàng Mười là di tích lịch sử - văn hóa tiêu biểu của Nghệ An nằm bên dòng Lam Giang.",
+        "target_text": "黄十爷庙是乂安省典型的歷史文化遺跡，位於藍江之畔。",
+        "severity": "LOW",
+        "error_type": "script_inconsistency",
+        "reason": "Phần description dùng chữ Hán phồn thể trong khi toàn bộ bài viết tiếng Trung dùng chữ giản thể.",
+        "suggestion": "黄十爷庙是乂安省典型的历史文化遗迹，位于蓝江之畔。"
+      }
+    ],
+    "van-hoa__nghe-an__den-tho-hong-hung-dat": [
+      {
+        "locale": "ko",
+        "field": "h1",
+        "vi_text": "Đền thờ Hồng Hưng Dật",
+        "target_text": "호흥주옌 사당",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Phiên âm sai tên nhân vật 'Hồ Hưng Dật' thành '호흥주옌' (Dật bị chuyển thành Duyên) xuyên suốt cả bài.",
+        "suggestion": "호흥젓 사당"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "lễ khánh thành lăng mộ và lễ giỗ Đức Nguyên tổ Hồ Hưng Dật",
+        "target_text": "陵墓の落成式と徳源公ホー・フン・ザットの命日祭を開催し",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai danh xưng 'Đức Nguyên tổ' (vị thủy tổ) thành '徳源公' (Đức Nguyên Công).",
+        "suggestion": "陵墓の落成式と始祖ホー・フン・ザットの命日祭を開催し"
+      }
+    ],
+    "van-hoa__nghe-an__den-tho-vua-quang-trung": [
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "tọa lạc trên đỉnh núi Dũng Quyết",
+        "target_text": "중응우옛산 정상에 자리한",
+        "severity": "HIGH",
+        "error_type": "proper_noun_error",
+        "reason": "Phiên âm sai tên địa danh 'núi Dũng Quyết' thành '중응우옛산' (Dũng Nguyệt) xuyên suốt cả bài.",
+        "suggestion": "중꾸옛산 정상에 자리한"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "Đền được xây dựng với mục đích tưởng niệm và tôn vinh vị anh hùng áo vải của dân tộc.",
+        "target_text": "사당은 민족의 옷깃을 여민 영웅을 추모하고 기리기 위한 목적으로 건립되었습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thành ngữ 'anh hùng áo vải' (anh hùng bình dân/áo vải) thành '옷깃을 여민 영웅' (anh hùng chỉnh đốn cổ áo).",
+        "suggestion": "사당은 민족의 포의 영웅을 추모하고 기리기 위한 목적으로 건립되었습니다."
+      }
+    ],
+    "van-hoa__nghe-an__den-yen-due": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Đền Yên Duệ thuộc khối Yên Duệ, phường Thành Vinh, tỉnh Nghệ An.",
+        "target_text": "옌주에 사원은 응에안성 타인빈坊 옌주에 구역에 속해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào văn bản tiếng Hàn (cũng lặp lại với '동빈坊' ở blocks[8], blocks[11], blocks[13]).",
+        "suggestion": "옌주에 사원은 응에안성 타인빈프엉 옌주에 구역에 속해 있습니다."
+      },
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Đền Yên Duệ - Nghệ An | Deep Culture",
+        "target_text": "イエンズエ寺 - ゲアン省 | Deep Culture",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "Dùng hậu tố '寺' (chùa Phật giáo) cho 'Đền Yên Duệ' (đền thờ tướng Nguyễn Quý Công và Thành hoàng).",
+        "suggestion": "イエンズエ廟 - ゲアン省 | Deep Culture"
+      }
+    ],
+    "van-hoa__nghe-an__di-tich-luu-niem-phan-boi-chau": [
+      {
+        "locale": "fr",
+        "field": "blocks[17]",
+        "vi_text": "có cụ Phó bảng Nguyễn Sinh Sắc, thân sinh Chủ tịch Hồ Chí Minh.",
+        "target_text": "figure Nguyễn Sinh Sắc, bachelier, père du Président Hồ Chí Minh.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term",
+        "reason": "Học vị 'Phó bảng' (tiến sĩ phụ bảng) bị dịch thành 'bachelier' (tương đương Tú tài).",
+        "suggestion": "Dịch là 'lauréat secondaire (Phó bảng)' hoặc giữ 'Phó bảng' kèm chú thích."
+      }
+    ],
+    "van-hoa__nghe-an__dong-yen-co-tu": [
+      {
+        "locale": "ko",
+        "field": "headings[11]",
+        "vi_text": "Đền thờ Hồng Hưng Dật",
+        "target_text": "호흥주옌 사당",
+        "severity": "LOW",
+        "error_type": "proper_noun",
+        "reason": "Phiên âm sai tên nhân vật 'Hồng Hưng Dật' / 'Hồ Hưng Dật' thành '호흥주옌' (Duyên).",
+        "suggestion": "Sửa thành '호흥젓 사당' (hoặc '홍흥젓 사당' theo bản gốc)."
+      }
+    ],
+    "van-hoa__nghe-an__lang-sen-que-bac": [
+      {
+        "locale": "zh",
+        "field": "title",
+        "vi_text": "Làng Sen Quê Bác - Nghệ An | Deep Culture",
+        "target_text": "金莲村（胡伯伯故乡） - 乂安 | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun",
+        "reason": "Dịch 'Làng Sen' thành '金莲村' gây nhầm lẫn với xã Kim Liên ('金莲乡'), trong khi thân bài dịch là '莲村'.",
+        "suggestion": "Sửa '金莲村' thành '莲村' ở title, h1, headings[0] và blocks[2] cho thống nhất."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5]",
+        "vi_text": "Địa chỉ đỏ giáo dục truyền thống và điểm hẹn văn hóa quốc gia",
+        "target_text": "伝統教育の赤い地址と国家の文化の集いの場",
+        "severity": "MEDIUM",
+        "error_type": "strange_characters",
+        "reason": "Dùng từ tiếng Trung '地址' (địa chỉ) trong câu tiếng Nhật thay vì từ tiếng Nhật tự nhiên.",
+        "suggestion": "Sửa '赤い地址' thành '赤い拠点' hoặc '伝統教育の拠点'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "nhà cụ Cử nhân Vương Thúc Quý",
+        "target_text": "부방(副榜) 출신 응엉툭꾸이 선생의 집",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai học vị 'Cử nhân' thành '부방(副榜)' (Phó bảng) và phiên âm sai họ 'Vương' thành '응엉'.",
+        "suggestion": "Sửa thành '거인(Cử nhân) 브엉툭꾸이 선생의 집'."
+      }
+    ],
+    "van-hoa__nghe-an__nha-tuong-niem-le-hong-phong": [
+      {
+        "locale": "ko",
+        "field": "blocks[17]",
+        "vi_text": "người từng giữ cương vị Tổng Bí thư Đảng Cộng sản Đông Dương",
+        "target_text": "그는 동양 공산당 총비서를 역임했으며",
+        "severity": "HIGH",
+        "error_type": "historical_term",
+        "reason": "Dịch sai tên 'Đảng Cộng sản Đông Dương' thành '동양 공산당' (Đảng Cộng sản Đông Phương/Đông Dương nghĩa phương Đông).",
+        "suggestion": "Sửa thành '인도차이나 공산당 총비서'."
+      }
+    ],
+    "van-hoa__nghe-dan-do-thu-sy-net-tinh-xao-tu-nhung-nan-tre-vung-dong-bang": [
+      {
+        "locale": "en",
+        "field": "description",
+        "vi_text": "người dân làng Thủ Sỹ, tỉnh Hưng Yên vẫn gìn giữ nghề đan đó",
+        "target_text": "the people of Thuy Sy Village, Hung Yen... (cùng headings[1..4], blocks[4..20])",
+        "severity": "HIGH",
+        "error_type": "proper_noun",
+        "reason": "Viết sai tên địa danh 'Thủ Sỹ' thành 'Thuy Sy' ở description, headings[1..4] và xuyên suốt blocks[4..20].",
+        "suggestion": "Sửa toàn bộ 'Thuy Sy' thành 'Thu Sy' (hoặc 'Thủ Sỹ')."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "từ những nguyên liệu quen thuộc như tre, nứa.",
+        "target_text": "竹やナラなどの身近な材料から魚捕り籠やかごを編む技術を守り続けてきた。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'nứa' (một loại tre thân mỏng) thành 'ナラ' (cây sồi) ở description và blocks[5,7,10,17].",
+        "suggestion": "Sửa 'ナラ' thành '篠竹' (như đã dùng ở blocks[21]) hoặc 'ヌア竹'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[21]",
+        "vi_text": "Nghề đan đó Thủ Sỹ là kết quả của quá trình tích lũy kinh nghiệm",
+        "target_text": "トゥイシーの魚籠編みの仕事は、何世代にもわたる労働経験の蓄積",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun",
+        "reason": "Phiên âm sai tên làng 'Thủ Sỹ' thành 'トゥイシー' (Thuy Sy) thay vì 'トゥシー' như các đoạn trên.",
+        "suggestion": "Sửa 'トゥイシー' thành 'トゥシー村'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "vẫn gìn giữ nghề đan đó, rọ từ những nguyên liệu quen thuộc như tre, nứa.",
+        "target_text": "대나무와 산죽 같은 익숙한 재료로 그물과 통발을 엮는 일을 지켜왔다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'đó' (ngư cụ đan bằng tre) thành '그물' (lưới đánh cá) xuyên suốt bài, và ở blocks[21] dịch thành '채반' (cái mẹt/nong).",
+        "suggestion": "Thống nhất dịch 'đó' là '통발' (hoặc '대나무 통발') thay cho '그물' và '채반'."
+      }
+    ],
+    "van-hoa__nghe-thuat-bai-choi-chuyen-ke-tu-nhung-quan-bai-dan-gian": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'From festive amusement to the art of folk performance')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted, causing description to fall back to the first section.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4] and update description accordingly."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '祭りの楽しみから民俗芸能の芸術へ')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '축제의 즐거움에서 민속 공연 예술로')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '从节庆乐趣到民间表演艺术')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to \"Du plaisir des fêtes à l'art de la représentation populaire\")",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Vom Festvergnügen zur Kunst der volkstümlichen Aufführung')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Bài chòi là loại hình nghệ thuật dân gian đặc trưng của miền Trung... được UNESCO ghi danh năm 2017.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Del placer festivo al arte de la interpretación popular')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 21 items instead of 22: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "title",
+        "vi_text": "Toàn quốc",
+        "target_text": "Todo el pais",
+        "severity": "LOW",
+        "error_type": "spelling_typo",
+        "reason": "Missing accent mark on 'país' (written as 'pais').",
+        "suggestion": "Change 'Todo el pais' to 'Todo el país'."
+      }
+    ],
+    "van-hoa__nghe-thuat-ke-chuyen-dan-gian-cua-cu-dan-bac-bo": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'The origins of chèo and nights of performance...')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'チェオの起源と庭の舞台での夜')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '체오의 기원과 딘 마당의 공연 밤')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '嘲剧的起源与亭院演出之夜')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Origines du chèo et les soirées de représentation...')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Der Ursprung des Chèo und die Aufführungsnächte...')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Chèo là loại hình sân khấu truyền thống của người Việt, phát triển mạnh ở đồng bằng Bắc Bộ...",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Origen del chèo y las noches de representación...')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 25 items instead of 26: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "title",
+        "vi_text": "Toàn quốc",
+        "target_text": "Todo el pais",
+        "severity": "LOW",
+        "error_type": "spelling_typo",
+        "reason": "Missing accent mark on 'país' (written as 'pais').",
+        "suggestion": "Change 'Todo el pais' to 'Todo el país'."
+      }
+    ],
+    "van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo": [
+      {
+        "locale": "es",
+        "field": "title",
+        "vi_text": "Toàn quốc",
+        "target_text": "Todo el pais",
+        "severity": "LOW",
+        "error_type": "spelling_typo",
+        "reason": "Missing accent mark on 'país' (written as 'pais').",
+        "suggestion": "Change 'Todo el pais' to 'Todo el país'."
+      }
+    ],
+    "van-hoa__nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Nhã nhạc in the life of the royal court')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '王宮の生活における雅楽')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '궁궐 생활 속의 아악')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[18]",
+        "vi_text": "Buổi biểu diễn Nhã nhạc phục vụ công chúng tại Nhà hát Duyệt Thị Đường",
+        "target_text": "대중을 위한 아악 공연. (출처: 인터넷)",
+        "severity": "MEDIUM",
+        "error_type": "omission_and_addition",
+        "reason": "Omitted the location 'tại Nhà hát Duyệt Thị Đường' (at Duyệt Thị Đường Theatre) and added '(출처: 인터넷)' not present in vi.",
+        "suggestion": "Translate as '주옛티당 극장에서 열린 대중을 위한 아악 공연' and remove '(출처: 인터넷)'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to '宫廷生活中的雅乐')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[18]",
+        "vi_text": "Buổi biểu diễn Nhã nhạc phục vụ công chúng tại Nhà hát Duyệt Thị Đường",
+        "target_text": "面向公众的雅乐演出。（来源：互联网）",
+        "severity": "MEDIUM",
+        "error_type": "omission_and_addition",
+        "reason": "Omitted the location 'tại Nhà hát Duyệt Thị Đường' and added '（来源：互联网）' not present in vi.",
+        "suggestion": "Translate as '在阅是堂戏院面向公众的雅乐演出' and remove '（来源：互联网）'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Le nhã nhạc dans la vie de la cité impériale')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[18]",
+        "vi_text": "Buổi biểu diễn Nhã nhạc phục vụ công chúng tại Nhà hát Duyệt Thị Đường",
+        "target_text": "Une représentation de nhã nhạc destinée au public. (Source : Internet)",
+        "severity": "MEDIUM",
+        "error_type": "omission_and_addition",
+        "reason": "Omitted the location 'tại Nhà hát Duyệt Thị Đường' and added '(Source : Internet)' not present in vi.",
+        "suggestion": "Add 'au Nhà hát Duyệt Thị Đường' and remove '(Source : Internet)'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Nhã nhạc im Leben des königlichen Hofes')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[18]",
+        "vi_text": "Buổi biểu diễn Nhã nhạc phục vụ công chúng tại Nhà hát Duyệt Thị Đường",
+        "target_text": "Eine Nhã-nhạc-Aufführung für die Öffentlichkeit. (Quelle: Internet)",
+        "severity": "MEDIUM",
+        "error_type": "omission_and_addition",
+        "reason": "Omitted the location 'tại Nhà hát Duyệt Thị Đường' and added '(Quelle: Internet)' not present in vi.",
+        "suggestion": "Add 'im Duyệt-Thị-Đường-Theater' and remove '(Quelle: Internet)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Nhã nhạc cung đình Huế là loại hình âm nhạc từng được sử dụng trong các nghi lễ... năm 2008.",
+        "target_text": "(Missing blocks[4]; blocks[4] jumps directly to 'Nhã nhạc en la vida de la corte imperial')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "blocks has 22 items instead of 23: the lead paragraph (vi.blocks[4]) is completely omitted.",
+        "suggestion": "Restore the translated lead paragraph at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[18]",
+        "vi_text": "Buổi biểu diễn Nhã nhạc phục vụ công chúng tại Nhà hát Duyệt Thị Đường",
+        "target_text": "Espectáculo de nhã nhạc para el público. (Fuente: Internet)",
+        "severity": "MEDIUM",
+        "error_type": "omission_and_addition",
+        "reason": "Omitted the location 'tại Nhà hát Duyệt Thị Đường' and added '(Fuente: Internet)' not present in vi.",
+        "suggestion": "Add 'en el Nhà hát Duyệt Thị Đường' and remove '(Fuente: Internet)'."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-ba-danh": [
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Bà Đanh, tên chữ \"\"Bảo Sơn Tự\"\" , hiện thuộc phường Kim Bảng...",
+        "target_text": "「バダイン寺は、字名を『バオソン寺』といい...",
+        "severity": "LOW",
+        "error_type": "punctuation_artifact",
+        "reason": "Stray unmatched opening Japanese quotation mark '「' at the start of the paragraph.",
+        "suggestion": "Remove the leading '「'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "...với tổng số gần \"\"40 gian\"\".",
+        "target_text": "...総数は約「40棟」です。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "'gian' in traditional Vietnamese pagoda architecture means 'bays/compartments' (間/区画), not '40 separate buildings' (40棟).",
+        "suggestion": "Translate '40 gian' as '約40間' or '約40の区画'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5..6]",
+        "vi_text": "Chùa Bầu, Chùa Long Đọi Sơn",
+        "target_text": "Bầu寺, Long Đọi Sơn寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Mixed Vietnamese Latin script with diacritics and Japanese kanji ('Bầu寺', 'Long Đọi Sơn寺') instead of katakana transliteration.",
+        "suggestion": "Transliterate consistently into katakana: 'バウ寺', 'ロンドイソン寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5..6]",
+        "vi_text": "Chùa Bầu, Chùa Long Đọi Sơn",
+        "target_text": "Bầu 사찰, Long Đọi Sơn 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Mixed Vietnamese Latin script with diacritics and Hangul ('Bầu 사찰', 'Long Đọi Sơn 사찰') in headings and blocks[15..16].",
+        "suggestion": "Transliterate into Hangul: '버우 사찰', '롱도이선 사찰'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5..6]",
+        "vi_text": "Chùa Bầu, Chùa Long Đọi Sơn",
+        "target_text": "Bầu寺, Long Đọi Sơn寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Mixed Vietnamese Latin script with diacritics and Chinese characters ('Bầu寺', 'Long Đọi Sơn寺') in headings and blocks[15..16].",
+        "suggestion": "Use Sino-Vietnamese/Chinese characters: '宝寺' (or '泡寺'), '龙队山寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Bà Đanh, tên chữ \"\"Bảo Sơn Tự\"\"...",
+        "target_text": "« La pagode Bà Đanh, de son nom sino-vietnamien \"Bảo Sơn Tự\"...",
+        "severity": "LOW",
+        "error_type": "punctuation_artifact",
+        "reason": "Stray unmatched opening guillemet '«' at the beginning of the paragraph.",
+        "suggestion": "Remove the leading '« '."
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "Đền Trần Thương, Làng lụa Nha Xá, Đền Lảnh Giang, Hồ Bán Nguyệt, Đền Mẫu",
+        "target_text": "(Missing headings[7..11] and blocks[17..21]; ends after 'Chùa Long Đọi Sơn')",
+        "severity": "HIGH",
+        "error_type": "omission_array_mismatch",
+        "reason": "headings has 7 items instead of 12 and blocks has 17 items instead of 22: the last 5 nearby places are missing.",
+        "suggestion": "Add the translated 5 nearby places to headings[7..11] and blocks[17..21]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "Tam quan, khu thờ tự, dải vũ, nhà khách, nhà tăng...",
+        "target_text": "Tam quan, área de culto, dải vũ, casa de huéspedes, casa de monjes...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word_in_sentence",
+        "reason": "Vietnamese architectural term 'dải vũ' (corridors/galleries) is left untranslated in the Spanish sentence.",
+        "suggestion": "Translate 'dải vũ' as 'galerías' or 'corredores'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[8]",
+        "vi_text": "...góp phần hình thành một không gian tĩnh tại, phù hợp với chức năng tín ngưỡng...",
+        "target_text": "...contribuyen a formar un espacio estático, adecuado a la función religiosa...",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'tĩnh tại' (tranquil, serene, peaceful) is mistranslated as 'estático' (static, motionless).",
+        "suggestion": "Replace 'espacio estático' with 'espacio sereno' or 'espacio apacible'."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-bai-dinh": [
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "tưởng nhớ Quốc sư Nguyễn Minh Không, thần Cao Sơn và Mẫu Thượng Ngàn",
+        "target_text": "缅怀国师阮明空、高山神和上元圣母的仪式",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Danh xưng Mẫu Thượng Ngàn (Thánh Mẫu cai quản miền rừng núi) bị dịch nhầm thành '上元圣母' (Thượng Nguyên Thánh Mẫu).",
+        "suggestion": "缅怀国师阮明空、高山神和上岸圣母（或山林圣母）的仪式"
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "12 phần tử (gồm 8 địa điểm gần đây)",
+        "target_text": "7 phần tử (thiếu 5 địa điểm cuối: Đền Thái Vi, Chùa Non Nước, Đền Thờ Trương Hán Siêu, Chùa Phúc Chỉ, Phủ Giầy)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Mảng headings bản es bị cắt cụt còn 7 phần tử so với 12 phần tử của bản vi, thiếu 5 mục cuối trong danh sách Địa điểm gần đây.",
+        "suggestion": "Bổ sung 5 mục còn thiếu: Templo Thái Vi, Pagoda Non Nước, Templo de Trương Hán Siêu, Pagoda Phúc Chỉ, Phủ Giầy."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "21 phần tử (gồm 8 địa điểm gần đây ở cuối)",
+        "target_text": "16 phần tử (thiếu 5 địa điểm cuối: Đền Thái Vi, Chùa Non Nước, Đền Thờ Trương Hán Siêu, Chùa Phúc Chỉ, Phủ Giầy)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Mảng blocks bản es bị thiếu 5 phần tử cuối (tương ứng blocks[16..20] của bản vi) thuộc danh sách Địa điểm gần đây.",
+        "suggestion": "Bổ sung 5 địa điểm gần đây còn thiếu vào cuối mảng blocks."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-bau": [
+      {
+        "locale": "zh",
+        "field": "title, description, h1, headings[0], blocks[2,4,5,6,7,8,9]",
+        "vi_text": "Chùa Bầu / làng Bầu / hồ Chùa Bầu",
+        "target_text": "ầu寺 / ầu村 / ầu寺湖",
+        "severity": "HIGH",
+        "error_type": "corrupted_proper_name_mixed_script",
+        "reason": "Tên riêng 'Bầu' bị mất chữ 'B' ở toàn bộ bài tiếng Trung (title, description, h1, headings, blocks), tạo thành chuỗi lỗi 'ầu寺', 'ầu村', 'ầu寺湖' trộn Latin có dấu với chữ Hán.",
+        "suggestion": "Thay 'ầu' bằng tên phiên âm/dịch chuẩn như '宝寺' (Bầu寺) hoặc 'Bầu寺' đồng bộ toàn bài."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "gắn với làng Bầu, xã Châu Cầu xưa",
+        "target_text": "옛 쩌우껌 사의 바우 마을과 관련이 있다",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name_transliteration",
+        "reason": "Địa danh 'Châu Cầu' bị phiên âm sai thành '쩌우껌' (Châu Cẩm/Cầm) thay vì '쩌우꺼우'.",
+        "suggestion": "옛 쩌우꺼우 사의 바우 마을과 관련이 있다"
+      }
+    ],
+    "van-hoa__ninh-binh__chua-bich-dong": [
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "gắn rõ với thời Lê Trung Hưng",
+        "target_text": "黎中兴期、特に智堅と智体の二人の僧侶と明確に結びついています",
+        "severity": "LOW",
+        "error_type": "mixed_character_script",
+        "reason": "Dùng chữ Hán giản thể '兴' (Trung Quốc) lẫn trong văn bản tiếng Nhật thay vì chữ Kanji chuẩn '興'.",
+        "suggestion": "黎中興期、特に智堅と智体の二人の僧侶と明確に結びついています"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[6]",
+        "vi_text": "được xác lập vào khoảng năm 1774, dưới thời chúa Trịnh Sâm.",
+        "target_text": "1774년경 찐삼 왕조 시대에 확립되었다.",
+        "severity": "MEDIUM",
+        "error_type": "historical_term_error",
+        "reason": "Dịch 'thời chúa Trịnh Sâm' thành '찐삼 왕조 시대' (thời đại triều đại Trịnh Sâm); Trịnh Sâm là chúa Trịnh, không phải một triều đại riêng (왕조).",
+        "suggestion": "1774년경 찐삼(鄭森) 주 시절에 확립되었다."
+      }
+    ],
+    "van-hoa__ninh-binh__chua-co-le": [
+      {
+        "locale": "en",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "The domed roof blocks, rolling doors, and facade organization",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' trong ngữ cảnh kiến trúc mái vòm kiểu Tây phương là cửa vòm (arched doors/openings), bị dịch nhầm nghĩa thành 'rolling doors' (cửa cuốn hiện đại).",
+        "suggestion": "The domed roof blocks, arched doorways, and facade organization"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "アーチ型の屋根、巻き上げ扉、ファサードの構成形式は",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành '巻き上げ扉' (cửa cuốn công nghiệp/cửa sập).",
+        "suggestion": "アーチ型の屋根、アーチ扉、ファサードの構成形式は"
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[4]",
+        "vi_text": "Chùa Cổ Lễ (Thần Quang Tự)",
+        "target_text": "꼬레 사원(쩐꽝뜨)",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name_transliteration",
+        "reason": "Tên chữ 'Thần Quang Tự' bị phiên âm nhầm thành '쩐꽝뜨' (Trần Quang Tự) thay vì '턴꽝뜨'.",
+        "suggestion": "꼬레 사원(턴꽝뜨)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "아치형 지붕 블록, 롤러 셔터, 입면 구성 방식은",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành '롤러 셔터' (cửa cuốn kim loại).",
+        "suggestion": "아치형 지붕 블록, 아치형 문, 입면 구성 방식은"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "拱顶、卷门和立面组织方式",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành '卷门' (cửa cuốn hiện đại) thay vì '拱门'.",
+        "suggestion": "拱顶、拱门和立面组织方式"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "Les volumes de toits en voûte, les portes roulantes et l'organisation des façades",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành 'portes roulantes' (cửa cuốn/cửa trượt).",
+        "suggestion": "Les volumes de toits en voûte, les portes en arc et l'organisation des façades"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "Die Kuppeldächer, die Rolltüren und die Gestaltung der Fassaden",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành 'Rolltüren' (cửa cuốn).",
+        "suggestion": "Die Kuppeldächer, die Bogentüren und die Gestaltung der Fassaden"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "Các khối mái vòm, cửa cuốn và hình thức tổ chức mặt đứng",
+        "target_text": "Los bloques de cúpulas, puertas enrollables y la forma de organización de las fachadas",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_architectural_term",
+        "reason": "'Cửa cuốn' (cửa vòm) bị dịch nhầm thành 'puertas enrollables' (cửa cuốn).",
+        "suggestion": "Los bloques de cúpulas, puertas en arco y la forma de organización de las fachadas"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "cho 27 tăng ni, trong đó có hai ni cô",
+        "target_text": "para 27 monjes y monjas, incluidos dos monjas",
+        "severity": "LOW",
+        "error_type": "grammar_gender_agreement",
+        "reason": "Sai giống ngữ pháp tiếng Tây Ban Nha: 'dos monjas' là giống cái, phải dùng 'incluidas' thay vì 'incluidos'.",
+        "suggestion": "para 27 monjes y monjas, incluidas dos monjas"
+      }
+    ],
+    "van-hoa__ninh-binh__chua-de-tu": [
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "cùng các công trình phụ trợ như nhà Tổ, nhà khách, phủ Mẫu, tăng phòng",
+        "target_text": "along with auxiliary structures such as the nhà Tổ, nhà khách, phủ Mẫu, tăng phòng",
+        "severity": "LOW",
+        "error_type": "untranslated_terms_in_sentence",
+        "reason": "Các danh từ chung tiếng Việt như 'nhà khách' (guest house), 'tăng phòng' (monks' quarters) bị để nguyên chưa dịch giữa câu tiếng Anh.",
+        "suggestion": "along with auxiliary structures such as the Ancestral House, guest house, Mother Goddess shrine, monks' quarters"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8]",
+        "vi_text": "Trên các xà, câu đầu và bẩy xuất hiện các hoa văn long chầu, tứ quý",
+        "target_text": "On the xà, câu đầu, and bẩy, there are patterns of long chầu, tứ quý",
+        "severity": "LOW",
+        "error_type": "untranslated_terms_in_sentence",
+        "reason": "Nhiều từ tiếng Việt phổ thông ('xà', 'bẩy', 'long chầu', 'tứ quý') bị sót nguyên dạng giữa câu tiếng Anh.",
+        "suggestion": "On the beams, tie beams, and cantilevers, there are motifs of flanking dragons, the four seasons"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10], blocks[19]",
+        "vi_text": "Chùa Keo Hành Thiện",
+        "target_text": "行善科寺",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_proper_name",
+        "reason": "Tên 'Chùa Keo' ở headings[9] dịch là '胶寺' (Keo = 胶) nhưng ở headings[10] 'Chùa Keo Hành Thiện' lại dịch nhầm 'Keo' thành '科' (行善科寺).",
+        "suggestion": "行善胶寺"
+      },
+      {
+        "locale": "es",
+        "field": "headings",
+        "vi_text": "12 phần tử (gồm 8 địa điểm gần đây)",
+        "target_text": "7 phần tử (thiếu 5 mục cuối: Chùa Phúc Chỉ, Chùa Cổ Lễ, Chùa Keo, Chùa Keo Hành Thiện, Nhà lưu niệm Trường Chinh)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Mảng headings bản es bị cắt cụt còn 7 phần tử so với 12 phần tử của bản vi, thiếu 5 mục cuối: Chùa Phúc Chỉ, Chùa Cổ Lễ, Chùa Keo (Thái Bình), Chùa Keo Hành Thiện, Nhà lưu niệm cố Tổng bí thư Trường Chinh.",
+        "suggestion": "Bổ sung 5 địa điểm gần đây còn thiếu vào cuối mảng headings."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "21 phần tử (gồm 8 địa điểm gần đây ở cuối)",
+        "target_text": "16 phần tử (thiếu 5 mục cuối: Chùa Phúc Chỉ, Chùa Cổ Lễ, Chùa Keo, Chùa Keo Hành Thiện, Nhà lưu niệm Trường Chinh)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Mảng blocks bản es bị thiếu 5 phần tử cuối (blocks[16..20] của bản vi): Chùa Phúc Chỉ, Chùa Cổ Lễ, Chùa Keo (Thái Bình), Chùa Keo Hành Thiện, Nhà lưu niệm cố Tổng bí thư Trường Chinh.",
+        "suggestion": "Bổ sung 5 địa điểm gần đây còn thiếu vào cuối mảng blocks."
+      }
+    ]
+  }
+}
