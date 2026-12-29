@@ -1,8 +1,8 @@
 # Tổng hợp Audit Đa ngôn ngữ Toàn Website (Gemini API)
 
 - **Model chain**: `gemini-3.5-flash-lite, gemini-3.1-flash-lite`
-- **Cập nhật lúc**: 2026-12-29 13:01:00 +07
-- **Tổng số mục đã kiểm tra**: `20` (UI i18n: `7` nhóm / `0` lỗi | Trang chức năng: `9` trang / `147` lỗi | Bài viết: `4` bài / `28` lỗi)
+- **Cập nhật lúc**: 2026-12-29 13:02:01 +07
+- **Tổng số mục đã kiểm tra**: `30` (UI i18n: `7` nhóm / `0` lỗi | Trang chức năng: `9` trang / `147` lỗi | Bài viết: `14` bài / `61` lỗi)
 
 | # | Loại | Route / Nhóm | Tiêu đề (VI) | CRITICAL | HIGH | MEDIUM | LOW | Tổng lỗi | Model | Báo cáo chi tiết |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -26,3 +26,13 @@
 | 18 | `articles` | `/ke-chuyen/bai-viet/mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi` | Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời \| De… | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi.md](./articles/ke-chuyen__bai-viet__mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi.md) |
 | 19 | `articles` | `/ke-chuyen/bai-viet/phong-tuc-cuoi-hoi-cua-nguoi-viet` | Phong tục cưới hỏi của người Việt \| Deep Culture | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__phong-tuc-cuoi-hoi-cua-nguoi-viet.md](./articles/ke-chuyen__bai-viet__phong-tuc-cuoi-hoi-cua-nguoi-viet.md) |
 | 20 | `articles` | `/ke-chuyen/bai-viet/phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam` | Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam … | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam.md](./articles/ke-chuyen__bai-viet__phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam.md) |
+| 21 | `articles` | `/ke-chuyen/bai-viet/quan-niem-ve-an-cu-lac-nghiep` | Quan niệm về “An cư lạc nghiệp” \| Deep Culture | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__quan-niem-ve-an-cu-lac-nghiep.md](./articles/ke-chuyen__bai-viet__quan-niem-ve-an-cu-lac-nghiep.md) |
+| 22 | `articles` | `/ke-chuyen/bai-viet/tu-mai-dinh-den-tinh-lang-o-mien-que-bac-bo` | Từ mái đình đến tình làng ở miền quê Bắc Bộ \| Deep Cul… | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__tu-mai-dinh-den-tinh-lang-o-mien-que-bac-bo.md](./articles/ke-chuyen__bai-viet__tu-mai-dinh-den-tinh-lang-o-mien-que-bac-bo.md) |
+| 23 | `articles` | `/ke-chuyen/bai-viet/van-hoa-viet-nam-di-len-tu-nen-nong-nghiep-lua-nuoc-ngan-doi` | Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước … | 7 | 0 | 0 | 0 | **7** | `rule-only (0 API call)` | [articles/ke-chuyen__bai-viet__van-hoa-viet-nam-di-len-tu-nen-nong-nghiep-lua-nuoc-ngan-doi.md](./articles/ke-chuyen__bai-viet__van-hoa-viet-nam-di-len-tu-nen-nong-nghiep-lua-nuoc-ngan-doi.md) |
+| 24 | `articles` | `/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam` | 5 điểm đến mùa thu để khám phá bản sắc văn hóa Việt Na… | 3 | 4 | 0 | 0 | **7** | `gemini-3.5-flash-lite` | [articles/van-hoa__5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam.md](./articles/van-hoa__5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam.md) |
+| 25 | `articles` | `/van-hoa/72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi` | 72 năm ngày Bác Hồ về Phủ Chủ tịch: Gìn giữ di sản của… | 3 | 0 | 0 | 0 | **3** | `gemini-3.5-flash-lite` | [articles/van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi.md](./articles/van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi.md) |
+| 26 | `articles` | `/van-hoa/an-giang/chua-hang` | Chùa Hang - An Giang \| Deep Culture | 0 | 0 | 0 | 2 | **2** | `gemini-3.5-flash-lite` | [articles/van-hoa__an-giang__chua-hang.md](./articles/van-hoa__an-giang__chua-hang.md) |
+| 27 | `articles` | `/van-hoa/an-giang/bao-tang-an-giang` | Bảo tàng An Giang - An Giang \| Deep Culture | 0 | 0 | 0 | 0 | **0** | `gemini-3.5-flash-lite` | [articles/van-hoa__an-giang__bao-tang-an-giang.md](./articles/van-hoa__an-giang__bao-tang-an-giang.md) |
+| 28 | `articles` | `/van-hoa/an-giang/chua-binh-an` | Chùa Bình An - An Giang \| Deep Culture | 0 | 0 | 0 | 0 | **0** | `gemini-3.5-flash-lite` | [articles/van-hoa__an-giang__chua-binh-an.md](./articles/van-hoa__an-giang__chua-binh-an.md) |
+| 29 | `articles` | `/van-hoa/an-giang/chua-huynh-dao` | Chùa Huỳnh Đạo - An Giang \| Deep Culture | 0 | 0 | 0 | 0 | **0** | `gemini-3.5-flash-lite` | [articles/van-hoa__an-giang__chua-huynh-dao.md](./articles/van-hoa__an-giang__chua-huynh-dao.md) |
+| 30 | `articles` | `/van-hoa/an-giang/chua-ong-bac-bac-de-mieu` | Chùa Ông Bắc (Bắc Đế Miếu) - An Giang \| Deep Culture | 0 | 0 | 0 | 0 | **0** | `gemini-3.5-flash-lite` | [articles/van-hoa__an-giang__chua-ong-bac-bac-de-mieu.md](./articles/van-hoa__an-giang__chua-ong-bac-bac-de-mieu.md) |
