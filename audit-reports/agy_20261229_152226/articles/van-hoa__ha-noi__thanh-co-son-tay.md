@@ -9,10 +9,10 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/thanh-co-son-tay | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/thanh-co-son-tay | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/thanh-co-son-tay | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/thanh-co-son-tay | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/thanh-co-son-tay | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/ha-noi/thanh-co-son-tay | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,4 +21,9 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa |
 |---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[4]` | Thành cổ Sơn Tây là một trong số ít thành lũy quân sự thời Nguyễn còn bảo tồn tương đối nguyên vẹn ở Việt Nam, tọa lạc t | 선떠이 고성은 베트남에서 비교적 원형이 잘 보존된 응우옌 왕조 시대의 몇 안 되는 군사 요새 중 하나로, 하노이시 선떠이坊에 위치해 있습니다. 이 건축물은 민망 황제 치세인 1822년에 건설되었으며, 탕롱 왕도 서쪽 | `mixed_script` | Lan chu Han 坊 trong tieng Han (선떠이坊). **→ Gợi ý:** Doi 선떠이坊 thanh 선떠이동 hoac 선떠이방. |
+| `zh` | 🟠 HIGH | `headings[9], blocks[17]` | Đình Thổ Tang | 土江亭 | `wrong_proper_name` | Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang). **→ Gợi ý:** Đổi thành '土唐亭' hoặc 'Thổ Tang亭'. |
+| `en` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm Village | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Anh 'cổ Đường Lâm Village'. **→ Gợi ý:** Đổi thành 'Đường Lâm Ancient Village'. |
+| `ja` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép trực tiếp với hậu tố tiếng Nhật '村'. **→ Gợi ý:** Đổi thành 'ドゥオンラム古村' hoặc 'Đường Lâm古村'. |
+| `ko` | 🟡 MEDIUM | `blocks[4]` | phường Sơn Tây, thành phố Hà Nội | 하노이시 선떠이坊에 위치해 있습니다. | `mixed_script` | Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul). **→ Gợi ý:** Thay '선떠이坊' bằng '선떠이방' hoặc '선떠이동'. |
+| `ko` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm 마을 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Hàn. **→ Gợi ý:** Đổi thành '드엉럼 고대 마을' hoặc 'Đường Lâm 고대 마을'. |
+| `zh` | 🟡 MEDIUM | `headings[5], blocks[13]` | Làng cổ Đường Lâm | cổ Đường Lâm村 | `untranslated_fragment` | Từ tiếng Việt 'cổ' bị sót lại và ghép với chữ Hán '村'. **→ Gợi ý:** Đổi thành '唐林古村'. |

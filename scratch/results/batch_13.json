@@ -1,36 +1,583 @@
 {
   "batch": 13,
   "articles": {
-    "van-hoa__ha-tinh__chua-kim-quang": [],
-    "van-hoa__ha-tinh__chua-pho-do": [],
+    "van-hoa__ha-tinh__chua-kim-quang": [
+      {
+        "locale": "ja",
+        "field": "title, h1, headings[0], blocks",
+        "vi_text": "Chùa Kim Quang (Kim Quang Tự)",
+        "target_text": "金光学寺（金光学寺）",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Thêm thừa chữ Hán '学' (Học) vào tên chùa; 'Chùa Kim Quang' là '金光寺' chứ không phải '金光学寺'.",
+        "suggestion": "Sửa '金光学寺' thành '金光寺' trên toàn bộ bản tiếng Nhật."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'사오' là từ vô nghĩa/lỗi đánh máy thay cho '사원' hoặc '사찰' (chùa).",
+        "suggestion": "Sửa thành '찌에우선 사찰' hoặc '조산사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12], blocks[22]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Âm Hán-Hàn '포득' là Phổ Đức, không phải Phổ Độ ('포도').",
+        "suggestion": "Sửa thành '포도사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Đại Hùng Bảo Điện từng giữ vị trí lớn nhất Hà Tĩnh",
+        "target_text": "하띤에서 가장 큰 대웅보전",
+        "severity": "MEDIUM",
+        "error_type": "omission",
+        "reason": "Bỏ sót từ 'từng' (quá khứ/tại thời điểm đó), làm đổi nghĩa thành hiện tại vẫn lớn nhất.",
+        "suggestion": "Thêm '한때' hoặc '과거' (예: '한때 하띤에서 가장 컸던 대웅보전')."
+      },
+      {
+        "locale": "de",
+        "field": "headings[2], blocks[4]",
+        "vi_text": "ngôi cổ tự hơn 200 năm tuổi bên vùng biển Lộc Hà",
+        "target_text": "ein über 200 Jahre alter alter Tempel an der Küste von Lộc Hà",
+        "severity": "MEDIUM",
+        "error_type": "grammar_typo",
+        "reason": "Lặp từ 'alter alter' trong cụm danh từ tiếng Đức.",
+        "suggestion": "Xóa một từ 'alter', sửa thành 'ein über 200 Jahre alter Tempel'."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-pho-do": [
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Dịch sai âm Hán-Hàn tên chùa: '포득사' nghĩa là Phổ Đức Tự, trong khi 'Phổ Độ' là '포도사'.",
+        "suggestion": "Sửa '포득사' thành '포도사' trên toàn bài."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "Chùa Thanh Quang",
+        "target_text": "タインヴァン寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai 'Thanh Quang' thành 'タインヴァン' (Thanh Vân).",
+        "suggestion": "Sửa thành 'タインクアン寺' hoặc '清光寺'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[13], blocks[23]",
+        "vi_text": "Chùa Kim Quang",
+        "target_text": "金光学寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Thêm thừa chữ '学' vào tên chùa 'Kim Quang'.",
+        "suggestion": "Sửa thành '金光寺'."
+      }
+    ],
     "van-hoa__ha-tinh__chua-phong-phan": [],
     "van-hoa__ha-tinh__chua-qua-ho-nam-quoc-thai-tu": [
       {
         "locale": "ko",
-        "field": "description",
-        "vi_text": "Chùa Quả hiện nằm tại xã Đức Thọ, tỉnh Hà Tĩnh, trong khuôn viên gắn với Đền Hồ Nam.",
-        "target_text": "과 사원은 현재 하띤성 득터社에 있으며, 호남 사당과 연결된 경내에 자리하고 있습니다.",
-        "severity": "MEDIUM",
+        "field": "description, blocks[5]",
+        "vi_text": "xã Đức Thọ, tỉnh Hà Tĩnh",
+        "target_text": "하띤성 득터社에 있으며",
+        "severity": "HIGH",
         "error_type": "mixed_script",
-        "reason": "Trộn chữ Hán (社) trực tiếp vào tiếng Hàn (득터社) không có ngoặc chú thích.",
-        "suggestion": "득터사 (hoặc 득터면)"
+        "reason": "Trộn chữ Hán '社' vào giữa văn bản tiếng Hàn (Hangul).",
+        "suggestion": "Sửa '득터社' thành '득터사' hoặc '득터면'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[12], blocks[22]",
+        "vi_text": "Chùa Hang",
+        "target_text": "香寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Nhầm 'Chùa Hang' (洞寺) với 'Chùa Hương' (香寺).",
+        "suggestion": "Sửa thành '洞寺'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[14], blocks[24]",
+        "vi_text": "Đền Hồng Sơn",
+        "target_text": "ホンソン寺",
+        "severity": "LOW",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dùng '寺' (chùa Phật giáo) cho 'Đền' thay vì '廟' hoặc '祠'.",
+        "suggestion": "Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'."
       }
     ],
-    "van-hoa__ha-tinh__chua-thanh-luong": [],
-    "van-hoa__ha-tinh__chua-thanh-quang": [],
+    "van-hoa__ha-tinh__chua-thanh-luong": [
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "khánh thành Đại Hùng Bảo điện",
+        "target_text": "le Grand Bouddha Hall (Đại Hùng Bảo điện)",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Lẫn từ tiếng Anh 'Hall' trong câu tiếng Pháp.",
+        "suggestion": "Sửa thành 'la Grande Salle du Bouddha (Đại Hùng Bảo điện)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[9]",
+        "vi_text": "lầu chuông, lầu trống",
+        "target_text": "el campanario, el tambor",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Thiếu chữ 'torre del' cho 'lầu trống', chỉ dịch thành 'cái trống' (el tambor).",
+        "suggestion": "Sửa thành 'el campanario, la torre del tambor'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[12], blocks[22]",
+        "vi_text": "Đền Chợ Củi",
+        "target_text": "チョークイ寺",
+        "severity": "LOW",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'.",
+        "suggestion": "Sửa thành 'チョークイ祠' hoặc 'チョークイ廟'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[13], blocks[23]",
+        "vi_text": "Đền Hồng Sơn",
+        "target_text": "ホンソン寺",
+        "severity": "LOW",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'.",
+        "suggestion": "Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[12], blocks[22]",
+        "vi_text": "Đền Chợ Củi",
+        "target_text": "集市柴祠",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "Dịch nghĩa đen từng từ tên riêng 'Chợ Củi' thành '集市柴' (chợ củi).",
+        "suggestion": "Giữ tên riêng 'Chợ Củi庙' hoặc phiên âm phù hợp."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-thanh-quang": [
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Chùa Thanh Quang - Hà Tĩnh | Deep Culture",
+        "target_text": "タインヴァン寺 - ハティン省 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_noun",
+        "reason": "Tên 'Thanh Quang' bị dịch nhầm thành 'タインヴァン' (Thanh Vân/Văn) trong title, description, h1, headings và toàn bộ blocks.",
+        "suggestion": "Sửa thành 'タインクアン寺' (hoặc '清光寺') xuyên suốt bài."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Từ 'Chùa' bị dịch sai thành '사오' (trong cả headings[11] và blocks[20]).",
+        "suggestion": "Sửa thành '찌에우선 사원' hoặc '찌에우선 사찰'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "'Phổ Độ' bị phiên âm Hán-Hàn nhầm thành '포득' (Phổ Đức) trong headings[12] và blocks[21].",
+        "suggestion": "Sửa thành '포도사' (보도사) hoặc '포도 사찰'."
+      }
+    ],
     "van-hoa__ha-tinh__chua-tien-lu": [],
-    "van-hoa__ha-tinh__chua-trieu-son": [],
-    "van-hoa__ha-tinh__den-ca-dinh-do-quan-hoang-muoi": [],
-    "van-hoa__ha-tinh__den-cho-cui": [],
-    "van-hoa__ha-tinh__khu-di-tich-dai-thi-hao-nguyen-du": [],
-    "van-hoa__ha-tinh__khu-di-tich-tong-bi-thu-ha-huy-tap": [],
-    "van-hoa__ha-tinh__nga-ba-dong-loc": [],
-    "van-hoa__hai-phong__bao-tang-hai-phong": [],
-    "van-hoa__hai-phong__chua-do": [],
-    "van-hoa__hai-phong__chua-du-hang": [],
-    "van-hoa__hai-phong__chua-hai-ninh": [],
-    "van-hoa__hai-phong__chua-hang": [],
-    "van-hoa__hai-phong__chua-hung-khanh": [],
-    "van-hoa__hai-phong__chua-nam-hai": []
+    "van-hoa__ha-tinh__chua-trieu-son": [
+      {
+        "locale": "ja",
+        "field": "headings[12]",
+        "vi_text": "Chùa Kim Quang",
+        "target_text": "金光学寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "Dư chữ Hán '学' trong tên 'Chùa Kim Quang' (xuất hiện ở headings[12] và blocks[21]).",
+        "suggestion": "Sửa thành '金光寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "title",
+        "vi_text": "Chùa Triệu Sơn - Hà Tĩnh | Deep Culture",
+        "target_text": "사오 찌에우선 - 하띤 | Deep Culture",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Từ 'Chùa' bị dịch sai thành '사오' ở title, h1, headings[0] và blocks[2].",
+        "suggestion": "Sửa thành '찌에우선 사원'."
+      }
+    ],
+    "van-hoa__ha-tinh__den-ca-dinh-do-quan-hoang-muoi": [
+      {
+        "locale": "ko",
+        "field": "headings[2]",
+        "vi_text": "Đền Cả – Dinh Đô Quan Hoàng Mười bên ngã ba sông linh thiêng",
+        "target_text": "Cả 사당 – Quan Hoàng Mười 저택 bên ngã ba sông linh thiêng",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Dịch nửa vời, còn sót nguyên cụm tiếng Việt 'bên ngã ba sông linh thiêng' trong tiêu đề tiếng Hàn.",
+        "suggestion": "Dịch đầy đủ sang tiếng Hàn: '신성한 세 강 합류 지점의 까 사당 – 꾸안호앙무어이 저택'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Đền Cả – Dinh Đô Quan Hoàng Mười hiện thuộc tổ dân phố Hầu Đền, phường Bắc Hồng Lĩnh...",
+        "target_text": "Cả 사당 – Quan Hoàng Mười 저택 hiện thuộc tổ dân phố Hầu Đền, phường Bắc Hồng Lĩnh...",
+        "severity": "HIGH",
+        "error_type": "untranslated_fragment",
+        "reason": "Các đoạn blocks[4], [5], [7], [11], [13], [14] chỉ thay mỗi tên đền sang tiếng Hàn rồi giữ nguyên toàn bộ câu tiếng Việt phía sau.",
+        "suggestion": "Dịch đầy đủ toàn bộ nội dung thân bài sang tiếng Hàn."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "...gắn với tín ngưỡng thờ Quan Hoàng Mười và đời sống tâm linh lâu đời của người dân xứ Nghệ.",
+        "target_text": "...与十皇爷信仰及乂安地区人民悠久的 spiritual 生活紧密相连。",
+        "severity": "HIGH",
+        "error_type": "leftover_foreign_word",
+        "reason": "Còn sót từ tiếng Anh 'spiritual' xen giữa câu tiếng Trung.",
+        "suggestion": "Thay 'spiritual 生活' bằng '精神生活'."
+      }
+    ],
+    "van-hoa__ha-tinh__den-cho-cui": [
+      {
+        "locale": "ja",
+        "field": "headings[3]",
+        "vi_text": "Dấu thiêng Quan Hoàng Mười giữa đất xứ Nghệ",
+        "target_text": "ゲアの地におけるクアンホアンムオイの聖痕",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_noun",
+        "reason": "Địa danh 'xứ Nghệ' bị phiên âm thiếu/sai thành 'ゲア' (trong description, headings[3], blocks[4], [7], [13]).",
+        "suggestion": "Sửa thành 'ゲアン地方' hoặc 'ゲティン地方'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "...với hệ thống ban thờ Ngọc Hoàng, Thánh Mẫu, các Quan, Chầu, Hoàng, Cô, Cậu...",
+        "target_text": "...玉皇、聖母、各関、朝、皇、娘、坊の祭壇体系を有しています...",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "Dùng sai chữ Hán cho 'các Quan' ('各関' nghĩa là cửa ải, thay vì '官' hoặc phiên âm katakana).",
+        "suggestion": "Dùng phiên âm katakana hoặc chữ Hán phù hợp cho hệ thống Tứ Phủ (vd: 官, 朝, 皇, 姑,  cậu)."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "Đền Chợ Củi, còn gọi là Thánh Mẫu Linh Từ, trước hết là nơi thờ Thánh Mẫu...",
+        "target_text": "集市柴祠，又称圣母女祠，首先是供奉圣母的地方...",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_noun",
+        "reason": "'Thánh Mẫu Linh Từ' bị dịch sai thành '圣母女祠' (Nữ Từ) thay vì '圣母灵祠' (trong description và blocks[7]).",
+        "suggestion": "Sửa thành '圣母灵祠'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[2]",
+        "vi_text": "Đền Chợ Củi – tìm về chốn thiêng Quan Hoàng Mười bên sông Lam",
+        "target_text": "集市柴祠——寻访蓝江畔十皇子的神圣之地",
+        "severity": "MEDIUM",
+        "error_type": "wrong_cultural_term",
+        "reason": "'Quan Hoàng Mười' bị dịch thành '十皇子' (Thập Hoàng Tử) ở headings[2], [3] và blocks[4], [7], [8], [9], [13], không nhất quán với '十皇爷' ở bài khác.",
+        "suggestion": "Sửa thành '十皇爷' hoặc '黄十官'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[4]",
+        "vi_text": "Nép mình bên sông Lam, giữ nét cổ kính của một miền tín ngưỡng",
+        "target_text": "Eingebettet am Ufer des Lam-Flusses, bewahrt es den alten Charme einer Glaubensregion",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Dùng sai giống đại từ 'es' (trung tính) để chỉ 'der Chợ Củi-Tempel' (giống đực) ở headings[4] và blocks[10].",
+        "suggestion": "Đổi 'bewahrt es' thành 'bewahrt er'."
+      }
+    ],
+    "van-hoa__ha-tinh__khu-di-tich-dai-thi-hao-nguyen-du": [
+      {
+        "locale": "ja",
+        "field": "headings[11]",
+        "vi_text": "Đền Hồng Sơn",
+        "target_text": "ホンソン寺",
+        "severity": "LOW",
+        "error_type": "wrong_cultural_term",
+        "reason": "Trong tiếng Nhật, 'Đền' (miếu/đền thờ) được dịch thành '寺' (chùa Phật giáo) thay vì '廟' hoặc '祠'.",
+        "suggestion": "ホンソン廟"
+      }
+    ],
+    "van-hoa__ha-tinh__khu-di-tich-tong-bi-thu-ha-huy-tap": [
+      {
+        "locale": "ja",
+        "field": "headings[10]",
+        "vi_text": "Chùa Cảm Sơn",
+        "target_text": "感応寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên chùa 'Cảm Sơn' bị dịch nhầm thành '感応寺' (Cảm Ứng Tự) thay vì '感山寺'.",
+        "suggestion": "感山寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[12]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "潮山寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Chữ 'Triệu' (趙) bị dịch nhầm thành '潮' (Triều).",
+        "suggestion": "趙山寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10]",
+        "vi_text": "Chùa Cảm Sơn",
+        "target_text": "참선사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên 'Cảm Sơn' bị phiên âm/dịch sai thành '참선사' (Tham Thiền Tự).",
+        "suggestion": "감산사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên 'Phổ Độ' bị dịch sai thành '포득사' (Phổ Đức Tự).",
+        "suggestion": "포도사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Từ '사오' đứng trước '찌에우선' vô nghĩa, sai tên chùa.",
+        "suggestion": "찌에우선 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[12]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "潮山寺",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Chữ 'Triệu' (赵) bị dịch nhầm thành '潮' (Triều).",
+        "suggestion": "赵山寺"
+      }
+    ],
+    "van-hoa__ha-tinh__nga-ba-dong-loc": [
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "là địa chỉ đỏ để tưởng niệm, giáo dục truyền thống",
+        "target_text": "民族の忘れられない年月について学ぶための赤い地址となっています。",
+        "severity": "MEDIUM",
+        "error_type": "foreign_word_leakage",
+        "reason": "Dùng từ tiếng Trung '地址' (địa chỉ) không tự nhiên trong câu tiếng Nhật.",
+        "suggestion": "民族の忘れられない年月について学ぶための赤い聖地となっています。"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552.",
+        "target_text": "第552大隊第4小隊の10人の女性青年突撃隊員の命が奪われました。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Đại đội 552' (Company) bị dịch nhầm thành '第552大隊' (Tiểu đoàn 552).",
+        "suggestion": "第552中隊第4小隊"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552.",
+        "target_text": "552대대 4소대 소속 10명의 여성 청년돌격대원이 목숨을 잃었습니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Đại đội 552' (중대) bị dịch nhầm thành '552대대' (Tiểu đoàn 552).",
+        "suggestion": "552중대 4소대"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "10 nữ thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552.",
+        "target_text": "猛烈的轰炸夺去了552大队4小队10名女青年突击队员的生命。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'Đại đội 552' (连/中队) bị dịch nhầm thành '552大队' (Tiểu đoàn 552).",
+        "suggestion": "552连4小队"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10]",
+        "vi_text": "Chùa Hang",
+        "target_text": "香寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "'Chùa Hang' bị dịch nhầm thành '香寺' (Chùa Hương).",
+        "suggestion": "岩寺"
+      }
+    ],
+    "van-hoa__hai-phong__bao-tang-hai-phong": [
+      {
+        "locale": "ja",
+        "field": "blocks[13]",
+        "vi_text": "Đây là một trong những điểm đến văn hóa, lịch sử đáng chú ý",
+        "target_text": "ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的 destinations の一つです。",
+        "severity": "HIGH",
+        "error_type": "untranslated_word",
+        "reason": "Sót từ tiếng Anh 'destinations' chưa dịch trong câu tiếng Nhật.",
+        "suggestion": "ここは、港湾都市について学ぶ際に観光客にとって注目すべき文化・歴史的観光地の一つです。"
+      }
+    ],
+    "van-hoa__hai-phong__chua-do": [
+      {
+        "locale": "fr",
+        "field": "description",
+        "vi_text": "Chùa Đỏ là điểm du lịch tâm linh nổi tiếng tại Hải Phòng",
+        "target_text": "Le Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Danh từ 'pagode' trong tiếng Pháp là giống cái (féminin), dùng mạo từ 'Le' là sai ngữ pháp.",
+        "suggestion": "La Pagode Rouge est un site touristique spirituel célèbre à Hải Phòng"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "lập thêm hai ngôi miếu bên cạnh chùa để thờ Ngài cùng các vị tướng lĩnh",
+        "target_text": "ont construit deux temples supplémentaires à côté de la pagode pour vénérer Lui et ses généraux",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai ngữ pháp tiếng Pháp khi đặt đại từ 'Lui' sau động từ 'vénérer'; phải dùng đại từ tân ngữ trực tiếp trước động từ.",
+        "suggestion": "pour le vénérer ainsi que ses généraux fidèles"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12]",
+        "vi_text": "Chùa Dư Hàng",
+        "target_text": "즈하당 사원",
+        "severity": "LOW",
+        "error_type": "wrong_proper_name",
+        "reason": "Lỗi chính tả phiên âm tên riêng 'Dư Hàng' thành '즈하당' (thừa âm '다').",
+        "suggestion": "즈항 사원"
+      }
+    ],
+    "van-hoa__hai-phong__chua-du-hang": [
+      {
+        "locale": "ko",
+        "field": "title,h1,headings[0],headings[2],blocks[5]",
+        "vi_text": "Chùa Dư Hàng ... số 121 phố Dư Hàng",
+        "target_text": "즈하당 사원 ... 즈하당 거리 121번지",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên riêng 'Dư Hàng' bị phiên âm sai thành '즈하당' (thêm âm '다') xuyên suốt bài thay vì '즈항'.",
+        "suggestion": "Đổi '즈하당' thành '즈항' (즈항 사원, 즈항 거리)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "như khánh, chuông đồng lớn",
+        "target_text": "큰 동경, 동종과 함께",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'khánh' (nhạc khí bằng đá/đồng) bị dịch nhầm thành '동경' (đồng kính = gương đồng).",
+        "suggestion": "Đổi '동경' thành '경쇠'."
+      }
+    ],
+    "van-hoa__hai-phong__chua-hai-ninh": [
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "theo bố cục hình chữ Công truyền thống",
+        "target_text": "nach der traditionellen Công-đường-Anordnung errichtet",
+        "severity": "HIGH",
+        "error_type": "wrong_cultural_term",
+        "reason": "Bố cục kiến trúc 'hình chữ Công' (chữ 工) bị dịch nhầm thành 'Công-đường' (nhà công đường/cơ quan).",
+        "suggestion": "Đổi thành 'nach der traditionellen Grundrissform des Schriftzeichens Công (工)'."
+      }
+    ],
+    "van-hoa__hai-phong__chua-hang": [
+      {
+        "locale": "zh",
+        "field": "title,h1,headings[0],headings[2],blocks[5]",
+        "vi_text": "Chùa Hang",
+        "target_text": "hang寺",
+        "severity": "HIGH",
+        "error_type": "untranslated_word_in_sentence",
+        "reason": "Từ 'Hang' bị giữ nguyên chữ Latin viết thường lẫn trong câu tiếng Trung ('hang寺', kèm khoảng trắng thừa).",
+        "suggestion": "Dịch thống nhất thành '岩寺' hoặc '杭寺'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "một nhà sư thường được gọi là sư Bần, người Thiên Trúc",
+        "target_text": "un monje conocido como el monje Bần, originario de Thiên Trúc",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word_in_sentence",
+        "reason": "Danh từ 'Thiên Trúc' (Ấn Độ cổ) bị giữ nguyên tiếng Việt trong câu tiếng Tây Ban Nha mà không giải thích.",
+        "suggestion": "Đổi thành 'originario de la India (Thiên Trúc)' hoặc 'originario de la India'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "một số dấu tích đã bị hư hỏng",
+        "target_text": "certains vestiges ont été endommagrés",
+        "severity": "LOW",
+        "error_type": "grammar_typo",
+        "reason": "Lỗi chính tả tiếng Pháp: 'endommagrés' thừa chữ 'r'.",
+        "suggestion": "Sửa thành 'endommagés'."
+      }
+    ],
+    "van-hoa__hai-phong__chua-hung-khanh": [
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Chùa Hưng Khánh, còn được quen gọi là Chùa Trung Hành",
+        "target_text": "興慶寺は中和寺としても親しまれ",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên gọi 'Chùa Trung Hành' (中行) bị dịch sai Hán tự thành '中和寺' (Trung Hòa).",
+        "suggestion": "Đổi '中和寺' thành '中行寺' hoặc 'チュンハイン寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[13],blocks[23]",
+        "vi_text": "Chùa Dư Hàng",
+        "target_text": "즈하당 사원",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Tên riêng 'Dư Hàng' bị phiên âm sai thành '즈하당' ở mục địa điểm gần đây.",
+        "suggestion": "Đổi thành '즈항 사원'."
+      }
+    ],
+    "van-hoa__hai-phong__chua-nam-hai": [
+      {
+        "locale": "ko",
+        "field": "blocks[5],blocks[13]",
+        "vi_text": "phường Lê Chân",
+        "target_text": "레쩐 프엉",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_word_in_sentence",
+        "reason": "Đơn vị hành chính 'phường' bị phiên âm nguyên văn thành '프엉' trong câu tiếng Hàn thay vì dịch nghĩa.",
+        "suggestion": "Đổi '레쩐 프엉' thành '레쩐구' hoặc '레쩐 방'."
+      }
+    ]
   }
 }

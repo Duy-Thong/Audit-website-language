@@ -1,0 +1,266 @@
+{
+  "batch": 15,
+  "part": "c",
+  "articles": {
+    "van-hoa__ho-chi-minh__chua-ngoc-hoang": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là シャー・ロイ寺.",
+        "suggestion": "シャー・ロイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Xá Lợi) trước danh từ tiếng Hàn (사찰); các bài khác dịch là 사리사.",
+        "suggestion": "사리사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺); các bài khác dịch là 舍利寺.",
+        "suggestion": "舍利寺"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-phap-hoa": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại số 870 đường Trường Sa, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",
+        "target_text": "坐落于胡志明市饶禄坊长征路870号",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai tên đường: 'đường Trường Sa' bị dịch thành '长征路' (đường Trường Chinh).",
+        "suggestion": "坐落于胡志明市饶禄坊长沙路870号"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; các bài khác dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Vĩnh Nghiêm) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là ヴィンギエム寺.",
+        "suggestion": "ヴィンギエム寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Vĩnh Nghiêm) trong tiếng Hàn; các bài khác dịch là 빈응히엠 사원.",
+        "suggestion": "빈응히엠 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Vĩnh Nghiêm) với chữ Hán (寺); các bài khác dịch là 永严寺.",
+        "suggestion": "永严寺"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-vinh-nghiem": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺.",
+        "suggestion": "玉皇寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사.",
+        "suggestion": "옥황사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿.",
+        "suggestion": "玉皇殿"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-xa-loi": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺.",
+        "suggestion": "玉皇寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사.",
+        "suggestion": "옥황사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿.",
+        "suggestion": "玉皇殿"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      }
+    ],
+    "van-hoa__ho-chi-minh__den-tuong-niem-liet-si-ben-duoc": [
+      {
+        "locale": "ko",
+        "field": "headings[14], blocks[21]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "떠이닌 성당",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_error",
+        "reason": "Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '떠이닌 성당' (nhà thờ Công giáo).",
+        "suggestion": "떠이닌 성좌"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[13], blocks[20]",
+        "vi_text": "Chùa Thiền Lâm (Chùa Gò Kén)",
+        "target_text": "禅林寺（高棉丘寺）",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'Gò Kén' thành '高棉' (Khmer/Cao Miên).",
+        "suggestion": "禅林寺（鹅肯寺）"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "được khởi công năm 1993 và khánh thành năm 1995",
+        "target_text": "a été inauguré en 1993 et achevé en 1995",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'khởi công năm 1993' thành 'inauguré en 1993' (khánh thành năm 1993), gây mâu thuẫn với 'achevé en 1995'.",
+        "suggestion": "a été mis en chantier en 1993 et inauguré en 1995"
+      }
+    ]
+  }
+}

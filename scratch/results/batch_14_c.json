@@ -1,0 +1,336 @@
+{
+  "batch": 14,
+  "part": "c",
+  "articles": {
+    "van-hoa__hai-phong__tu-duong-ho-mac": [
+      {
+        "locale": "zh",
+        "field": "title",
+        "vi_text": "Từ đường họ Mạc - Hải Phòng | Deep Culture",
+        "target_text": "莫朝祠堂 - 海防 | Deep Culture",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'Từ đường họ Mạc' means the Mạc family/clan ancestral hall (莫氏祠堂), not the Mạc Dynasty hall (莫朝祠堂); the hall was built in 1905 for clan ancestors.",
+        "suggestion": "莫氏祠堂 - 海防 | Deep Culture"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "Di tích hiện còn lưu giữ sắc phong triều Khải Định cùng một số hiện vật thờ tự có giá trị...",
+        "target_text": "El sitio aún conserva un edicto de la Dinastía Khai Dinh junto con algunos objetos de culto valiosos...",
+        "severity": "MEDIUM",
+        "error_type": "historical_error",
+        "reason": "Khải Định was an emperor/reign of the Nguyễn Dynasty, not a separate dynasty ('Dinastía Khai Dinh').",
+        "suggestion": "...un edicto imperial del reinado de Khải Định..."
+      }
+    ],
+    "van-hoa__hai-phong__tu-luong-xam": [
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "Quần thể được bố trí theo lối “nội công, ngoại quốc”, với các hạng mục kiến trúc liên kết...",
+        "target_text": "建造物群は「内 công、外 quốc」の様式で配置され、建築項目が調和のとれた全体を形成しています。",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Mixed CJK characters and untranslated Vietnamese words ('内 công、外 quốc') instead of the Sino-Vietnamese architectural term '内工外国'.",
+        "suggestion": "建造物群は「内工外国」の様式で配置され..."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Từ Lương Xâm tọa lạc tại phường Đông Hải, thành phố Hải Phòng.",
+        "target_text": "뜨르르엉쌈은 하이퐁시 동하이방에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "typo",
+        "reason": "Corrupted Korean transliteration '뜨르르엉쌈' (extra '르' syllable) used in blocks[5,7,8,10,11,13,14], inconsistent with '뜨르엉쌈' in title/h1/headings.",
+        "suggestion": "뜨르엉쌈은 하이퐁시 동하이방에 위치해 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[14]",
+        "vi_text": "Chùa Dư Hàng",
+        "target_text": "즈하당 사원",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Typo in transliteration of 'Dư Hàng' as '즈하당' (extra '다').",
+        "suggestion": "즈항 사원"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "Bước qua nghi môn, du khách có thể cảm nhận không gian kiến trúc trang nghiêm của Từ Lương Xâm.",
+        "target_text": "Al cruzar el nghi môn, los visitantes pueden sentir el espacio arquitectónico solemne de Từ Lương Xâm.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Common Vietnamese architectural term 'nghi môn' (ceremonial gate) is left untranslated in a Spanish sentence.",
+        "suggestion": "Al cruzar la puerta ceremonial (nghi môn), los visitantes..."
+      }
+    ],
+    "van-hoa__hai-phong__van-mieu-mao-dien": [
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "Giá trị nổi bật của Văn Miếu Mao Điền được thể hiện qua hệ thống bia đá đề danh các vị đại khoa...",
+        "target_text": "...zeigt sich im System der Steinstele, die die Namen der großen Gelehrten der Provinz Hải Dương tragen.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Singular 'der Steinstele' used with plural verb 'tragen' (also 'Steinstele' instead of plural 'Steinstelen' in blocks[13]).",
+        "suggestion": "...im System der Steinstelen, die die Namen..."
+      },
+      {
+        "locale": "es",
+        "field": "description",
+        "vi_text": "Nơi đây từng là trường thi Hương của trấn Hải Dương, có chức năng thờ phụng các...",
+        "target_text": "Fue sede del examen Hương del distrito de Hải Dương...",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'trấn Hải Dương' (an old province/circuit) is mistranslated as 'distrito de Hải Dương' (district = huyện) here and in headings[3], blocks[7..10].",
+        "suggestion": "Fue sede del examen Hương de la provincia/región de Hải Dương..."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[13]",
+        "vi_text": "Quần thể Văn Miếu gồm nhiều hạng mục như Văn Miếu môn, khu nhà bia, Đông vu, Tây vu, Tiền tế, Hậu cung và nhà Khải Thánh.",
+        "target_text": "...incluye varias secciones como la puerta del Templo, el área de estelas, Đông vu, Tây vu, Tiền tế, Hậu cung...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Four Vietnamese architectural terms ('Đông vu, Tây vu, Tiền tế, Hậu cung') are left untranslated inside a Spanish sentence.",
+        "suggestion": "...los pabellones este y oeste (Đông vu, Tây vu), la sala de ofrendas (Tiền tế), el santuario posterior (Hậu cung)..."
+      }
+    ],
+    "van-hoa__hat-chau-van-loi-hat-nghi-le-trong-tin-nguong-tho-mau": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to 'The Formation and Vicissitudes of Chầu Văn Art']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "en blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the English translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to 'チャウヴァン芸術の形成過程と浮き沈み']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "ja blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Japanese translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to '차우반 예술의 형성 과정과 그 부침']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "ko blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Korean translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[24]",
+        "vi_text": "Những người có kinh nghiệm hướng dẫn thế hệ trẻ cách luyến láy, giữ nhịp phách và phối hợp với nhạc cụ.",
+        "target_text": "경험이 있는 사람들이 젊은 세대에게 련라위 기법, 박자 유지, 악기와의 협주법을 지도했다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Vietnamese musical/vocal term 'luyến láy' (vocal ornamentation/melisma) is transliterated as meaningless '련라위' instead of being translated.",
+        "suggestion": "...젊은 세대에게 장식음(련라이) 기법, 박자 유지..."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[28]",
+        "vi_text": "Kết quả ghi nhận 245 cung văn, 246 thanh đồng, 162 nhạc công và 287 di tích thực hành.",
+        "target_text": "그 결과 245명의 궁반, 246명의 동자, 162명의 악사, 287곳의 실천 유적이 확인되었다.",
+        "severity": "LOW",
+        "error_type": "inconsistent_terminology",
+        "reason": "'cung văn' and 'thanh đồng' are translated as '궁반' and '동자' here, inconsistent with '꿍반' and '타인동' used throughout the rest of the article.",
+        "suggestion": "그 결과 245명의 꿍반, 246명의 타인동..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to '朝文艺术的形成过程与兴衰变迁']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "zh blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Chinese translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[26]",
+        "vi_text": "Sáng 1/12/2026, một chương trình giao lưu, thực hành diễn ra tại phủ Vân Cát, thuộc Phủ Dầy.",
+        "target_text": "2026年12月1日上午，一场交流与实践活动在Phủ Dầy所属的Vân Cát府举行。",
+        "severity": "LOW",
+        "error_type": "inconsistent_terminology",
+        "reason": "Place names 'Phủ Dầy' and 'Vân Cát' (and 'Nam Định' in blocks[28]) are left in Vietnamese here despite being translated as '府邸', '云葛府', and '南定' earlier in the article.",
+        "suggestion": "...在府邸所属的云葛府举行。"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to 'Le processus de formation et les vicissitudes de l'art du chầu văn']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "fr blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the French translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to 'Die Entstehung und die Höhen und Tiefen der Chầu-văn-Kunst']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "de blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the German translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[24]",
+        "vi_text": "Những người có kinh nghiệm hướng dẫn thế hệ trẻ cách luyến láy, giữ nhịp phách và phối hợp với nhạc cụ.",
+        "target_text": "Erfahrene Personen unterweisen die jüngere Generation in der Kunst des Luyến láy...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Vietnamese musical term 'luyến láy' (vocal ornamentation) is left untranslated in German without explanation.",
+        "suggestion": "...in der Kunst der Stimmverzierung (Luyến láy)..."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Hát chầu văn, hay hát văn, là lối hát nghi lễ của người Việt, gắn với hầu đồng và tín ngưỡng thờ Mẫu...",
+        "target_text": "[blocks[4] jumps directly to 'El proceso de formación y los altibajos del arte del chầu văn']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "es blocks has 30 items vs 31 in vi: the intro paragraph vi blocks[4] ('Hát chầu văn, hay hát văn...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Spanish translation of vi blocks[4] at blocks[4]."
+      }
+    ],
+    "van-hoa__hat-do-liep-tuyet-loi-ca-linh-thieng-cua-vung-dat-xu-doai": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to 'Origins in the worship of Tản Viên Sơn Thánh']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "en blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the English translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to 'Tản Viên Sơn Thánh 信仰に由来する']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "ja blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Japanese translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[12]",
+        "vi_text": "...hát dô có ba lối: hát thờ trong đền, hát chúc và hát múa bỏ bộ ngoài sân.",
+        "target_text": "...hát dô には三つの様式がある。祠の中での hát thờ、hát chúc、そして庭での hát múa bỏ bộ である。",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Vietnamese singing mode names 'hát thờ' (ritual worship singing) and 'hát chúc' (congratulatory singing) are left untranslated in Japanese.",
+        "suggestion": "...祠の中での祭祀歌唱（hát thờ）、祝賀歌唱（hát chúc）、そして庭での歌と舞（hát múa bỏ bộ）である。"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to '떤비엔선타인(Tản Viên Sơn Thánh) 신앙에서 비롯된 기원']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "ko blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Korean translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Bà Nguyễn Thị Lan kể rằng xưa Thánh Tản đi qua vùng ven sông Tích, đến đất Lạp Hạ...",
+        "target_text": "응우옌 티 란(Nguyễn Thị Lan) 할머니는 옛날 떤비엔선타인(Tản Viên Sơn Thánh)이 락(Tích) 강변 지역을 지나...",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "'sông Tích' (Tích River) is wrongly transliterated as '락(Tích)' (Lạc) instead of '띡(Tích)' / '틱(Tích)' (also in description).",
+        "suggestion": "...띡(Tích) 강변 지역을 지나..."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8]",
+        "vi_text": "Theo Báo Đại biểu Nhân dân, hội được tổ chức lần cuối năm 1926.",
+        "target_text": "인민대표보(Dại biểu Nhân dân)에 따르면, 축제는 1926년에 마지막으로 열렸다.",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Vietnamese name 'Đại biểu Nhân dân' misspelled as 'Dại biểu Nhân dân' (missing crossbar on Đ).",
+        "suggestion": "인민대표보(Đại biểu Nhân dân)에 따르면..."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[18]",
+        "vi_text": "Trước đó, năm 1977, hai tác giả Trần Bảo Hưng và Nguyễn Đăng Hòe đã xuất bản sách...",
+        "target_text": "그 전에, 1977년에 짜언 바오 흥(Trần Bảo Hưng)과 응우옌 당 호에(Nguyễn Đăng Hòe) 두 저자가...",
+        "severity": "LOW",
+        "error_type": "typo",
+        "reason": "Surname 'Trần' is mistransliterated as '짜언' instead of '쩐'.",
+        "suggestion": "...쩐 바오 흥(Trần Bảo Hưng)과..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to '源于对伞圆山圣的信仰']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "zh blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Chinese translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[22]",
+        "vi_text": "Mỗi lần chiếc quạt mở ra trước đền Khánh Xuân, lời cầu mùa lại có thêm một dịp đến với người nghe...",
+        "target_text": "每当扇子在庆春祠前展开，祈 season 的歌声又多了一次抵达听众的机会，并继续走向未来的一个个春天。",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Untranslated English word 'season' appears inside the Chinese sentence ('祈 season 的歌声') for 'lời cầu mùa' (prayer for a good harvest).",
+        "suggestion": "每当扇子在庆春祠前展开，祈求丰收的歌声又多了一次抵达听众的机会..."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to 'Aux origines du culte de Tản Viên Sơn Thánh']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "fr blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the French translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to 'Ursprung im Glauben an die Verehrung des Tản Viên Sơn Thánh']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "de blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the German translation of vi blocks[4] at blocks[4]."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Hát dô là loại hình diễn xướng nghi lễ của người Việt ở Liệp Tuyết, nay thuộc xã Kiều Phú, Hà Nội...",
+        "target_text": "[blocks[4] jumps directly to 'Origen de la creencia en el culto a Tản Viên Sơn Thánh']",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "es blocks has 23 items vs 24 in vi: the intro paragraph vi blocks[4] ('Hát dô là loại hình diễn xướng nghi lễ...') is completely omitted, shifting all subsequent blocks by 1.",
+        "suggestion": "Insert the Spanish translation of vi blocks[4] at blocks[4]."
+      }
+    ]
+  }
+}

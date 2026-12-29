@@ -1,0 +1,226 @@
+{
+  "batch": 12,
+  "part": "c",
+  "articles": {
+    "van-hoa__ha-noi__thanh-co-son-tay": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Anh 'cổ Đường Lâm Village'.",
+        "suggestion": "Đổi thành 'Đường Lâm Ancient Village'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại và ghép trực tiếp với hậu tố tiếng Nhật '村'.",
+        "suggestion": "Đổi thành 'ドゥオンラム古村' hoặc 'Đường Lâm古村'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Hàn.",
+        "suggestion": "Đổi thành '드엉럼 고대 마을' hoặc 'Đường Lâm 고대 마을'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "phường Sơn Tây, thành phố Hà Nội",
+        "target_text": "하노이시 선떠이坊에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "Thay '선떠이坊' bằng '선떠이방' hoặc '선떠이동'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại và ghép với chữ Hán '村'.",
+        "suggestion": "Đổi thành '唐林古村'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Đình Thổ Tang",
+        "target_text": "土江亭",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang).",
+        "suggestion": "Đổi thành '土唐亭' hoặc 'Thổ Tang亭'."
+      }
+    ],
+    "van-hoa__ha-noi__van-mieu-quoc-tu-giam": [
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "phường Văn Miếu – Quốc Tử Giám, thành phố Hà Nội",
+        "target_text": "하노이시 반미에우-꾸옥뜨지암坊에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "Thay '반미에우-꾸옥뜨지암坊' bằng '반미에우-꾸옥뜨지암방' hoặc '반미에우-꾸옥뜨지암동'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "quần thể di tích lịch sử, văn hóa và giáo dục",
+        "target_text": "ist ein ensemble historischer, kultureller und bildungsbezogener Denkmäler",
+        "severity": "LOW",
+        "error_type": "grammar_orthography",
+        "reason": "Danh từ 'Ensemble' trong tiếng Đức không viết hoa chữ cái đầu.",
+        "suggestion": "Viết hoa thành 'Ensemble'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "vừa có giá trị lịch sử, vừa phản ánh tư tưởng trọng dụng nhân tài",
+        "target_text": "und haben sowohl historischen Wert als auch die Wertschätzung von Talenten ... wider.",
+        "severity": "HIGH",
+        "error_type": "grammar_omission",
+        "reason": "Thiếu động từ 'spiegeln' đi cùng tiền tố tách 'wider' ('spiegeln ... wider'), khiến câu sai ngữ pháp và mất nghĩa 'phản ánh'.",
+        "suggestion": "Sửa thành '...als auch spiegeln sie die Wertschätzung von Talenten ... wider.'"
+      }
+    ],
+    "van-hoa__ha-tinh__chua-am-dien-quang-tu": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV)",
+        "target_text": "多くの歴史資料によると、寺は世紀初頭頃に建てられました...",
+        "severity": "HIGH",
+        "error_type": "omission",
+        "reason": "Bị sót số thế kỷ '15' trong cụm '世紀初頭頃に' (chỉ ghi 'đầu thế kỷ').",
+        "suggestion": "Bổ sung số 15 thành '15世紀初頭頃に'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[5], blocks[6], blocks[7], blocks[8], blocks[11]",
+        "vi_text": "Hoàng hậu Bạch Ngọc",
+        "target_text": "白玉石皇后",
+        "severity": "HIGH",
+        "error_type": "wrong_person_name",
+        "reason": "Dịch sai danh xưng 'Hoàng hậu Bạch Ngọc' thành '白玉石皇后' (thêm chữ '石' - đá).",
+        "suggestion": "Đổi thành '白玉皇后'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "với khoảng 60 cột gỗ mít",
+        "target_text": "약 60개의 미티 나무 기둥",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Chuyển âm từ tiếng Việt 'mít' thành '미티' không có nghĩa trong tiếng Hàn.",
+        "suggestion": "Dịch thành '잭프루트 나무 기둥' hoặc '바라밀 나무 기둥'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV)",
+        "target_text": "据多种史料记载，该寺建于大约世纪初……",
+        "severity": "HIGH",
+        "error_type": "omission",
+        "reason": "Bị sót số thế kỷ '15' trong cụm '大约世纪初'.",
+        "suggestion": "Bổ sung số 15 thành '大约15世纪初'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[14], blocks[22]",
+        "vi_text": "Chùa Hang",
+        "target_text": "香寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch nhầm 'Chùa Hang' thành '香寺' (Chùa Hương).",
+        "suggestion": "Đổi thành '洞寺' hoặc '岩寺'."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-cam-son": [
+      {
+        "locale": "ja",
+        "field": "title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]",
+        "vi_text": "Chùa Cảm Sơn / núi Nài (Cảm Sơn)",
+        "target_text": "感応寺 / ナイ山（感応山）",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên 'Cảm Sơn' (感山) thành '感応' (Cảm Ứng).",
+        "suggestion": "Đổi '感応寺', '感応山' thành '感山寺', '感山'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]",
+        "vi_text": "Chùa Cảm Sơn",
+        "target_text": "참선사",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Phiên âm sai tên 'Cảm Sơn' thành '참선사' ('Cảm' phải là '감', không phải '참').",
+        "suggestion": "Đổi thành '감선사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Phiên âm sai 'Phổ Độ' thành '포득사' (nhầm âm 'Độ' thành 'Đức').",
+        "suggestion": "Đổi thành '포도사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'Chùa' thành '사오' (sao) trong '사오 찌에우선'.",
+        "suggestion": "Đổi thành '찌에우선 사찰'."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-con-son": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Ngôi chùa cổ gần 600 năm tuổi dưới chân núi Thiên Nhẫn",
+        "target_text": "ティエンニャン山の麓にある樹齢600年の古寺で",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dùng từ '樹齢600年' (tuổi thọ của cây) để chỉ tuổi của ngôi chùa.",
+        "suggestion": "Đổi thành '約600年の歴史を持つ古寺で'."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "gắn liền với Danh nhân văn hóa Nguyễn Trãi",
+        "target_text": "die mit dem Kulturgröße Nguyễn Trãi",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống mạo từ tiếng Đức: 'Kulturgröße' là giống cái (die), ở cách Dativ phải dùng 'der', không phải 'dem'.",
+        "suggestion": "Sửa 'mit dem Kulturgröße' thành 'mit der Kulturgröße'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5], blocks[11]",
+        "vi_text": "vùng trung du",
+        "target_text": "de la región del midland",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Sót từ tiếng Anh 'midland' trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Đổi thành 'de la región de tierras medias' hoặc 'de la región montañosa media'."
+      }
+    ]
+  }
+}

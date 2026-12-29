@@ -1,0 +1,185 @@
+{
+  "batch": 12,
+  "part": "a",
+  "articles": {
+    "van-hoa__ha-noi__lang-cuu": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' (tên nghề thủ công, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh.",
+        "suggestion": "Chuyên Mỹ Mother-of-Pearl Inlay Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "チュエン・ミー螺鈿細工村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trong tiêu đề tiếng Hàn.",
+        "suggestion": "추옌미 자개 공예 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "专美螺钿镶嵌村"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "một lớp cư dân có điều kiện kinh tế khá giả",
+        "target_text": "une classe de habitants relativement aisés",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Lỗi ngữ pháp tiếng Pháp: 'habitants' bắt đầu bằng 'h' câm nên phải lược âm thành 'd'habitants', không dùng 'de habitants'.",
+        "suggestion": "une classe d'habitants relativement aisés"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "hệ thống biệt thự, nhà ở và từ đường",
+        "target_text": "su sistema de villas, casas y casas comunales",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'từ đường' (nhà thờ họ/gia tộc) bị dịch nhầm thành 'casas comunales' (đình làng), gây trùng lặp và nhầm lẫn với 'đình làng' ở câu sau.",
+        "suggestion": "su sistema de villas, casas y templos ancestrales"
+      }
+    ],
+    "van-hoa__ha-noi__lang-dong-ngac": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場' (đã có nghĩa là Quảng trường Ba Đình).",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Làng Đông Ngạc (còn gọi là làng Kẻ Vẽ)",
+        "target_text": "东鄂村（又称计画村）",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_mistranslation",
+        "reason": "Tên Nôm cổ 'Kẻ Vẽ' bị dịch nhầm theo âm/nghĩa Hán-Việt thành '计画村' (làng Kế hoạch), trong khi 'Kẻ' là tiếng Việt cổ chỉ làng/xóm.",
+        "suggestion": "东鄂村（又称画村）"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
+    "van-hoa__ha-noi__lang-gom-bat-trang": [],
+    "van-hoa__ha-noi__lang-kham-trai-chuyen-my": [
+      {
+        "locale": "en",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' (silk, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh.",
+        "suggestion": "Van Phuc Silk Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "ヴァンフック絹織物村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trong tiêu đề tiếng Hàn.",
+        "suggestion": "반푹 비단 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "万福丝绸村"
+      }
+    ],
+    "van-hoa__ha-noi__lang-lua-van-phuc": [
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ]
+  }
+}

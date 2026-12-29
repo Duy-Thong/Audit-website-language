@@ -1,0 +1,871 @@
+{
+  "batch": 15,
+  "articles": {
+    "van-hoa__ho-chi-minh__bao-tang-chung-tich-chien-tranh": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "số 28 Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh.",
+        "target_text": "호치민시 쑤언호아동 보반떤街 28번지에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '街' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn.",
+        "suggestion": "호치민시 쑤언호아동 보반떤 거리 28번지에 위치해 있습니다."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "Tiền thân của Bảo tàng Chứng tích Chiến tranh là Nhà Trưng bày tội ác Mỹ - Ngụy.",
+        "target_text": "The predecessor of the War Remnants Museum was the House for Display of American-Ngụy Crimes.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt có dấu 'Ngụy' giữa câu tiếng Anh, gây khó hiểu cho người đọc quốc tế.",
+        "suggestion": "The predecessor of the War Remnants Museum was the Exhibition House of US and Puppet Regime Crimes."
+      }
+    ],
+    "van-hoa__ho-chi-minh__bao-tang-lich-su-thanh-pho-ho-chi-minh": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "nằm tại số 2 Nguyễn Bỉnh Khiêm, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+        "target_text": "호찌민시 사이공坊 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' vào giữa câu tiếng Hàn thay vì dùng từ tiếng Hàn.",
+        "suggestion": "호찌민시 사이공 동 Nguyễn Bỉnh Khiêm 2번지에 위치해 있습니다."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "công trình đã được công nhận là Di tích kiến trúc nghệ thuật cấp Quốc gia.",
+        "target_text": "2012年，该建筑被认定为国家級艺术建筑遗迹。",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán Phồn thể '級' lẫn trong văn bản tiếng Trung Giản thể.",
+        "suggestion": "2012年，该建筑被认定为国家级艺术建筑遗迹。"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Lăng Ông Bà Chiểu",
+        "target_text": "바찌에우 사당",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch thiếu 'Ông' (Lê Văn Duyệt), biến tên di tích thành 'Đền Bà Chiểu' dễ gây nhầm lẫn nhân vật lịch sử được thờ.",
+        "suggestion": "랑옹바찌에우 (레반주옛 묘)"
+      }
+    ],
+    "van-hoa__ho-chi-minh__bao-tang-my-thuat-thanh-pho-ho-chi-minh": [
+      {
+        "locale": "en",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Nhà thờ Vĩnh Hội",
+        "target_text": "Vĩnh Hội Cathedral",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (Church), dịch thành 'Cathedral' (Nhà thờ chính tòa) là sai loại hình công trình.",
+        "suggestion": "Vĩnh Hội Church"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Nhà thờ Vĩnh Hội",
+        "target_text": "Vĩnh Hội大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教会), dịch thành '大聖堂' (Nhà thờ chính tòa) là sai cấp bậc công trình.",
+        "suggestion": "Vĩnh Hội教会"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Nhà thờ Vĩnh Hội",
+        "target_text": "Vĩnh Hội 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (성당), dịch thành '대성당' (Nhà thờ chính tòa) là sai cấp bậc công trình.",
+        "suggestion": "Vĩnh Hội 성당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Nhà thờ Vĩnh Hội",
+        "target_text": "Vĩnh Hội大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Nhà thờ Vĩnh Hội là nhà thờ giáo xứ (教堂), dịch thành '大教堂' (Nhà thờ chính tòa) là sai cấp bậc công trình.",
+        "suggestion": "Vĩnh Hội教堂"
+      }
+    ],
+    "van-hoa__ho-chi-minh__bao-tang-phu-nu-nam-bo": [],
+    "van-hoa__ho-chi-minh__bao-tang-thanh-pho-ho-chi-minh": [],
+    "van-hoa__ho-chi-minh__chua-buu-long": [
+      {
+        "locale": "ko",
+        "field": "headings[14]",
+        "vi_text": "Chùa Tịnh Nghiêm",
+        "target_text": "뚜이응이엠 사찰",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "'Tịnh Nghiêm' was mistransliterated as '뚜이응이엠' (Tuy Nghiem) instead of '정엄' or '띤응이엠' (also in blocks[21]).",
+        "suggestion": "정엄 사찰 (또는 띤응이엠 사찰)"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-chantarangsay": [
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "mang đậm kiến trúc Phật giáo Nam tông Khmer.",
+        "target_text": "具有浓厚的 Khmer 南传佛教建筑风格。",
+        "severity": "HIGH",
+        "error_type": "untranslated_term",
+        "reason": "The ethnic/cultural term 'Khmer' is left untranslated in English across description, headings[2]-[4], and blocks[4]-[11].",
+        "suggestion": "具有浓厚的高棉南传佛教建筑风格。"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[7]",
+        "vi_text": "gồm chánh điện, sala, Tăng xá, tháp cốt",
+        "target_text": "包括正殿、sala、僧舍、骨塔",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "'sala' (ceremonial/meeting hall) is left untranslated in Latin script inside a Chinese sentence.",
+        "suggestion": "包括正殿、讲堂（萨拉厅）、僧舍、骨塔"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "nhiều lễ hội truyền thống như Chôl Chnăm Thmây, Sene Đônta, Ok Om Bok và lễ Kathina.",
+        "target_text": "如 Chôl Chnăm Thmây、Sene Đônta、Ok Om Bok 和 Kathina 节。",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Festival names are left in Vietnamese/Latin script with Vietnamese diacritics inside Chinese text.",
+        "suggestion": "如新年节（Chôl Chnăm Thmây）、报恩节（Sene Đônta）、拜月节（Ok Om Bok）和迦絺那衣节。"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-dieu-phap": [],
+    "van-hoa__ho-chi-minh__chua-giac-lam": [],
+    "van-hoa__ho-chi-minh__chua-hue-nghiem": [
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "Trường Trung đẳng Phật học chuyên khoa, Phật học viện Huệ Nghiêm và Viện Cao đẳng Phật học Huệ Nghiêm.",
+        "target_text": "Truong Trung dang Phat hoc chuyen khoa, Phat hoc vien Hue Nghiem, and Vien Cao dang Phat hoc Hue Nghiem.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "The three Buddhist school/institute names are left untranslated in Vietnamese (without diacritics) instead of English.",
+        "suggestion": "Intermediate Specialized Buddhist School, Hue Nghiem Buddhist Institute, and Hue Nghiem Buddhist College."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn.",
+        "target_text": "the Amitabha Buddha statue made of agarwood, about 8 m tall and weighing 16 tons.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'gỗ giáng hương' (padauk/rosewood, Pterocarpus macrocarpus) is mistranslated as 'agarwood' (trầm hương).",
+        "suggestion": "the Amitabha Buddha statue made of padauk wood (giáng hương), about 8 m tall and weighing 16 tons."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn.",
+        "target_text": "高さ約8メートル、重さ16トンの沈香木（ザンフオン）製阿弥陀仏像",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'gỗ giáng hương' (padauk/rosewood) is mistranslated as '沈香木' (agarwood).",
+        "suggestion": "高さ約8メートル、重さ16トンのカリン木（ザンフオン）製阿弥陀仏像"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn.",
+        "target_text": "높이 약 8m, 무게 16톤의 침향목 아미타불상",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'gỗ giáng hương' (padauk/rosewood) is mistranslated as '침향목' (agarwood).",
+        "suggestion": "높이 약 8m, 무게 16톤의 장미목(잔흐엉 목재) 아미타불상"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn.",
+        "target_text": "高约8米、重16吨的檀香木阿弥陀佛像。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'gỗ giáng hương' (padauk/rosewood, 花梨木) is mistranslated as '檀香木' (sandalwood).",
+        "suggestion": "高约8米、重16吨的花梨木（降香木）阿弥陀佛像。"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn.",
+        "target_text": "die Statue des Buddha Amitabha aus Adlerholz mit einer Höhe von etwa 8 m und einem Gewicht von 16 Tonnen.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'gỗ giáng hương' (padauk/rosewood) is mistranslated as 'Adlerholz' (agarwood).",
+        "suggestion": "die Statue des Buddha Amitabha aus Padaukholz (Giáng-Hương-Holz) mit einer Höhe von etwa 8 m und einem Gewicht von 16 Tonnen."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "Trường Trung đẳng Phật học chuyên khoa",
+        "target_text": "École supérieure de bouddhisme spécialisée",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Trung đẳng' (intermediate/secondary level) is mistranslated as 'supérieure' (higher/tertiary level).",
+        "suggestion": "École secondaire spécialisée d'études bouddhiques"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Trường Trung đẳng Phật học chuyên khoa",
+        "target_text": "Schule für höhere buddhistische Fachstudien",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Trung đẳng' (intermediate/secondary level) is mistranslated as 'höhere' (higher level).",
+        "suggestion": "Mittelschule für buddhistische Fachstudien"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-ngoc-hoang": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là シャー・ロイ寺.",
+        "suggestion": "シャー・ロイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Xá Lợi) trước danh từ tiếng Hàn (사찰); các bài khác dịch là 사리사.",
+        "suggestion": "사리사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Xá Lợi",
+        "target_text": "Xá Lợi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Xá Lợi) với chữ Hán (寺); các bài khác dịch là 舍利寺.",
+        "suggestion": "舍利寺"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-phap-hoa": [
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại số 870 đường Trường Sa, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",
+        "target_text": "坐落于胡志明市饶禄坊长征路870号",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai tên đường: 'đường Trường Sa' bị dịch thành '长征路' (đường Trường Chinh).",
+        "suggestion": "坐落于胡志明市饶禄坊长沙路870号"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; các bài khác dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Vĩnh Nghiêm) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là ヴィンギエム寺.",
+        "suggestion": "ヴィンギエム寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Vĩnh Nghiêm) trong tiếng Hàn; các bài khác dịch là 빈응히엠 사원.",
+        "suggestion": "빈응히엠 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Vĩnh Nghiêm) với chữ Hán (寺); các bài khác dịch là 永严寺.",
+        "suggestion": "永严寺"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-vinh-nghiem": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺.",
+        "suggestion": "玉皇寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사.",
+        "suggestion": "옥황사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿.",
+        "suggestion": "玉皇殿"
+      }
+    ],
+    "van-hoa__ho-chi-minh__chua-xa-loi": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺) trong tiếng Nhật; các bài khác dịch là 玉皇寺.",
+        "suggestion": "玉皇寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物館) trong tiếng Nhật; nên dịch là 南部女性博物館.",
+        "suggestion": "南部女性博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót tên tiếng Việt có dấu (Ngọc Hoàng) trong tiếng Hàn; các bài khác dịch là 옥황사.",
+        "suggestion": "옥황사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ 박물관",
+        "severity": "LOW",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) trong tiếng Hàn; các bài khác dịch là 남부 여성 박물관.",
+        "suggestion": "남부 여성 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin có dấu tiếng Việt (Ngọc Hoàng) với chữ Hán (寺); các bài khác dịch là 玉皇殿.",
+        "suggestion": "玉皇殿"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
+        "target_text": "Phụ nữ Nam Bộ博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm từ tiếng Việt có dấu (Phụ nữ Nam Bộ) với chữ Hán (博物馆); các bài khác dịch là 南部妇女博物馆.",
+        "suggestion": "南部妇女博物馆"
+      }
+    ],
+    "van-hoa__ho-chi-minh__den-tuong-niem-liet-si-ben-duoc": [
+      {
+        "locale": "ko",
+        "field": "headings[14], blocks[21]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "떠이닌 성당",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_error",
+        "reason": "Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '떠이닌 성당' (nhà thờ Công giáo).",
+        "suggestion": "떠이닌 성좌"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[13], blocks[20]",
+        "vi_text": "Chùa Thiền Lâm (Chùa Gò Kén)",
+        "target_text": "禅林寺（高棉丘寺）",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'Gò Kén' thành '高棉' (Khmer/Cao Miên).",
+        "suggestion": "禅林寺（鹅肯寺）"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "được khởi công năm 1993 và khánh thành năm 1995",
+        "target_text": "a été inauguré en 1993 et achevé en 1995",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'khởi công năm 1993' thành 'inauguré en 1993' (khánh thành năm 1993), gây mâu thuẫn với 'achevé en 1995'.",
+        "suggestion": "a été mis en chantier en 1993 et inauguré en 1995"
+      }
+    ],
+    "van-hoa__ho-chi-minh__dinh-doc-lap": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ゴックホアン寺（玉皇殿）"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Thành phố Hồ Chí Minh",
+        "target_text": "Thành phố Hồ Chí Minh博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm tiếng Việt có dấu với chữ Hán (CJK) và không dịch 'Thành phố'.",
+        "suggestion": "ホーチミン市博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Bến Thành",
+        "target_text": "벤탄坊",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lẫn chữ Hán (坊) vào giữa câu tiếng Hàn.",
+        "suggestion": "벤탄동"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "응옥호앙 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Thành phố Hồ Chí Minh",
+        "target_text": "Thành phố Hồ Chí Minh 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm tiếng Việt có dấu với chữ Hangul và không dịch 'Thành phố'.",
+        "suggestion": "호찌민시 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "玉皇寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Bảo tàng Thành phố Hồ Chí Minh",
+        "target_text": "Thành phố Hồ Chí Minh博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn cụm tiếng Việt có dấu với chữ Hán và không dịch 'Thành phố'.",
+        "suggestion": "胡志明市博物馆"
+      }
+    ],
+    "van-hoa__ho-chi-minh__khu-di-tich-lich-su-dia-dao-cu-chi": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Tưởng niệm Liệt sĩ Bến Dược",
+        "target_text": "Tưởng niệm Liệt sĩ Bến Dược祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ベンドゥオック烈士記念祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Tưởng niệm Liệt sĩ Bến Dược",
+        "target_text": "Tưởng niệm Liệt sĩ Bến Dược 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "벤즈억 전몰자 추모 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Đền Tưởng niệm Liệt sĩ Bến Dược",
+        "target_text": "Tưởng niệm Liệt sĩ Bến Dược庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "槟药烈士纪念祠"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[13], blocks[20]",
+        "vi_text": "Chùa Thiền Lâm (Chùa Gò Kén)",
+        "target_text": "禅林寺（高棉丘寺）",
+        "severity": "HIGH",
+        "error_type": "proper_name",
+        "reason": "Dịch sai địa danh 'Gò Kén' thành '高棉丘' (đồi Cao Miên/Khmer).",
+        "suggestion": "禅林寺（Gò Kén寺）"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "Di tích quốc gia đặc biệt",
+        "target_text": "nationales Sondendenkmal",
+        "severity": "LOW",
+        "error_type": "grammar_typo",
+        "reason": "Lỗi chính tả tiếng Đức ('Sondendenkmal' thay vì 'Sonderdenkmal').",
+        "suggestion": "nationales Sonderdenkmal"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "làm bánh tráng tại Bến Dược",
+        "target_text": "hacer panqueques de arroz en Ben Duoc",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'bánh tráng' (rice paper) thành 'panqueques de arroz' (bánh kếp/bánh xèo).",
+        "suggestion": "hacer papel de arroz en Ben Duoc"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "và hình dung cuộc sống",
+        "target_text": "y imaginar la vida",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai ngữ pháp tiếng Tây Ban Nha: trước từ bắt đầu bằng 'i-', liên từ 'y' phải đổi thành 'e'.",
+        "suggestion": "e imaginar la vida"
+      }
+    ],
+    "van-hoa__ho-chi-minh__lang-ong-ba-chieu": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "target_text": "Lịch sử Thành phố Hồ Chí Minh博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ホーチミン市歴史博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ヴィンギエム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ゴックホアン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[10]",
+        "vi_text": "được bao quanh bởi tường đá ong.",
+        "target_text": "石灰岩の壁に囲まれています。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai vật liệu 'đá ong' (laterite) thành '石灰岩' (đá vôi).",
+        "suggestion": "ラテライトの壁に囲まれています。"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "target_text": "Lịch sử Thành phố Hồ Chí Minh 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "호찌민시 역사 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "빈응이엠 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "응옥호앙 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[14]",
+        "vi_text": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "target_text": "Lịch sử Thành phố Hồ Chí Minh博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "胡志明市历史博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Vĩnh Nghiêm",
+        "target_text": "Vĩnh Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "永严寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Ngọc Hoàng",
+        "target_text": "Ngọc Hoàng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "玉皇寺"
+      }
+    ],
+    "van-hoa__ho-chi-minh__mieu-ba-thien-hau-hoi-quan-tue-thanh": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Giác Lâm",
+        "target_text": "Giác Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ザックラム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Pháp Hoa",
+        "target_text": "Pháp Hoa寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ファップホア寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Giác Lâm",
+        "target_text": "Giác Lâm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "작럼 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Pháp Hoa",
+        "target_text": "Pháp Hoa 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "팝호아 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Giác Lâm",
+        "target_text": "Giác Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "觉林寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Pháp Hoa",
+        "target_text": "Pháp Hoa寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "法华寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10], blocks[17]",
+        "vi_text": "Bảo tàng Thành phố Hồ Chí Minh",
+        "target_text": "Musée de la Ville de Hô Chi Minh-Ville",
+        "severity": "LOW",
+        "error_type": "grammar_typo",
+        "reason": "Lặp từ 'Ville' (de la Ville de Hô Chi Minh-Ville).",
+        "suggestion": "Musée de Hô Chi Minh-Ville"
+      },
+      {
+        "locale": "es",
+        "field": "title, h1, blocks[5]",
+        "vi_text": "Hội quán Tuệ Thành",
+        "target_text": "Casa de Reuniones Hui Thanh",
+        "severity": "HIGH",
+        "error_type": "proper_name",
+        "reason": "Sai tên riêng 'Tuệ Thành' thành 'Hui Thanh' (không đúng cả âm Việt lẫn bính âm Trung Quốc).",
+        "suggestion": "Casa de Reuniones Tue Thanh"
+      }
+    ],
+    "van-hoa__ho-chi-minh__nam-thien-nhat-tru": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Diệu Pháp",
+        "target_text": "Diệu Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (CJK).",
+        "suggestion": "ジエウファップ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Diệu Pháp",
+        "target_text": "Diệu Pháp 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hangul.",
+        "suggestion": "지우팝 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Thủ Đức",
+        "target_text": "투득 프엉",
+        "severity": "LOW",
+        "error_type": "untranslated_word",
+        "reason": "Sót đơn vị hành chính 'phường' phiên âm sang Hangul ('프엉') thay vì dịch nghĩa ('동').",
+        "suggestion": "투득동"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "Đây là điểm dừng chân phù hợp",
+        "target_text": "적합한 들러리입니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'điểm dừng chân' thành '들러리' (phù dâu/kẻ làm nền) do nhầm lẫn từ vựng với '들르다' (ghé qua).",
+        "suggestion": "적합한 방문지입니다."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[15]",
+        "vi_text": "Chùa Diệu Pháp",
+        "target_text": "Diệu Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "妙法寺"
+      }
+    ]
+  }
+}

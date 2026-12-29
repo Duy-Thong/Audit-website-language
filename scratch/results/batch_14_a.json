@@ -1,0 +1,476 @@
+{
+  "batch": 14,
+  "part": "a",
+  "articles": {
+    "van-hoa__hai-phong__chua-nhan-trai": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[20]",
+        "vi_text": "Chùa Vĩnh Đình",
+        "target_text": "Vĩnh Đình寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Vĩnh Đình) với chữ Hán (寺).",
+        "suggestion": "ヴィン・ディン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "tại Xã Kiến Hưng, TP. Hải Phòng",
+        "target_text": "하이퐁시 끼엔흥社",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (社) vào giữa câu tiếng Hàn.",
+        "suggestion": "하이퐁시 끼엔흥사"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại thôn Nhân Trai, xã Kiến Hưng, thành phố Hải Phòng.",
+        "target_text": "하이퐁시 끼엔흥社 년짜이 마을에 위치해 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (社) vào giữa câu tiếng Hàn.",
+        "suggestion": "하이퐁시 끼엔흥사 년짜이 마을에 위치해 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[20]",
+        "vi_text": "Chùa Vĩnh Đình",
+        "target_text": "Vĩnh Đình 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Vĩnh Đình) với Hangul (사찰).",
+        "suggestion": "빈딘 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[20]",
+        "vi_text": "Chùa Vĩnh Đình",
+        "target_text": "Vĩnh Đình寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Vĩnh Đình) với chữ Hán (寺).",
+        "suggestion": "永亭寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[14], blocks[26]",
+        "vi_text": "Chùa Hang",
+        "target_text": "hang寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin viết thường (hang) với chữ Hán (寺).",
+        "suggestion": "洞寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[12]",
+        "vi_text": "Trong hệ thống tượng pháp của chùa có tòa Cửu Long cùng nhiều pho tượng Phật.",
+        "target_text": "Dans le système de statues de la pagode, il y a la tour Cửu Long ainsi que de nombreuses statues de Bouddha.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tòa Cửu Long\" (tượng/bệ Cửu Long Phật đản sinh) thành \"tour Cửu Long\" (tháp Cửu Long).",
+        "suggestion": "il y a le groupe statuaire Cửu Long (des Neuf Dragons)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "Không gian kiến trúc gắn kết với hệ thống thờ tự và những di vật được lưu giữ qua thời gian.",
+        "target_text": "Der architektonische Raum ist mit dem Kultursystem und den im Laufe der Zeit erhaltenen Relikten verbunden.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch nhầm \"hệ thống thờ tự\" thành \"Kultursystem\" (hệ thống văn hóa) thay vì hệ thống thờ cúng.",
+        "suggestion": "mit dem Kultsystem"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[12]",
+        "vi_text": "Trong hệ thống tượng pháp của chùa có tòa Cửu Long cùng nhiều pho tượng Phật.",
+        "target_text": "Im Statuensystem der Pagode gibt es den Cửu Long-Turm sowie viele Buddha-Statuen.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tòa Cửu Long\" thành \"Cửu Long-Turm\" (tháp Cửu Long).",
+        "suggestion": "die Cửu-Long-Skulpturengruppe"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[12]",
+        "vi_text": "Trong hệ thống tượng pháp của chùa có tòa Cửu Long cùng nhiều pho tượng Phật.",
+        "target_text": "En el sistema de estatuas de la pagoda hay un edificio Cuu Long junto con muchas estatuas de Buda.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tòa Cửu Long\" (tượng/bệ thờ) thành \"edificio Cuu Long\" (tòa nhà).",
+        "suggestion": "hay un conjunto escultórico Cuu Long"
+      }
+    ],
+    "van-hoa__hai-phong__chua-pho-chieu": [
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "Chính điện được thiết kế theo kiểu chữ Công với năm gian tiền đường, ba gian ống muống và ba gian hậu cung.",
+        "target_text": "The main hall is designed in the shape of the character Công, with five front halls, three tube houses, and three rear",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc chùa \"ba gian ống muống\" thành \"three tube houses\" (ba nhà ống).",
+        "suggestion": "with five front bays, three connecting corridor bays (ống muống), and three rear sanctuary bays."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[6]",
+        "vi_text": "Từ Tam Giáo đường đến địa chỉ đỏ kháng chiến",
+        "target_text": "三教堂から抵抗戦争の赤い地址へ",
+        "severity": "MEDIUM",
+        "error_type": "unnatural_loanword",
+        "reason": "Dùng từ tiếng Trung \"地址\" (địa chỉ) không tự nhiên trong tiếng Nhật.",
+        "suggestion": "三教堂から抗戦の革命史跡へ"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Chùa Dư Hàng / Đình Hàng Kênh / Chùa Nam Hải",
+        "target_text": "Dư Hàng寺 / Hàng Kênh亭 / Nam Hải寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (寺, 亭).",
+        "suggestion": "ズーハン寺 / ハンケン亭 / ナムハイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại phường Lê Chân, thành phố Hải Phòng.",
+        "target_text": "하이퐁시 레쩐坊에 위치해 있다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa câu tiếng Hàn.",
+        "suggestion": "하이퐁시 레쩐구에 위치해 있다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "ba gian ống muống và ba gian hậu cung.",
+        "target_text": "통무옹 3칸, 후궁 3칸으로 이루어져 있다.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Phiên âm sai lệch và không dịch nghĩa \"ống muống\" thành \"통무옹\" (không có nghĩa trong tiếng Hàn).",
+        "suggestion": "연결 회랑 3칸, 후궁 3칸으로 이루어져 있다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "khuôn viên còn có một công trình mô phỏng Chùa Một Cột giữa hồ sen",
+        "target_text": "경내에는 연못 가운데 일주문을 모방한 구조물이 있으며",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"Chùa Một Cột\" (일주사) thành \"일주문\" (cổng Nhất Trụ Môn ở chùa Hàn Quốc).",
+        "suggestion": "연못 가운데 일주사(한 기둥 사원)를 모방한 구조물이 있으며"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Chùa Dư Hàng / Đình Hàng Kênh / Chùa Nam Hải",
+        "target_text": "Dư Hàng 사찰 / Hàng Kênh 정자 / Nam Hải 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với Hangul.",
+        "suggestion": "즈항 사원 / 항껜 정자 / 남하이 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "nổi bật trên mái là một nậm rượu lớn cùng năm bầu rượu nhỏ ở mỗi bên đầu hồi",
+        "target_text": "屋顶上突出的是一个大酒壶，两侧山墙各有一个小酒壶",
+        "severity": "HIGH",
+        "error_type": "number_mismatch",
+        "reason": "Sai số lượng: bản Việt ghi \"năm bầu rượu nhỏ\" (5 bầu), bản Trung dịch thành \"一个小酒壶\" (1 bầu).",
+        "suggestion": "两侧山墙各有五个小酒壶"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Chùa Dư Hàng / Đình Hàng Kênh / Chùa Nam Hải",
+        "target_text": "Dư Hàng寺 / Hàng Kênh古亭 / Nam Hải寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán.",
+        "suggestion": "余杭寺 / 行渠古亭 / 南海寺"
+      }
+    ],
+    "van-hoa__hai-phong__chua-vinh-dinh": [
+      {
+        "locale": "en",
+        "field": "blocks[12]",
+        "vi_text": "những pho tượng Phật và tượng thờ như A Di Đà, Hộ Pháp, Đức Ông",
+        "target_text": "Buddha statues and worship statues such as Amitabha, Dharma Protectors, and the Earth God",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"Đức Ông\" (vị thánh bảo hộ chùa/Cấp Cô Độc) thành \"Earth God\" (Thổ Địa).",
+        "suggestion": "Amitabha, Dharma Protectors, and Duc Ong (Anathapindika)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[18]",
+        "vi_text": "Chùa Nhân Trai",
+        "target_text": "Nhân Trai寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Nhân Trai) với chữ Hán (寺).",
+        "suggestion": "ニャンチャイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[18]",
+        "vi_text": "Chùa Nhân Trai",
+        "target_text": "Nhân Trai 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Nhân Trai) với Hangul (사찰).",
+        "suggestion": "년짜이 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[18]",
+        "vi_text": "Chùa Nhân Trai",
+        "target_text": "Nhân Trai寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Nhân Trai) với chữ Hán (寺).",
+        "suggestion": "仁斋寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[14], blocks[24]",
+        "vi_text": "Chùa Hang",
+        "target_text": "hang寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin viết thường (hang) với chữ Hán (寺).",
+        "suggestion": "洞寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "gồm 5 gian tiền đường và 3 gian Phật điện.",
+        "target_text": "comprenant 5 travées de tiền đường et 3 travées de Phật điện.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt \"tiền đường\", \"Phật điện\" trong câu tiếng Pháp (lặp lại ở blocks[12]).",
+        "suggestion": "comprenant 5 travées de salle antérieure et 3 travées de sanctuaire de Bouddha."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "gồm 5 gian tiền đường và 3 gian Phật điện.",
+        "target_text": "und umfasst 5 Joche der Tiền Đường und 3 Joche des Phật Điện.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt \"Tiền Đường\", \"Phật Điện\" trong câu tiếng Đức (lặp lại ở blocks[12]).",
+        "suggestion": "und umfasst 5 Joche der Vorhalle und 3 Joche der Buddha-Halle."
+      }
+    ],
+    "van-hoa__hai-phong__den-ba-de": [
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Tháp Tường Long",
+        "target_text": "Tường Long塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Tường Long) với chữ Hán (塔).",
+        "suggestion": "トゥオンロン塔"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "thuộc phường Đồ Sơn, thành phố Hải Phòng.",
+        "target_text": "하이퐁시 도선坊에 속한 독산 기슭에 자리하고 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán (坊) vào giữa câu tiếng Hàn.",
+        "suggestion": "하이퐁시 도선동에 속한 독산 기슭에 자리하고 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Tháp Tường Long",
+        "target_text": "Tường Long 탑",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Tường Long) với Hangul (탑).",
+        "suggestion": "뚜옹롱 탑"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[18]",
+        "vi_text": "Tháp Tường Long",
+        "target_text": "Tường Long塔",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Tường Long) với chữ Hán (塔).",
+        "suggestion": "祥龙塔"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "Hàng Tổng biết chuyện và bắt gia đình nộp phạt.",
+        "target_text": "le Hàng Tổng apprit l'affaire et obligea sa famille à payer une amende.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót danh từ chung tiếng Việt \"Hàng Tổng\" (chức dịch/làng tổng) không dịch nghĩa.",
+        "suggestion": "les notables du village apprirent l'affaire"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[11]",
+        "vi_text": "Trước sân là hình ảnh con thuyền chở tượng Bồ Tát",
+        "target_text": "Devant la cour se trouve l'image d'un bateau transportant une statue de Bouddha",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tượng Bồ Tát\" thành \"statue de Bouddha\" (tượng Phật).",
+        "suggestion": "une statue de Bodhisattva"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Hàng Tổng biết chuyện và bắt gia đình nộp phạt.",
+        "target_text": "erfuhr der Hàng Tổng davon und zwang ihre Familie, eine Strafe zu zahlen.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót danh từ chung tiếng Việt \"Hàng Tổng\" không dịch nghĩa.",
+        "suggestion": "erfuhren die Dorfältesten davon"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "Trước sân là hình ảnh con thuyền chở tượng Bồ Tát",
+        "target_text": "Vor dem Hof steht das Bild eines Bootes, das eine Buddha-Statue trägt",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tượng Bồ Tát\" thành \"Buddha-Statue\" (tượng Phật).",
+        "suggestion": "eine Bodhisattva-Statue trägt"
+      }
+    ],
+    "van-hoa__hai-phong__den-chua-mo": [
+      {
+        "locale": "en",
+        "field": "headings[3], blocks[6], blocks[7]",
+        "vi_text": "tiếng mõ gọi người / sử dụng tiếng mõ làm hiệu lệnh",
+        "target_text": "Historical Legend of the Drum Calling People / used the sound of the drum",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"tiếng mõ\" (wooden fish / wooden clapper) thành \"drum\" (cái trống).",
+        "suggestion": "the Wooden Clapper Calling People / the sound of the wooden clapper"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "2 gian hậu cung hình chuôi vồ.",
+        "target_text": "そして瓢箪型の2間の後宮から成っています。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"hình chuôi vồ\" (kiểu kiến trúc chuôi vồ) thành \"瓢箪型\" (hình quả bầu).",
+        "suggestion": "そして木槌の柄型の2間の後宮から成っています。"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8..9], blocks[15..16]",
+        "vi_text": "Chùa Vĩnh Đình / Chùa Nhân Trai",
+        "target_text": "Vĩnh Đình寺 / Nhân Trai寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (寺).",
+        "suggestion": "ヴィン・ディン寺 / ニャンチャイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "2 gian hậu cung hình chuôi vồ.",
+        "target_text": "그리고 초롱 모양의 2칸 후궁으로 구성되어 있습니다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"hình chuôi vồ\" thành \"초롱 모양\" (hình chiếc đèn lồng).",
+        "suggestion": "그리고 망치 자루 모양의 2칸 후궁으로 구성되어 있습니다."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..9], blocks[15..16]",
+        "vi_text": "Chùa Vĩnh Đình / Chùa Nhân Trai",
+        "target_text": "Vĩnh Đình 사찰 / Nhân Trai 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với Hangul.",
+        "suggestion": "빈딘 사원 / 년짜이 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[14], blocks[21]",
+        "vi_text": "Chùa Dư Hàng",
+        "target_text": "즈하당 사원",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_typo",
+        "reason": "Phiên âm sai tên chùa \"Dư Hàng\" thành \"즈하당\" (thừa âm \"다\").",
+        "suggestion": "즈항 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "description, headings[2], blocks[4,5,8,9,10,11,12]",
+        "vi_text": "Đền Chùa Mõ / Đền Mõ / Chùa Mõ",
+        "target_text": "Mõ庙寺 / Mõ庙 / Mõ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Mõ) với chữ Hán (庙寺) trong khi title và h1 dùng \"莫寺\".",
+        "suggestion": "莫庙寺 / 莫庙 / 莫寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "tọa lạc tại xã Nghi Dương, thành phố Hải Phòng.",
+        "target_text": "位于海防市宜阳县社。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Thêm chữ \"县\" (huyện) không có trong bản Việt (xã Nghi Dương).",
+        "suggestion": "位于海防市宜阳社。"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "2 gian hậu cung hình chuôi vồ.",
+        "target_text": "和2间呈鱼尾形的后宫。",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"hình chuôi vồ\" thành \"鱼尾形\" (hình đuôi cá).",
+        "suggestion": "和2间呈木槌柄形的后宫。"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..9], blocks[15..16]",
+        "vi_text": "Chùa Vĩnh Đình / Chùa Nhân Trai",
+        "target_text": "Vĩnh Đình寺 / Nhân Trai寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (寺).",
+        "suggestion": "永亭寺 / 仁斋寺"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[11]",
+        "vi_text": "gồm 5 gian tiền đường, 5 gian đại bái và 2 gian hậu cung hình chuôi vồ.",
+        "target_text": "comprenant 5 travées de tiền đường, 5 travées de đại bái et 2 travées de hậu cung en forme de manche de poêle.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt (tiền đường, đại bái, hậu cung) và dịch \"chuôi vồ\" thành \"manche de poêle\" (cán chảo).",
+        "suggestion": "comprenant 5 travées de salle antérieure, 5 de grande salle et 2 de sanctuaire arrière en forme de manche de maillet."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "gồm 5 gian tiền đường, 5 gian đại bái và 2 gian hậu cung hình chuôi vồ.",
+        "target_text": "und 5 Joche Tiền đường, 5 Joche Đại bái und 2 Joche Hậu cung in Form eines Pfannenstiels umfasst.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ tiếng Việt (Tiền đường, Đại bái, Hậu cung) và dịch \"chuôi vồ\" thành \"Pfannenstiel\" (cán chảo).",
+        "suggestion": "und 5 Joche der Vorhalle, 5 Joche der Haupthalle und 2 Joche des hinteren Heiligtums in Hammerstielform umfasst."
+      }
+    ]
+  }
+}

@@ -1,90 +1,1194 @@
 {
   "batch": 12,
   "articles": {
-    "van-hoa__ha-noi__lang-cuu": [],
-    "van-hoa__ha-noi__lang-dong-ngac": [],
+    "van-hoa__ha-noi__lang-cuu": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' (tên nghề thủ công, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh.",
+        "suggestion": "Chuyên Mỹ Mother-of-Pearl Inlay Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "チュエン・ミー螺鈿細工村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trong tiêu đề tiếng Hàn.",
+        "suggestion": "추옌미 자개 공예 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm từ tiếng Việt 'khảm trai' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "专美螺钿镶嵌村"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[6]",
+        "vi_text": "một lớp cư dân có điều kiện kinh tế khá giả",
+        "target_text": "une classe de habitants relativement aisés",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Lỗi ngữ pháp tiếng Pháp: 'habitants' bắt đầu bằng 'h' câm nên phải lược âm thành 'd'habitants', không dùng 'de habitants'.",
+        "suggestion": "une classe d'habitants relativement aisés"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "hệ thống biệt thự, nhà ở và từ đường",
+        "target_text": "su sistema de villas, casas y casas comunales",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'từ đường' (nhà thờ họ/gia tộc) bị dịch nhầm thành 'casas comunales' (đình làng), gây trùng lặp và nhầm lẫn với 'đình làng' ở câu sau.",
+        "suggestion": "su sistema de villas, casas y templos ancestrales"
+      }
+    ],
+    "van-hoa__ha-noi__lang-dong-ngac": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場' (đã có nghĩa là Quảng trường Ba Đình).",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Làng Đông Ngạc (còn gọi là làng Kẻ Vẽ)",
+        "target_text": "东鄂村（又称计画村）",
+        "severity": "MEDIUM",
+        "error_type": "proper_noun_mistranslation",
+        "reason": "Tên Nôm cổ 'Kẻ Vẽ' bị dịch nhầm theo âm/nghĩa Hán-Việt thành '计画村' (làng Kế hoạch), trong khi 'Kẻ' là tiếng Việt cổ chỉ làng/xóm.",
+        "suggestion": "东鄂村（又称画村）"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
     "van-hoa__ha-noi__lang-gom-bat-trang": [],
-    "van-hoa__ha-noi__lang-kham-trai-chuyen-my": [],
-    "van-hoa__ha-noi__lang-lua-van-phuc": [],
-    "van-hoa__ha-noi__lang-roi-nuoc-dao-thuc": [],
-    "van-hoa__ha-noi__lang-uoc-le": [],
-    "van-hoa__ha-noi__nha-tho-lon-ha-noi": [],
-    "van-hoa__ha-noi__nha-tu-hoa-lo": [],
-    "van-hoa__ha-noi__qt-ba-dinh-phu-chu-tich-lang-bac": [],
+    "van-hoa__ha-noi__lang-kham-trai-chuyen-my": [
+      {
+        "locale": "en",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' (silk, không phải tên riêng) bị sót nguyên văn trong tên tiếng Anh.",
+        "suggestion": "Van Phuc Silk Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "ヴァンフック絹織物村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trong tiêu đề tiếng Hàn.",
+        "suggestion": "반푹 비단 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'lụa' bị sót nguyên văn trước tên địa danh và chữ Hán '村'.",
+        "suggestion": "万福丝绸村"
+      }
+    ],
+    "van-hoa__ha-noi__lang-lua-van-phuc": [
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Pháp.",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trong cụm tiếng Đức.",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
+    "van-hoa__ha-noi__lang-roi-nuoc-dao-thuc": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán/Nhật (祠).",
+        "suggestion": "白馬殿"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường) trước 'バーディン広場'.",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hangul (사당).",
+        "suggestion": "백마사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[13]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙).",
+        "suggestion": "白马祠"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[5], blocks[6]",
+        "vi_text": "biểu diễn trên thủy đình dựng giữa hồ",
+        "target_text": "représenté sur un thủy đình érigé au milieu d'un étang",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'thủy đình' giữa câu tiếng Pháp không giải thích.",
+        "suggestion": "représenté sur un pavillon sur l'eau (thủy đình) érigé au milieu d'un étang"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[5], blocks[6]",
+        "vi_text": "biểu diễn trên thủy đình dựng giữa hồ",
+        "target_text": "auf einem in der Mitte eines Teiches errichteten thủy đình aufgeführt",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'thủy đình' giữa câu tiếng Đức không giải thích.",
+        "suggestion": "auf einem in der Mitte eines Teiches errichteten Wasserpavillon (thủy đình) aufgeführt"
+      },
+      {
+        "locale": "de",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5], blocks[6]",
+        "vi_text": "biểu diễn trên thủy đình dựng giữa hồ",
+        "target_text": "se representa en un thủy đình construido en medio del lago",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'thủy đình' giữa câu tiếng Tây Ban Nha không giải thích.",
+        "suggestion": "se representa en un pabellón sobre el agua (thủy đình) construido en medio del lago"
+      }
+    ],
+    "van-hoa__ha-noi__lang-uoc-le": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'lụa' (viết thường) trong cụm tiếng Anh.",
+        "suggestion": "Van Phuc Silk Village"
+      },
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'khảm trai' trong cụm tiếng Anh.",
+        "suggestion": "Chuyen My Mother-of-Pearl Inlay Village"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'lụa' và trộn chữ Latin có dấu tiếng Việt với Kanji (村).",
+        "suggestion": "ヴァンフック絹村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'khảm trai' và trộn chữ Latin có dấu tiếng Việt với Kanji (村).",
+        "suggestion": "チュエンミー螺鈿細工村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Làng Cựu",
+        "target_text": "Cựu村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Cựu) với Kanji (村).",
+        "suggestion": "クウ村"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'lụa' và trộn chữ Latin có dấu tiếng Việt với Hangul (마을).",
+        "suggestion": "반푹 비단 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'khảm trai' và trộn chữ Latin có dấu tiếng Việt với Hangul (마을).",
+        "suggestion": "쭈옌미 나전칠기 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Làng Cựu",
+        "target_text": "Cựu 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Cựu) với Hangul (마을).",
+        "suggestion": "끄우 마을"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Làng lụa Vạn Phúc",
+        "target_text": "lụa Vạn Phúc村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'lụa' và trộn chữ Latin có dấu tiếng Việt với chữ Hán (村).",
+        "suggestion": "万福丝绸村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Làng khảm trai Chuyên Mỹ",
+        "target_text": "khảm trai Chuyên Mỹ村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ 'khảm trai' và trộn chữ Latin có dấu tiếng Việt với chữ Hán (村).",
+        "suggestion": "专美螺钿村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Làng Cựu",
+        "target_text": "Cựu村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Cựu) với chữ Hán (村).",
+        "suggestion": "旧村"
+      },
+      {
+        "locale": "fr",
+        "field": "description, blocks[4], blocks[6], blocks[7]",
+        "vi_text": "nghề làm giò chả truyền thống",
+        "target_text": "métier traditionnel de fabrication de pâté impérial et de saucisse",
+        "severity": "MEDIUM",
+        "error_type": "cultural_mistranslation",
+        "reason": "Trong tiếng Pháp 'pâté impérial' là nem rán/chả giò, không phải giò lụa (pâté vietnamien / mortadelle vietnamienne).",
+        "suggestion": "métier traditionnel de fabrication de pâté vietnamien (giò chả)"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "cư dân vùng châu thổ sông Hồng",
+        "target_text": "Bewohner des Red-River-Deltas",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để nguyên tên tiếng Anh 'Red-River-Deltas' trong văn bản tiếng Đức.",
+        "suggestion": "Bewohner des Deltas des Roten Flusses"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5]",
+        "vi_text": "hệ thống đường làng, đình, chùa, nhà thờ họ",
+        "target_text": "el sistema de caminos de la aldea, el đình, la pagoda, las casas de culto familiar",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'đình' giữa câu tiếng Tây Ban Nha không giải thích.",
+        "suggestion": "el sistema de caminos de la aldea, la casa comunal (đình), la pagoda, las casas de culto familiar"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[6]",
+        "vi_text": "cư dân vùng châu thổ sông Hồng",
+        "target_text": "habitantes de la región del delta del río Hồng",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Để sót từ 'Hồng' trong 'río Hồng' thay vì dịch 'río Rojo'.",
+        "suggestion": "habitantes de la región del delta del río Rojo"
+      }
+    ],
+    "van-hoa__ha-noi__nha-tho-lon-ha-noi": [
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với Kanji (寺).",
+        "suggestion": "クアンスー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Kanji (祠).",
+        "suggestion": "白馬殿"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với Hangul (사찰).",
+        "suggestion": "꽌스 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Hangul (사당).",
+        "suggestion": "백마사"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺).",
+        "suggestion": "馆使寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[11]",
+        "vi_text": "Đền Bạch Mã",
+        "target_text": "Bạch Mã庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙).",
+        "suggestion": "白马祠"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
+    "van-hoa__ha-noi__nha-tu-hoa-lo": [
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với Kanji (寺).",
+        "suggestion": "クアンスー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Đền Kim Liên",
+        "target_text": "Kim Liên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Kim Liên) với Kanji (祠).",
+        "suggestion": "キムリエン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với Hangul (사찰).",
+        "suggestion": "꽌스 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Đền Kim Liên",
+        "target_text": "Kim Liên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Kim Liên) với Hangul (사당).",
+        "suggestion": "낌리엔 사당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[10]",
+        "vi_text": "Chùa Quán Sứ",
+        "target_text": "Quán Sứ寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Sứ) với chữ Hán (寺).",
+        "suggestion": "馆使寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[12]",
+        "vi_text": "Đền Kim Liên",
+        "target_text": "Kim Liên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Kim Liên) với chữ Hán (庙).",
+        "suggestion": "金莲祠"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      }
+    ],
+    "van-hoa__ha-noi__qt-ba-dinh-phu-chu-tich-lang-bac": [
+      {
+        "locale": "ja",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT バーディン広場 - 主席府 - ホー・チ・ミン廟",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "バーディン広場 - 主席府 - ホー・チ・ミン廟"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với Kanji (祠).",
+        "suggestion": "クアンタイン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với Hangul (사당).",
+        "suggestion": "꽌타인 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Đền Quán Thánh",
+        "target_text": "Quán Thánh庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (庙).",
+        "suggestion": "真武观"
+      },
+      {
+        "locale": "fr",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[9]",
+        "vi_text": "Lăng được khởi công ngày 2/9/1973 và khánh thành ngày 29/8/1975.",
+        "target_text": "Le Mausolée a été inauguré le 2 septembre 1973 et achevé le 29 août 1975.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'khởi công' (bắt đầu xây dựng) thành 'inauguré' (khánh thành) làm sai lịch sử công trình.",
+        "suggestion": "Les travaux du Mausolée ont commencé le 2 septembre 1973 et il a été inauguré le 29 août 1975."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[13]",
+        "vi_text": "Công trình được khởi công năm 1901 và hoàn thành năm 1906",
+        "target_text": "L'ouvrage a été inauguré en 1901 et achevé en 1906",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'khởi công' (bắt đầu xây dựng) thành 'inauguré' (khánh thành) gây mâu thuẫn thời gian.",
+        "suggestion": "La construction de l'ouvrage a débuté en 1901 et s'est achevée en 1906"
+      },
+      {
+        "locale": "de",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "QT Ba Đình - Phủ Chủ Tịch - Lăng Bác",
+        "target_text": "QT Ba Đình - Präsidentenpalast - Mausoleum des Onkels Hô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường).",
+        "suggestion": "Ba-Đình-Platz - Präsidentenpalast - Mausoleum des Onkels Hô"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4], blocks[8]",
+        "vi_text": "khai sinh nước Việt Nam Dân chủ Cộng hòa",
+        "target_text": "dando origen al Estado de Vietnam Democrático y Republicano",
+        "severity": "MEDIUM",
+        "error_type": "historical_term",
+        "reason": "Dịch tên quốc hiệu 'Việt Nam Dân chủ Cộng hòa' thành 'Estado de Vietnam Democrático y Republicano' không chuẩn.",
+        "suggestion": "dando origen a la República Democrática de Vietnam"
+      }
+    ],
     "van-hoa__ha-noi__thanh-co-son-tay": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Anh 'cổ Đường Lâm Village'.",
+        "suggestion": "Đổi thành 'Đường Lâm Ancient Village'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại và ghép trực tiếp với hậu tố tiếng Nhật '村'.",
+        "suggestion": "Đổi thành 'ドゥオンラム古村' hoặc 'Đường Lâm古村'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm 마을",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại nguyên dạng trong cụm tiếng Hàn.",
+        "suggestion": "Đổi thành '드엉럼 고대 마을' hoặc 'Đường Lâm 고대 마을'."
+      },
       {
         "locale": "ko",
         "field": "blocks[4]",
-        "vi_text": "Thành cổ Sơn Tây là một trong số ít thành lũy quân sự thời Nguyễn còn bảo tồn tương đối nguyên vẹn ở Việt Nam, tọa lạc t",
-        "target_text": "선떠이 고성은 베트남에서 비교적 원형이 잘 보존된 응우옌 왕조 시대의 몇 안 되는 군사 요새 중 하나로, 하노이시 선떠이坊에 위치해 있습니다. 이 건축물은 민망 황제 치세인 1822년에 건설되었으며, 탕롱 왕도 서쪽",
+        "vi_text": "phường Sơn Tây, thành phố Hà Nội",
+        "target_text": "하노이시 선떠이坊에 위치해 있습니다.",
         "severity": "MEDIUM",
         "error_type": "mixed_script",
-        "reason": "Lan chu Han 坊 trong tieng Han (선떠이坊).",
-        "suggestion": "Doi 선떠이坊 thanh 선떠이동 hoac 선떠이방."
+        "reason": "Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "Thay '선떠이坊' bằng '선떠이방' hoặc '선떠이동'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[13]",
+        "vi_text": "Làng cổ Đường Lâm",
+        "target_text": "cổ Đường Lâm村",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Từ tiếng Việt 'cổ' bị sót lại và ghép với chữ Hán '村'.",
+        "suggestion": "Đổi thành '唐林古村'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Đình Thổ Tang",
+        "target_text": "土江亭",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang).",
+        "suggestion": "Đổi thành '土唐亭' hoặc 'Thổ Tang亭'."
       }
     ],
     "van-hoa__ha-noi__van-mieu-quoc-tu-giam": [
       {
         "locale": "ko",
         "field": "blocks[4]",
-        "vi_text": "Văn Miếu – Quốc Tử Giám là quần thể di tích lịch sử, văn hóa và giáo dục tiêu biểu của Việt Nam, tọa lạc tại phường Văn ",
-        "target_text": "반미에우-꾸옥뜨지암은 베트남을 대표하는 역사, 문화, 교육 유적으로, 하노이시 반미에우-꾸옥뜨지암坊에 위치해 있습니다. 문묘는 1070년 리타인똥 왕 치하에서 공자와 유교 현인들을 모시기 위해 건립되었습니다. 107",
+        "vi_text": "phường Văn Miếu – Quốc Tử Giám, thành phố Hà Nội",
+        "target_text": "하노이시 반미에우-꾸옥뜨지암坊에 위치해 있습니다.",
         "severity": "MEDIUM",
         "error_type": "mixed_script",
-        "reason": "Lan chu Han 坊 trong tieng Han (반미에우-꾸옥뜨지암坊).",
-        "suggestion": "Doi 坊 thanh 동 (반미에우-꾸옥뜨지암동)."
+        "reason": "Trộn ký tự Hán tự '坊' trực tiếp vào giữa câu tiếng Hàn (Hangul).",
+        "suggestion": "Thay '반미에우-꾸옥뜨지암坊' bằng '반미에우-꾸옥뜨지암방' hoặc '반미에우-꾸옥뜨지암동'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "quần thể di tích lịch sử, văn hóa và giáo dục",
+        "target_text": "ist ein ensemble historischer, kultureller und bildungsbezogener Denkmäler",
+        "severity": "LOW",
+        "error_type": "grammar_orthography",
+        "reason": "Danh từ 'Ensemble' trong tiếng Đức không viết hoa chữ cái đầu.",
+        "suggestion": "Viết hoa thành 'Ensemble'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[6]",
+        "vi_text": "vừa có giá trị lịch sử, vừa phản ánh tư tưởng trọng dụng nhân tài",
+        "target_text": "und haben sowohl historischen Wert als auch die Wertschätzung von Talenten ... wider.",
+        "severity": "HIGH",
+        "error_type": "grammar_omission",
+        "reason": "Thiếu động từ 'spiegeln' đi cùng tiền tố tách 'wider' ('spiegeln ... wider'), khiến câu sai ngữ pháp và mất nghĩa 'phản ánh'.",
+        "suggestion": "Sửa thành '...als auch spiegeln sie die Wertschätzung von Talenten ... wider.'"
       }
     ],
-    "van-hoa__ha-tinh__chua-am-dien-quang-tu": [],
+    "van-hoa__ha-tinh__chua-am-dien-quang-tu": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV)",
+        "target_text": "多くの歴史資料によると、寺は世紀初頭頃に建てられました...",
+        "severity": "HIGH",
+        "error_type": "omission",
+        "reason": "Bị sót số thế kỷ '15' trong cụm '世紀初頭頃に' (chỉ ghi 'đầu thế kỷ').",
+        "suggestion": "Bổ sung số 15 thành '15世紀初頭頃に'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[5], blocks[6], blocks[7], blocks[8], blocks[11]",
+        "vi_text": "Hoàng hậu Bạch Ngọc",
+        "target_text": "白玉石皇后",
+        "severity": "HIGH",
+        "error_type": "wrong_person_name",
+        "reason": "Dịch sai danh xưng 'Hoàng hậu Bạch Ngọc' thành '白玉石皇后' (thêm chữ '石' - đá).",
+        "suggestion": "Đổi thành '白玉皇后'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[10]",
+        "vi_text": "với khoảng 60 cột gỗ mít",
+        "target_text": "약 60개의 미티 나무 기둥",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Chuyển âm từ tiếng Việt 'mít' thành '미티' không có nghĩa trong tiếng Hàn.",
+        "suggestion": "Dịch thành '잭프루트 나무 기둥' hoặc '바라밀 나무 기둥'."
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "Chùa Am, tên chữ Diên Quang Tự... (thế kỷ XV)",
+        "target_text": "据多种史料记载，该寺建于大约世纪初……",
+        "severity": "HIGH",
+        "error_type": "omission",
+        "reason": "Bị sót số thế kỷ '15' trong cụm '大约世纪初'.",
+        "suggestion": "Bổ sung số 15 thành '大约15世纪初'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[14], blocks[22]",
+        "vi_text": "Chùa Hang",
+        "target_text": "香寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch nhầm 'Chùa Hang' thành '香寺' (Chùa Hương).",
+        "suggestion": "Đổi thành '洞寺' hoặc '岩寺'."
+      }
+    ],
     "van-hoa__ha-tinh__chua-cam-son": [
       {
         "locale": "ja",
-        "field": "title",
-        "vi_text": "Chùa Cảm Sơn - Hà Tĩnh | Deep Culture",
-        "target_text": "感応寺 - ハティン省 | Deep Culture",
+        "field": "title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]",
+        "vi_text": "Chùa Cảm Sơn / núi Nài (Cảm Sơn)",
+        "target_text": "感応寺 / ナイ山（感応山）",
         "severity": "HIGH",
-        "error_type": "proper_noun_error",
-        "reason": "Dich sai ten Chua Cam Son thanh 感応寺 (Cam Ung Tu) xuyen suot bai tieng Nhat.",
-        "suggestion": "Doi 感応寺 thanh 感山寺 (hoac カムソン寺) va 感応山 thanh 感山 trong toan bai."
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên 'Cảm Sơn' (感山) thành '感応' (Cảm Ứng).",
+        "suggestion": "Đổi '感応寺', '感応山' thành '感山寺', '感山'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]",
+        "vi_text": "Chùa Cảm Sơn",
+        "target_text": "참선사",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Phiên âm sai tên 'Cảm Sơn' thành '참선사' ('Cảm' phải là '감', không phải '참').",
+        "suggestion": "Đổi thành '감선사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[16]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "MEDIUM",
+        "error_type": "wrong_proper_name",
+        "reason": "Phiên âm sai 'Phổ Độ' thành '포득사' (nhầm âm 'Độ' thành 'Đức').",
+        "suggestion": "Đổi thành '포도사'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[17]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'Chùa' thành '사오' (sao) trong '사오 찌에우선'.",
+        "suggestion": "Đổi thành '찌에우선 사찰'."
       }
     ],
-    "van-hoa__ha-tinh__chua-con-son": [],
-    "van-hoa__ha-tinh__chua-da-thach-dong-tu": [],
-    "van-hoa__ha-tinh__chua-dai-hung": [],
+    "van-hoa__ha-tinh__chua-con-son": [
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Ngôi chùa cổ gần 600 năm tuổi dưới chân núi Thiên Nhẫn",
+        "target_text": "ティエンニャン山の麓にある樹齢600年の古寺で",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dùng từ '樹齢600年' (tuổi thọ của cây) để chỉ tuổi của ngôi chùa.",
+        "suggestion": "Đổi thành '約600年の歴史を持つ古寺で'."
+      },
+      {
+        "locale": "de",
+        "field": "description",
+        "vi_text": "gắn liền với Danh nhân văn hóa Nguyễn Trãi",
+        "target_text": "die mit dem Kulturgröße Nguyễn Trãi",
+        "severity": "MEDIUM",
+        "error_type": "grammar",
+        "reason": "Sai giống mạo từ tiếng Đức: 'Kulturgröße' là giống cái (die), ở cách Dativ phải dùng 'der', không phải 'dem'.",
+        "suggestion": "Sửa 'mit dem Kulturgröße' thành 'mit der Kulturgröße'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[5], blocks[11]",
+        "vi_text": "vùng trung du",
+        "target_text": "de la región del midland",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Sót từ tiếng Anh 'midland' trong câu tiếng Tây Ban Nha.",
+        "suggestion": "Đổi thành 'de la región de tierras medias' hoặc 'de la región montañosa media'."
+      }
+    ],
+    "van-hoa__ha-tinh__chua-da-thach-dong-tu": [
+      {
+        "locale": "ko",
+        "field": "title, h1, headings, blocks",
+        "vi_text": "Chùa Đá (Thạch Động Tự)",
+        "target_text": "석굴사 (석동사)",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai \"Chùa Đá\" (Đá = stone/돌) thành \"석굴사\" (Chùa Hang/Động đá), gây nhầm lẫn với Chùa Hang.",
+        "suggestion": "석사 (석동사)"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "làm nền đặt bàn thờ Phật.",
+        "target_text": "qui aurait servi de base pour le autel du Bouddha.",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai ngữ pháp tiếng Pháp: danh từ \"autel\" bắt đầu bằng nguyên âm nên phải dùng lược âm \"l'autel\", không dùng \"le autel\".",
+        "suggestion": "pour l'autel du Bouddha"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[18]",
+        "vi_text": "Chùa Đại Hùng",
+        "target_text": "Đại Hùng寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (\"Đại Hùng\") với chữ Hán (\"寺\"), không nhất quán với \"大雄寺\".",
+        "suggestion": "大雄寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[18]",
+        "vi_text": "Chùa Đại Hùng",
+        "target_text": "Đại Hùng寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (\"Đại Hùng\") với chữ Hán (\"寺\"), không nhất quán với \"大雄寺\".",
+        "suggestion": "大雄寺"
+      }
+    ],
+    "van-hoa__ha-tinh__chua-dai-hung": [
+      {
+        "locale": "ja",
+        "field": "blocks[8], blocks[9]",
+        "vi_text": "Thủy tổ Kinh Dương Vương",
+        "target_text": "水祖京陽王",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai từ Hán-Việt \"Thủy tổ\" (始祖 - tổ tiên đầu tiên) thành \"水祖\" (Thủy = nước).",
+        "suggestion": "始祖京陽王"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8], blocks[9]",
+        "vi_text": "Thủy tổ Kinh Dương Vương",
+        "target_text": "수조 경양왕",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai từ Hán-Việt \"Thủy tổ\" (始祖 - tổ tiên đầu tiên) thành \"수조\" (水祖 = tổ nước); tiếng Hàn đúng là \"시조\".",
+        "suggestion": "시조 경양왕"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[8], blocks[9]",
+        "vi_text": "Thủy tổ Kinh Dương Vương",
+        "target_text": "Temple of Thủy tổ Kinh Dương Vương",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ chung tiếng Việt \"Thủy tổ\" chưa dịch trong câu tiếng Anh.",
+        "suggestion": "Founding Ancestor Kinh Dương Vương"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[17]",
+        "vi_text": "Chùa Đá (Thạch Động Tự)",
+        "target_text": "Đá寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (\"Đá\") với chữ Hán (\"寺\"), không nhất quán với \"石寺（石洞寺）\".",
+        "suggestion": "石寺（石洞寺）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[17]",
+        "vi_text": "Chùa Đá (Thạch Động Tự)",
+        "target_text": "Đá寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt (\"Đá\") với chữ Hán (\"寺\"), không nhất quán với \"石寺（石洞寺）\".",
+        "suggestion": "石寺（石洞寺）"
+      }
+    ],
     "van-hoa__ha-tinh__chua-giai-lam": [
       {
         "locale": "ko",
-        "field": "description",
-        "vi_text": "Chùa Giai Lam (Giai Lam Tự) nằm tại tổ dân phố Bình Tiến, phường Hà Huy Tập, tỉnh Hà Tĩnh. Theo tư liệu lịch sử địa phươ",
-        "target_text": "자이람 사원(자이람사)은 하띤성 하후이떱坊 빈띠엔 주거구역에 위치해 있다. 지역 역사 자료에 따르면, 사원은 처음에 께넘 지역에 세워져 넘 사원이라는 이름으로도 불렸다. 1857년(정유년,...",
+        "field": "description, blocks[5]",
+        "vi_text": "phường Hà Huy Tập",
+        "target_text": "하후이떱坊",
         "severity": "MEDIUM",
         "error_type": "mixed_script",
-        "reason": "Lan chu Han 坊 trong tieng Han (하후이떱坊, cung xuat hien o blocks[5]).",
-        "suggestion": "Doi 하후이떱坊 thanh 하후이떱동 (hoac 하후이떱방)."
+        "reason": "Trộn chữ Hán (\"坊\") vào giữa câu tiếng Hàn (\"하후이떱坊\").",
+        "suggestion": "하후이떱 방"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[19]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Sai tên chùa: \"Phổ Độ\" (普度) bị dịch thành \"포득사\" (Phổ Đức tự), đúng phải là \"포도사\".",
+        "suggestion": "포도사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12], blocks[20]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Sai từ loại: \"Chùa\" bị dịch nhầm thành \"사오\", đúng phải là \"찌에우선 사찰\" hoặc \"조산사\".",
+        "suggestion": "찌에우선 사찰"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "“Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi”",
+        "target_text": "« Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi »",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để nguyên cả câu thơ tiếng Việt trong bản tiếng Pháp mà không dịch nghĩa.",
+        "suggestion": "« Pagode Giai, vent frais, lune claire / Quiconque s'y rend se sent apaisé »"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "“Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi”",
+        "target_text": "„Chùa Giai gió mát trăng thanh / Ai đi đến đó, thấy mình thảnh thơi“",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Để nguyên cả câu thơ tiếng Việt trong bản tiếng Đức mà không dịch nghĩa.",
+        "suggestion": "„Giai-Pagode, kühler Wind, klarer Mond / Wer dorthin geht, fühlt sich unbeschwert“"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..9], blocks[15..17]",
+        "vi_text": "Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang",
+        "target_text": "Cảm Sơn寺, Thanh Quang寺, Kim Quang寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "感山寺、清光寺、金光寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..9], blocks[15..17]",
+        "vi_text": "Chùa Cảm Sơn, Chùa Thanh Quang, Chùa Kim Quang",
+        "target_text": "Cảm Sơn寺, Thanh Quang寺, Kim Quang寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "感山寺、清光寺、金光寺"
       }
     ],
     "van-hoa__ha-tinh__chua-hang": [
       {
         "locale": "zh",
-        "field": "title",
-        "vi_text": "Chùa Hang - Hà Tĩnh | Deep Culture",
-        "target_text": "香寺 - 河静 | Deep Culture",
+        "field": "title, h1, headings, blocks",
+        "vi_text": "Chùa Hang",
+        "target_text": "香寺",
         "severity": "HIGH",
-        "error_type": "proper_noun_error",
-        "reason": "Dich sai ten Chua Hang thanh 香寺 (Chua Huong) xuyen suot bai tieng Trung.",
-        "suggestion": "Doi 香寺 thanh 洞寺 hoac 杭寺 (Chua Hang) trong toan bai."
+        "error_type": "mistranslation",
+        "reason": "Dịch sai hoàn toàn tên chùa: \"Chùa Hang\" (Hang = động đá) bị dịch thành \"香寺\" (Chùa Hương), gây nhầm lẫn.",
+        "suggestion": "洞寺"
       },
       {
         "locale": "zh",
-        "field": "blocks[10]",
-        "vi_text": " mở ra không gian khoáng đạt, trong lành. Chính cảnh quan này khiến Chùa Hang được ví như “Đà Lạt thu nhỏ” giữa Hà Tĩnh.",
-        "target_text": "河静香寺最独特之处在于建筑与自然的融合。三宝殿恰好置于天然岩洞之中，前方展开绿色山谷与松林。上山之路沿山腰蜿蜒，越往高处，空间越显开阔清新。正因这一景观，香寺被誉为河静版的“小达拉”。",
-        "severity": "MEDIUM",
-        "error_type": "proper_noun_error",
-        "reason": "Dich sai dia danh Da Lat thanh 达拉 (Dalat phai la 大叻).",
-        "suggestion": "Doi 小达拉 thanh 小大叻."
+        "field": "blocks[11]",
+        "vi_text": "lễ hội khai hạ đầu xuân",
+        "target_text": "下田节",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thuật ngữ văn hóa: \"lễ hội khai hạ\" bị dịch nhầm thành \"下田节\" (lễ hội xuống đồng).",
+        "suggestion": "开贺节"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..8], blocks[15..16]",
+        "vi_text": "Chùa Đá (Thạch Động Tự), Chùa Đại Hùng",
+        "target_text": "Đá寺, Đại Hùng寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "石寺（石洞寺）、大雄寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..8], blocks[15..16]",
+        "vi_text": "Chùa Đá (Thạch Động Tự), Chùa Đại Hùng",
+        "target_text": "Đá寺, Đại Hùng寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "石寺（石洞寺）、大雄寺"
       }
     ],
-    "van-hoa__ha-tinh__chua-kim-lien": []
+    "van-hoa__ha-tinh__chua-kim-lien": [
+      {
+        "locale": "fr",
+        "field": "blocks[12]",
+        "vi_text": "Pháp đàn hướng về thân quyến...",
+        "target_text": "Le pháp đàn était dédié aux proches...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ tiếng Việt \"pháp đàn\" chưa dịch trong câu tiếng Pháp.",
+        "suggestion": "L'autel de prière était dédié aux proches..."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[12]",
+        "vi_text": "Pháp đàn hướng về thân quyến...",
+        "target_text": "Das Pháp đàn richtete sich an Verwandte...",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Sót danh từ tiếng Việt \"Pháp đàn\" chưa dịch trong câu tiếng Đức.",
+        "suggestion": "Der Gebetsaltar richtete sich an Verwandte..."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[21]",
+        "vi_text": "Chùa Phổ Độ",
+        "target_text": "포득사",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Sai tên chùa: \"Phổ Độ\" (普度) bị dịch thành \"포득사\" (Phổ Đức tự), đúng phải là \"포도사\".",
+        "suggestion": "포도사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12], blocks[22]",
+        "vi_text": "Chùa Triệu Sơn",
+        "target_text": "사오 찌에우선",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Sai từ loại: \"Chùa\" bị dịch nhầm thành \"사오\", đúng phải là \"찌에우선 사찰\" hoặc \"조산사\".",
+        "suggestion": "찌에우선 사찰"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8..9], blocks[18..19]",
+        "vi_text": "Chùa Đại Hùng, Chùa Đá (Thạch Động Tự)",
+        "target_text": "Đại Hùng寺, Đá寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "大雄寺、石寺（石洞寺）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..9], blocks[18..19]",
+        "vi_text": "Chùa Đại Hùng, Chùa Đá (Thạch Động Tự)",
+        "target_text": "Đại Hùng寺, Đá寺",
+        "severity": "LOW",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán (\"寺\").",
+        "suggestion": "大雄寺、石寺（石洞寺）"
+      }
+    ]
   }
 }
