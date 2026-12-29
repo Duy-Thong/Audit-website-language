@@ -1068,11 +1068,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--run-id",
-        default="latest",
-        help=(
-            "Tên subfolder đợt chạy (mặc định `latest`: dùng lại subfolder lần đầu chạy, chưa có thì tạo mới theo giờ VN `ollama_YYYYMMDD_HHMMSS`). "
-            "Truyền `new` để tạo subfolder mới."
-        ),
+        default="new",
+        help="Tên subfolder đợt chạy (mặc định `new`: tạo mới 1 subfolder theo giờ VN `ollama_YYYYMMDD_HHMMSS` để không ghi đè đợt cũ).",
     )
     parser.add_argument(
         "--scope",
@@ -1082,8 +1079,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--push-every",
         type=int,
-        default=5,
-        help="Tự động commit & push lên GitHub sau mỗi N mục mới (mặc định: 5; 0 = chỉ push 1 lần lúc xong).",
+        default=0,
+        help="Mặc định `0`: chạy xong toàn bộ mới commit & push 1 lần cho đợt chạy đó (hoặc đặt >0 nếu muốn push định kỳ).",
     )
     parser.add_argument(
         "--no-push",
