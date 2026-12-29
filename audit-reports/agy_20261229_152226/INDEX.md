@@ -50,3 +50,10 @@
 - **Chưa dịch thân bài (>= 5 đoạn hoặc >= 50%):** `72` bài
 - **Sót `h1` / `title` / `description`:** `78` bài
 - **Sót 1–4 đoạn nội dung:** `51` bài
+
+---
+
+## Giai đoạn 3b: Review Ngữ Nghĩa Bài Viết (Đợt 1a (40/667 bài): `40/667` bài)
+
+- **Danh mục chi tiết:** [articles_semantic_index.md](articles_semantic_index.md)
+- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `30` bài (`89` lỗi: `34` HIGH, `44` MEDIUM, `11` LOW)
