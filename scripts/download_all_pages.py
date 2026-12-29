@@ -45,7 +45,7 @@ def fetch_one(locale: str, route: str) -> tuple[str, str, int, int]:
 
     for attempt in range(4):
         try:
-            resp = _http.request("GET", url, timeout=25.0, retries=False)
+            resp = _http.request("GET", url, timeout=25.0, retries=urllib3.Retry(total=2, redirect=5))
             status = resp.status
             body = resp.data
             if status == 200:
