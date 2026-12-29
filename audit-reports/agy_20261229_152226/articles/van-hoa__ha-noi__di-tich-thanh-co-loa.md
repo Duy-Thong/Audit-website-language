@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟠 HIGH | 4 | 1 | 3 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟠 HIGH | 4 | 1 | 3 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟠 HIGH | 5 | 1 | 3 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -35,3 +35,4 @@
 | `ko` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã 사당 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với Hangul (사당). | 백마사 |
 | `zh` | 🟡 MEDIUM | `headings[6], blocks[13]` | Đền Quán Thánh | Quán Thánh庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Quán Thánh) với chữ Hán (庙). | 真武观 |
 | `zh` | 🟡 MEDIUM | `headings[7], blocks[14]` | Đền Bạch Mã | Bạch Mã庙 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Bạch Mã) với chữ Hán (庙). | 白马祠 |
+| `ko` | 🔵 LOW | `title` | Di tích Thành Cổ Loa - Hà Nội \| Deep Culture | 꼴로아 성 유적 - 하노이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

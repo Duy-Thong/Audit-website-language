@@ -9,9 +9,9 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 4 | 0 | 3 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/lang-uoc-le | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/lang-uoc-le | 🔵 LOW | 1 | 0 | 0 | 1 |
@@ -21,6 +21,7 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
+| `en` | 🟡 MEDIUM | `blocks[12]` | Làng Cựu | Cựu Village | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Cựu' \| Thực tế='Cựu Village' \| Chuẩn H1='Lang Cuu Village' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `en` | 🟡 MEDIUM | `headings[4], blocks[10]` | Làng lụa Vạn Phúc | lụa Vạn Phúc Village | `untranslated_term` | Sót từ tiếng Việt 'lụa' (viết thường) trong cụm tiếng Anh. | Van Phuc Silk Village |
 | `en` | 🟡 MEDIUM | `headings[5], blocks[11]` | Làng khảm trai Chuyên Mỹ | khảm trai Chuyên Mỹ Village | `untranslated_term` | Sót từ tiếng Việt 'khảm trai' trong cụm tiếng Anh. | Chuyen My Mother-of-Pearl Inlay Village |
 | `es` | 🟡 MEDIUM | `blocks[5]` | hệ thống đường làng, đình, chùa, nhà thờ họ | el sistema de caminos de la aldea, el đình, la pagoda, las casas de culto familiar | `untranslated_term` | Sót từ tiếng Việt 'đình' giữa câu tiếng Tây Ban Nha không giải thích. | el sistema de caminos de la aldea, la casa comunal (đình), la pagoda, las casas de culto familiar |
@@ -36,3 +37,4 @@
 | `zh` | 🟡 MEDIUM | `headings[6], blocks[12]` | Làng Cựu | Cựu村 | `mixed_script` | Trộn chữ Latin có dấu tiếng Việt (Cựu) với chữ Hán (村). | 旧村 |
 | `de` | 🔵 LOW | `blocks[6]` | cư dân vùng châu thổ sông Hồng | Bewohner des Red-River-Deltas | `untranslated_term` | Để nguyên tên tiếng Anh 'Red-River-Deltas' trong văn bản tiếng Đức. | Bewohner des Deltas des Roten Flusses |
 | `es` | 🔵 LOW | `blocks[6]` | cư dân vùng châu thổ sông Hồng | habitantes de la región del delta del río Hồng | `untranslated_term` | Để sót từ 'Hồng' trong 'río Hồng' thay vì dịch 'río Rojo'. | habitantes de la región del delta del río Rojo |
+| `ko` | 🔵 LOW | `title` | Làng Ước Lễ - Hà Nội \| Deep Culture | 억레 마을 - 하노이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
