@@ -1,0 +1,86 @@
+{
+  "total_tasks": 5400,
+  "status_counts": {
+    "200": 5385,
+    "308": 10,
+    "307": 5
+  },
+  "errors_count": 15,
+  "errors": [
+    {
+      "locale": "ko",
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "status": 308
+    },
+    {
+      "locale": "ko",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "status": 307
+    },
+    {
+      "locale": "ko",
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "status": 308
+    },
+    {
+      "locale": "zh",
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "status": 308
+    },
+    {
+      "locale": "zh",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "status": 307
+    },
+    {
+      "locale": "zh",
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "status": 308
+    },
+    {
+      "locale": "fr",
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "status": 308
+    },
+    {
+      "locale": "fr",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "status": 307
+    },
+    {
+      "locale": "fr",
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "status": 308
+    },
+    {
+      "locale": "de",
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "status": 308
+    },
+    {
+      "locale": "de",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "status": 307
+    },
+    {
+      "locale": "de",
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "status": 308
+    },
+    {
+      "locale": "es",
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "status": 308
+    },
+    {
+      "locale": "es",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "status": 307
+    },
+    {
+      "locale": "es",
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "status": 308
+    }
+  ]
+}
