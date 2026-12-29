@@ -31,54 +31,23 @@ python3 scripts/audit_languages.py
 | 6 | `audit_languages.py` | Đối chiếu từ điển i18n (`vi` vs `<locale>`), kiểm tra metadata (`<html lang>`, `<title>`, `<meta description>`), phát hiện text tiếng Việt bị sót trên cả trang chức năng lẫn `/van-hoa/*`, và xuất báo cáo Markdown chi tiết kèm URL thực tế. | `data/i18n/*.json`, `data/pages/`, `data/routes.json`, `data/hardcoded_js_strings.json`, `data/download_manifest.json` | `reports/summary.md` và 8 file `reports/<locale>.md` |
 | 7 | `colab_llm_audit_articles.py` | Chạy trên Google Colab (GPU) kết hợp Ollama Local LLM để audit sâu chất lượng bản dịch từng bài viết (`vi` vs 7 ngôn ngữ): tự chọn model theo VRAM (`qwen2.5:32b` / `14b` / `7b`), xử lý lệch số block bằng `segments` có overlap, **tự động commit & push thẳng lên GitHub** vào subfolder theo thời gian chạy. | `data/articles/by-slug/*.json` (tự động `git sparse-checkout` từ GitHub) | `audit-reports/ollama_YYYYMMDD_HHMMSS/<slug>.md` và `INDEX.md` |
 | 8 | `colab_llm_audit_articles_gemini.py` | Chạy trên Google Colab (CPU thường) dùng Gemini API (`gemini-3.5-flash-lite` → auto fallback `gemini-3.1-flash-lite`), gom cả 7 ngôn ngữ vào 1 request/bài, giới hạn 12 RPM + backoff, **tự động commit & push thẳng lên GitHub** vào subfolder theo thời gian chạy. | `data/articles/by-slug/*.json` (tự động `git sparse-checkout` từ GitHub) | `audit-reports/gemini_YYYYMMDD_HHMMSS/<slug>.md` và `INDEX.md` |
+| 9 | `colab_audit_gemini.ipynb` | **Notebook Colab 1-click (Form UI)** cho bản Gemini API — chỉ điền token vào Form (hoặc Colab Secrets) rồi bấm **Run all**, không cần gõ lệnh. | Tự tải `colab_llm_audit_articles_gemini.py` từ GitHub | `audit-reports/gemini_YYYYMMDD_HHMMSS/` trên GitHub |
+| 10 | `colab_audit_ollama.ipynb` | **Notebook Colab 1-click (Form UI)** cho bản Ollama GPU — chọn model trên Form, bấm **Run all**, không cần gõ lệnh. | Tự tải `colab_llm_audit_articles.py` từ GitHub | `audit-reports/ollama_YYYYMMDD_HHMMSS/` trên GitHub |
 
 ---
 
-## Chạy Audit sâu trên Google Colab & Push thẳng lên GitHub (không dùng Drive)
+## Chạy Audit sâu trên Google Colab (1-Click, không cần gõ lệnh, không dùng Drive)
 
-Cả hai script Colab (`colab_llm_audit_articles.py` và `colab_llm_audit_articles_gemini.py`) đều chỉ dùng **GitHub** (`GITHUB_TOKEN` hoặc `--github-token`), lưu kết quả vào thư mục riêng `audit-reports/` với **subfolder theo thời gian chạy (giờ VN UTC+7)**:
+Mở trực tiếp notebook trên Colab bằng nút bên dưới, điền token vào Form (hoặc lưu trong **Colab Secrets**) rồi bấm **Runtime → Run all** (`Ctrl + F9`):
+
+- **Bản Gemini API (CPU thường, khuyên dùng):**
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Duy-Thong/Audit-website-language/blob/main/scripts/colab_audit_gemini.ipynb)
+- **Bản Ollama Local LLM (GPU T4 / L4 / A100):**
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Duy-Thong/Audit-website-language/blob/main/scripts/colab_audit_ollama.ipynb)
+
+Kết quả tự động commit & push lên GitHub vào thư mục riêng `audit-reports/` với **subfolder theo thời gian chạy (giờ VN UTC+7)**:
 - Gemini: `audit-reports/gemini_YYYYMMDD_HHMMSS/`
 - Ollama: `audit-reports/ollama_YYYYMMDD_HHMMSS/`
 
-Mỗi lần chạy mặc định tạo 1 subfolder mới theo timestamp hiện tại; nếu bị tạm dừng giữa chừng (hết quota / ngắt Colab), chạy lại với `--run-id latest` (hoặc `--run-id <tên_folder>`) để **resume tiếp đúng subfolder đó trực tiếp từ GitHub**.
-
-### Cách 1: Dùng Gemini API (CPU thường, khuyên dùng) — `colab_llm_audit_articles_gemini.py`
-
-```bash
-# 1. Cài thư viện
-!pip -q install -U google-genai
-
-# 2. Đặt API key & GitHub token (khuyên dùng Colab Secrets)
-import os
-os.environ["GEMINI_API_KEY"] = "YOUR_GEMINI_API_KEY"
-os.environ["GITHUB_TOKEN"] = "YOUR_GITHUB_PAT"
-
-# 3. Chạy thử 5 bài đầu (tạo audit-reports/gemini_YYYYMMDD_HHMMSS/ và push thẳng lên GitHub)
-!python3 scripts/colab_llm_audit_articles_gemini.py --limit 5
-
-# 4. Chạy full (tự commit & push mỗi 10 bài)
-!python3 scripts/colab_llm_audit_articles_gemini.py --push-every 10
-
-# 5. Resume tiếp vào đúng subfolder gần nhất nếu bị dừng giữa chừng
-!python3 scripts/colab_llm_audit_articles_gemini.py --run-id latest --push-every 10
-```
-
-### Cách 2: Dùng Ollama Local LLM (GPU T4 / L4 / A100) — `colab_llm_audit_articles.py`
-
-```bash
-# 1. Cài & bật Ollama trong cell Colab
-!curl -fsSL https://ollama.com/install.sh | sh
-!nohup ollama serve > /tmp/ollama.log 2>&1 &
-!sleep 3
-
-# 2. Đặt GitHub token
-import os
-os.environ["GITHUB_TOKEN"] = "YOUR_GITHUB_PAT"
-
-# 3. Chạy thử 5 bài đầu (tạo audit-reports/ollama_YYYYMMDD_HHMMSS/ và push thẳng lên GitHub)
-!python3 scripts/colab_llm_audit_articles.py --limit 5
-
-# 4. Chạy full (tự commit & push mỗi 5 bài; thêm --run-id latest để resume)
-!python3 scripts/colab_llm_audit_articles.py --push-every 5
-```
+Nếu bị tạm dừng giữa chừng (hết quota / ngắt Colab), chỉ cần đổi `MODE` trên Form sang `resume_latest` rồi bấm **Run all** để chạy tiếp vào đúng subfolder gần nhất.
 
