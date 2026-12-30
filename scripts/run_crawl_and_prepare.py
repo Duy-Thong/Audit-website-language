@@ -23,8 +23,9 @@ def main() -> None:
     parser.add_argument("--all-batches", action="store_true", help="Do not pass --only-new to make_batches.py")
     args = parser.parse_args()
 
-    run_step("scripts/crawl/01_extract_i18n.py")
     run_step("scripts/crawl/02_discover_routes_and_chunks.py")
+    run_step("scripts/crawl/00_detect_locales.py")
+    run_step("scripts/crawl/01_extract_i18n.py")
     run_step("scripts/crawl/03_download_all_pages.py")
     if not args.skip_js:
         run_step("scripts/crawl/04_scan_js_hardcoded.py")

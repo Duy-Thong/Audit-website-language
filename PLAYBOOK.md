@@ -169,9 +169,9 @@ Khi website có thêm bài viết hoặc thêm ngôn ngữ mới, **không cần
    - Sau khi duyệt xong lần chạy mới, chạy `python scripts/agy/merge_all_bugs.py` để gộp tất cả `agy_*/all-bugs/` vào thư mục tổng `audit-reports/all-bugs/` cho Dev, rồi chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/all-bugs`.
 
 ### Trường hợp B — Có thêm ngôn ngữ mới (vd `th`, `id`, `ru`...)
-1. **Khai báo mã ngôn ngữ mới** vào `TARGET_LOCALES` và `LOCALE_NAMES` trong **1 file duy nhất**: [`scripts/config.py`](./scripts/config.py) (toàn bộ script `crawl/` và `agy/` đều đọc từ đây).
-2. **Tải dữ liệu ngôn ngữ mới:** Chạy `01_extract_i18n.py` → `03_download_all_pages.py` (các ngôn ngữ cũ đã cache nên chỉ tải ngôn ngữ mới) → `05_extract_articles_and_functional.py`.
-3. **Review riêng cặp `vi` ↔ ngôn ngữ mới:** Không chấm lại 7 ngôn ngữ cũ; chỉ giao AGY đối chiếu `vi` với ngôn ngữ mới trên `i18n`, `functional` và `articles`, rồi gộp vào `wave_results.json` và xuất lại `all-bugs/*.json`.
+1. **Không cần sửa code tay:** chạy `python scripts/run_crawl_and_prepare.py` (`00_detect_locales.py` tự quét JS chunk, kiểm tra ngôn ngữ mới hoạt động `HTTP 200`, tự thêm vào `scripts/config.py`, tải i18n + HTML của riêng ngôn ngữ mới và đóng sẵn `batches.json`).
+2. **Review riêng cặp `vi` ↔ ngôn ngữ mới:** Không chấm lại các ngôn ngữ cũ; chỉ giao AGY đối chiếu `vi` với các ngôn ngữ mới trên `i18n`, `functional` và `articles` (theo `crawl_and_review_status.json` và `batches.json`).
+3. **Xuất riêng đợt mới, validate & gộp:** Xuất vào `audit-reports/agy_<run_id>/all-bugs/` → `validate_all_bugs.py --dir ...` → `mark_reviewed.py` → `merge_all_bugs.py` ra `audit-reports/all-bugs/`.
 
 ---
 

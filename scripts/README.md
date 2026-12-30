@@ -34,7 +34,8 @@ python3 scripts/crawl/05_extract_articles_and_functional.py
 
 | Thứ tự | Script | Mục đích | Đầu ra chính |
 |---|---|---|---|
-| 1 | `01_extract_i18n.py` | Tải 8 trang gốc `/vi`..`/es`, parse luồng RSC lấy từ điển `LanguageProvider`. | `data/i18n/<locale>.json` (`723` keys/file) |
+| 0 | `00_detect_locales.py` | Tự quét JS chunk + kiểm tra HTTP 200, tự thêm ngôn ngữ mới vào `scripts/config.py` (không cần sửa code tay). | `scripts/config.py` (cập nhật nếu có ngôn ngữ mới) |
+| 1 | `01_extract_i18n.py` | Tải trang gốc các locale, parse luồng RSC lấy từ điển `LanguageProvider`. | `data/i18n/<locale>.json` (`723` keys/file) |
 | 2 | `02_discover_routes_and_chunks.py` | Đọc `sitemap.xml`, crawl liên kết nội bộ và tải các file JS chunk tĩnh. | `data/routes.json`, `data/chunks/*.js` |
 | 3 | `03_download_all_pages.py` | Tải toàn bộ routes × 8 locales bằng `urllib3` (có follow redirect & resume). | `data/pages/<locale>/**/*.html`, `data/download_manifest.json` |
 | 4 | `04_scan_js_hardcoded.py` | Quét chuỗi tiếng Việt hardcode trong JS chunks (decode `\xNN`/`\uNNNN`). | `data/hardcoded/js_hardcoded.json`, `data/hardcoded_js_strings.json` |
