@@ -102,12 +102,17 @@ Hãy kiểm tra và gộp kết quả đợt mới giúp tôi:
 
 ---
 
-## Phần 3: Kiểm chứng lại sau khi Dev báo đã sửa lỗi trên web / CMS
+## Phần 3: Flow kiểm chứng lại sau khi Dev báo đã sửa lỗi trên web / CMS
+
+*(Không xóa `data/` cũ — hệ thống tự tải đè bản mới nhất từ web bằng `--force`, rồi chạy `verify_fixes.py` đối chiếu trực tiếp với `audit-reports/all-bugs/` xem lỗi nào đã hết, lỗi nào còn sót.)*
+
 ```text
-Dev báo đã sửa lỗi ở <TÊN_TRANG_HOẶC_CHỨC_NĂNG> (ví dụ: sửa từ điển i18n, hoặc sửa trang `/tet-viet-2027`).
-- Nếu Dev sửa trang/bài viết: hãy xóa file HTML cache cũ của route đó trong `data/pages/` rồi chạy lại `python scripts/run_crawl_and_prepare.py`.
-- Nếu Dev chỉ sửa từ điển UI (`i18n`): chạy `python scripts/crawl/01_extract_i18n.py`.
-Sau đó kiểm tra lại xem các lỗi cũ đã hết chưa và báo lại cho tôi.
+Dev báo đã sửa lỗi trên web/CMS (ghi rõ: sửa `i18n`, hay sửa trang/bài viết `<route>` hoặc sửa toàn bộ).
+Hãy chạy flow kiểm chứng lại:
+1. Nếu Dev sửa từ điển `i18n`: chạy `python scripts/crawl/01_extract_i18n.py`.
+2. Nếu Dev sửa trang chức năng hoặc bài viết: chạy `python scripts/crawl/03_download_all_pages.py --force` (hoặc thêm `--routes <route1> <route2>` nếu chỉ sửa vài trang cụ thể) rồi chạy `python scripts/crawl/05_extract_articles_and_functional.py`.
+3. Chạy `python scripts/agy/verify_fixes.py` để đối chiếu dữ liệu mới tải với `audit-reports/all-bugs/`.
+4. Báo cáo cho tôi rõ: bao nhiêu lỗi đã FIXED, bao nhiêu lỗi vẫn STILL_OPEN (kèm ví dụ cụ thể).
 ```
 
 ---

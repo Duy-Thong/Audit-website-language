@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Download all discovered routes across all 8 locales as separate HTML files."""
 
+import argparse
 import json
 import os
 import sys
@@ -38,9 +39,9 @@ def route_to_filepath(locale: str, route: str) -> str:
     return os.path.join(PAGES_DIR, locale, f"{rel}.html")
 
 
-def fetch_one(locale: str, route: str) -> tuple[str, str, int, int]:
+def fetch_one(locale: str, route: str, force: bool = False) -> tuple[str, str, int, int]:
     out_path = route_to_filepath(locale, route)
-    if os.path.exists(out_path) and os.path.getsize(out_path) > 0:
+    if not force and os.path.exists(out_path) and os.path.getsize(out_path) > 0:
         return locale, route, 200, os.path.getsize(out_path)
 
     url = f"{BASE_URL}/{locale}{'' if route == '/' else route}"
@@ -68,13 +69,18 @@ def fetch_one(locale: str, route: str) -> tuple[str, str, int, int]:
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Download routes across all locales.")
+    parser.add_argument("--force", action="store_true", help="Re-download and overwrite existing HTML files")
+    parser.add_argument("--routes", nargs="*", help="Only download specific routes (e.g. / /tet-viet-2027)")
+    args = parser.parse_args()
+
     with open(ROUTES_PATH, "r", encoding="utf-8") as f:
         routes_data = json.load(f)
 
-    all_routes = routes_data["all_routes"]
+    all_routes = args.routes if args.routes else routes_data["all_routes"]
     tasks = [(loc, route) for loc in LOCALES for route in all_routes]
     total = len(tasks)
-    print(f"Starting download of {total} pages ({len(all_routes)} routes x {len(LOCALES)} locales), urllib3 pooling")
+    print(f"Starting download of {total} pages ({len(all_routes)} routes x {len(LOCALES)} locales, force={args.force}), urllib3 pooling")
 
     status_counts = {}
     errors = []
@@ -82,7 +88,7 @@ def main():
     t0 = time.time()
 
     with ThreadPoolExecutor(max_workers=20) as ex:
-        futs = [ex.submit(fetch_one, loc, rt) for loc, rt in tasks]
+        futs = [ex.submit(fetch_one, loc, rt, args.force) for loc, rt in tasks]
         for fut in as_completed(futs):
             loc, rt, st, sz = fut.result()
             status_counts[str(st)] = status_counts.get(str(st), 0) + 1
