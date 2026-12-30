@@ -4,11 +4,14 @@
 import json
 import os
 import re
+import sys
 import urllib.request
+from pathlib import Path
 
-BASE_URL = "https://v3-deepculture.vercel.app"
-LOCALES = ["vi", "en", "ja", "ko", "zh", "fr", "de", "es"]
-OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "i18n")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ALL_LOCALES as LOCALES, BASE_SITE_URL as BASE_URL, I18N_DIR
+
+OUT_DIR = str(I18N_DIR)
 
 
 def fetch_html(url: str) -> str:

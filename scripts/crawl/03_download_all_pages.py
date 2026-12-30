@@ -3,18 +3,21 @@
 
 import json
 import os
+import sys
 import threading
 import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 
-BASE_URL = "https://v3-deepculture.vercel.app"
-LOCALES = ["vi", "en", "ja", "ko", "zh", "fr", "de", "es"]
-ROOT_DIR = os.path.dirname(os.path.dirname(__file__))
-ROUTES_PATH = os.path.join(ROOT_DIR, "data", "routes.json")
-PAGES_DIR = os.path.join(ROOT_DIR, "data", "pages")
-MANIFEST_PATH = os.path.join(ROOT_DIR, "data", "download_manifest.json")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ALL_LOCALES as LOCALES, BASE_SITE_URL as BASE_URL, MANIFEST_PATH as _MANIFEST_PATH, PAGES_DIR as _PAGES_DIR, REPO_ROOT, ROUTES_PATH as _ROUTES_PATH
+
+ROOT_DIR = str(REPO_ROOT)
+ROUTES_PATH = str(_ROUTES_PATH)
+PAGES_DIR = str(_PAGES_DIR)
+MANIFEST_PATH = str(_MANIFEST_PATH)
 
 import urllib3
 

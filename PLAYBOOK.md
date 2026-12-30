@@ -162,20 +162,19 @@ Khi website có thêm bài viết hoặc thêm ngôn ngữ mới, **không cần
    python3 scripts/crawl/03_download_all_pages.py   # Có resume, tự bỏ qua HTML đã tải
    python3 scripts/crawl/05_extract_articles_and_functional.py
    ```
-2. **Lọc ra danh sách bài mới chưa review:** Đối chiếu tên file trong `data/articles/by-slug/*.json` với các key đã có trong `scripts/agy/wave_results.json`.
+2. **Kiểm tra bài nào đã xử lý vs bài mới chưa review:**
+   ```bash
+   python scripts/agy/sync_status.py --save
+   python scripts/agy/make_batches.py --only-new
+   ```
+   (`sync_status.py` đối chiếu `routes.json`, `data/pages/`, `data/articles/by-slug/` với `wave_results.json` để liệt kê chính xác bài đã tải/đã review/chưa review.)
 3. **Review phần mới:**
    - Chạy Phase 3a (quét lọc cứng) trên các bài mới.
    - Đưa danh sách bài mới vào batch và giao subagent AGY review (7 ngôn ngữ) theo prompt chuẩn ở Giai đoạn 3b.
 4. **Gộp & xuất lại `all-bugs/*.json`:** Gộp kết quả bài mới vào `scripts/agy/wave_results.json`, sau đó chạy lại `dedup_recommendations.py` và `export_consolidated_json.py`.
 
 ### Trường hợp B — Có thêm ngôn ngữ mới (vd `th`, `id`, `ru`...)
-1. **Khai báo mã ngôn ngữ mới** vào `LOCALES` ở 6 file:
-   - `scripts/crawl/01_extract_i18n.py`
-   - `scripts/crawl/02_discover_routes_and_chunks.py`
-   - `scripts/crawl/03_download_all_pages.py`
-   - `scripts/crawl/05_extract_articles_and_functional.py`
-   - `scripts/agy/render_articles.py` (`LOCALES` và `LOCALE_NAMES`)
-   - `scripts/agy/make_batches.py`
+1. **Khai báo mã ngôn ngữ mới** vào `TARGET_LOCALES` và `LOCALE_NAMES` trong **1 file duy nhất**: [`scripts/config.py`](./scripts/config.py) (toàn bộ script `crawl/` và `agy/` đều đọc từ đây).
 2. **Tải dữ liệu ngôn ngữ mới:** Chạy `01_extract_i18n.py` → `03_download_all_pages.py` (các ngôn ngữ cũ đã cache nên chỉ tải ngôn ngữ mới) → `05_extract_articles_and_functional.py`.
 3. **Review riêng cặp `vi` ↔ ngôn ngữ mới:** Không chấm lại 7 ngôn ngữ cũ; chỉ giao AGY đối chiếu `vi` với ngôn ngữ mới trên `i18n`, `functional` và `articles`, rồi gộp vào `wave_results.json` và xuất lại `all-bugs/*.json`.
 

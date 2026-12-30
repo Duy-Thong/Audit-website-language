@@ -2,22 +2,19 @@
 """Render Phase 3b semantic audit results into audit-reports/agy_20261229_152226/articles/*.md and update INDEX.md."""
 
 import json
+import sys
 from pathlib import Path
 
-BASE_SITE_URL = "https://v3-deepculture.vercel.app"
-OUT_DIR = Path("audit-reports/agy_20261229_152226")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import (
+    ARTICLES_BY_SLUG_DIR as DATA_DIR,
+    BASE_SITE_URL,
+    LOCALE_NAMES,
+    OUT_DIR,
+    TARGET_LOCALES as LOCALES,
+)
+
 ART_DIR = OUT_DIR / "articles"
-DATA_DIR = Path("data/articles/by-slug")
-LOCALES = ["en", "ja", "ko", "zh", "fr", "de", "es"]
-LOCALE_NAMES = {
-    "en": "English",
-    "ja": "Japanese (日本語)",
-    "ko": "Korean (한국어)",
-    "zh": "Chinese Simplified (中文)",
-    "fr": "French (Français)",
-    "de": "German (Deutsch)",
-    "es": "Spanish (Español)",
-}
 SEV_RANK = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3, "OK": 4}
 SEV_BADGE = {"CRITICAL": "🔴 CRITICAL", "HIGH": "🟠 HIGH", "MEDIUM": "🟡 MEDIUM", "LOW": "🔵 LOW", "OK": "🟢 OK"}
 

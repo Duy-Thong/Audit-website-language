@@ -3,14 +3,14 @@
 
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ARTICLES_BY_SLUG_DIR as DATA_DIR, BUGS_DIR, OUT_DIR, WAVE_FILE
 from dedup_recommendations import is_recommendation_issue, load_cutoffs
-from render_articles import OUT_DIR, SEV_RANK
-
-WAVE_FILE = Path("scripts/agy/wave_results.json")
-DATA_DIR = Path("data/articles/by-slug")
+from render_articles import SEV_RANK
 
 
 def split_md_row(line: str) -> list[str]:
@@ -69,20 +69,22 @@ def parse_detail_table_dir(folder: Path, kind: str) -> list[dict]:
             if len(cols) != 8 or cols[0] == "Locale" or set(cols[0]) <= {"-"}:
                 continue
             reason, suggestion = parse_reason_suggestion(cols[7])
-            item = {
-                "source_group" if kind == "i18n" else "page_slug": name,
-                **({"route": route} if kind == "functional" else {}),
-                "locales": parse_locales(cols[0]),
-                "severity": parse_severity(cols[1]),
-                "key" if kind == "i18n" else "field": clean_code(cols[2]),
-                "location": cols[3],
-                "vi_text": cols[4],
-                "target_text": cols[5],
-                "error_type": clean_code(cols[6]),
-                "reason": reason,
-                "suggestion": suggestion,
-            }
-            items.append(item)
+            fld_or_key = clean_code(cols[2])
+            for loc in parse_locales(cols[0]):
+                item = {
+                    "locale": loc,
+                    "field": fld_or_key,
+                    "vi_text": cols[4],
+                    "target_text": cols[5],
+                    "severity": parse_severity(cols[1]),
+                    "error_type": clean_code(cols[6]),
+                    "reason": reason,
+                    "suggestion": suggestion,
+                    "source_group" if kind == "i18n" else "page_slug": name,
+                    **({"key": fld_or_key} if kind == "i18n" else {"route": route}),
+                    "location": cols[3],
+                }
+                items.append(item)
     return items
 
 
@@ -91,9 +93,9 @@ def build_summary(items: list[dict], group_field: str) -> dict:
     by_group = Counter(it[group_field] for it in items)
     by_err = Counter(it["error_type"] for it in items)
     return {
-        "total_rows": len(items),
+        "total_issues": len(items),
         "by_severity": dict(sorted(by_sev.items(), key=lambda x: SEV_RANK.get(x[0], 9))),
-        f"by_{group_field}": dict(by_group),
+        f"by_{group_field}": dict(sorted(by_group.items())),
         "by_error_type": dict(by_err.most_common()),
     }
 
@@ -223,26 +225,60 @@ def build_articles_json() -> dict:
 
 
 def main() -> None:
+    BUGS_DIR.mkdir(parents=True, exist_ok=True)
+
     i18n_items = parse_detail_table_dir(OUT_DIR / "i18n", "i18n")
     i18n_json = {
         "summary": build_summary(i18n_items, "source_group"),
         "issues": i18n_items,
     }
-    (OUT_DIR / "i18n_issues.json").write_text(json.dumps(i18n_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (BUGS_DIR / "i18n_issues.json").write_text(json.dumps(i18n_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     func_items = parse_detail_table_dir(OUT_DIR / "functional", "functional")
     func_json = {
         "summary": build_summary(func_items, "page_slug"),
         "issues": func_items,
     }
-    (OUT_DIR / "functional_issues.json").write_text(json.dumps(func_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (BUGS_DIR / "functional_issues.json").write_text(json.dumps(func_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     articles_json = build_articles_json()
-    (OUT_DIR / "articles_issues.json").write_text(json.dumps(articles_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    sem_sum = articles_json["summary"]["semantic_main"]
+    sem_out = {
+        "summary": {
+            "articles_with_issues": sem_sum["articles_with_issues"],
+            "total_issues": sem_sum["total_issues"],
+            "by_severity": sem_sum["by_severity"],
+        },
+        "articles": articles_json["semantic_main"],
+    }
+    (BUGS_DIR / "articles_semantic_issues.json").write_text(json.dumps(sem_out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print("i18n_issues.json:", i18n_json["summary"])
-    print("functional_issues.json:", func_json["summary"])
-    print("articles_issues.json:", articles_json["summary"])
+    rec_list = articles_json["recommendation_cards"]
+    rec_sum = articles_json["summary"]["recommendation_cards"]
+    rec_out = {
+        "summary": {
+            "total_issues": len(rec_list),
+            "unique_issues": len(rec_list),
+            "by_severity": rec_sum["by_severity"],
+        },
+        "issues": rec_list,
+    }
+    (BUGS_DIR / "recommendation_cards_issues.json").write_text(json.dumps(rec_out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    hard_out = {
+        "summary": {
+            "total_articles_audited": articles_json["summary"]["total_articles_audited"],
+            **articles_json["summary"]["hard_check"],
+        },
+        **articles_json["hard_check"],
+    }
+    (BUGS_DIR / "articles_hard_check.json").write_text(json.dumps(hard_out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print("Exported unified all-bugs/*.json:")
+    print("  i18n_issues.json:", i18n_json["summary"])
+    print("  functional_issues.json:", func_json["summary"])
+    print("  articles_semantic_issues.json:", sem_out["summary"])
+    print("  recommendation_cards_issues.json:", rec_out["summary"])
 
 
 if __name__ == "__main__":

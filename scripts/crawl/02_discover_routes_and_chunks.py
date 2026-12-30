@@ -4,14 +4,18 @@
 import json
 import os
 import re
+import sys
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 
-BASE_URL = "https://v3-deepculture.vercel.app"
-ROOT_DIR = os.path.dirname(os.path.dirname(__file__))
-CHUNKS_DIR = os.path.join(ROOT_DIR, "data", "chunks")
-ROUTES_PATH = os.path.join(ROOT_DIR, "data", "routes.json")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ALL_LOCALES, BASE_SITE_URL as BASE_URL, CHUNKS_DIR as _CHUNKS_DIR, REPO_ROOT, ROUTES_PATH as _ROUTES_PATH
+
+ROOT_DIR = str(REPO_ROOT)
+CHUNKS_DIR = str(_CHUNKS_DIR)
+ROUTES_PATH = str(_ROUTES_PATH)
 
 SEED_ROUTES = [
     "/",
@@ -26,7 +30,7 @@ SEED_ROUTES = [
     "/lien-he",
 ]
 
-LOCALES = {"vi", "en", "ja", "ko", "zh", "fr", "de", "es"}
+LOCALES = set(ALL_LOCALES)
 
 
 def fetch_text(url: str) -> tuple[int, str]:

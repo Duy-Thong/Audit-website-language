@@ -5,14 +5,15 @@ import glob
 import json
 import re
 import shutil
+import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ARTICLES_BY_SLUG_DIR as DATA_DIR, WAVE_FILE
 from render_articles import LOCALE_NAMES, LOCALES, OUT_DIR, SEV_BADGE, SEV_RANK, esc, render_all
 
 MARKERS = ("ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN")
-DATA_DIR = Path("data/articles/by-slug")
-WAVE_FILE = Path("scripts/agy/wave_results.json")
 
 
 def load_cutoffs() -> tuple[dict[str, int], dict[str, int], dict[str, list[str]]]:

@@ -5,16 +5,19 @@ import html as html_lib
 import json
 import os
 import re
+import sys
+from pathlib import Path
 
-ROOT_DIR = os.path.dirname(os.path.dirname(__file__))
-BASE_URL = "https://v3-deepculture.vercel.app"
-LOCALES = ["vi", "en", "ja", "ko", "zh", "fr", "de", "es"]
-ROUTES_PATH = os.path.join(ROOT_DIR, "data", "routes.json")
-PAGES_DIR = os.path.join(ROOT_DIR, "data", "pages")
-ARTICLES_DIR = os.path.join(ROOT_DIR, "data", "articles")
-BY_LOCALE_DIR = os.path.join(ARTICLES_DIR, "by-locale")
-BY_SLUG_DIR = os.path.join(ARTICLES_DIR, "by-slug")
-FUNCTIONAL_BY_SLUG_DIR = os.path.join(ROOT_DIR, "data", "functional", "by-slug")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from config import ALL_LOCALES as LOCALES, ARTICLES_BY_SLUG_DIR, BASE_SITE_URL as BASE_URL, DATA_DIR, FUNCTIONAL_BY_SLUG_DIR as _FUNC_DIR, PAGES_DIR as _PAGES_DIR, REPO_ROOT, ROUTES_PATH as _ROUTES_PATH
+
+ROOT_DIR = str(REPO_ROOT)
+ROUTES_PATH = str(_ROUTES_PATH)
+PAGES_DIR = str(_PAGES_DIR)
+ARTICLES_DIR = str(DATA_DIR / "articles")
+BY_LOCALE_DIR = str(DATA_DIR / "articles" / "by-locale")
+BY_SLUG_DIR = str(ARTICLES_BY_SLUG_DIR)
+FUNCTIONAL_BY_SLUG_DIR = str(_FUNC_DIR)
 
 
 def route_to_filepath(locale: str, route: str) -> str:

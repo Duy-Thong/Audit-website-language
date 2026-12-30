@@ -2,7 +2,7 @@
 
 Tài liệu này hướng dẫn từng bước để người sau có thể **cào lại dữ liệu mới nhất** từ `https://v3-deepculture.vercel.app/` và chạy lại **toàn bộ quy trình audit bằng AGY** (Antigravity + subagents).
 
-> **Yêu cầu môi trường**: Python 3.10+ (thư viện chuẩn + `urllib3`). Luôn chạy lệnh từ thư mục gốc của repo.
+> **Yêu cầu môi trường**: Python 3.10+ (thư viện chuẩn + `urllib3`). Luôn chạy lệnh từ thư mục gốc của repo. Toàn bộ cấu hình ngôn ngữ (`ALL_LOCALES`, `TARGET_LOCALES`, `OUT_DIR`) nằm tập trung tại [`scripts/config.py`](./config.py).
 
 ---
 
@@ -93,9 +93,11 @@ Sau khi có `scripts/agy/wave_results.json`, chạy lần lượt để sinh bá
 
 | Script | Tác dụng |
 |---|---|
+| `sync_status.py` | Kiểm tra nhanh trang nào đã tải HTML (`data/pages/`), bài nào đã review (`wave_results.json`), bài nào mới/chưa review. |
+| `make_batches.py --only-new` | Chia batch riêng các bài viết mới chưa có trong `wave_results.json` (bỏ `--only-new` để chia toàn bộ). |
 | `render_articles.py` | Render `articles/<slug>.md`, `articles_semantic_index.md` và cập nhật `INDEX.md`. |
 | `dedup_recommendations.py` | Tách lỗi thẻ đề xuất cuối trang ra khỏi từng bài và gộp trùng theo `(locale, vi_text, target_text)`. |
-| `export_consolidated_json.py` | Gom toàn bộ lỗi vào `i18n_issues.json`, `functional_issues.json`, `articles_issues.json`. |
-| `apply_qa_v3.py` | Áp dụng bộ lọc QA sạch (loại `description` cắt `...`, sửa lệch index, tách lỗi cấu trúc, bổ sung kiểm tra cơ học CJK/Hanzi/EN) và xuất bộ `all-bugs/*.json`. |
+| `export_consolidated_json.py` | Xuất trực tiếp bộ `all-bugs/*.json` theo chuẩn thống nhất (`summary.total_issues`, `1` item = `1` `locale` đơn, 8 trường lõi). |
+| `validate_all_bugs.py` | Kiểm tra schema & chất lượng `suggestion` trên `all-bugs/*.json` (`0` rỗng, `0` NO-OP, `0` cắt `...`, `0` multi-locale). |
 
 > **Lưu ý khi xuất `hardcoded_js_issues.json`:** luôn decode `\xNN`/`\uNNNN` để lọc bỏ cấu hình `viLabel`, nhãn chọn ngôn ngữ song ngữ (`English (Tiếng Anh)`...), bảng từ điển nội bộ `{vi, en, ...}` và chuỗi so sánh logic (`===`) trước khi bàn giao cho Dev.
