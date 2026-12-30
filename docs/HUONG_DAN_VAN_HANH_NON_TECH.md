@@ -21,9 +21,11 @@ Hãy kiểm tra môi trường giúp tôi:
 
 ---
 
-## Phần 2: Các tình huống sử dụng hằng ngày (Copy-paste giao cho AGY)
+## Phần 2: Quy trình thực hiện theo từng bước (Từ Bước 1 → Bước 6)
 
-### Tình huống 1 — Kiểm tra tiến độ hiện tại (đã làm tới đâu, còn gì mới chưa)
+*(Làm đúng tuần tự từ **Bước 1** đến **Bước 6** mỗi khi web có bài viết mới hoặc ngôn ngữ mới. Hệ thống tự phát hiện ngôn ngữ mới và tự bỏ qua phần đã làm.)*
+
+### Bước 1 — Kiểm tra tiến độ hiện tại (đã làm tới đâu, còn gì mới chưa)
 ```text
 Hãy chạy `python scripts/agy/sync_status.py` và tóm tắt ngắn gọn cho tôi bằng tiếng Việt:
 - Hiện đã có bao nhiêu ngôn ngữ và bao nhiêu trang trên web?
@@ -32,16 +34,15 @@ Hãy chạy `python scripts/agy/sync_status.py` và tóm tắt ngắn gọn cho 
 
 ---
 
-### Tình huống 2 — Web vừa thêm bài viết mới hoặc thêm ngôn ngữ mới
-*(Hệ thống tự phát hiện ngôn ngữ mới, tự bỏ qua trang cũ đã tải và bài/ngôn ngữ cũ đã review — không cần sửa code. **Làm đúng tuần tự 4 bước 2A → 2B.1 → 2B.2 → 2C rồi mới sang Tình huống 3 để Merge.**)*
-
-**Bước 2A — Kéo dữ liệu mới & tạo danh sách cần làm:**
+### Bước 2 — Cào dữ liệu mới & tạo danh sách cần làm (`batches.json`)
 ```text
 Hãy chạy `python scripts/run_crawl_and_prepare.py` để tự phát hiện ngôn ngữ mới, cào dữ liệu mới, bóc tách JSON và tạo `scripts/agy/batches.json` (chỉ gồm phần mới chưa review).
 Sau đó báo cho tôi biết: có bao nhiêu ngôn ngữ mới, bao nhiêu bài mới, và Phase 1 / Phase 2 / Phase 3b còn bao nhiêu việc.
 ```
 
-**Bước 2B.1 — Chạy Phase 1 (`i18n`), Phase 2 (`functional`) và Phase 3a (`articles_hard_check`):**
+---
+
+### Bước 3 — Chạy Phase 1 (`i18n`), Phase 2 (`functional`) và Phase 3a (`articles_hard_check`)
 ```text
 Hãy tạo thư mục đợt mới `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` (hoặc dùng tiếp thư mục đợt mới đang làm dở nếu có) và thực hiện:
 1. Phase 1 (`i18n`): đọc `data/crawl_and_review_status.json`, review `vi` với các ngôn ngữ mới trong `data/i18n/*.json`, lưu vào `i18n_issues.json` trong thư mục đợt mới.
@@ -50,20 +51,22 @@ Hãy tạo thư mục đợt mới `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs
 4. Mọi item trong `i18n_issues.json` và `functional_issues.json` phải đúng chuẩn `1` item = `1` `locale` đơn, `suggestion` CHỈ chứa bản dịch thay thế trực tiếp.
 ```
 
-**Bước 2B.2 — Chạy Phase 3b (Review ngữ nghĩa bài viết theo `batches.json` — BẮT BUỘC làm xong trước khi qua 2C/Merge):**
+---
+
+### Bước 4 — Chạy Phase 3b (Review ngữ nghĩa bài viết theo `batches.json` — làm xong 100% trước khi sang Bước 5)
 ```text
 Hãy đọc `scripts/agy/HANDOFF.md` và skill `normalize-suggestions`, sau đó chạy Phase 3b cho TOÀN BỘ các batch trong `scripts/agy/batches.json`:
 1. Chia theo từng wave (~8–10 `self` subagent song song/wave), mỗi subagent đọc trực tiếp `data/articles/by-slug/<file>` và CHỈ đối chiếu `vi` với đúng các ngôn ngữ liệt kê trong `item["locales"]` (bỏ qua ngôn ngữ cũ đã review).
 2. Bỏ qua/tách riêng phần thẻ đề xuất cuối trang ("ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN") và bỏ qua `description` nếu bản `vi` bị cắt `...`.
 3. Ghi kết quả từng batch ra đĩa sau mỗi wave để không mất dữ liệu.
 4. Khi chạy xong 100% các batch: xuất `articles_semantic_issues.json` và `recommendation_cards_issues.json` (đã gộp trùng) vào đúng thư mục `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` của đợt này.
-5. Chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs` xác nhận `[PASS]` cả 4 file, rồi commit và push lên `main` để chuẩn bị cho Bước 2C.
+5. Chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs` xác nhận `[PASS]` cả 4 file, rồi commit và push lên `main` để chuẩn bị cho Bước 5.
 ```
 
-> **Lưu ý quan trọng:** Chỉ chuyển sang **Bước 2C** khi **Bước 2B.2 đã chạy xong 100% các batch** và trong `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` đã có đủ các file `i18n_issues.json`, `functional_issues.json`, `articles_hard_check.json`, `articles_semantic_issues.json`, `recommendation_cards_issues.json` (nếu có lỗi thẻ đề xuất).
+---
 
-**Bước 2C — Phản biện chéo độc lập (Chống sót lỗi & báo nhầm, lặp 2–3 vòng trước khi gộp):**
-*(Mở **Gemini Neon** hoặc **1 cuộc trò chuyện AGY mới hoàn toàn** để đảm bảo góc nhìn độc lập, không bị "tự chấm bài mình".)*
+### Bước 5 — Phản biện chéo độc lập (Lặp 2–3 vòng trước khi gộp)
+*(Chỉ thực hiện khi **Bước 4** đã xong 100%. Mở **Gemini Neon** hoặc **1 cuộc trò chuyện AGY mới hoàn toàn** để đảm bảo góc nhìn độc lập, không bị "tự chấm bài mình".)*
 
 1. **Gửi cho Gemini Neon (hoặc phiên AGY mới)** kèm link repo GitHub và tên thư mục đợt mới vừa chạy:
 ```text
@@ -81,12 +84,12 @@ Hãy kiểm chứng ngược từng dòng trong `Diem_Sai` và `Diem_Thieu` vớ
 Cập nhật lại `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/`, chạy `validate_all_bugs.py`, rồi commit và push lên `main`.
 ```
 
-> **Lặp lại Bước 2C khoảng 2–3 vòng** (gửi lại cho Gemini Neon kiểm tra sau khi AGY fix) cho đến khi QA độc lập đánh giá dữ liệu đã sạch và ổn, **rồi mới chuyển sang Tình huống 3 để gộp vào `audit-reports/all-bugs/`**.
+> **Lặp lại Bước 5 khoảng 2–3 vòng** (gửi lại cho Gemini Neon kiểm tra sau khi AGY fix) cho đến khi QA độc lập đánh giá dữ liệu đã sạch và ổn, **rồi mới sang Bước 6**.
 
 ---
 
-### Tình huống 3 — Chốt trạng thái, gộp bản tổng cho Dev & đẩy lên Git
-Sau khi vòng phản biện chéo (Bước 2C) đã xác nhận đợt mới ổn, copy-paste câu sau:
+### Bước 6 — Chốt trạng thái, gộp bản tổng cho Dev & đẩy lên Git
+Sau khi vòng phản biện chéo (Bước 5) đã xác nhận đợt mới ổn, copy-paste câu sau:
 
 ```text
 Hãy kiểm tra và gộp kết quả đợt mới giúp tôi:
@@ -99,7 +102,7 @@ Hãy kiểm tra và gộp kết quả đợt mới giúp tôi:
 
 ---
 
-### Tình huống 4 — Kiểm chứng lại sau khi Dev báo đã sửa lỗi trên web / CMS
+## Phần 3: Kiểm chứng lại sau khi Dev báo đã sửa lỗi trên web / CMS
 ```text
 Dev báo đã sửa lỗi ở <TÊN_TRANG_HOẶC_CHỨC_NĂNG> (ví dụ: sửa từ điển i18n, hoặc sửa trang `/tet-viet-2027`).
 - Nếu Dev sửa trang/bài viết: hãy xóa file HTML cache cũ của route đó trong `data/pages/` rồi chạy lại `python scripts/run_crawl_and_prepare.py`.
@@ -109,7 +112,7 @@ Sau đó kiểm tra lại xem các lỗi cũ đã hết chưa và báo lại cho
 
 ---
 
-## Phần 3: Giải thích thư mục (Để không bao giờ gửi nhầm file)
+## Phần 4: Giải thích thư mục (Để không bao giờ gửi nhầm file)
 
 | Thư mục | Ý nghĩa | Ai dùng? |
 |---|---|---|
@@ -121,5 +124,5 @@ Sau đó kiểm tra lại xem các lỗi cũ đã hết chưa và báo lại cho
 
 ---
 
-## Phần 4: Tài liệu tham khảo thêm
+## Phần 5: Tài liệu tham khảo thêm
 - [PLAYBOOK.md](./PLAYBOOK.md) — Kiến trúc chi tiết & bộ prompt gốc nếu cần dựng lại quy trình audit cho một website mới từ con số 0.
