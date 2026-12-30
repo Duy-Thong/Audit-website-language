@@ -2,6 +2,10 @@
 
 Lưu trữ toàn bộ dữ liệu trích xuất (không thao tác trình duyệt) và báo cáo kiểm thử ngôn ngữ cho **8 ngôn ngữ** (`vi`, `en`, `ja`, `ko`, `zh`, `fr`, `de`, `es`) của `https://v3-deepculture.vercel.app/`.
 
+## Bắt đầu nhanh cho người vận hành (Non-Tech — Chỉ dùng AGY)
+
+Mở hướng dẫn trọn gói tại **[`docs/HUONG_DAN_VAN_HANH_NON_TECH.md`](./docs/HUONG_DAN_VAN_HANH_NON_TECH.md)** (có sẵn câu prompt copy-paste để cài môi trường `requirements.txt`, tự nhận diện ngôn ngữ mới, cào dữ liệu, review phần mới, kiểm tra chuẩn và gộp báo cáo cho Dev — **không cần sửa code**).
+
 ## Điểm bắt đầu nhanh cho Dev (Xem lỗi cần fix)
 
 Mở thư mục **[`audit-reports/agy_20261229_152226/all-bugs/`](./audit-reports/agy_20261229_152226/all-bugs/README.md)** — chứa toàn bộ **6 file JSON** đã được làm sạch và khử trùng lặp (**5.874 đầu mục lỗi**):
