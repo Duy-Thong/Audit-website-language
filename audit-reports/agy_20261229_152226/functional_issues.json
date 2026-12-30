@@ -1,0 +1,3909 @@
+{
+  "summary": {
+    "total_rows": 210,
+    "by_severity": {
+      "CRITICAL": 129,
+      "HIGH": 81
+    },
+    "by_page_slug": {
+      "chat": 3,
+      "cong-dong": 60,
+      "cong-dong__khoanh-khac": 2,
+      "dong-chay-thoi-gian": 45,
+      "hoc-tieng-viet": 5,
+      "home": 52,
+      "ke-chuyen": 10,
+      "tet-viet-2027": 33
+    },
+    "by_error_type": {
+      "untranslated": 129,
+      "mistranslated": 48,
+      "wrong_language": 27,
+      "mistranslation": 6
+    }
+  },
+  "issues": [
+    {
+      "page_slug": "chat",
+      "route": "/chat",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n nhóm `chatbot.*`",
+      "vi_text": "Xin chào! Tôi là Trợ lý AI của Deep Culture . Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa...",
+      "target_text": "Hallo! Ich bin der Deep Culture KI-Assistent . Ich helfe Ihnen beim Nachschlagen historischer Denkmäler, der Ursprünge von Festen, Handwerksdörfern, traditioneller Küche sowie bei Fragen zu Zeitstrahlen und 3D-restaurierten Artefakten in...",
+      "error_type": "mistranslated",
+      "reason": "Dùng thuật ngữ cũ '3D-restaurierten Artefakten' (hiện vật phục dựng 3D) thay vì 'tư liệu di sản xưa - nay'.",
+      "suggestion": "Hallo! Ich bin der Deep Culture KI-Assistent. Ich helfe Ihnen beim Nachschlagen historischer Denkmäler, der Ursprünge von Festen, Handwerksdörfern, traditioneller Küche sowie bei Fragen zu Zeitstrahlen und Kulturerbe-..."
+    },
+    {
+      "page_slug": "chat",
+      "route": "/chat",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n nhóm `chatbot.*`",
+      "vi_text": "Xin chào! Tôi là Trợ lý AI của Deep Culture . Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa...",
+      "target_text": "¡Hola! Soy el Asistente de IA Deep Culture . Puedo ayudarte a consultar monumentos históricos, el origen de festivales, pueblos artesanales, gastronomía tradicional o responder preguntas sobre cronologías y artefactos restaurados en 3D e...",
+      "error_type": "mistranslated",
+      "reason": "Dùng thuật ngữ cũ 'artefactos restaurados en 3D' (hiện vật phục dựng 3D) thay vì 'tư liệu di sản xưa - nay'.",
+      "suggestion": "¡Hola! Soy el Asistente de IA Deep Culture. Puedo ayudarte a consultar monumentos históricos, el origen de festivales, pueblos artesanales, gastronomía tradicional o responder preguntas sobre cronologías y archivos pa..."
+    },
+    {
+      "page_slug": "chat",
+      "route": "/chat",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n nhóm `chatbot.*`",
+      "vi_text": "Xin chào! Tôi là Trợ lý AI của Deep Culture . Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa...",
+      "target_text": "Bonjour ! Je suis l' Assistant IA Deep Culture . Je peux vous aider à rechercher des monuments historiques, les origines des festivals, des villages d'artisanat, la gastronomie traditionnelle, ou répondre à vos questions sur les chronolo...",
+      "error_type": "mistranslated",
+      "reason": "Dùng thuật ngữ cũ 'artefacts restaurés en 3D' (hiện vật phục dựng 3D) thay vì 'tư liệu di sản xưa - nay'; thừa khoảng trắng sau dấu nháy đơn ở 'l\\' Assistant'.",
+      "suggestion": "Bonjour ! Je suis l'Assistant IA Deep Culture. Je peux vous aider à rechercher des monuments historiques, les origines des festivals, des villages d'artisanat, la gastronomie traditionnelle, ou répondre à vos question..."
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[0]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Các khoảnh khắc nổi bật",
+      "target_text": "Các khoảnh khắc nổi bật",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[10]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Tìm địa điểm cần checkin",
+      "target_text": "Tìm địa điểm cần checkin",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[10]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[11]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Chụp ảnh checkin",
+      "target_text": "Chụp ảnh checkin",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[11]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[12]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Chụp cùng bạn bè hoặc hiện vật",
+      "target_text": "Chụp cùng bạn bè hoặc hiện vật",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[12]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[13]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Nhận điểm di sản",
+      "target_text": "Nhận điểm di sản",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[13]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[14]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Lan tỏa văn hóa đến cộng đồng",
+      "target_text": "Lan tỏa văn hóa đến cộng đồng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[14]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[15]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Tải ảnh checkin của bạn",
+      "target_text": "Tải ảnh checkin của bạn",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[15]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[16]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Tìm và chọn địa điểm bạn muốn check-in",
+      "target_text": "Tìm và chọn địa điểm bạn muốn check-in",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[16]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[17]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Hỗ trợ: JPG, PNG (tối đa 10MB)",
+      "target_text": "Hỗ trợ: JPG, PNG (tối đa 10MB)",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[17]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[18]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Xem trước ảnh",
+      "target_text": "Xem trước ảnh",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[18]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[19]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Ảnh check-in sẽ hiển thị ở đây",
+      "target_text": "Ảnh check-in sẽ hiển thị ở đây",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[19]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[1]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Những dấu chân khám phá được người dùng chia sẻ",
+      "target_text": "Những dấu chân khám phá được người dùng chia sẻ",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[20]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Mẹo nhỏ: Hãy đảm bảo ảnh rõ nét, có bạn và địa điểm để checkin được xác nhận nhanh chóng nhé!",
+      "target_text": "Mẹo nhỏ: Hãy đảm bảo ảnh rõ nét, có bạn và địa điểm để checkin được xác nhận nhanh chóng nhé!",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[20]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[21]",
+      "location": "i18n: `common.comingSoon.congDongEyebrow`",
+      "vi_text": "Cộng đồng Deep Culture",
+      "target_text": "Cộng đồng Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[21]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[22]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "target_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[22]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[23]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "target_text": "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[23]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[2]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Bảng xếp hạng Deep Culture",
+      "target_text": "Bảng xếp hạng Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[2]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Cập nhật bảng xếp hạng mới nhất từ các thành viên trên Deep Culture",
+      "target_text": "Cập nhật bảng xếp hạng mới nhất từ các thành viên trên Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[3]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[4]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "ĐỊA ĐIỂM CHECKIN NHIỀU NHẤT",
+      "target_text": "ĐỊA ĐIỂM CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[4]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[5]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Hạng cá nhân của bạn: -",
+      "target_text": "Hạng cá nhân của bạn: -",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[5]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[6]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "TỈNH CHECKIN NHIỀU NHẤT",
+      "target_text": "TỈNH CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[6]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[7]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "NGƯỜI CHECKIN NHIỀU NHẤT",
+      "target_text": "NGƯỜI CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[7]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[8]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Các bước thực hiện Checkin",
+      "target_text": "Các bước thực hiện Checkin",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[8]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[9]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Xác định địa điểm",
+      "target_text": "Xác định địa điểm",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[9]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "h1",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Các khoảnh khắc nổi bật",
+      "target_text": "Các khoảnh khắc nổi bật",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `h1` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[0]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Các khoảnh khắc nổi bật",
+      "target_text": "Các khoảnh khắc nổi bật",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[1]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Bảng xếp hạng Deep Culture",
+      "target_text": "Bảng xếp hạng Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[2]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "ĐỊA ĐIỂM CHECKIN NHIỀU NHẤT",
+      "target_text": "ĐỊA ĐIỂM CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[2]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[3]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "TỈNH CHECKIN NHIỀU NHẤT",
+      "target_text": "TỈNH CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[3]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[4]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "NGƯỜI CHECKIN NHIỀU NHẤT",
+      "target_text": "NGƯỜI CHECKIN NHIỀU NHẤT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[4]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[5]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Các bước thực hiện Checkin",
+      "target_text": "Các bước thực hiện Checkin",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[5]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[6]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Tải ảnh checkin của bạn",
+      "target_text": "Tải ảnh checkin của bạn",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[6]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[7]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "target_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[7]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[27]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[28]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Step into a warm traditional Vietnamese home and celebrate Lunar New Year with adorable cats preparing festive decorations and spring customs.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[29]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[30]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Return to Grandma's cozy countryside home before Lunar New Year to relive warm family reunions, simmering banh chung, and cherished Tet traditions.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[31]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[32]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Explore the traditional costumes and vibrant culture of Vietnam's 54 ethnic groups, complete interactive quests, and collect real photos at iconic destinations.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[10]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[11]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì DE.",
+      "suggestion": "Dịch sang German (Deutsch)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[27]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[28]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Step into a warm traditional Vietnamese home and celebrate Lunar New Year with adorable cats preparing festive decorations and spring customs.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[29]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[30]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Return to Grandma's cozy countryside home before Lunar New Year to relive warm family reunions, simmering banh chung, and cherished Tet traditions.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[31]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[32]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Explore the traditional costumes and vibrant culture of Vietnam's 54 ethnic groups, complete interactive quests, and collect real photos at iconic destinations.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[10]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[11]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì ES.",
+      "suggestion": "Dịch sang Spanish (Español)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[27]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[28]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Step into a warm traditional Vietnamese home and celebrate Lunar New Year with adorable cats preparing festive decorations and spring customs.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[29]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[30]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Return to Grandma's cozy countryside home before Lunar New Year to relive warm family reunions, simmering banh chung, and cherished Tet traditions.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[31]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[32]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Explore the traditional costumes and vibrant culture of Vietnam's 54 ethnic groups, complete interactive quests, and collect real photos at iconic destinations.",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[10]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Tet at Grandma's (Tet Nha Ba)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[11]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Colors of Vietnam: 54 Ethnic Groups",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong",
+      "route": "/cong-dong",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "Component / CMS của `/cong-dong`",
+      "vi_text": "(Thẻ Tết Việt)",
+      "target_text": "Cat Family's Tet (Tet Nha Meo)",
+      "error_type": "wrong_language",
+      "reason": "Fallback sang tiếng Anh thay vì FR.",
+      "suggestion": "Dịch sang French (Français)"
+    },
+    {
+      "page_slug": "cong-dong__khoanh-khac",
+      "route": "/cong-dong/khoanh-khac",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "description",
+      "location": "Component / CMS của `/cong-dong/khoanh-khac`",
+      "vi_text": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "target_text": "Khám phá toàn bộ khoảnh khắc check-in văn hóa và di sản được cộng đồng Deep Culture chia sẻ trên khắp Việt Nam.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `description` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "cong-dong__khoanh-khac",
+      "route": "/cong-dong/khoanh-khac",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "title",
+      "location": "Component / CMS của `/cong-dong/khoanh-khac`",
+      "vi_text": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "target_text": "Tất cả khoảnh khắc | Cộng đồng | Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `title` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "ERINNERUNGSRESTAURIERUNG",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUSS DER ZEIT"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[10]",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "3 Tái hiện chuyển đổi",
+      "target_text": "3 Original-Rekonstruktion",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "3 Übergangsvisualisierung"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[11]",
+      "location": "i18n: `restore.steps.s3Desc`",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "KI prognostiziert das vollständige historische Erscheinungsbild des Artefakts",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Historische Archivfotos und heutige Aufnahmen zu einer nahtlosen Vergleichsansicht verbinden"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `restore.workspace.emptyCaption`",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Restaurierte Bilder und Modelle erscheinen hier.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Vergleichsbilder von damals und heute erscheinen hier."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[18]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Starten Sie Ihre Restaurierungsreise",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Starten Sie die Erkundung des Zeitflusses"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[1]",
+      "location": "i18n: `restore.pageSubtitle`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "KI rekonstruiert Artefakte und historische Ansichten auf Grundlage verlässlicher Geschichtsarchive.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Entdecken Sie den Wandel des Kulturerbes anhand historischer Archivfotos und heutiger Ansichten."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[22]",
+      "location": "i18n: `restore.workspace.criteriaIntro`",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "Die KI-Restaurierungskonfidenz basiert auf:",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Die Zuverlässigkeit des Archivabgleichs basiert auf:"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "RESTAURIERUNGSPROZESS",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "VISUALISIERUNGSPROZESS"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "description",
+      "location": "i18n: `common.seo.restoreDescription`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "KI-gestützte Rekonstruktion, historischer Archivvergleich und Restaurierung vietnamesischen Kulturerbes im Lauf der Zeit.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Einsatz von Technologie zur Visualisierung und zum Vergleich historischer Archivfotos mit dem heutigen Erscheinungsbild des vietnamesischen Kulturerbes im Fluss der Zeit."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "h1",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "ERINNERUNGSRESTAURIERUNG",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUSS DER ZEIT"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "ERINNERUNGSRESTAURIERUNG",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUSS DER ZEIT"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[3]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "RESTAURIERUNGSPROZESS",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "VISUALISIERUNGSPROZESS"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[6]",
+      "location": "i18n: `restore.steps.s3Title`",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Original-Rekonstruktion",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Übergangsvisualisierung"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Starten Sie Ihre Restaurierungsreise",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Starten Sie die Erkundung des Zeitflusses"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "title",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay | Deep Culture",
+      "target_text": "Fluss der Zeit - Restaurierung von Kulturerbe | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Fluss der Zeit - Kulturerbe damals und heute | Deep Culture"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURACIÓN DE LA MEMORIA",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUJO DEL TIEMPO"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[10]",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "3 Tái hiện chuyển đổi",
+      "target_text": "3 Reconstrucción original",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "3 Visualización de la transición"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[11]",
+      "location": "i18n: `restore.steps.s3Desc`",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "La IA predice el aspecto histórico completo del artefacto",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Conectar fotografías históricas y vistas actuales en una comparación fluida"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `restore.workspace.emptyCaption`",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Las imágenes y modelos restaurados aparecerán aquí.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Las imágenes comparativas de ayer y hoy aparecerán aquí."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[18]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Comienza tu viaje de restauración",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Comienza a explorar el flujo del tiempo"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[1]",
+      "location": "i18n: `restore.pageSubtitle`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "La IA reconstruye artefactos e imágenes patrimoniales basándose en archivos históricos fiables.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Explora cómo evoluciona el patrimonio a través de fotografías de archivo históricas y su aspecto actual."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[22]",
+      "location": "i18n: `restore.workspace.criteriaIntro`",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "La confianza de la restauración con IA se basa en:",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "La fiabilidad de la coincidencia documental se basa en:"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESO DE RESTAURACIÓN",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "PROCESO DE VISUALIZACIÓN"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "description",
+      "location": "i18n: `common.seo.restoreDescription`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "Aplicación de IA para reconstruir, comparar archivos históricos y restaurar el patrimonio cultural vietnamita a lo largo del tiempo.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Uso de tecnología para visualizar y comparar fotografías de archivo históricas con el aspecto actual del patrimonio cultural vietnamita a lo largo del tiempo."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "h1",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURACIÓN DE LA MEMORIA",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUJO DEL TIEMPO"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURACIÓN DE LA MEMORIA",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FLUJO DEL TIEMPO"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[3]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESO DE RESTAURACIÓN",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "PROCESO DE VISUALIZACIÓN"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[6]",
+      "location": "i18n: `restore.steps.s3Title`",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Reconstrucción original",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Visualización de la transición"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Comienza tu viaje de restauración",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Comienza a explorar el flujo del tiempo"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "title",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay | Deep Culture",
+      "target_text": "Flujo del tiempo - Restauración del patrimonio | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Flujo del tiempo - Patrimonio de ayer y hoy | Deep Culture"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURATION DE LA MÉMOIRE",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FIL DU TEMPS"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[10]",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "3 Tái hiện chuyển đổi",
+      "target_text": "3 Reconstitution d'origine",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "3 Visualisation de la transition"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[11]",
+      "location": "i18n: `restore.steps.s3Desc`",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "L'IA prédit l'aspect historique complet de l'artefact",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Relier les photos d'archives anciennes et les vues actuelles en une comparaison fluide"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `restore.workspace.emptyCaption`",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Les images et modèles restaurés apparaîtront ici.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Les images comparatives d'hier et d'aujourd'hui s'afficheront ici."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[18]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Commencez votre voyage de restauration",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Commencez à explorer le fil du temps"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[1]",
+      "location": "i18n: `restore.pageSubtitle`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "L'IA reconstitue les artefacts et l'imagerie patrimoniale à partir d'archives historiques fiables.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Découvrez l'évolution du patrimoine à travers les couches d'archives photographiques anciennes et son aspect actuel."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[22]",
+      "location": "i18n: `restore.workspace.criteriaIntro`",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "La confiance de la restauration IA repose sur :",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "La fiabilité de la correspondance d'archives repose sur :"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[5]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESSUS DE RESTAURATION",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "PROCESSUS DE VISUALISATION"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "description",
+      "location": "i18n: `common.seo.restoreDescription`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "L'IA au service de la reconstruction, de la comparaison d'archives historiques et de la restauration du patrimoine culturel vietnamien au fil du temps.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Une technologie permettant de visualiser et de comparer les photos d'archives historiques avec l'aspect actuel du patrimoine culturel vietnamien au fil du temps."
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "h1",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURATION DE LA MÉMOIRE",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FIL DU TEMPS"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[0]",
+      "location": "i18n: `home.timeline.heading`, `restore.pageTitle`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURATION DE LA MÉMOIRE",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "FIL DU TEMPS"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[3]",
+      "location": "i18n: `restore.workspace.processEyebrow`",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESSUS DE RESTAURATION",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "PROCESSUS DE VISUALISATION"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[6]",
+      "location": "i18n: `restore.steps.s3Title`",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Reconstitution d'origine",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Visualisation de la transition"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "headings[9]",
+      "location": "i18n: `restore.workspace.guideTitle`",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Commencez votre voyage de restauration",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Commencez à explorer le fil du temps"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "title",
+      "location": "i18n nhóm `restore.*` / `common.seo.restore*`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay | Deep Culture",
+      "target_text": "Fil du temps - Restauration du patrimoine | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ thuật ngữ cũ 'phục dựng/restauración' thay vì 'Dòng chảy thời gian / ảnh xưa - nay'.",
+      "suggestion": "Fil du temps - Patrimoine d'hier et d'aujourd'hui | Deep Culture"
+    },
+    {
+      "page_slug": "hoc-tieng-viet",
+      "route": "/hoc-tieng-viet",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[0]",
+      "location": "i18n: `common.comingSoon.congDongEyebrow`",
+      "vi_text": "Cộng đồng Deep Culture",
+      "target_text": "Cộng đồng Deep Culture",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "hoc-tieng-viet",
+      "route": "/hoc-tieng-viet",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[1]",
+      "location": "Component / CMS của `/hoc-tieng-viet`",
+      "vi_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "target_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "hoc-tieng-viet",
+      "route": "/hoc-tieng-viet",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[2]",
+      "location": "Component / CMS của `/hoc-tieng-viet`",
+      "vi_text": "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "target_text": "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[2]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "hoc-tieng-viet",
+      "route": "/hoc-tieng-viet",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "h1",
+      "location": "Component / CMS của `/hoc-tieng-viet`",
+      "vi_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "target_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `h1` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "hoc-tieng-viet",
+      "route": "/hoc-tieng-viet",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[0]",
+      "location": "Component / CMS của `/hoc-tieng-viet`",
+      "vi_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "target_text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[45]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "target_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[45]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[46]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Những cái ôm siết chặt, nụ cười rạng rỡ của người thân khi gặp lại nhau sau những tháng ngày xa cách",
+      "target_text": "Những cái ôm siết chặt, nụ cười rạng rỡ của người thân khi gặp lại nhau sau những tháng ngày xa cách",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[46]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[47]",
+      "location": "i18n: `common.seo.nguoiVietNamChauTitle`, `common.nav.nguoiVietNamChau`",
+      "vi_text": "Tết Việt 2027",
+      "target_text": "Tết Việt 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[47]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[48]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "target_text": "TẾT NGUYÊN ĐÁN Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[48]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[49]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "target_text": "TẾT NGUYÊN ĐÁN Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[49]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[50]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "target_text": "TẾT NGUYÊN ĐÁN Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[50]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[51]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "target_text": "TẾT NGUYÊN ĐÁN Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[51]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[52]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "GAME TẾT",
+      "target_text": "GAME TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[52]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[53]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Gieo quẻ 2027",
+      "target_text": "Gieo quẻ 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[53]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[54]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Ẩm thực Tết Việt",
+      "target_text": "Ẩm thực Tết Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[54]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[55]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Dọn nhà đón Tết",
+      "target_text": "Dọn nhà đón Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[55]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[56]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Nấu bánh chưng",
+      "target_text": "Nấu bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[56]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[57]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "THIỆP TẾT",
+      "target_text": "THIỆP TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[57]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[58]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "target_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[58]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[59]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Khoảnh khắc ấm cúng khi ông bà, cha mẹ cùng con cháu chung tay gói bánh chưng xanh, gìn giữ nét đẹp văn hóa",
+      "target_text": "Khoảnh khắc ấm cúng khi ông bà, cha mẹ cùng con cháu chung tay gói bánh chưng xanh, gìn giữ nét đẹp văn hóa",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[59]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[60]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "target_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[60]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[61]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "target_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[61]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[63]",
+      "location": "CMS / API bài viết (`/`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
+      "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[63]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[64]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Bài viết của chuyên mục Kể chuyện Văn hoá",
+      "target_text": "Bài viết của chuyên mục Kể chuyện Văn hoá",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[64]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[65]",
+      "location": "CMS / API bài viết (`/`)",
+      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
+      "target_text": "Quan niệm về “An cư lạc nghiệp”",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[65]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[66]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời",
+      "target_text": "Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[66]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[67]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam",
+      "target_text": "Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[67]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[68]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Bài viết của Chuyên mục Kể chuyện Văn hoá",
+      "target_text": "Bài viết của Chuyên mục Kể chuyện Văn hoá",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[68]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[69]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Phong tục cưới hỏi của người Việt",
+      "target_text": "Phong tục cưới hỏi của người Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[69]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[70]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt",
+      "target_text": "Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[70]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[40]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "target_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[40]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[41]",
+      "location": "i18n: `common.seo.nguoiVietNamChauTitle`, `common.nav.nguoiVietNamChau`",
+      "vi_text": "Tết Việt 2027",
+      "target_text": "Tết Việt 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[41]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[42]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "target_text": "Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[42]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[43]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "target_text": "Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[43]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[44]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "target_text": "Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[44]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[45]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "target_text": "Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[45]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[46]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "GAME TẾT",
+      "target_text": "GAME TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[46]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[47]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Gieo quẻ 2027",
+      "target_text": "Gieo quẻ 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[47]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[48]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Ẩm thực Tết Việt",
+      "target_text": "Ẩm thực Tết Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[48]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[49]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Dọn nhà đón Tết",
+      "target_text": "Dọn nhà đón Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[49]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[50]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Nấu bánh chưng",
+      "target_text": "Nấu bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[50]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[51]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "THIỆP TẾT",
+      "target_text": "THIỆP TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[51]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[52]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "target_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[52]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[53]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "target_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[53]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[54]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "target_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[54]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[56]",
+      "location": "CMS / API bài viết (`/`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
+      "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[56]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[57]",
+      "location": "CMS / API bài viết (`/`)",
+      "vi_text": "Quan niệm về “An cư lạc nghiệp”",
+      "target_text": "Quan niệm về “An cư lạc nghiệp”",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[57]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[58]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời",
+      "target_text": "Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[58]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[59]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam",
+      "target_text": "Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[59]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[60]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Phong tục cưới hỏi của người Việt",
+      "target_text": "Phong tục cưới hỏi của người Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[60]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[61]",
+      "location": "Component / CMS trang chủ `/`",
+      "vi_text": "Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt",
+      "target_text": "Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[61]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `home.timeline.defaultCaption`",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Rekonstruktion des historischen Erscheinungsbilds anhand von Archivquellen",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành Rekonstruktion (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
+      "suggestion": "Vergleich des Erscheinungsbilds des Kulturerbes von historischen Archiven bis heute"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[2]",
+      "location": "i18n: `home.about.description`",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
+      "target_text": "Deep Culture ist eine mehrsprachige digitale Plattform, die das kulturelle Wissen Vietnams von der Tradition bis zur ...",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành phục dựng bằng AI (KI-gestützte Restaurierung) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
+      "suggestion": "das Erbe im Fluss der Zeit mithilfe von Technologie bewahren und veranschaulichen"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `home.timeline.defaultCaption`",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Reconstrucción del aspecto patrimonial a partir de archivos históricos",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành Reconstrucción (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
+      "suggestion": "Comparación del aspecto del patrimonio desde archivos históricos hasta la actualidad"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[2]",
+      "location": "i18n: `home.about.description`",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
+      "target_text": "Deep Culture es una plataforma digital multilingüe que sistematiza el conocimiento cultural de Vietnam desde la tradi...",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành phục dựng bằng AI (restaurar patrimonio con IA) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
+      "suggestion": "preservar y visualizar el flujo del tiempo del patrimonio con tecnología"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[16]",
+      "location": "i18n: `home.timeline.defaultCaption`",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Reconstitution de l'aspect patrimonial à partir d'archives historiques",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành Reconstitution (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
+      "suggestion": "Comparaison de l’apparence du patrimoine entre archives historiques et présent"
+    },
+    {
+      "page_slug": "home",
+      "route": "/",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[2]",
+      "location": "i18n: `home.about.description`",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
+      "target_text": "Deep Culture est une plateforme numérique multilingue qui systématise les savoirs culturels vietnamiens, de la tradit...",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thành phục dựng bằng AI (restauration assistées par IA) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
+      "suggestion": "préserver et visualiser le fil du temps du patrimoine grâce à la technologie"
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[1]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "target_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "de"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang DE.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang German (Deutsch)."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "h1",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "target_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `h1` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[0]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "target_text": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "en"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang EN.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang English."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "es"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang ES.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang Spanish (Español)."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "fr"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang FR.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang French (Français)."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "ja"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang JA.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang Japanese (日本語)."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "ko"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang KO.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang Korean (한국어)."
+    },
+    {
+      "page_slug": "ke-chuyen",
+      "route": "/ke-chuyen",
+      "locales": [
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3..8]",
+      "location": "CMS / API bài viết (`/ke-chuyen`)",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ; Quan niệm về “An cư lạc nghiệp”; Mùa nào thức nấy... (6 tiêu đề bài viết)",
+      "target_text": "6 tiêu đề bài viết trong danh sách mới nhất vẫn là tiếng Việt (chỉ dịch nhãn chuyên mục & ngày).",
+      "error_type": "untranslated",
+      "reason": "6 tiêu đề bài viết mới nhất chưa dịch sang ZH.",
+      "suggestion": "Dịch cả 6 tiêu đề bài viết sang Chinese Simplified (中文)."
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[0]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "target_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[10]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Dọn nhà đón Tết",
+      "target_text": "Dọn nhà đón Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[10]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[11]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Nấu bánh chưng",
+      "target_text": "Nấu bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[11]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[12]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "THIỆP TẾT",
+      "target_text": "THIỆP TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[12]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[13]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "target_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[13]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[14]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Khoảnh khắc ấm cúng khi ông bà, cha mẹ cùng con cháu chung tay gói bánh chưng xanh, gìn giữ nét đẹp văn hóa",
+      "target_text": "Khoảnh khắc ấm cúng khi ông bà, cha mẹ cùng con cháu chung tay gói bánh chưng xanh, gìn giữ nét đẹp văn hóa",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[14]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[15]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "target_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[15]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[16]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "target_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[16]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[1]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Những cái ôm siết chặt, nụ cười rạng rỡ của người thân khi gặp lại nhau sau những tháng ngày xa cách",
+      "target_text": "Những cái ôm siết chặt, nụ cười rạng rỡ của người thân khi gặp lại nhau sau những tháng ngày xa cách",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[2]",
+      "location": "i18n: `common.seo.nguoiVietNamChauTitle`, `common.nav.nguoiVietNamChau`",
+      "vi_text": "Tết Việt 2027",
+      "target_text": "Tết Việt 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[2]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[3]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "target_text": "TẾT NGUYÊN ĐÁN Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[3]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[4]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "target_text": "TẾT NGUYÊN ĐÁN Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[4]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[5]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "target_text": "TẾT NGUYÊN ĐÁN Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[5]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[6]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "TẾT NGUYÊN ĐÁN Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "target_text": "TẾT NGUYÊN ĐÁN Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[6]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[7]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "GAME TẾT",
+      "target_text": "GAME TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[7]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[8]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Gieo quẻ 2027",
+      "target_text": "Gieo quẻ 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[8]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "blocks[9]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Ẩm thực Tết Việt",
+      "target_text": "Ẩm thực Tết Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `blocks[9]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "h1",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "target_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `h1` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[0]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "target_text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[0]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[10]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Nấu bánh chưng",
+      "target_text": "Nấu bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[10]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[11]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "THIỆP TẾT",
+      "target_text": "THIỆP TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[11]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[12]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "target_text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[12]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[13]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "target_text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[13]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[14]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "target_text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[14]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[1]",
+      "location": "i18n: `common.seo.nguoiVietNamChauTitle`, `common.nav.nguoiVietNamChau`",
+      "vi_text": "Tết Việt 2027",
+      "target_text": "Tết Việt 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[1]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[2]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "target_text": "Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[2]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[3]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "target_text": "Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[3]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[4]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "target_text": "Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[4]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[5]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "target_text": "Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[5]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[6]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "GAME TẾT",
+      "target_text": "GAME TẾT",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[6]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[7]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Gieo quẻ 2027",
+      "target_text": "Gieo quẻ 2027",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[7]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[8]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Ẩm thực Tết Việt",
+      "target_text": "Ẩm thực Tết Việt",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[8]` sang ngôn ngữ đích"
+    },
+    {
+      "page_slug": "tet-viet-2027",
+      "route": "/tet-viet-2027",
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "severity": "CRITICAL",
+      "field": "headings[9]",
+      "location": "Component / CMS của `/tet-viet-2027`",
+      "vi_text": "Dọn nhà đón Tết",
+      "target_text": "Dọn nhà đón Tết",
+      "error_type": "untranslated",
+      "reason": "Chưa dịch sang các ngôn ngữ này.",
+      "suggestion": "Dịch nội dung `headings[9]` sang ngôn ngữ đích"
+    }
+  ]
+}

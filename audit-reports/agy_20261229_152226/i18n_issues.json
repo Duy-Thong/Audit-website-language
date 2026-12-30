@@ -1,0 +1,2236 @@
+{
+  "summary": {
+    "total_rows": 158,
+    "by_severity": {
+      "HIGH": 143,
+      "MEDIUM": 13,
+      "LOW": 2
+    },
+    "by_source_group": {
+      "chatbot": 3,
+      "common": 16,
+      "home": 21,
+      "restore": 113,
+      "vanHoa": 5
+    },
+    "by_error_type": {
+      "mistranslated": 150,
+      "inconsistent_ui": 6,
+      "unnatural_phrasing": 2
+    }
+  },
+  "issues": [
+    {
+      "source_group": "chatbot",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "chatbot.mobileWelcomeTextSuffix",
+      "location": "Widget Chatbot (toàn site) & `/chat`",
+      "vi_text": ". Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa - nay khắp Việt Nam.",
+      "target_text": ". Ich helfe Ihnen beim Nachschlagen historischer Denkmäler, der Ursprünge von Festen, Handwerksdörfern, traditioneller Küche sowie bei Fragen zu Zeitstrahlen und 3D-restaurierten Artefakten in ganz Vietnam.",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'tư liệu di sản xưa - nay' thành '3D-restaurierten Artefakten' (hiện vật phục dựng 3D).",
+      "suggestion": ". Ich helfe Ihnen beim Nachschlagen historischer Denkmäler, der Ursprünge von Festen, Handwerksdörfern, traditioneller Küche sowie bei Fragen zu Zeitstrahlen und Kulturerbe-Archiven von damals und heute in ganz Vietnam."
+    },
+    {
+      "source_group": "chatbot",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "chatbot.mobileWelcomeTextSuffix",
+      "location": "Widget Chatbot (toàn site) & `/chat`",
+      "vi_text": ". Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa - nay khắp Việt Nam.",
+      "target_text": ". Puedo ayudarte a consultar monumentos históricos, el origen de festivales, pueblos artesanales, gastronomía tradicional o responder preguntas sobre cronologías y artefactos restaurados en 3D en todo Vietnam.",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'tư liệu di sản xưa - nay' thành 'artefactos restaurados en 3D' (hiện vật phục dựng 3D).",
+      "suggestion": ". Puedo ayudarte a consultar monumentos históricos, el origen de festivales, pueblos artesanales, gastronomía tradicional o responder preguntas sobre cronologías y archivos patrimoniales de ayer y hoy en todo Vietnam."
+    },
+    {
+      "source_group": "chatbot",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "chatbot.mobileWelcomeTextSuffix",
+      "location": "Widget Chatbot (toàn site) & `/chat`",
+      "vi_text": ". Tôi có thể giúp bạn tìm kiếm, tra cứu nhanh về di tích lịch sử, nguồn gốc lễ hội, tư liệu làng nghề, ẩm thực truyền thống, hoặc giải đáp các câu hỏi về các mốc thời gian và tư liệu di sản xưa - nay khắp Việt Nam.",
+      "target_text": ". Je peux vous aider à rechercher des monuments historiques, les origines des festivals, des villages d'artisanat, la gastronomie traditionnelle, ou répondre à vos questions sur les chronologies et les artefacts restaurés en 3D à travers...",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'tư liệu di sản xưa - nay' thành 'artefacts restaurés en 3D' (hiện vật phục dựng 3D).",
+      "suggestion": ". Je peux vous aider à rechercher des monuments historiques, les origines des festivals, des villages d'artisanat, la gastronomie traditionnelle, ou répondre à vos questions sur les chronologies et les archives patrim..."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "common.editorialNotice.restoreNotice",
+      "location": "Thông báo đầu trang `/dong-chay-thoi-gian`",
+      "vi_text": "Dữ liệu chi tiết tư liệu xưa - nay và thuyết minh từ máy chủ hiện được cung cấp bằng tiếng Việt.",
+      "target_text": "Detaillierte Restaurierungsdaten und Erläuterungen vom Server werden derzeit auf Vietnamesisch bereitgestellt.",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai 'tư liệu xưa - nay' thành 'Restaurierungsdaten' (dữ liệu phục chế).",
+      "suggestion": "Detaillierte Damals-und-heute-Archivdaten sowie Erläuterungen vom Server werden derzeit auf Vietnamesisch bereitgestellt."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreDescription",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "KI-gestützte Rekonstruktion, historischer Archivvergleich und Restaurierung vietnamesischen Kulturerbes im Lauf der Zeit.",
+      "error_type": "mistranslated",
+      "reason": "Tự ý thêm 'KI-gestützte' (AI) và dịch sai thành 'Restaurierung' (phục chế) thay vì đối chiếu diện mạo hôm nay.",
+      "suggestion": "Einsatz moderner Technologie zur Rekonstruktion und zum Vergleich historischer Archivfotos mit dem heutigen Erscheinungsbild vietnamesischen Kulturerbes im Lauf der Zeit."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay",
+      "target_text": "Fluss der Zeit - Restaurierung von Kulturerbe",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai nghĩa 'Di sản xưa và nay' thành 'Restaurierung von Kulturerbe' (Phục chế di sản).",
+      "suggestion": "Fluss der Zeit - Kulturerbe einst und jetzt"
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "common.editorialNotice.restoreNotice",
+      "location": "Thông báo đầu trang `/dong-chay-thoi-gian`",
+      "vi_text": "Dữ liệu chi tiết tư liệu xưa - nay và thuyết minh từ máy chủ hiện được cung cấp bằng tiếng Việt.",
+      "target_text": "Los registros detallados de restauración de artefactos y la narración del servidor se ofrecen actualmente en vietnamita.",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai 'tư liệu xưa - nay' thành 'restauración de artefactos' (phục chế hiện vật).",
+      "suggestion": "Los datos detallados de archivos de ayer y hoy y la narración del servidor se ofrecen actualmente en vietnamita."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreDescription",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "Aplicación de IA para reconstruir, comparar archivos históricos y restaurar el patrimonio cultural vietnamita a lo largo del tiempo.",
+      "error_type": "mistranslated",
+      "reason": "Tự ý thêm 'IA' và dịch sai thành 'restaurar el patrimonio' thay vì đối chiếu diện mạo hôm nay.",
+      "suggestion": "Uso de la tecnología para recrear y comparar fotografías históricas de archivo con la apariencia actual del patrimonio cultural vietnamita a lo largo del tiempo."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay",
+      "target_text": "Flujo del tiempo - Restauración del patrimonio",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai nghĩa 'Di sản xưa và nay' thành 'Restauración del patrimonio' (Phục chế di sản).",
+      "suggestion": "Flujo del tiempo - Patrimonio de ayer y hoy"
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "common.editorialNotice.restoreNotice",
+      "location": "Thông báo đầu trang `/dong-chay-thoi-gian`",
+      "vi_text": "Dữ liệu chi tiết tư liệu xưa - nay và thuyết minh từ máy chủ hiện được cung cấp bằng tiếng Việt.",
+      "target_text": "Les fiches détaillées de restauration d'artefacts et la narration issues du serveur sont actuellement fournies en vietnamien.",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai 'tư liệu xưa - nay' thành 'restauration d'artefacts' (phục chế hiện vật).",
+      "suggestion": "Les données détaillées des archives d'hier et d'aujourd'hui ainsi que la narration issues du serveur sont actuellement fournies en vietnamien."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreDescription",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Ứng dụng công nghệ tái hiện, đối chiếu ảnh tư liệu xưa và diện mạo hôm nay của các di sản văn hóa Việt Nam qua dòng chảy thời gian.",
+      "target_text": "L'IA au service de la reconstruction, de la comparaison d'archives historiques et de la restauration du patrimoine culturel vietnamien au fil du temps.",
+      "error_type": "mistranslated",
+      "reason": "Tự ý thêm 'L'IA' và dịch sai thành 'restauration du patrimoine' thay vì đối chiếu ảnh tư liệu xưa và diện mạo hôm nay.",
+      "suggestion": "Application de la technologie pour reconstituer et comparer les photos d'archives anciennes avec le visage actuel du patrimoine culturel vietnamien au fil du temps."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "common.seo.restoreTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "Dòng chảy thời gian - Di sản xưa và nay",
+      "target_text": "Fil du temps - Restauration du patrimoine",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai nghĩa 'Di sản xưa và nay' thành 'Restauration du patrimoine' (Phục chế di sản).",
+      "suggestion": "Fil du temps - Le patrimoine d'hier et d'aujourd'hui"
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "de"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "Mehrsprachigkeit ist über die Sprachauswahl verfügbar.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói đã khả dụng thay vì sẽ mở lại sớm).",
+      "suggestion": "Die Version V3 priorisiert derzeit Vietnamesisch; die Mehrsprachigkeit wird bald wieder freigeschaltet."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "en"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "Multi-language support is available via the language switcher.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói đã khả dụng thay vì sẽ mở lại sớm).",
+      "suggestion": "Version V3 currently prioritizes Vietnamese; multi-language support will reopen soon."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "es"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "El soporte multilingüe está disponible en el selector de idioma.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói đã khả dụng thay vì sẽ mở lại sớm).",
+      "suggestion": "La versión V3 prioriza actualmente el vietnamita; el soporte multilingüe volverá a estar disponible pronto."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "fr"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "Le support multilingue est disponible via le sélecteur de langue.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói đã khả dụng thay vì sẽ mở lại sớm).",
+      "suggestion": "La version V3 privilégie actuellement le vietnamien ; le support multilingue rouvrira bientôt."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "ja"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "言語スイッチャーから表示言語を変更できます。",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói có thể đổi ngôn ngữ thay vì sẽ mở lại sớm).",
+      "suggestion": "V3版は現在ベトナム語を優先しており、多言語対応は近日中に再開予定です。"
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "ko"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "언어 전환기에서 표시 언어를 변경할 수 있습니다.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói có thể đổi ngôn ngữ thay vì sẽ mở lại sớm).",
+      "suggestion": "V3 버전은 현재 베트남어를 우선 지원하며 다국어 지원은 곧 다시 열릴 예정입니다."
+    },
+    {
+      "source_group": "common",
+      "locales": [
+        "zh"
+      ],
+      "severity": "MEDIUM",
+      "key": "common.header.languageSoon",
+      "location": "Thanh Header (toàn site)",
+      "vi_text": "Phiên bản V3 đang ưu tiên tiếng Việt, đa ngôn ngữ sẽ mở lại sớm.",
+      "target_text": "可通过语言切换器切换显示语言。",
+      "error_type": "mistranslated",
+      "reason": "Nội dung trái ngược với bản gốc tiếng Việt (nói có thể chuyển ngôn ngữ thay vì sẽ mở lại sớm).",
+      "suggestion": "V3 版本当前优先提供越南语，多语言支持即将重新开放。"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.about.description",
+      "location": "Trang chủ `/` (khối Giới thiệu)",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền tảng hỗ trợ chủ động tra cứu theo từng chủ đề văn hóa, lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ...",
+      "target_text": "Deep Culture ist eine mehrsprachige digitale Plattform, die das kulturelle Wissen Vietnams von der Tradition bis zur Gegenwart systematisch aufbereitet. Sie ermöglicht thematische Erkundungen, KI-gestützte Kulturerbe-Forschung und Restau...",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai đoạn 'lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ' thành 'nghiên cứu và phục dựng di sản bằng AI'.",
+      "suggestion": "Deep Culture ist eine mehrsprachige digitale Plattform, die das kulturelle Wissen Vietnams von der Tradition bis zur Gegenwart systematisch aufbereitet. Sie ermöglicht thematische Erkundungen, die Bewahrung und Visual..."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.seo.twitterDescription",
+      "location": "Metadata `<head>` của `/`",
+      "vi_text": "Nền tảng di sản văn hóa Việt Nam với bản đồ văn hóa số, dòng chảy thời gian và kể chuyện di sản.",
+      "target_text": "Plattform für vietnamesisches Kulturerbe mit digitaler Karte, Zeitstrahl-Restaurierung und Kulturgeschichten.",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'Zeitstrahl-Restaurierung' (phục dựng dòng thời gian), sai nghĩa gốc.",
+      "suggestion": "Plattform für vietnamesisches Kulturerbe mit digitaler Kulturkarte, Fluss der Zeit und Kulturgeschichten."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.afterLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Nach der Restaurierung",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh nay' thành 'Nach der Restaurierung' (Sau khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Heutiges Foto"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.beforeLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh xưa",
+      "target_text": "Vor der Restaurierung",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh xưa' thành 'Vor der Restaurierung' (Trước khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Historisches Foto"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.defaultCaption",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Rekonstruktion des historischen Erscheinungsbilds anhand von Archivquellen",
+      "error_type": "mistranslated",
+      "reason": "Dịch thành 'tái hiện diện mạo lịch sử từ nguồn lưu trữ', thiếu ý đối chiếu từ xưa đến hiện tại.",
+      "suggestion": "Vergleich des Erscheinungsbilds des Kulturerbes von historischen Archiven bis heute"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.switchToVideoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Xem video chuyển cảnh xưa - nay của {name}",
+      "target_text": "Restaurierungsvideo von {name} ansehen",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'video chuyển cảnh xưa - nay' thành 'Restaurierungsvideo' (video phục dựng).",
+      "suggestion": "Übergangsvideo damals - heute von {name} ansehen"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.videoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Video dòng chảy thời gian {name}",
+      "target_text": "Restaurierungsvideo zu {name}",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'Restaurierungsvideo' (video phục dựng).",
+      "suggestion": "Zeitverlauf-Video zu {name}"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.about.description",
+      "location": "Trang chủ `/` (khối Giới thiệu)",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền tảng hỗ trợ chủ động tra cứu theo từng chủ đề văn hóa, lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ...",
+      "target_text": "Deep Culture es una plataforma digital multilingüe que sistematiza el conocimiento cultural de Vietnam desde la tradición hasta la vida contemporánea. Permite explorar por temas, investigar y restaurar patrimonio con IA, descubrir relato...",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai đoạn 'lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ' thành 'nghiên cứu và phục dựng di sản bằng AI'.",
+      "suggestion": "Deep Culture es una plataforma digital multilingüe que sistematiza el conocimiento cultural de Vietnam desde la tradición hasta la vida contemporánea. Permite explorar por temas, preservar y recrear el flujo del tiemp..."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.seo.twitterDescription",
+      "location": "Metadata `<head>` của `/`",
+      "vi_text": "Nền tảng di sản văn hóa Việt Nam với bản đồ văn hóa số, dòng chảy thời gian và kể chuyện di sản.",
+      "target_text": "Plataforma del patrimonio cultural vietnamita con mapa digital, restauración histórica y relatos culturales.",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'restauración histórica' (phục dựng lịch sử), sai nghĩa gốc.",
+      "suggestion": "Plataforma del patrimonio cultural vietnamita con mapa cultural digital, flujo del tiempo y relatos culturales."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.afterLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Después de la restauración",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh nay' thành 'Después de la restauración' (Sau khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Foto actual"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.beforeLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh xưa",
+      "target_text": "Antes de la restauración",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh xưa' thành 'Antes de la restauración' (Trước khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Foto histórica"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.defaultCaption",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Reconstrucción del aspecto patrimonial a partir de archivos históricos",
+      "error_type": "mistranslated",
+      "reason": "Dịch thành 'tái hiện diện mạo di sản từ tư liệu lịch sử', thiếu ý đối chiếu từ xưa đến hiện tại.",
+      "suggestion": "Comparación del aspecto patrimonial desde los archivos históricos hasta la actualidad"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.switchToVideoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Xem video chuyển cảnh xưa - nay của {name}",
+      "target_text": "Ver video de restauración de {name}",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'video chuyển cảnh xưa - nay' thành 'video de restauración' (video phục dựng).",
+      "suggestion": "Ver video de transición pasado - presente de {name}"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.videoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Video dòng chảy thời gian {name}",
+      "target_text": "Video de restauración de {name}",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'restauración' (phục dựng).",
+      "suggestion": "Video del flujo del tiempo de {name}"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.about.description",
+      "location": "Trang chủ `/` (khối Giới thiệu)",
+      "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền tảng hỗ trợ chủ động tra cứu theo từng chủ đề văn hóa, lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ...",
+      "target_text": "Deep Culture est une plateforme numérique multilingue qui systématise les savoirs culturels vietnamiens, de la tradition à la vie contemporaine. Elle propose une exploration thématique, la recherche et la restauration patrimoniales assis...",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai đoạn 'lưu giữ và tái hiện dòng chảy thời gian của di sản bằng công nghệ' thành 'tìm kiếm và phục dựng di sản bằng AI'.",
+      "suggestion": "Deep Culture est une plateforme numérique multilingue qui systématise les savoirs culturels vietnamiens, de la tradition à la vie contemporaine. Elle permet une exploration thématique, la préservation et la restitutio..."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.seo.twitterDescription",
+      "location": "Metadata `<head>` của `/`",
+      "vi_text": "Nền tảng di sản văn hóa Việt Nam với bản đồ văn hóa số, dòng chảy thời gian và kể chuyện di sản.",
+      "target_text": "Plateforme du patrimoine culturel vietnamien avec carte numérique, restauration chronologique et récits culturels.",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'restauration chronologique' (phục dựng theo trình tự thời gian), sai nghĩa gốc.",
+      "suggestion": "Plateforme du patrimoine culturel vietnamien avec carte culturelle numérique, fil du temps et récits culturels."
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.afterLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Après restauration",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh nay' thành 'Après restauration' (Sau khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Photo actuelle"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.beforeLabel",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Ảnh xưa",
+      "target_text": "Avant restauration",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'Ảnh xưa' thành 'Avant restauration' (Trước khi phục dựng), sai ngữ cảnh so sánh ảnh xưa - nay.",
+      "suggestion": "Photo ancienne"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.defaultCaption",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
+      "target_text": "Reconstitution de l'aspect patrimonial à partir d'archives historiques",
+      "error_type": "mistranslated",
+      "reason": "Dịch thành 'tái hiện diện mạo từ tư liệu lịch sử', thiếu ý đối chiếu từ xưa đến hiện tại.",
+      "suggestion": "Comparaison de l'aspect du patrimoine des archives historiques à aujourd'hui"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.switchToVideoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Xem video chuyển cảnh xưa - nay của {name}",
+      "target_text": "Regarder la vidéo de restauration de {name}",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'video chuyển cảnh xưa - nay' thành 'vidéo de restauration' (video phục dựng).",
+      "suggestion": "Regarder la vidéo de transition passé - présent de {name}"
+    },
+    {
+      "source_group": "home",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "home.timeline.videoAria",
+      "location": "Trang chủ `/` (khối Dòng chảy thời gian)",
+      "vi_text": "Video dòng chảy thời gian {name}",
+      "target_text": "Vidéo de restauration de {name}",
+      "error_type": "mistranslated",
+      "reason": "Dịch 'dòng chảy thời gian' thành 'restauration' (phục dựng).",
+      "suggestion": "Vidéo du fil du temps de {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreDesc",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đối chiếu ảnh xưa và diện mạo hôm nay từ nguồn tư liệu lịch sử.",
+      "target_text": "Feinste Details aus Fotos und Archiven rekonstruieren.",
+      "error_type": "mistranslated",
+      "reason": "Nói về phục chế chi tiết thay vì đối chiếu ảnh xưa và diện mạo hôm nay.",
+      "suggestion": "Vergleichen Sie historische Aufnahmen aus Geschichtsarchiven mit heutigen Ansichten."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Tái hiện dòng chảy thời gian",
+      "target_text": "KI-Artefaktrestaurierung",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục chế hiện vật bằng AI thay vì tái hiện dòng chảy thời gian.",
+      "suggestion": "Visualisierung des Zeitflusses"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.loginCta",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đăng nhập để khám phá đầy đủ tư liệu xưa - nay",
+      "target_text": "Melden Sie sich an, um detaillierte Restaurierungsinhalte aufzurufen",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành nội dung phục chế thay vì tư liệu xưa - nay.",
+      "suggestion": "Melden Sie sich an, um alle historischen und aktuellen Vergleichsarchive zu entdecken"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.overviewFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "{name} là một trong những công trình di sản tiêu biểu tại {province}, được tái hiện qua dòng chảy thời gian và đối chiếu tư liệu xưa - nay của Deep Culture.",
+      "target_text": "{name} ist ein repräsentatives Kulturdenkmal in {province}, das mit dem KI-Analyse- und Restaurierungssystem von Deep Culture historisch rekonstruiert wurde.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ nội dung cũ về hệ thống phục chế AI thay vì dòng chảy thời gian và đối chiếu xưa - nay.",
+      "suggestion": "{name} ist ein repräsentatives Kulturdenkmal in {province}, das im Fluss der Zeit und durch den Vergleich historischer und heutiger Aufnahmen von Deep Culture präsentiert wird."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Hệ thống đối chiếu xưa và nay kết hợp tư liệu lịch sử và công nghệ thị giác để tái hiện sự thay đổi của di sản qua thời gian:",
+      "target_text": "Die Erinnerungsrestaurierung von Deep Culture verbindet Computer Vision mit vietnamesischen Kulturerbe-Datenbanken, um historische Ansichten verantwortungsvoll zu rekonstruieren:",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về phục chế ký ức thay vì hệ thống đối chiếu xưa và nay.",
+      "suggestion": "Das Damals-und-Heute-Vergleichssystem von Deep Culture verbindet historische Archive mit visueller Technologie, um den Wandel des Kulturerbes über die Zeit darzustellen:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kết nối tư liệu lưu trữ với hình ảnh hiện trạng, làm rõ dấu ấn biến đổi của công trình qua từng thời kỳ.",
+      "target_text": "KI-Modelle ergänzen beschädigte Bereiche, ursprüngliche Farbtöne und verwitterte Skulpturdetails.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói AI bổ sung phần hư hỏng thay vì kết nối tư liệu cũ với hiện trạng.",
+      "suggestion": "Verbindet Archivaufnahmen mit aktuellen Ansichten und verdeutlicht die Veränderungen des Bauwerks über verschiedene Epochen."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tái hiện chuyển đổi xưa - nay:",
+      "target_text": "Authentische Rekonstruktion:",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng nguyên bản thay vì tái hiện chuyển đổi xưa - nay.",
+      "suggestion": "Darstellung des Wandels von damals zu heute:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Cách hệ thống tái hiện dòng chảy thời gian",
+      "target_text": "So funktioniert die Restaurierungs-KI",
+      "error_type": "mistranslated",
+      "reason": "Tiêu đề cũ nói về AI phục chế di sản thay vì hệ thống dòng chảy thời gian.",
+      "suggestion": "So funktioniert das Fluss-der-Zeit-System"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenAltFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Restauriertes Kulturerbe",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Kulturerbe im Wandel der Zeit"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenHint",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kéo thanh trượt sang trái hoặc phải để đối chiếu ảnh tư liệu xưa và diện mạo hiện tại.",
+      "target_text": "Ziehen Sie den Regler nach links oder rechts, um die Archivaufnahme mit der KI-Rekonstruktion zu vergleichen.",
+      "error_type": "mistranslated",
+      "reason": "Nói đối chiếu với bản phục dựng AI thay vì diện mạo hiện tại.",
+      "suggestion": "Ziehen Sie den Regler nach links oder rechts, um die Archivaufnahme mit der heutigen Ansicht zu vergleichen."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportIntroPrefix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Phát hiện chi tiết lịch sử, niên đại hoặc hình ảnh đối chiếu xưa - nay chưa chính xác cho",
+      "target_text": "Haben Sie ein ungenaues historisches Detail, eine Datierung oder visuelle Rekonstruktion für",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'visuelle Rekonstruktion' thay vì 'hình ảnh đối chiếu xưa - nay'.",
+      "suggestion": "Haben Sie ein ungenaues historisches Detail, eine Datierung oder ein ungenaues Vergleichsbild von damals und heute für"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Góp ý tư liệu đối chiếu",
+      "target_text": "Feedback zur Restaurierung melden",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierung' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Feedback zum Vergleichsarchiv"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoEmptySuffix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "hiện chưa có video chuyển cảnh đi kèm. Bạn có thể xem đối chiếu ảnh xưa - nay và hồ sơ phân tích chi tiết.",
+      "target_text": "liegt noch kein Restaurierungsvideo vor. Sie können dennoch den Vorher-Nachher-Vergleich und die detaillierte Analyse einsehen.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierungsvideo' thay vì 'video chuyển cảnh'.",
+      "suggestion": "liegt noch kein Übergangsvideo vor. Sie können dennoch den Damals-Heute-Vergleich und die detaillierte Analyse einsehen."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoSectionTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tư liệu video chuyển cảnh",
+      "target_text": "Videodokumentation der Restaurierung",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierung' thay vì 'chuyển cảnh'.",
+      "suggestion": "Übergangs-Videodokumentation"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian",
+      "target_text": "Restaurierungsvideo",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierungsvideo' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Video zum Fluss der Zeit"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitleWithName",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian - {name}",
+      "target_text": "Restaurierungsvideo - {name}",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierungsvideo' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Video zum Fluss der Zeit - {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.otherPlaces.restoredAlt",
+      "location": "Trang `/dong-chay-thoi-gian` (di sản khác)",
+      "vi_text": "{name} - xưa và nay",
+      "target_text": "{name} - restauriert",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauriert' thay vì 'xưa và nay'.",
+      "suggestion": "{name} - damals und heute"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageSubtitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "KI rekonstruiert Artefakte und historische Ansichten auf Grundlage verlässlicher Geschichtsarchive.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về AI phục chế hiện vật thay vì khám phá sự chuyển mình qua ảnh xưa - nay.",
+      "suggestion": "Entdecken Sie den Wandel des Kulturerbes anhand historischer Archivaufnahmen und heutiger Ansichten."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageTitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "ERINNERUNGSRESTAURIERUNG",
+      "error_type": "mistranslated",
+      "reason": "Bản dịch cũ chưa cập nhật theo định hướng mới 'Dòng chảy thời gian'.",
+      "suggestion": "FLUSS DER ZEIT"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.afterLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Restauriert",
+      "error_type": "mistranslated",
+      "reason": "Nhãn thanh trượt ghi 'Restauriert' (Đã phục chế) thay vì 'Ảnh nay'.",
+      "suggestion": "Aktuelles Foto"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.altFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Restauriertes Kulturerbe",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Kulturerbe im Wandel der Zeit"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Desc",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "KI prognostiziert das vollständige historische Erscheinungsbild des Artefakts",
+      "error_type": "mistranslated",
+      "reason": "Mô tả cũ nói AI dự đoán diện mạo lịch sử thay vì kết nối ảnh xưa và nay.",
+      "suggestion": "Verbindet historische Archivfotos und heutige Ansichten zu einem nahtlosen Vergleich"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Original-Rekonstruktion",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng nguyên bản thay vì tái hiện chuyển đổi.",
+      "suggestion": "Darstellung des Wandels"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.criteriaIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "Die KI-Restaurierungskonfidenz basiert auf:",
+      "error_type": "mistranslated",
+      "reason": "Nói về độ tin cậy phục chế AI thay vì mức độ đối khớp tư liệu.",
+      "suggestion": "Die Zuverlässigkeit des Archivabgleichs basiert auf:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadInvalidUrl",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đường dẫn ảnh đối chiếu không hợp lệ.",
+      "target_text": "Ungültige URL des restaurierten Bildes.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restaurierten Bildes' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Ungültige URL des Vergleichsbildes."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNewTabToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã mở ảnh đối chiếu trong tab mới để lưu về máy.",
+      "target_text": "Restauriertes Bild wurde zum Speichern in einem neuen Tab geöffnet.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restauriertes Bild' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Vergleichsbild wurde zum Speichern in einem neuen Tab geöffnet."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNotFound",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Không tìm thấy ảnh đối chiếu để tải xuống.",
+      "target_text": "Kein restauriertes Bild zum Herunterladen gefunden.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauriertes Bild' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Kein Vergleichsbild zum Herunterladen gefunden."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadingToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang tải ảnh đối chiếu \"{name}\".",
+      "target_text": "Restauriertes Bild für \"{name}\" wird heruntergeladen.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restauriertes Bild' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Vergleichsbild für \"{name}\" wird heruntergeladen."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.emptyCaption",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Restaurierte Bilder und Modelle erscheinen hier.",
+      "error_type": "mistranslated",
+      "reason": "Nói về ảnh và mô hình phục chế thay vì ảnh đối chiếu xưa và nay.",
+      "suggestion": "Vergleichsbilder von damals und heute erscheinen hier."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.guideTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Starten Sie Ihre Restaurierungsreise",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành hành trình phục chế thay vì khám phá dòng chảy thời gian.",
+      "suggestion": "Beginnen Sie Ihre Reise durch den Fluss der Zeit"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.loadingImagesTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang nạp ảnh đối chiếu...",
+      "target_text": "Restaurierungsbilder werden geladen...",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierungsbilder' thay vì ảnh đối chiếu.",
+      "suggestion": "Vergleichsbilder werden geladen..."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.processEyebrow",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "RESTAURIERUNGSPROZESS",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành quy trình phục chế.",
+      "suggestion": "DARSTELLUNGSPROZESS"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.savedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã lưu tư liệu đối chiếu \"{name}\".",
+      "target_text": "Restaurierungsergebnis für \"{name}\" gespeichert.",
+      "error_type": "mistranslated",
+      "reason": "Ghi 'kết quả phục chế' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Vergleichsdatensatz für \"{name}\" gespeichert."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.shareCopiedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã sao chép đường dẫn tư liệu đối chiếu.",
+      "target_text": "Restaurierungslink in die Zwischenablage kopiert.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurierungslink' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Link zum Vergleichsarchiv in die Zwischenablage kopiert."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.step3Label",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "3. Chọn di sản/di tích đối chiếu",
+      "target_text": "3. Restauriertes Kulturerbe / Denkmal wählen",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restauriertes' thay vì 'đối chiếu'.",
+      "suggestion": "3. Kulturerbe / Denkmal zum Vergleichen wählen"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.viewerLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "KHÔNG GIAN XƯA - NAY",
+      "target_text": "RESTAURIERUNGSBEREICH",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành không gian phục chế.",
+      "suggestion": "DAMALS-&-HEUTE-ANSICHT"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreDesc",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đối chiếu ảnh xưa và diện mạo hôm nay từ nguồn tư liệu lịch sử.",
+      "target_text": "Reconstruye detalles finos a partir de fotos y archivos.",
+      "error_type": "mistranslated",
+      "reason": "Nói về phục chế chi tiết thay vì đối chiếu ảnh xưa và diện mạo hôm nay.",
+      "suggestion": "Compara fotografías históricas con vistas actuales a partir de archivos documentales."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Tái hiện dòng chảy thời gian",
+      "target_text": "Restauración de artefactos con IA",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục chế hiện vật bằng AI thay vì tái hiện dòng chảy thời gian.",
+      "suggestion": "Visualización del flujo del tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.loginCta",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đăng nhập để khám phá đầy đủ tư liệu xưa - nay",
+      "target_text": "Inicia sesión para acceder al contenido detallado de restauración",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành nội dung phục chế thay vì tư liệu xưa - nay.",
+      "suggestion": "Inicia sesión para explorar todos los archivos históricos y actuales"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.overviewFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "{name} là một trong những công trình di sản tiêu biểu tại {province}, được tái hiện qua dòng chảy thời gian và đối chiếu tư liệu xưa - nay của Deep Culture.",
+      "target_text": "{name} es un monumento patrimonial representativo de {province}, reconstruido históricamente mediante el sistema de análisis y restauración con IA de Deep Culture.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ nội dung cũ về hệ thống phục chế AI thay vì dòng chảy thời gian và đối chiếu xưa - nay.",
+      "suggestion": "{name} es un monumento patrimonial representativo de {province}, presentado a través del flujo del tiempo y la comparación de archivos históricos y actuales de Deep Culture."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Hệ thống đối chiếu xưa và nay kết hợp tư liệu lịch sử và công nghệ thị giác để tái hiện sự thay đổi của di sản qua thời gian:",
+      "target_text": "El sistema de restauración de la memoria de Deep Culture combina visión por computadora con bases de datos del patrimonio vietnamita para reconstruir aspectos históricos de forma rigurosa:",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về phục chế ký ức thay vì hệ thống đối chiếu xưa và nay.",
+      "suggestion": "El sistema de comparación de ayer y hoy de Deep Culture combina archivos históricos con tecnología visual para mostrar cómo cambia el patrimonio a lo largo del tiempo:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kết nối tư liệu lưu trữ với hình ảnh hiện trạng, làm rõ dấu ấn biến đổi của công trình qua từng thời kỳ.",
+      "target_text": "Los modelos de IA restauran secciones dañadas, tonos naturales y detalles escultóricos erosionados.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói AI phục chế phần hư hỏng thay vì kết nối tư liệu cũ với hiện trạng.",
+      "suggestion": "Conecta la fotografía de archivo con las vistas actuales, destacando cómo ha evolucionado el monumento a lo largo de las épocas."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tái hiện chuyển đổi xưa - nay:",
+      "target_text": "Reconstrucción fiel del aspecto:",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng diện mạo thay vì tái hiện chuyển đổi xưa - nay.",
+      "suggestion": "Visualización de la transición ayer - hoy:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Cách hệ thống tái hiện dòng chảy thời gian",
+      "target_text": "Cómo funciona la IA de restauración patrimonial",
+      "error_type": "mistranslated",
+      "reason": "Tiêu đề cũ nói về AI phục chế di sản thay vì hệ thống dòng chảy thời gian.",
+      "suggestion": "Cómo funciona el sistema Flujo del Tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenAltFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Patrimonio restaurado",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Patrimonio a través del tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenHint",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kéo thanh trượt sang trái hoặc phải để đối chiếu ảnh tư liệu xưa và diện mạo hiện tại.",
+      "target_text": "Arrastra el control a izquierda o derecha para comparar la fotografía de archivo con la reconstrucción con IA.",
+      "error_type": "mistranslated",
+      "reason": "Nói đối chiếu với bản phục dựng AI thay vì diện mạo hiện tại.",
+      "suggestion": "Arrastra el control a izquierda o derecha para comparar la fotografía de archivo con la vista actual."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportIntroPrefix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Phát hiện chi tiết lịch sử, niên đại hoặc hình ảnh đối chiếu xưa - nay chưa chính xác cho",
+      "target_text": "¿Detectaste un detalle histórico impreciso, una fecha o una reconstrucción visual en",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'reconstrucción visual' thay vì 'hình ảnh đối chiếu xưa - nay'.",
+      "suggestion": "¿Detectaste un detalle histórico impreciso, una fecha o una imagen comparativa de antes y ahora en"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Góp ý tư liệu đối chiếu",
+      "target_text": "Reportar comentarios sobre la restauración",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauración' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Comentarios sobre el archivo comparativo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoEmptySuffix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "hiện chưa có video chuyển cảnh đi kèm. Bạn có thể xem đối chiếu ảnh xưa - nay và hồ sơ phân tích chi tiết.",
+      "target_text": "aún no cuenta con un video de restauración. Aún puedes revisar la comparación de antes y después y el análisis detallado.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'video de restauración' thay vì 'video chuyển cảnh'.",
+      "suggestion": "aún no cuenta con un video de transición. Aún puedes revisar la comparación de antes y ahora y el análisis detallado."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoSectionTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tư liệu video chuyển cảnh",
+      "target_text": "Documentación en video de la restauración",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauración' thay vì 'chuyển cảnh'.",
+      "suggestion": "Documentación en video de transición"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian",
+      "target_text": "Video de restauración",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Video de restauración' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Video del flujo del tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitleWithName",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian - {name}",
+      "target_text": "Video de restauración - {name}",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Video de restauración' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Video del flujo del tiempo - {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.otherPlaces.restoredAlt",
+      "location": "Trang `/dong-chay-thoi-gian` (di sản khác)",
+      "vi_text": "{name} - xưa và nay",
+      "target_text": "{name} - restaurado",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restaurado' thay vì 'xưa và nay'.",
+      "suggestion": "{name} - ayer y hoy"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageSubtitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "La IA reconstruye artefactos e imágenes patrimoniales basándose en archivos históricos fiables.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về AI phục chế hiện vật thay vì khám phá sự chuyển mình qua ảnh xưa - nay.",
+      "suggestion": "Explora la evolución del patrimonio a través de archivos fotográficos históricos y vistas actuales."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageTitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURACIÓN DE LA MEMORIA",
+      "error_type": "mistranslated",
+      "reason": "Bản dịch cũ chưa cập nhật theo định hướng mới 'Dòng chảy thời gian'.",
+      "suggestion": "FLUJO DEL TIEMPO"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.afterLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Restaurado",
+      "error_type": "mistranslated",
+      "reason": "Nhãn thanh trượt ghi 'Restaurado' (Đã phục chế) thay vì 'Ảnh nay'.",
+      "suggestion": "Foto actual"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.altFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Patrimonio restaurado",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Patrimonio a través del tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.compareAria",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Thanh đối chiếu ảnh xưa và nay của {name}",
+      "target_text": "Control deslizante comparativo antes y después de la restauración de {name}",
+      "error_type": "mistranslated",
+      "reason": "Aria-label vẫn ghi trước và sau phục chế thay vì ảnh xưa và nay.",
+      "suggestion": "Control deslizante comparativo de fotos de antes y ahora de {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Desc",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "La IA predice el aspecto histórico completo del artefacto",
+      "error_type": "mistranslated",
+      "reason": "Mô tả cũ nói AI dự đoán diện mạo lịch sử thay vì kết nối ảnh xưa và nay.",
+      "suggestion": "Conecta fotografías históricas y vistas actuales en una comparación fluida"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Reconstrucción original",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng nguyên bản thay vì tái hiện chuyển đổi.",
+      "suggestion": "Visualización de la transición"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.criteriaIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "La confianza de la restauración con IA se basa en:",
+      "error_type": "mistranslated",
+      "reason": "Nói về độ tin cậy phục chế AI thay vì mức độ đối khớp tư liệu.",
+      "suggestion": "La confianza de la correspondencia documental se basa en:"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadInvalidUrl",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đường dẫn ảnh đối chiếu không hợp lệ.",
+      "target_text": "URL de imagen restaurada no válida.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imagen restaurada' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "URL de imagen comparativa no válida."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNewTabToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã mở ảnh đối chiếu trong tab mới để lưu về máy.",
+      "target_text": "Se abrió la imagen restaurada en una nueva pestaña para guardarla.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imagen restaurada' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Se abrió la imagen comparativa en una nueva pestaña para guardarla."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNotFound",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Không tìm thấy ảnh đối chiếu để tải xuống.",
+      "target_text": "No se encontró ninguna imagen restaurada para descargar.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imagen restaurada' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "No se encontró ninguna imagen comparativa para descargar."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadingToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang tải ảnh đối chiếu \"{name}\".",
+      "target_text": "Descargando imagen restaurada de \"{name}\".",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imagen restaurada' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Descargando imagen comparativa de \"{name}\"."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.emptyCaption",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Las imágenes y modelos restaurados aparecerán aquí.",
+      "error_type": "mistranslated",
+      "reason": "Nói về ảnh và mô hình phục chế thay vì ảnh đối chiếu xưa và nay.",
+      "suggestion": "Las imágenes comparativas de ayer y hoy aparecerán aquí."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.guideTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Comienza tu viaje de restauración",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành hành trình phục chế thay vì khám phá dòng chảy thời gian.",
+      "suggestion": "Comienza a explorar el flujo del tiempo"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.loadingImagesTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang nạp ảnh đối chiếu...",
+      "target_text": "Cargando imágenes de restauración...",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imágenes de restauración' thay vì ảnh đối chiếu.",
+      "suggestion": "Cargando imágenes comparativas..."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.processEyebrow",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESO DE RESTAURACIÓN",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành quy trình phục chế.",
+      "suggestion": "PROCESO DE VISUALIZACIÓN"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.savedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã lưu tư liệu đối chiếu \"{name}\".",
+      "target_text": "Resultado de restauración guardado para \"{name}\".",
+      "error_type": "mistranslated",
+      "reason": "Ghi 'kết quả phục chế' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Registro comparativo guardado para \"{name}\"."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.shareCopiedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã sao chép đường dẫn tư liệu đối chiếu.",
+      "target_text": "Enlace de restauración copiado al portapapeles.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Enlace de restauración' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Enlace del archivo comparativo copiado al portapapeles."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.step3Label",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "3. Chọn di sản/di tích đối chiếu",
+      "target_text": "3. Seleccionar Patrimonio / Monumento Restaurado",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Restaurado' thay vì 'đối chiếu'.",
+      "suggestion": "3. Seleccionar Patrimonio / Monumento para Comparar"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.viewerLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "KHÔNG GIAN XƯA - NAY",
+      "target_text": "ESPACIO DE RESTAURACIÓN",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành không gian phục chế.",
+      "suggestion": "ESPACIO DE AYER Y HOY"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreDesc",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đối chiếu ảnh xưa và diện mạo hôm nay từ nguồn tư liệu lịch sử.",
+      "target_text": "Reconstituez les détails fins à partir de photos et d'archives.",
+      "error_type": "mistranslated",
+      "reason": "Nói về phục chế chi tiết thay vì đối chiếu ảnh xưa và diện mạo hôm nay.",
+      "suggestion": "Comparez les photos d'époque avec les vues actuelles à partir d'archives historiques."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.features.aiRestoreTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Tái hiện dòng chảy thời gian",
+      "target_text": "Restauration d'artefacts par IA",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục chế hiện vật bằng AI thay vì tái hiện dòng chảy thời gian.",
+      "suggestion": "Visualisation du flux du temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.loginCta",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "Đăng nhập để khám phá đầy đủ tư liệu xưa - nay",
+      "target_text": "Connectez-vous pour accéder au contenu détaillé de restauration",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành nội dung phục chế thay vì tư liệu xưa - nay.",
+      "suggestion": "Connectez-vous pour explorer l'ensemble des archives d'hier et d'aujourd'hui"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.guest.overviewFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (khối chưa đăng nhập)",
+      "vi_text": "{name} là một trong những công trình di sản tiêu biểu tại {province}, được tái hiện qua dòng chảy thời gian và đối chiếu tư liệu xưa - nay của Deep Culture.",
+      "target_text": "{name} est un monument patrimonial emblématique de {province}, reconstitué historiquement grâce au système d'analyse et de restauration par IA de Deep Culture.",
+      "error_type": "mistranslated",
+      "reason": "Còn giữ nội dung cũ về hệ thống phục chế AI thay vì dòng chảy thời gian và đối chiếu xưa - nay.",
+      "suggestion": "{name} est un monument patrimonial emblématique de {province}, présenté à travers le flux du temps et la comparaison d'archives d'hier et d'aujourd'hui de Deep Culture."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Hệ thống đối chiếu xưa và nay kết hợp tư liệu lịch sử và công nghệ thị giác để tái hiện sự thay đổi của di sản qua thời gian:",
+      "target_text": "Le pipeline de restauration mémorielle de Deep Culture associe vision par ordinateur et bases de données patrimoniales vietnamiennes pour reconstituer l'aspect historique de manière rigoureuse :",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về pipeline phục chế ký ức thay vì hệ thống đối chiếu xưa và nay.",
+      "suggestion": "Le système de comparaison d'hier et d'aujourd'hui de Deep Culture associe archives historiques et technologies visuelles pour montrer l'évolution du patrimoine au fil du temps :"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kết nối tư liệu lưu trữ với hình ảnh hiện trạng, làm rõ dấu ấn biến đổi của công trình qua từng thời kỳ.",
+      "target_text": "Les modèles d'IA restaurent les parties endommagées, les teintes naturelles et les détails sculptés érodés.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói AI phục chế phần hư hỏng thay vì kết nối tư liệu cũ với hiện trạng.",
+      "suggestion": "Relie les photographies d'archives aux vues actuelles pour mettre en lumière l'évolution du monument à travers les époques."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoStep3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tái hiện chuyển đổi xưa - nay:",
+      "target_text": "Reconstitution fidèle de l'aspect :",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng diện mạo thay vì tái hiện chuyển đổi xưa - nay.",
+      "suggestion": "Visualisation de la transition hier - aujourd'hui :"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.aiInfoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Cách hệ thống tái hiện dòng chảy thời gian",
+      "target_text": "Comment fonctionne l'IA de restauration patrimoniale",
+      "error_type": "mistranslated",
+      "reason": "Tiêu đề cũ nói về AI phục chế di sản thay vì hệ thống dòng chảy thời gian.",
+      "suggestion": "Comment fonctionne le système Flux du temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenAltFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Patrimoine restauré",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Patrimoine à travers le temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.fullscreenHint",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Kéo thanh trượt sang trái hoặc phải để đối chiếu ảnh tư liệu xưa và diện mạo hiện tại.",
+      "target_text": "Faites glisser le curseur vers la gauche ou la droite pour comparer la photographie d'archive à la reconstitution par IA.",
+      "error_type": "mistranslated",
+      "reason": "Nói đối chiếu với bản phục dựng AI thay vì diện mạo hiện tại.",
+      "suggestion": "Faites glisser le curseur vers la gauche ou la droite pour comparer la photographie d'archive à la vue actuelle."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportIntroPrefix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Phát hiện chi tiết lịch sử, niên đại hoặc hình ảnh đối chiếu xưa - nay chưa chính xác cho",
+      "target_text": "Vous avez repéré une inexactitude historique, une datation ou une reconstitution visuelle imparfaite pour",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'reconstitution visuelle' thay vì 'hình ảnh đối chiếu xưa - nay'.",
+      "suggestion": "Vous avez repéré une inexactitude historique, une datation ou une image comparative d'hier et d'aujourd'hui imprécise pour"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.reportTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Góp ý tư liệu đối chiếu",
+      "target_text": "Signaler un retour sur la restauration",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauration' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Commentaires sur l'archive comparative"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoEmptySuffix",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "hiện chưa có video chuyển cảnh đi kèm. Bạn có thể xem đối chiếu ảnh xưa - nay và hồ sơ phân tích chi tiết.",
+      "target_text": "ne dispose pas encore de vidéo de restauration. Vous pouvez tout de même consulter la comparaison avant/après et l'analyse détaillée.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'vidéo de restauration' thay vì 'video chuyển cảnh'.",
+      "suggestion": "ne dispose pas encore de vidéo de transition. Vous pouvez tout de même consulter la comparaison d'hier/aujourd'hui et l'analyse détaillée."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoSectionTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Tư liệu video chuyển cảnh",
+      "target_text": "Documentation vidéo de la restauration",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauration' thay vì 'chuyển cảnh'.",
+      "suggestion": "Documentation vidéo de transition"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian",
+      "target_text": "Vidéo de restauration",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Vidéo de restauration' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Vidéo du flux du temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.modals.videoTitleWithName",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Video dòng chảy thời gian - {name}",
+      "target_text": "Vidéo de restauration - {name}",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Vidéo de restauration' thay vì 'Video dòng chảy thời gian'.",
+      "suggestion": "Vidéo du flux du temps - {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.otherPlaces.restoredAlt",
+      "location": "Trang `/dong-chay-thoi-gian` (di sản khác)",
+      "vi_text": "{name} - xưa và nay",
+      "target_text": "{name} - restauré",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauré' thay vì 'xưa và nay'.",
+      "suggestion": "{name} - hier et aujourd'hui"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageSubtitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "Khám phá sự chuyển mình của di sản qua từng lớp ảnh tư liệu xưa và diện mạo hôm nay.",
+      "target_text": "L'IA reconstitue les artefacts et l'imagerie patrimoniale à partir d'archives historiques fiables.",
+      "error_type": "mistranslated",
+      "reason": "Nội dung cũ nói về AI phục chế hiện vật thay vì khám phá sự chuyển mình qua ảnh xưa - nay.",
+      "suggestion": "Explorez l'évolution du patrimoine à travers des archives photographiques anciennes et des vues actuelles."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.pageTitle",
+      "location": "Trang `/dong-chay-thoi-gian`",
+      "vi_text": "DÒNG CHẢY THỜI GIAN",
+      "target_text": "RESTAURATION DE LA MÉMOIRE",
+      "error_type": "mistranslated",
+      "reason": "Bản dịch cũ chưa cập nhật theo định hướng mới 'Dòng chảy thời gian'.",
+      "suggestion": "FLUX DU TEMPS"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.afterLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Ảnh nay",
+      "target_text": "Restauré",
+      "error_type": "mistranslated",
+      "reason": "Nhãn thanh trượt ghi 'Restauré' (Đã phục chế) thay vì 'Ảnh nay'.",
+      "suggestion": "Photo actuelle"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.altFallback",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Di sản qua thời gian",
+      "target_text": "Patrimoine restauré",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành 'Di sản đã phục chế' thay vì 'Di sản qua thời gian'.",
+      "suggestion": "Patrimoine à travers le temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.slider.compareAria",
+      "location": "Trang `/dong-chay-thoi-gian` (thanh trượt ảnh xưa-nay)",
+      "vi_text": "Thanh đối chiếu ảnh xưa và nay của {name}",
+      "target_text": "Curseur de comparaison avant et après restauration pour {name}",
+      "error_type": "mistranslated",
+      "reason": "Aria-label vẫn ghi trước và sau phục chế thay vì ảnh xưa và nay.",
+      "suggestion": "Curseur de comparaison photo ancienne et actuelle pour {name}"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Desc",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Kết nối tư liệu ảnh xưa và ảnh nay thành góc nhìn đối chiếu liền mạch",
+      "target_text": "L'IA prédit l'aspect historique complet de l'artefact",
+      "error_type": "mistranslated",
+      "reason": "Mô tả cũ nói AI dự đoán diện mạo lịch sử thay vì kết nối ảnh xưa và nay.",
+      "suggestion": "Reliez les photos d'archives et les vues actuelles en une comparaison fluide"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.steps.s3Title",
+      "location": "Trang `/dong-chay-thoi-gian` (các bước quy trình)",
+      "vi_text": "Tái hiện chuyển đổi",
+      "target_text": "Reconstitution d'origine",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành phục dựng nguyên bản thay vì tái hiện chuyển đổi.",
+      "suggestion": "Visualisation de la transition"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.criteriaIntro",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Mức độ đối khớp tư liệu dựa trên:",
+      "target_text": "La confiance de la restauration IA repose sur :",
+      "error_type": "mistranslated",
+      "reason": "Nói về độ tin cậy phục chế AI thay vì mức độ đối khớp tư liệu.",
+      "suggestion": "La fiabilité de la correspondance documentaire repose sur :"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadInvalidUrl",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đường dẫn ảnh đối chiếu không hợp lệ.",
+      "target_text": "URL d'image restaurée invalide.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'image restaurée' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "URL d'image comparative invalide."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNewTabToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã mở ảnh đối chiếu trong tab mới để lưu về máy.",
+      "target_text": "Image restaurée ouverte dans un nouvel onglet pour l'enregistrement.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Image restaurée' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Image comparative ouverte dans un nouvel onglet pour l'enregistrement."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadNotFound",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Không tìm thấy ảnh đối chiếu để tải xuống.",
+      "target_text": "Aucune image restaurée trouvée à télécharger.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'image restaurée' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Aucune image comparative trouvée à télécharger."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.downloadingToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang tải ảnh đối chiếu \"{name}\".",
+      "target_text": "Téléchargement de l'image restaurée pour \"{name}\".",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'image restaurée' thay vì 'ảnh đối chiếu'.",
+      "suggestion": "Téléchargement de l'image comparative pour \"{name}\"."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.emptyCaption",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Ảnh đối chiếu xưa và nay sẽ hiển thị tại đây.",
+      "target_text": "Les images et modèles restaurés apparaîtront ici.",
+      "error_type": "mistranslated",
+      "reason": "Nói về ảnh và mô hình phục chế thay vì ảnh đối chiếu xưa và nay.",
+      "suggestion": "Les images comparatives d'hier et d'aujourd'hui apparaîtront ici."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.guideTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Bắt đầu khám phá dòng chảy",
+      "target_text": "Commencez votre voyage de restauration",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành hành trình phục chế thay vì khám phá dòng chảy thời gian.",
+      "suggestion": "Commencez à explorer le flux du temps"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.loadingImagesTitle",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đang nạp ảnh đối chiếu...",
+      "target_text": "Chargement de l'imagerie de restauration...",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'imagerie de restauration' thay vì ảnh đối chiếu.",
+      "suggestion": "Chargement des images de comparaison..."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.processEyebrow",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "QUY TRÌNH TÁI HIỆN",
+      "target_text": "PROCESSUS DE RESTAURATION",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành quy trình phục chế.",
+      "suggestion": "PROCESSUS DE VISUALISATION"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.savedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã lưu tư liệu đối chiếu \"{name}\".",
+      "target_text": "Résultat de restauration enregistré pour \"{name}\".",
+      "error_type": "mistranslated",
+      "reason": "Ghi 'kết quả phục chế' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Archive comparative enregistrée pour \"{name}\"."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.shareCopiedToast",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "Đã sao chép đường dẫn tư liệu đối chiếu.",
+      "target_text": "Lien de restauration copié dans le presse-papiers.",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'Lien de restauration' thay vì 'tư liệu đối chiếu'.",
+      "suggestion": "Lien de l'archive comparative copié dans le presse-papiers."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.step3Label",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "3. Chọn di sản/di tích đối chiếu",
+      "target_text": "3. Sélectionner un patrimoine / vestige restauré",
+      "error_type": "mistranslated",
+      "reason": "Dùng 'restauré' thay vì 'đối chiếu'.",
+      "suggestion": "3. Sélectionner un patrimoine / vestige à comparer"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.viewerLabel",
+      "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
+      "vi_text": "KHÔNG GIAN XƯA - NAY",
+      "target_text": "ESPACE DE RESTAURATION",
+      "error_type": "mistranslated",
+      "reason": "Dịch sai thành không gian phục chế.",
+      "suggestion": "ESPACE HIER & AUJOURD'HUI"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "MEDIUM",
+      "key": "restore.modals.aiInfoStep4Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Chỉ số phần trăm phản ánh mức độ đối khớp giữa tư liệu lịch sử và nhận định chuyên gia.",
+      "target_text": "Prozentwerte zeigen die Übereinstimmung zwischen rekonstruierter Darstellung, historischen Archiven und Expertenprüfung.",
+      "error_type": "inconsistent_ui",
+      "reason": "Còn nhắc 'rekonstruierter Darstellung' (bản phục dựng) không còn phù hợp.",
+      "suggestion": "Prozentwerte zeigen die Übereinstimmung zwischen historischen Archiven und Expertenprüfung."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "MEDIUM",
+      "key": "restore.modals.aiInfoStep4Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Chỉ số phần trăm phản ánh mức độ đối khớp giữa tư liệu lịch sử và nhận định chuyên gia.",
+      "target_text": "Los porcentajes reflejan la coincidencia entre los resultados reconstruidos, los archivos históricos y la validación de especialistas.",
+      "error_type": "inconsistent_ui",
+      "reason": "Còn nhắc 'los resultados reconstruidos' (kết quả phục dựng) không còn phù hợp.",
+      "suggestion": "Los porcentajes reflejan la coincidencia entre los archivos históricos y la validación de especialistas."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "MEDIUM",
+      "key": "restore.modals.aiInfoStep4Body",
+      "location": "Trang `/dong-chay-thoi-gian` (popup / modal)",
+      "vi_text": "Chỉ số phần trăm phản ánh mức độ đối khớp giữa tư liệu lịch sử và nhận định chuyên gia.",
+      "target_text": "Le pourcentage reflète la cohérence entre le rendu reconstitué, les archives historiques et la validation d'experts.",
+      "error_type": "inconsistent_ui",
+      "reason": "Còn nhắc 'le rendu reconstitué' (kết xuất phục dựng) không còn phù hợp.",
+      "suggestion": "Le pourcentage reflète la cohérence entre les archives historiques et la validation d'experts."
+    },
+    {
+      "source_group": "vanHoa",
+      "locales": [
+        "de"
+      ],
+      "severity": "MEDIUM",
+      "key": "vanHoa.detail.introPlaceHeading",
+      "location": "Trang chi tiết `/van-hoa/<slug>`",
+      "vi_text": "{name}",
+      "target_text": "Über {name}",
+      "error_type": "inconsistent_ui",
+      "reason": "Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng DE thêm 'Über'.",
+      "suggestion": "{name}"
+    },
+    {
+      "source_group": "vanHoa",
+      "locales": [
+        "es"
+      ],
+      "severity": "MEDIUM",
+      "key": "vanHoa.detail.introPlaceHeading",
+      "location": "Trang chi tiết `/van-hoa/<slug>`",
+      "vi_text": "{name}",
+      "target_text": "Acerca de {name}",
+      "error_type": "inconsistent_ui",
+      "reason": "Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng ES thêm 'Acerca de'.",
+      "suggestion": "{name}"
+    },
+    {
+      "source_group": "vanHoa",
+      "locales": [
+        "fr"
+      ],
+      "severity": "MEDIUM",
+      "key": "vanHoa.detail.introPlaceHeading",
+      "location": "Trang chi tiết `/van-hoa/<slug>`",
+      "vi_text": "{name}",
+      "target_text": "À propos de {name}",
+      "error_type": "inconsistent_ui",
+      "reason": "Thiếu đồng nhất UI: VI/EN/JA/KO/ZH chỉ hiển thị {name}, riêng FR thêm 'À propos de'.",
+      "suggestion": "{name}"
+    },
+    {
+      "source_group": "vanHoa",
+      "locales": [
+        "ja"
+      ],
+      "severity": "LOW",
+      "key": "vanHoa.explorer.collapseFiltersAria",
+      "location": "Trang `/van-hoa` (thanh bộ lọc)",
+      "vi_text": "Thu gọn bộ lọc",
+      "target_text": "フィルターを閉じる",
+      "error_type": "unnatural_phrasing",
+      "reason": "Dùng '閉じる' (đóng) thay vì '折りたたむ' (thu gọn).",
+      "suggestion": "フィルターを折りたたむ"
+    },
+    {
+      "source_group": "vanHoa",
+      "locales": [
+        "ja"
+      ],
+      "severity": "LOW",
+      "key": "vanHoa.explorer.expandFiltersAria",
+      "location": "Trang `/van-hoa` (thanh bộ lọc)",
+      "vi_text": "Mở rộng bộ lọc chủ đề và địa phương",
+      "target_text": "フィルターを開く",
+      "error_type": "unnatural_phrasing",
+      "reason": "Aria-label hơi ngắn, thiếu ý 'chủ đề và địa phương'.",
+      "suggestion": "トピックと地域のフィルターを展開"
+    }
+  ]
+}

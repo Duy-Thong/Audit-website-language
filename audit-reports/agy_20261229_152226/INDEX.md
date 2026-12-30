@@ -21,6 +21,12 @@
 
 ---
 
+## File JSON tổng hợp (khuyên dùng để xử lý/fix tự động)
+
+- **i18n:** [i18n_issues.json](i18n_issues.json) (158 dòng lỗi)
+- **Functional:** [functional_issues.json](functional_issues.json) (210 dòng lỗi)
+- **Articles (3a + 3b + thẻ đề xuất đã gộp trùng):** [articles_issues.json](articles_issues.json)
+
 ## Giai đoạn 2: 9 Trang Chức Năng (`functional` × 7 ngôn ngữ)
 
 | Route | Tổng lỗi | CRITICAL | HIGH | MEDIUM | LOW | Chi tiết |
