@@ -10,7 +10,7 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,7 +23,6 @@
 |---|---|---|---|---|---|---|---|
 | `en` | 🟡 MEDIUM | `blocks[13]` | nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn | dyed with colors from oak leaves and coated with a safe plant-based lacquer | `MISTRANSLATION` | cây sòi (Chinese tallow tree) is mistranslated as oak (confusing sòi with sồi). | Replace oak leaves with tallow tree leaves. |
 | `en` | 🟡 MEDIUM | `blocks[8]` | những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng | simple household items for agricultural life such as baskets, winnowing trays, hampers, pot scrubbers, sieves... | `MISTRANSLATION` | rế (woven pot trivet/stand) is mistranslated as pot scrubbers. | Replace pot scrubbers with pot trivets. |
-| `ja` | 🟡 MEDIUM | `blocks[13]` | nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn | シイの木の葉から採った染料で染色され、安全な植物性塗料でコーティングされます | `MISTRANSLATION` | cây sòi (Chinese tallow tree) is mistranslated as シイの木 (chinquapin, confusing sòi with sồi). | Replace シイの木の葉 with ナンキンハゼの葉. |
 | `ja` | 🟡 MEDIUM | `blocks[8]` | những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng | 農業生活に役立つ籠、ざる、かご、せいろ、ふるい、篩などの素朴な日用品 | `MISTRANSLATION` | rế (woven pot trivet) is mistranslated as せいろ (bamboo steamer). | Replace せいろ with 鍋敷き. |
 | `ko` | 🟡 MEDIUM | `blocks[8]` | những vật dụng sinh hoạt bình dị phục vụ đời sống nông nghiệp như rổ, rá, làn, rế, dần, sàng | 소박한 생활용품인 바구니, 채반, 광주리, 밥상 덮개, 키, 체 | `MISTRANSLATION` | rế (woven pot trivet) is mistranslated as 밥상 덮개 (table cover). | Replace 밥상 덮개 with 냄비 받침. |
 | `zh` | 🟡 MEDIUM | `blocks[13]` | nhuộm màu từ lá cây sòi, phủ lớp sơn thực vật an toàn | 或用栎树叶染色，再涂覆安全的植物漆 | `MISTRANSLATION` | cây sòi (Chinese tallow tree) is mistranslated as 栎树 (oak, confusing sòi with sồi). | Replace 栎树叶 with 乌桕叶. |

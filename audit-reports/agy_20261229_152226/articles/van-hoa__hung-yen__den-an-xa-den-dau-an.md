@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hung-yen/den-an-xa-den-dau-an | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -21,7 +21,6 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `ko` | 🟠 HIGH | `description` | thế kỷ XVI–XVII | 1617세기 | `number_date_error` | Missing range separator between 16 and 17, making it read as the 1617th century instead of 16th–17th centuries. | 16~17세기 |
 | `de` | 🟡 MEDIUM | `blocks[8]` | câu ca "Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An" | dem Sprichwort „Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An“ | `untranslated_text` | The quoted Vietnamese folk verse is left completely untranslated inside the German sentence. | Translate the folk verse into German. |
 | `en` | 🟡 MEDIUM | `blocks[6]` | đều được làm bằng gỗ tứ thiết vững chãi | are all made of sturdy four-iron wood | `cultural_term_mistranslation` | Literal calque of 'gỗ tứ thiết' (the four traditional precious ironwoods: đinh, lim, sến, táu); 'four-iron wood' is not a valid English term. | precious ironwood (tứ thiết) / four traditional hardwoods |
 | `en` | 🟡 MEDIUM | `blocks[8]` | câu ca "Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An" | the folk verse "Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An" | `untranslated_text` | The quoted Vietnamese folk verse is left completely untranslated inside the English sentence. | Translate the folk verse into English (with optional Vietnamese original in parentheses). |

@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lam-dong/chua-linh-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lam-dong/chua-linh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lam-dong/chua-linh-son | 🟠 HIGH | 2 | 2 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lam-dong/chua-linh-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lam-dong/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lam-dong/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lam-dong/chua-linh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
@@ -23,6 +23,5 @@
 |---|---|---|---|---|---|---|---|
 | `en` | 🟠 HIGH | `blocks[6]` | đôi rồng uốn lượn trong thế lưỡng long triều nhật | a pair of dragons curving in the posture of two dragons flanking the moon | `cultural_mistranslation` | 'Lưỡng long triều nhật' là hai rồng chầu mặt trời (nhật), không phải mặt trăng (moon). | a pair of dragons curving in the posture of two dragons adoring the sun |
 | `ko` | 🟠 HIGH | `blocks[10]` | những hàng cây xanh | 녹색 나무 열병식과 함께 | `mistranslation` | 'Hàng cây xanh' bị dịch nhầm thành '녹색 나무 열병식' (lễ duyệt binh cây xanh). | 푸른 나무들과 함께 |
-| `ko` | 🟠 HIGH | `description` | những hàng thông cao vút | 높이 솟은 소나무 열병식 | `mistranslation` | 'Hàng thông' (hàng cây thông) bị dịch nhầm chữ 'hàng' thành '열병식' (lễ duyệt binh). | 높이 솟은 소나무 숲길 |
 | `de` | 🔵 LOW | `blocks[4]` | những hàng thông, bạch đàn và cây sao cao vút | von Kiefern, Eukalyptusbäumen und hoch aufragenden Sternbäumen | `mistranslation` | 'Cây sao' bị dịch nghĩa đen thành 'Sternbäumen' (cây ngôi sao). | von Kiefern, Eukalyptusbäumen und hoch aufragenden Hopea-Bäumen |
 | `ja` | 🔵 LOW | `blocks[4]` | những hàng thông, bạch đàn và cây sao cao vút | 松やユーカリ、そびえ立つ星木の緑豊かな空間の中に | `mistranslation` | 'Cây sao' (loài cây gỗ họ Dầu) bị dịch nghĩa đen thành '星木' (cây ngôi sao). | 松やユーカリ、高くそびえるサオの木（ホペア）の緑豊かな空間の中に |

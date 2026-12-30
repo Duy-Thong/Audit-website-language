@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lao-cai/den-mau-thuong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lao-cai/den-mau-thuong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lao-cai/den-mau-thuong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lao-cai/den-mau-thuong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lao-cai/den-mau-thuong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lao-cai/den-mau-thuong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lao-cai/den-mau-thuong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,4 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟡 MEDIUM | `blocks[10]` | lễ dâng hương, tế lễ, hầu đồng và thực hành tín ngưỡng | 献香、祭祀、童託（ホンダオ）など、母神三府信仰の儀礼 | `WRONG_TERM` | Thuật ngữ văn hóa 'hầu đồng' bị phiên âm sai trong ngoặc thành 'ホンダオ' (âm giống 'hồn đạo'). | 献香、祭祀、童託（ハウドン）など、母神三府信仰の儀礼 |
-| `ko` | 🟡 MEDIUM | `description` | bên cạnh Đền Mẫu Sơn và Đền Hàng Phố | 선모우 사원과 항포 사원과 함께 있습니다 | `WRONG_NAME` | Tên 'Đền Mẫu Sơn' bị dịch ngược và sai âm thành '선모우 사원' (cũng gặp ở blocks[10]), không nhất quán với '마우선 사당' ở headings[11]. | 마우선 사당과 항포 사당과 함께 있습니다 |
 | `zh` | 🟡 MEDIUM | `blocks[8]` | Đền thờ Thánh Mẫu Liễu Hạnh | 祠庙供奉圣母女柳杏 | `WRONG_NAME` | Thừa chữ '女' trong tên '圣母女柳杏', cách viết chuẩn tiếng Trung là '圣母柳杏'. | 祠庙供奉圣母柳杏 |

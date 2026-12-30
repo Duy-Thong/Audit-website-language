@@ -15,13 +15,12 @@
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/da-nang/hoi-quan-phuoc-kien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/da-nang/hoi-quan-phuoc-kien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/da-nang/hoi-quan-phuoc-kien | 🟢 OK | 0 | 0 | 0 | 0 |
-| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/da-nang/hoi-quan-phuoc-kien | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/da-nang/hoi-quan-phuoc-kien | 🟢 OK | 0 | 0 | 0 | 0 |
 
 ## Chi tiết lỗi ngữ nghĩa & thuật ngữ
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `es` | 🟡 MEDIUM | `description` | Khởi dựng năm 1697 theo bố cục chữ Tam... | La Casa de Asamblea de Fujian es un monumento arquitectónico y artístico representativo... | `omission` | Bản dịch tiếng Tây Ban Nha bỏ sót năm khởi dựng 1697 có trong bản tiếng Việt. | Bổ sung năm khởi dựng 1697 (Fundada en 1697...) vào description. |
 | `ko` | 🟡 MEDIUM | `blocks[10]` | Hội quán Phước Kiến có mặt bằng kéo dài khoảng 100m, với tổng diện tích kiến trúc khoảng 2.000 m². Các hạng mục được tổ | 푹키엔 회관은 약 100m 길이로 뻗어 있으며, 총 건축 면적은 약 2,000m²입니다. 전면에서 후면으로 이어지는 축을 따라 전문, 마당, 삼관문, 전전, 천정(하늘 우물) 마당, 정전, 후전이 배치되어 있으며, | `hanzi_in_ko` | Lẫn chữ Hán (印) trong văn bản tiếng Hàn. | Chuyển chữ Hán (印) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[7]` | Lịch sử Hội quán Phước Kiến bắt đầu với Kim Sơn Tự, một ngôi miếu nhỏ được dựng vào khoảng năm 1697. Đến năm 1757, cộng | 푹키엔 회관의 역사는 1697년경에 세워진 작은 사당인 김산사(金山寺)에서 시작됩니다. 1757년에 이르러 푹키엔 공동체는 견고한 자재로 건축물을 보수하고 재건하여 이곳을 신을 모시고 선조를 기리며 동향인들이 모이는 | `hanzi_in_ko` | Lẫn chữ Hán (寺山金) trong văn bản tiếng Hàn. | Chuyển chữ Hán (寺山金) sang Hangul tương ứng. |
 | `ja` | 🔵 LOW | `title` | Hội quán Phước Kiến - Đà Nẵng \| Deep Culture | 福建会館 - ダナン \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

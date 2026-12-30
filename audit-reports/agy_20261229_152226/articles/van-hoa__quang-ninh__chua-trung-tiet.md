@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/quang-ninh/chua-trung-tiet | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/quang-ninh/chua-trung-tiet | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/quang-ninh/chua-trung-tiet | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/quang-ninh/chua-trung-tiet | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/quang-ninh/chua-trung-tiet | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/quang-ninh/chua-trung-tiet | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/quang-ninh/chua-trung-tiet | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `de` | 🟡 MEDIUM | `blocks[11]` | 7 gian tiền đường và 3 gian thượng điện | 7 Joche der tiền đường und 3 Joche der thượng điện | `untranslated_term` | Để sót hai thuật ngữ kiến trúc tiếng Việt "tiền đường" và "thượng điện" chưa dịch trong câu tiếng Đức. | 7 Joche der Vorhalle und 3 Joche des oberen Heiligtums |
 | `fr` | 🟡 MEDIUM | `blocks[11]` | 7 gian tiền đường và 3 gian thượng điện | 7 travées de tiền đường et 3 travées de thượng điện | `untranslated_term` | Để sót hai thuật ngữ kiến trúc tiếng Việt "tiền đường" và "thượng điện" chưa dịch trong câu tiếng Pháp. | 7 travées de hall avant et 3 travées de sanctuaire supérieur |
-| `ko` | 🟡 MEDIUM | `description` | thôn Nghĩa Hưng | 안신 사 Nghĩa Hưng 마을에 위치하며 | `leftover_vietnamese` | Để sót tên địa danh tiếng Việt có dấu "Nghĩa Hưng" trong câu tiếng Hàn. | 응이어흥 마을 |

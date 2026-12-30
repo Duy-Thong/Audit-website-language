@@ -12,7 +12,7 @@
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/thanh-ban-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/thanh-ban-phu | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/thanh-ban-phu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/thanh-ban-phu | 🟡 MEDIUM | 4 | 0 | 3 | 1 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/thanh-ban-phu | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/thanh-ban-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/thanh-ban-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/dien-bien/thanh-ban-phu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,7 +23,6 @@
 |---|---|---|---|---|---|---|---|
 | `zh` | 🟡 MEDIUM | `blocks[7]` | Từ vùng Sơn Nam, Hoàng Công Chất đưa nghĩa quân lên Tây Bắc và liên kết với các thủ lĩnh địa phương để chống lại giặc Ph | 黄公质从山南地区率领义军前往西北，与当地首领联合抗击 Phẻ 贼。1754年解放芒清后，义军首先驻扎在 Sam Mứn 城。因认为该位置对长期防御不够有利，黄公质决定修建班府城。该工程以土筑成，依托自然地形，包括内城和外城，内有首领住所、士 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phẻ, Mứn) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[8]` | Sau khi ông qua đời ngày 25/2/1767, nhân dân Mường Thanh lập đền thờ ông cùng các tướng lĩnh có công như: Lò Ngải, Bạc C | 他于1767年2月25日去世后，芒清民众为他及有功将领如 Lò Ngải、Bạc Cầm Khanh、Hoàng Công Toản 等建立祠庙。自此，班府城和黄公质祠成为一处历史空间，并与当地社区的信仰生活紧密相连。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Ngải、Bạc, Cầm, Toản) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `zh` | 🟡 MEDIUM | `description` | Thành Bản Phủ (còn gọi là Thành Chiềng Lề) nằm tại xã Noong Hẹt, tỉnh Điện Biên | 班府城（又称 Chiềng Lề 城）位于奠边省清安县（原属奠边县） | `wrong_place_name` | Dịch sai tên địa danh 'xã Noong Hẹt' thành '清安县' (Thanh An) và dùng sai cấp hành chính '县' (huyện) thay vì '社' (xã). | 班府城（又称 Chiềng Lề 城）位于奠边省农赫社（原属奠边县） |
 | `ja` | 🔵 LOW | `title` | Thành Bản Phủ - Điện Biên \| Deep Culture | タン・バン・フー城 - ディエンビエン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `ko` | 🔵 LOW | `title` | Thành Bản Phủ - Điện Biên \| Deep Culture | 타인반푸 성 - 디엔비엔 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `zh` | 🔵 LOW | `blocks[5]` | nằm tại thôn Tân Lập, xã Thanh An, tỉnh Điện Biên | 位于奠边省清安县新立村 | `wrong_terminology` | Dịch cấp hành chính 'xã Thanh An' thành '清安县' (huyện Thanh An) gây nhầm lẫn cấp xã và cấp huyện. | 位于奠边省清安社新立村 |

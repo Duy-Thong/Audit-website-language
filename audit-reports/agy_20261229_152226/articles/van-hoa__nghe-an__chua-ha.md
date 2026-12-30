@@ -21,7 +21,7 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `en` | 🟠 HIGH | `blocks[18]` | ba pho tượng Phật bằng gỗ dâu nguyên khối | three Buddha statues made of solid jackfruit wood | `mistranslation` | Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít). | three Buddha statues made of solid mulberry wood |
+| `en` | 🟠 HIGH | `blocks[17]` | ba pho tượng Phật bằng gỗ dâu nguyên khối | three Buddha statues made of solid jackfruit wood | `mistranslation` | Dịch sai chất liệu: 'gỗ dâu' (mulberry wood) bị dịch nhầm thành 'jackfruit wood' (gỗ mít). | three Buddha statues made of solid mulberry wood |
 | `fr` | 🟠 HIGH | `headings[5], blocks[5..15]` | Chùa Hà được phục hồi... tọa lạc tại... đã trở thành... | Pagode Hà restauré... est situé... est devenu... | `grammar` | Sai giống ngữ pháp xuyên suốt bài: 'pagode' là danh từ giống cái trong tiếng Pháp nhưng lại chia toàn bộ động từ/tính từ ở giống đực (situé, restauré, reconstruit, devenu, associé, dégradé) và bỏ mạo từ 'La'. | La pagode Hà restaurée... est située... est devenue... |
 | `de` | 🟡 MEDIUM | `blocks[15]` | Chùa Hà chính thức hạ móng xây dựng vào tháng 9/2019 | wurde Hà-Pagode im September 2019 offiziell gegründet | `mistranslation` | Dịch sai nghĩa: 'hạ móng xây dựng' (động thổ xây lại) bị dịch thành 'offiziell gegründet' (chính thức thành lập). | wurde im September 2019 offiziell mit dem Bau der Hà-Pagode begonnen |
 | `es` | 🟡 MEDIUM | `blocks[15]` | lầu chuông, lầu trống | el campanario, el tambor | `omission` | Dịch thiếu chữ 'lầu' trong 'lầu trống', thành 'el tambor' (cái trống) thay vì tháp trống. | el campanario, la torre del tambor |

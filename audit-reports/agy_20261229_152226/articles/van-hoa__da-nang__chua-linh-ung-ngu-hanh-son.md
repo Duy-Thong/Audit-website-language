@@ -13,7 +13,7 @@
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🟢 OK | 0 | 0 | 0 | 0 |
-| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 
@@ -21,6 +21,5 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `fr` | 🟡 MEDIUM | `description` | Chùa Linh Ứng Ngũ Hành Sơn là ngôi cổ tự lâu đời nhất... | Le pagode Linh Ứng des Monts des Cinq Éléments est le plus ancien temple... | `grammar` | 'pagode' là danh từ giống cái, dùng 'Le pagode' là sai ngữ pháp (lặp lại ở blocks[5,7,8,10,11,12]). | Đổi 'Le pagode' thành 'La pagode'. |
 | `ja` | 🔵 LOW | `title` | Chùa Linh Ứng - Ngũ Hành Sơn - Đà Nẵng \| Deep Culture | リンウン寺 - 五行山 - ダナン \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `ko` | 🔵 LOW | `title` | Chùa Linh Ứng - Ngũ Hành Sơn - Đà Nẵng \| Deep Culture | 린응 사원 - 응우하인선 - 다낭 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

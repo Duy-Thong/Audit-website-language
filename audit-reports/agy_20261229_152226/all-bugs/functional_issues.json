@@ -1,15 +1,15 @@
 {
   "summary": {
-    "total_rows": 210,
+    "total_rows": 226,
     "by_severity": {
       "CRITICAL": 129,
-      "HIGH": 81
+      "HIGH": 97
     },
     "by_page_slug": {
       "chat": 3,
       "cong-dong": 60,
       "cong-dong__khoanh-khac": 2,
-      "dong-chay-thoi-gian": 45,
+      "dong-chay-thoi-gian": 61,
       "hoc-tieng-viet": 5,
       "home": 52,
       "ke-chuyen": 10,
@@ -17,9 +17,9 @@
     },
     "by_error_type": {
       "untranslated": 129,
-      "mistranslated": 48,
+      "mistranslated": 54,
       "wrong_language": 27,
-      "mistranslation": 6
+      "vi_diacritic_in_cjk": 16
     }
   },
   "issues": [
@@ -1884,6 +1884,246 @@
       "suggestion": "Fil du temps - Patrimoine d'hier et d'aujourd'hui | Deep Culture"
     },
     {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[30]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Nhà thờ Lòng Sông",
+      "target_text": "Nhà thờ Lòng Sông",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: thờ",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[31]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Tháp Đôi (Tháp Hưng Thạnh)",
+      "target_text": "Tháp Đôi (Tháp Hưng Thạnh)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Đôi",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[32]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Chùa Thiên Mụ (chùa Linh Mụ)",
+      "target_text": "Cầu Trường Tiền (cầu Tràng Tiền)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cầu, Trường, Tiền",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[33]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Cầu Trường Tiền (cầu Tràng Tiền)",
+      "target_text": "Chùa Thiên Mụ (chùa Linh Mụ)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Mụ",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[34]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Cửa Hiển Nhơn",
+      "target_text": "Cửa Hiển Nhơn",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cửa, Hiển, Nhơn",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[35]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Phu Văn Lâu",
+      "target_text": "Đại Nội Huế",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Đại, Nội, Huế",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[36]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Đại Nội Huế",
+      "target_text": "Phu Văn Lâu",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Văn",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ja"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[37]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Chùa Một Cột (Liên Hoa Đài)",
+      "target_text": "Cầu Long Biên",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cầu",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ja`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[30]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Nhà thờ Lòng Sông",
+      "target_text": "Nhà thờ Lòng Sông",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: thờ",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[31]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Tháp Đôi (Tháp Hưng Thạnh)",
+      "target_text": "Tháp Đôi (Tháp Hưng Thạnh)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Đôi",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[32]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Chùa Thiên Mụ (chùa Linh Mụ)",
+      "target_text": "Cầu Trường Tiền (cầu Tràng Tiền)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cầu, Trường, Tiền",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[33]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Cầu Trường Tiền (cầu Tràng Tiền)",
+      "target_text": "Chùa Thiên Mụ (chùa Linh Mụ)",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Mụ",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[34]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Cửa Hiển Nhơn",
+      "target_text": "Cửa Hiển Nhơn",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cửa, Hiển, Nhơn",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[35]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Phu Văn Lâu",
+      "target_text": "Đại Nội Huế",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Đại, Nội, Huế",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[36]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Đại Nội Huế",
+      "target_text": "Phu Văn Lâu",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Văn",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
+      "page_slug": "dong-chay-thoi-gian",
+      "route": "/dong-chay-thoi-gian",
+      "locales": [
+        "ko"
+      ],
+      "severity": "HIGH",
+      "field": "blocks[37]",
+      "location": "Danh sách di tích trên `/dong-chay-thoi-gian`",
+      "vi_text": "Chùa Một Cột (Liên Hoa Đài)",
+      "target_text": "Cầu Long Biên",
+      "error_type": "vi_diacritic_in_cjk",
+      "reason": "Trộn chữ Việt có dấu: Cầu",
+      "suggestion": "Chuyển tự/dịch tên địa danh sang `ko`, không giữ chữ Việt có dấu"
+    },
+    {
       "page_slug": "hoc-tieng-viet",
       "route": "/hoc-tieng-viet",
       "locales": [
@@ -2965,7 +3205,7 @@
       "location": "i18n: `home.timeline.defaultCaption`",
       "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
       "target_text": "Rekonstruktion des historischen Erscheinungsbilds anhand von Archivquellen",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành Rekonstruktion (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
       "suggestion": "Vergleich des Erscheinungsbilds des Kulturerbes von historischen Archiven bis heute"
     },
@@ -2980,7 +3220,7 @@
       "location": "i18n: `home.about.description`",
       "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
       "target_text": "Deep Culture ist eine mehrsprachige digitale Plattform, die das kulturelle Wissen Vietnams von der Tradition bis zur ...",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành phục dựng bằng AI (KI-gestützte Restaurierung) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
       "suggestion": "das Erbe im Fluss der Zeit mithilfe von Technologie bewahren und veranschaulichen"
     },
@@ -2995,7 +3235,7 @@
       "location": "i18n: `home.timeline.defaultCaption`",
       "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
       "target_text": "Reconstrucción del aspecto patrimonial a partir de archivos históricos",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành Reconstrucción (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
       "suggestion": "Comparación del aspecto del patrimonio desde archivos históricos hasta la actualidad"
     },
@@ -3010,7 +3250,7 @@
       "location": "i18n: `home.about.description`",
       "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
       "target_text": "Deep Culture es una plataforma digital multilingüe que sistematiza el conocimiento cultural de Vietnam desde la tradi...",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành phục dựng bằng AI (restaurar patrimonio con IA) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
       "suggestion": "preservar y visualizar el flujo del tiempo del patrimonio con tecnología"
     },
@@ -3025,7 +3265,7 @@
       "location": "i18n: `home.timeline.defaultCaption`",
       "vi_text": "Đối chiếu diện mạo di sản từ tư liệu xưa đến hiện tại",
       "target_text": "Reconstitution de l'aspect patrimonial à partir d'archives historiques",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành Reconstitution (tái tạo) thay vì đối chiếu diện mạo di sản xưa và nay.",
       "suggestion": "Comparaison de l’apparence du patrimoine entre archives historiques et présent"
     },
@@ -3040,7 +3280,7 @@
       "location": "i18n: `home.about.description`",
       "vi_text": "Deep Culture là nền tảng số đa ngôn ngữ và hệ thống hóa tri thức văn hóa Việt Nam từ truyền thống đến đương đại. Nền ...",
       "target_text": "Deep Culture est une plateforme numérique multilingue qui systématise les savoirs culturels vietnamiens, de la tradit...",
-      "error_type": "mistranslation",
+      "error_type": "mistranslated",
       "reason": "Dịch sai thành phục dựng bằng AI (restauration assistées par IA) thay vì lưu giữ và tái hiện dòng chảy thời gian.",
       "suggestion": "préserver et visualiser le fil du temps du patrimoine grâce à la technologie"
     },

@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lai-chau/ban-lao-ty-phung | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lai-chau/ban-lao-ty-phung | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lai-chau/ban-lao-ty-phung | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lai-chau/ban-lao-ty-phung | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lai-chau/ban-lao-ty-phung | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lai-chau/ban-lao-ty-phung | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lai-chau/ban-lao-ty-phung | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Bản Lao Tỷ Phùng nằm tại phường Tân Phong, tỉnh Lai Châu | 반 라오 티 풍은 라이쩌우성 떤퐁坊에 위치하며 | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn. | 반 라오 티 풍은 라이쩌우성 떤퐁 프엉에 위치하며 |
-| `ko` | 🟡 MEDIUM | `description` | Bản Lao Tỷ Phùng thuộc phường Tân Phong, tỉnh Lai Châu | 반 라오 티 풍은 라이쩌우성 떤퐁坊에 속해 있으며 | `mixed_script` | Trộn chữ Hán '坊' vào giữa câu tiếng Hàn. | 반 라오 티 풍은 라이쩌우성 떤퐁 프엉에 속해 있으며 |

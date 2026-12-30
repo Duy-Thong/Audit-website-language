@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/van-mieu-tran-bien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/van-mieu-tran-bien | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/van-mieu-tran-bien | 🔵 LOW | 2 | 0 | 0 | 2 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/van-mieu-tran-bien | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/van-mieu-tran-bien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/van-mieu-tran-bien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/van-mieu-tran-bien | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,4 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ja` | 🔵 LOW | `title` | Văn Miếu Trấn Biên - Đồng Nai \| Deep Culture | ヴァン・ミエウ・チャン・ビエン - ドンナイ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `description` | Văn Miếu Trấn Biên là văn miếu đầu tiên được xây dựng tại xứ Đàng Trong vào năm 1715. | 짜안비엔 문묘는 1715년 당쯔엉(내륙) 지역에 처음 세워진 문묘입니다. | `cultural_term` | 'xứ Đàng Trong' (vùng lãnh thổ chúa Nguyễn phía Nam) bị chú thích nhầm thành '내륙' (nội địa/đất liền). | Sửa thành '당쯔엉(남부 지역)' hoặc bỏ chú thích '(내륙)'. |
 | `ko` | 🔵 LOW | `title` | Văn Miếu Trấn Biên - Đồng Nai \| Deep Culture | 짜안비엔 문묘 - 동나이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

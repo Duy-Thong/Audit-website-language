@@ -12,7 +12,7 @@
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lao-cai/den-phuc-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lao-cai/den-phuc-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lao-cai/den-phuc-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lao-cai/den-phuc-khanh | 🟠 HIGH | 3 | 1 | 2 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lao-cai/den-phuc-khanh | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lao-cai/den-phuc-khanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lao-cai/den-phuc-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/lao-cai/den-phuc-khanh | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
@@ -26,4 +26,3 @@
 | `es` | 🟡 MEDIUM | `blocks[11]` | vào ngày Thìn đầu tháng Giêng âm lịch | el primer día Thin del mes de Gieng según el calendario lunar | `untranslated_word` | Sót từ tiếng Việt 'Thin' và 'Gieng' giữa câu tiếng Tây Ban Nha. | Sửa thành 'el primer día del Dragón del primer mes lunar'. |
 | `fr` | 🟡 MEDIUM | `blocks[8]` | lập đền để tưởng nhớ ông và dòng họ Vũ | ont érigé un temple pour commémorer lui et la famille Vũ | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: 'commémorer lui' không đúng; đại từ 'lui' không đứng trực tiếp sau ngoại động từ 'commémorer'. | Sửa thành 'pour le commémorer, lui et la famille Vũ' hoặc 'pour commémorer sa mémoire et celle de la famille Vũ'. |
 | `zh` | 🟡 MEDIUM | `blocks[5]` | nay thuộc xã Bảo Yên, tỉnh Lào Cai | 现属老街省保安县 | `wrong_terminology` | Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên). | Sửa thành '现属老街省保安社'. |
-| `zh` | 🟡 MEDIUM | `description` | nay là xã Bảo Yên, tỉnh Lào Cai | 现为老街省保安县 | `wrong_terminology` | Đơn vị hành chính 'xã Bảo Yên' bị dịch thành '保安县' (huyện Bảo Yên). | Sửa thành '老街省保安社'. |

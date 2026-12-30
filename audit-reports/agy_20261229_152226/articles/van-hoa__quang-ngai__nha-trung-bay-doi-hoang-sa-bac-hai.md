@@ -22,4 +22,4 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟠 HIGH | `title, h1, headings[0], headings[2], blocks[2], blocks[4..5]` | Nhà trưng bày Đội Hoàng Sa Bắc Hải | 박사 북해 황사대 전시관 | `mistranslation` | Tiêu đề và tên công trình xuyên suốt bài bị dịch sai/thêm từ '박사' (tiến sĩ). | Sửa thành '호앙사-박하이 해대 전시관'. |
-| `en` | 🔵 LOW | `blocks[9]` | vị cai đội đặt tay lên cột mốc | with the cai doi placing his hand on a milestone | `untranslated_term` | Danh từ chức vụ 'cai đội' bị để nguyên tiếng Việt không dấu giữa câu tiếng Anh. | Dịch thành 'flotilla commander' hoặc 'captain (cai đội)'. |
+| `en` | 🔵 LOW | `blocks[10]` | vị cai đội đặt tay lên cột mốc | with the cai doi placing his hand on a milestone | `untranslated_term` | Danh từ chức vụ 'cai đội' bị để nguyên tiếng Việt không dấu giữa câu tiếng Anh. | Dịch thành 'flotilla commander' hoặc 'captain (cai đội)'. |

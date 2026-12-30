@@ -9,7 +9,7 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai | 🟠 HIGH | 3 | 1 | 2 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai | 🟠 HIGH | 4 | 2 | 2 | 0 |
@@ -21,7 +21,6 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `en` | 🟠 HIGH | `description` | Lễ hội Đả cầu, cướp phết Bàn Giản - Nét đẹp thượng võ xứ Đoài | The Đả cầu (shuttlecock kicking) and cướp phết (seizing the wooden ball) festival of Bàn Giản | `mistranslation` | Dịch sai thuật ngữ văn hóa: 'Đả cầu' (đánh quả cầu gỗ bằng mồng phết) bị nhầm thành 'đá cầu' (shuttlecock kicking). | The Đả cầu (wooden ball-hitting) and cướp phết (seizing the wooden ball) festival of Bàn Giản |
 | `zh` | 🟠 HIGH | `blocks[13]` | dệt nên bức tranh hội xuân mùng 7 tháng Giêng trọn vẹn sắc màu. | 织就了正月十七春日庙会色彩斑斓的完整画卷。 | `date_number_error` | Dịch sai ngày lễ hội: 'mùng 7 tháng Giêng' bị dịch thành '正月十七' (ngày 17 tháng Giêng). | 织就了正月初七春日庙会色彩斑斓的完整画卷。 |
 | `zh` | 🟠 HIGH | `blocks[5]` | Diễn ra vào ngày mùng 7 tháng Giêng âm lịch tại thôn Đông Lai, xã Liên Hòa, tỉnh Phú Thọ | 于农历正月十七在富寿省莲和乡东来村（原永福省立石县Bàn Giản乡辖地）举行 | `date_number_error` | Dịch sai ngày lễ hội: 'mùng 7 tháng Giêng' (初七) bị dịch thành '正月十七' (ngày 17 tháng Giêng) ở description, blocks[5] và blocks[13]. | 于农历正月初七在富寿省莲和乡东来村（原永福省立石县Bàn Giản乡辖地）举行 |
 | `en` | 🟡 MEDIUM | `blocks` | 19 items | 20 items: blocks[2] sót tiêu đề VI, blocks[4] thêm tiêu đề dịch | `array_mismatch` | blocks[2] giữ nguyên tiêu đề tiếng Việt và blocks[4] chèn thêm tiêu đề dịch, làm lệch số phần tử (20 vs 19). | Dịch blocks[2] và xóa blocks[4] bị lặp. |

@@ -12,7 +12,7 @@
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟠 HIGH | 10 | 1 | 8 | 1 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟠 HIGH | 11 | 1 | 10 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟡 MEDIUM | 10 | 0 | 10 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,7 +22,6 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟠 HIGH | `blocks[9]` | bánh được mang ra bán ở tiệm tạp hóa, quán nước, chợ quê | 이후 과자는 잡화점, 물집, 시골 시장에서 팔리게 되었다 | `mistranslated` | Dịch máy 'quán nước' thành '물집' (mụn nước). | 이후 과자는 잡화점, 찻집, 시골 시장에서 팔리게 되었다 |
-| `zh` | 🟠 HIGH | `description` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Sóc Trăng 潮州月饼：湄公河三角洲的甜蜜情缘 | `cultural_term_error` | Nhầm bánh pía thành '潮州月饼' (bánh trung thu Triều Châu). | 朔庄皮亚饼：湄公河三角洲的潮州甜蜜情缘 |
 | `de` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng: Das Bündnis von Triều Châu in der Süße des Mekong-Deltas | `mistranslated` | Dịch nhầm 'gói duyên' thành 'Bündnis' (liên minh). | Bánh pía Sóc Trăng: Der Charme von Triều Châu in der Süße des Mekong-Deltas |
 | `fr` | 🟡 MEDIUM | `headings[1]` | Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây | Bánh pía Sóc Trăng : Un gage d'amour Triều Châu dans la douceur de l'Ouest | `mistranslated` | Dịch nhầm 'gói duyên' thành 'gage d'amour' (tín vật tình yêu). | Bánh pía Sóc Trăng : Le charme Triều Châu dans la douceur du Delta |
 | `ko` | 🟡 MEDIUM | `blocks[11]` | Bí quyết tạo nên lớp vỏ nhiều tầng | 예전에는 바인 피아 제조가 속짱성 쩌우타인(Châu Thành)현의 푸떰(Phú Tâm), 투언호아(Thuận Hòa), 안히엡(An Hiệp) 사에 집중되어 있었다. 2025년 7월 1일 행정 단위 개편 이후, 이 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (투언호아(Thuận, Hiệp, 껀터(Cần, Thơ)시의, 투언호아(Thuận) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |

@@ -12,7 +12,7 @@
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟠 HIGH | 2 | 2 | 0 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/lam-dong/nha-tho-giao-xu-da-loc | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `zh` | 🟠 HIGH | `blocks[4]` | Tọa lạc tại khu vực Túy Sơn, trên tuyến đường từ Đà Lạt đi Đơn Dương, Nhà thờ Giáo xứ Đa Lộc | 多禄堂区教堂坐落于绥山地区，位于从大叻前往多农的路线上 | `wrong_place_name` | Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (Đắk Nông). | Sửa 多农 thành 单阳 (Đơn Dương). |
-| `zh` | 🟠 HIGH | `description` | Nằm trên cung đường từ Đà Lạt đi Đơn Dương, Nhà thờ Đa Lộc mang vẻ đẹp giản dị, thanh bình | 多禄教堂位于从大叻前往多农的路上，在高原景观中展现出朴素、宁静之美。 | `wrong_place_name` | Dịch nhầm huyện Đơn Dương (Lâm Đồng) thành 多农 (tỉnh Đắk Nông). | Sửa 多农 thành 单阳 (Đơn Dương). |

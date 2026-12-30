@@ -10,7 +10,7 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/an-giang/chua-hang | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/chua-hang | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/chua-hang | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/chua-hang | 🟠 HIGH | 3 | 1 | 1 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/an-giang/chua-hang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/an-giang/chua-hang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -21,7 +21,6 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `ja` | 🟠 HIGH | `blocks[5]` | tọa lạc trên sườn phía Tây Núi Sam, thuộc phường Vĩnh Tế, tỉnh An Giang. | アンザン省ヴィンテー坊に属するサム山の西側斜面に位置する。 | `unnatural_phrasing` | Lỗi ký tự hỏng mã hóa trong tên phường Vĩnh Tế. | アンザン省ヴィン・テー坊に属する |
 | `ko` | 🟠 HIGH | `title` | Chùa Hang - An Giang \| Deep Culture | 축항 사원 - 안장 \| Deep Culture | `mistranslated` | Phiên âm sai tên 'Chùa Hang' thành '축항 사원' (lặp lại ở h1 và nội dung). | 항 사원 - 안장 \| Deep Culture |
 | `es` | 🟡 MEDIUM | `blocks[2]` | Chùa Hang | Pagoda Hang | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' \| Thực tế='Pagoda Hang' \| Chuẩn H1='Pagoda de la Cueva' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `fr` | 🟡 MEDIUM | `blocks[10]` | diện mạo của một ngôi cổ tự | d'un pagode ancien | `unnatural_phrasing` | Sai giống ngữ pháp ('pagode' là giống cái: une/la pagode). | d'une pagode ancienne |

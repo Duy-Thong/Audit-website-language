@@ -22,6 +22,6 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟠 HIGH | `blocks[5]` | tọa lạc tại phường Thành Vinh, tỉnh Nghệ An | 응에안성 타인빈坊에 위치해 있습니다. | `mixed_script` | Lẫn chữ Hán '坊' trực tiếp vào giữa câu tiếng Hàn. | 응에안성 타인빈동(방)에 위치해 있습니다. |
-| `en` | 🟡 MEDIUM | `blocks[15]` | trong thời kỳ Xô viết Nghệ Tĩnh | during the Xô viết Nghệ Tĩnh period | `untranslated_fragment` | Cụm từ 'Xô viết Nghệ Tĩnh' bị sót nguyên tiếng Việt chưa dịch sang tiếng Anh. | during the Nghe Tinh Soviets period |
+| `en` | 🟡 MEDIUM | `blocks[14]` | trong thời kỳ Xô viết Nghệ Tĩnh | during the Xô viết Nghệ Tĩnh period | `untranslated_fragment` | Cụm từ 'Xô viết Nghệ Tĩnh' bị sót nguyên tiếng Việt chưa dịch sang tiếng Anh. | during the Nghe Tinh Soviets period |
 | `ko` | 🟡 MEDIUM | `blocks[5], blocks[8]` | dân gian quen gọi là Chùa Sư Nữ | 민간에서 흔히 스님니 사원(Chùa Sư Nữ)으로 불리며 | `mistranslation` | 'Chùa Sư Nữ' bị dịch sai/lủng củng thành '스님니 사원' thay vì '비구니 사원'. | 비구니 사원(Chùa Sư Nữ) |
-| `en` | 🔵 LOW | `blocks[15]` | khu vực trận địa pháo | a artillery battlefield area | `grammar` | Sai mạo từ 'a' trước nguyên âm 'artillery'. | an artillery position area |
+| `en` | 🔵 LOW | `blocks[14]` | khu vực trận địa pháo | a artillery battlefield area | `grammar` | Sai mạo từ 'a' trước nguyên âm 'artillery'. | an artillery position area |

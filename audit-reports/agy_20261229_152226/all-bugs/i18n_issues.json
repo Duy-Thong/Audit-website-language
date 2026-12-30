@@ -1,8 +1,8 @@
 {
   "summary": {
-    "total_rows": 158,
+    "total_rows": 161,
     "by_severity": {
-      "HIGH": 143,
+      "HIGH": 146,
       "MEDIUM": 13,
       "LOW": 2
     },
@@ -10,11 +10,11 @@
       "chatbot": 3,
       "common": 16,
       "home": 21,
-      "restore": 113,
+      "restore": 116,
       "vanHoa": 5
     },
     "by_error_type": {
-      "mistranslated": 150,
+      "mistranslated": 153,
       "inconsistent_ui": 6,
       "unnatural_phrasing": 2
     }
@@ -1062,6 +1062,20 @@
         "de"
       ],
       "severity": "HIGH",
+      "key": "restore.workspace.shareTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "{name} - Dòng chảy thời gian | Deep Culture",
+      "target_text": "{name} - Erinnerungsrestaurierung | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Vẫn giữ tên cũ 'Erinnerungsrestaurierung' thay vì 'Dòng chảy thời gian'.",
+      "suggestion": "{name} - Fluss der Zeit | Deep Culture"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "de"
+      ],
+      "severity": "HIGH",
       "key": "restore.workspace.step3Label",
       "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
       "vi_text": "3. Chọn di sản/di tích đối chiếu",
@@ -1580,6 +1594,20 @@
         "es"
       ],
       "severity": "HIGH",
+      "key": "restore.workspace.shareTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "{name} - Dòng chảy thời gian | Deep Culture",
+      "target_text": "{name} - Restauración de la Memoria | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Vẫn giữ tên cũ 'Restauración de la Memoria' thay vì 'Dòng chảy thời gian'.",
+      "suggestion": "{name} - Flujo del Tiempo | Deep Culture"
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "es"
+      ],
+      "severity": "HIGH",
       "key": "restore.workspace.step3Label",
       "location": "Trang `/dong-chay-thoi-gian` (khu vực chọn & đối chiếu)",
       "vi_text": "3. Chọn di sản/di tích đối chiếu",
@@ -2091,6 +2119,20 @@
       "error_type": "mistranslated",
       "reason": "Dùng 'Lien de restauration' thay vì 'tư liệu đối chiếu'.",
       "suggestion": "Lien de l'archive comparative copié dans le presse-papiers."
+    },
+    {
+      "source_group": "restore",
+      "locales": [
+        "fr"
+      ],
+      "severity": "HIGH",
+      "key": "restore.workspace.shareTitle",
+      "location": "Metadata `<head>` của `/dong-chay-thoi-gian`",
+      "vi_text": "{name} - Dòng chảy thời gian | Deep Culture",
+      "target_text": "{name} - Restauration de la mémoire | Deep Culture",
+      "error_type": "mistranslated",
+      "reason": "Vẫn giữ tên cũ 'Restauration de la mémoire' thay vì 'Dòng chảy thời gian'.",
+      "suggestion": "{name} - Flux du temps | Deep Culture"
     },
     {
       "source_group": "restore",

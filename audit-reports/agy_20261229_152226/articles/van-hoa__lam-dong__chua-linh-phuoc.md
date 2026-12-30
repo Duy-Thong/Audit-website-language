@@ -21,4 +21,4 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `es` | 🔵 LOW | `blocks[10]` | nghệ thuật tạo hình Phật giáo | arte de la formación budista | `mistranslation` | 'tạo hình' (figurativo/escultórico) bị dịch nhầm thành 'formación' (đào tạo/hình thành). | arte figurativo budista |
+| `es` | 🔵 LOW | `blocks[9]` | nghệ thuật tạo hình Phật giáo | arte de la formación budista | `mistranslation` | 'tạo hình' (figurativo/escultórico) bị dịch nhầm thành 'formación' (đào tạo/hình thành). | arte figurativo budista |

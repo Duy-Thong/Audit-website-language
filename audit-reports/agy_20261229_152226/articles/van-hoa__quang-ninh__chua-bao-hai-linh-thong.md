@@ -10,7 +10,7 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟠 HIGH | 11 | 11 | 0 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟠 HIGH | 10 | 10 | 0 | 0 |
 | `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -27,7 +27,6 @@
 | `ja` | 🟠 HIGH | `blocks[4]` | Bảo Hải Linh Thông Tự – “Bảo vật” giữa rừng thông bên vịnh Hạ Long | バオハイリンhton寺 – ハロン湾沿いの松林の中の「宝物」 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 |
 | `ja` | 🟠 HIGH | `blocks[5]` | Bảo Hải Linh Thông Tự tọa lạc trên đỉnh Ba Đèo... | バオハイリンhton寺はクアンニン省バイチャイ街区のバデオ山頂に位置し... | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 |
 | `ja` | 🟠 HIGH | `blocks[7]` | Điểm nhấn nổi bật của Bảo Hải Linh Thông Tự là Ngũ Phương Bảo Tháp... | バオハイリンhton寺の最大の見どころは、五方仏のモデルに基づいて設計された五方宝塔です。 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 |
-| `ja` | 🟠 HIGH | `description` | Ẩn mình giữa rừng thông xanh mát, chùa Bảo Hải Linh Thông Tự là công trình kiến trúc tâm linh... | 緑豊かな松林に隠れるように佇むバオハイリンhton寺は、後黎朝時代の伝統様式にインスピレーションを得た... | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana ('バオハイリンhton寺'). | バオハイリントン寺 |
 | `ja` | 🟠 HIGH | `h1` | Chùa Bảo Hải Linh Thông | バオハイリンhton寺 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 |
 | `ja` | 🟠 HIGH | `headings[0]` | Chùa Bảo Hải Linh Thông | バオハイリンhton寺 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 |
 | `ja` | 🟠 HIGH | `headings[2]` | Bảo Hải Linh Thông Tự – “Bảo vật” giữa rừng thông bên vịnh Hạ Long | バオハイリンhton寺 – ハロン湾沿いの松林の中の「宝物」 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 – ハロン湾沿いの松林の中の「宝物」 |
