@@ -13,7 +13,7 @@ Bạn **không cần biết lập trình, không cần tự sửa code hay nhớ
 ```text
 Hãy kiểm tra môi trường giúp tôi:
 1. Kiểm tra máy đã cài Python 3.10+ và Git chưa.
-2. Cài đặt các thư viện cần thiết từ file `requirements.txt` (`pip install -r requirements.txt`).
+2. Cài đặt các thư viện cần thiết từ file `docs/requirements.txt` (`pip install -r docs/requirements.txt`).
 3. Chạy thử `python scripts/agy/sync_status.py` để xác nhận mọi thứ hoạt động bình thường rồi báo lại cho tôi.
 ```
 
@@ -84,10 +84,9 @@ Sau đó kiểm tra lại xem các lỗi cũ đã hết chưa và báo lại cho
 | `audit-reports/agy_<ngày_giờ>/all-bugs/` | Kết quả **riêng của 1 lần chạy mới** (để dễ rà soát trước khi gộp). | Người kiểm thử xem lại đợt mới trước khi merge. |
 | `data/` | Dữ liệu web đã tải và bóc tách (`i18n`, `functional`, `articles`, `pages`). | Hệ thống & AGY tự đọc (không cần mở tay). |
 | `scripts/` | Bộ script tự động hóa (cào, kiểm tra trạng thái, validate, merge). | AGY tự chạy theo lệnh ở Phần 2. |
-| `docs/` | Chứa tài liệu hướng dẫn này và 2 file Excel checklist. | Người vận hành xem quy trình. |
+| `docs/` | Chứa tài liệu hướng dẫn này, `PLAYBOOK.md`, và `requirements.txt`. | Người vận hành xem quy trình. |
 
 ---
 
-## Phần 4: Tài liệu tham khảo thêm trong `docs/`
-- [how_to_review_from_scratch.xlsx](./how_to_review_from_scratch.xlsx) — Bảng checklist từng bước nếu dựng lại cho website khác từ con số 0.
-- [how_to_review_incremental.xlsx](./how_to_review_incremental.xlsx) — Bảng checklist tóm tắt khi thêm bài mới, ngôn ngữ mới hoặc kiểm chứng sau fix.
+## Phần 4: Tài liệu tham khảo thêm
+- [PLAYBOOK.md](./PLAYBOOK.md) — Kiến trúc chi tiết & bộ prompt gốc nếu cần dựng lại quy trình audit cho một website mới từ con số 0.

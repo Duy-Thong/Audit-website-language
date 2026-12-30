@@ -172,9 +172,3 @@ Khi website có thêm bài viết hoặc thêm ngôn ngữ mới, **không cần
 1. **Không cần sửa code tay:** chạy `python scripts/run_crawl_and_prepare.py` (`00_detect_locales.py` tự quét JS chunk, kiểm tra ngôn ngữ mới hoạt động `HTTP 200`, tự thêm vào `scripts/config.py`, tải i18n + HTML của riêng ngôn ngữ mới và đóng sẵn `batches.json`).
 2. **Review riêng cặp `vi` ↔ ngôn ngữ mới:** Không chấm lại các ngôn ngữ cũ; chỉ giao AGY đối chiếu `vi` với các ngôn ngữ mới trên `i18n`, `functional` và `articles` (theo `crawl_and_review_status.json` và `batches.json`).
 3. **Xuất riêng đợt mới, validate & gộp:** Xuất vào `audit-reports/agy_<run_id>/all-bugs/` → `validate_all_bugs.py --dir ...` → `mark_reviewed.py` → `merge_all_bugs.py` ra `audit-reports/all-bugs/`.
-
----
-
-## Tài liệu Excel checklist đi kèm (`docs/`)
-- [`docs/how_to_review_from_scratch.xlsx`](./docs/how_to_review_from_scratch.xlsx) — Quy trình từng bước xây dựng & review từ con số 0.
-- [`docs/how_to_review_incremental.xlsx`](./docs/how_to_review_incremental.xlsx) — Quy trình cập nhật khi có thêm bài viết, thêm ngôn ngữ, hoặc sửa code JS/i18n.
