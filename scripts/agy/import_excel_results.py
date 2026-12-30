@@ -93,9 +93,14 @@ def main() -> None:
             continue
         route = r[idx["Route"]].strip()
         vi_title = r[idx["VI Title"]].strip()
+        fld = r[idx["Field"]].strip()
+        if fld.startswith("b["):
+            fld = "blocks[" + fld[2:]
+        elif fld.startswith("h["):
+            fld = "headings[" + fld[2:]
         item = {
             "locale": r[idx["Locale"]].strip(),
-            "field": r[idx["Field"]].strip(),
+            "field": fld,
             "vi_text": r[idx["VI Text"]].strip(),
             "target_text": r[idx["Target Text"]].strip(),
             "severity": r[idx["Severity"]].strip(),
