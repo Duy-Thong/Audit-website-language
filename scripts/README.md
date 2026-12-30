@@ -14,9 +14,15 @@ Tài liệu này hướng dẫn từng bước để người sau có thể **c�
 
 ---
 
-## Bước 1: Crawl & trích xuất dữ liệu mới (`scripts/crawl/`)
+## Bước 1: Crawl, trích xuất & tự động chia batch (`scripts/run_crawl_and_prepare.py`)
 
-Chạy tuần tự 5 script sau để kéo toàn bộ HTML, JS chunks, từ điển i18n, 9 trang chức năng và toàn bộ bài viết:
+Chạy **1 lệnh duy nhất** từ thư mục gốc để cào dữ liệu mới, bóc tách JSON, cập nhật `crawl_and_review_status.json` và tạo sẵn `scripts/agy/batches.json` (chỉ gồm các bài/ngôn ngữ mới đã dịch):
+
+```bash
+python scripts/run_crawl_and_prepare.py
+```
+
+*(Hoặc chạy lẻ từng script trong `scripts/crawl/` nếu chỉ cần cập nhật một phần:)*
 
 ```bash
 python3 scripts/crawl/01_extract_i18n.py

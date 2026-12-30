@@ -156,18 +156,11 @@ Sau khi xử lý xong các điểm sai/thiếu từ bước phản biện, gom t
 Khi website có thêm bài viết hoặc thêm ngôn ngữ mới, **không cần review lại toàn bộ từ đầu**. Chỉ cần chạy bổ sung theo đúng phần thay đổi:
 
 ### Trường hợp A — Có thêm bài viết mới (`article` mới)
-1. **Cào riêng phần mới:**
+1. **Chạy 1 lệnh cào + extract + tạo batch phần mới:**
    ```bash
-   python3 scripts/crawl/02_discover_routes_and_chunks.py
-   python3 scripts/crawl/03_download_all_pages.py   # Có resume, tự bỏ qua HTML đã tải
-   python3 scripts/crawl/05_extract_articles_and_functional.py
+   python scripts/run_crawl_and_prepare.py
    ```
-2. **Kiểm tra bài nào đã xử lý vs bài mới chưa review:**
-   ```bash
-   python scripts/agy/sync_status.py --save
-   python scripts/agy/make_batches.py --only-new
-   ```
-   (`sync_status.py` đối chiếu `routes.json`, `data/pages/`, `data/articles/by-slug/` với `wave_results.json` để liệt kê chính xác bài đã tải/đã review/chưa review.)
+   *(Tự chạy `01`→`05` có resume, cập nhật `data/crawl_and_review_status.json` và tạo sẵn `scripts/agy/batches.json` chỉ chứa bài/ngôn ngữ mới đã dịch, bỏ qua phần đã review và bài chưa dịch ở 3a.)*
 3. **Review phần mới:**
    - Chạy Phase 3a (quét lọc cứng) trên các bài mới.
    - Đưa danh sách bài mới vào batch và giao subagent AGY review (7 ngôn ngữ) theo prompt chuẩn ở Giai đoạn 3b.
