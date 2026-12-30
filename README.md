@@ -13,6 +13,11 @@ Mở thư mục **[`audit-reports/agy_20261229_152226/all-bugs/`](./audit-report
 - `articles_semantic_issues.json` — `2.671` lỗi ngữ nghĩa nội dung chính trên `546` bài viết
 - `recommendation_cards_issues.json` — `2.100` lỗi thẻ đề xuất cuối trang (đã lọc FP + chuẩn hóa text thay thế) + `34` lỗi cấu trúc
 
+## Tài liệu quy trình & hướng dẫn
+
+- **[PLAYBOOK.md](./PLAYBOOK.md)** — Hướng dẫn dựng quy trình từ con số 0 (prompt trinh sát web → cào & lưu trữ data → chạy AGY review → prompt phản biện chéo → đóng gói `all-bugs/`).
+- **[scripts/README.md](./scripts/README.md)** — Hướng dẫn chi tiết cách chạy từng script trong `scripts/crawl/` và `scripts/agy/`.
+
 ## Cấu trúc thư mục
 
 - `data/i18n/` — 8 file JSON từ điển i18n (`723` keys/ngôn ngữ).
