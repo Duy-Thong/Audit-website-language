@@ -108,6 +108,7 @@ Sau khi có `scripts/agy/wave_results.json`, chạy lần lượt để sinh bá
 | `export_consolidated_json.py` | Xuất bộ `all-bugs/*.json` cho lần chạy hiện tại (`audit-reports/agy_<run_id>/all-bugs/`) theo chuẩn thống nhất (`summary.total_issues`, `1` item = `1` `locale` đơn, 8 trường lõi). |
 | `merge_all_bugs.py` | Gộp toàn bộ các đợt `audit-reports/agy_*/all-bugs/` thành bản tổng hợp duy nhất tại `audit-reports/all-bugs/` (hỗ trợ `--dry-run`). |
 | `validate_all_bugs.py` | Kiểm tra schema & chất lượng `suggestion` trên `all-bugs/*.json` (hỗ trợ `--dir <path>`, mặc định kiểm tra `OUT_DIR/all-bugs`). |
+| `import_excel_results.py` | Import file `.xlsx` Phase 3b từ Gemini Web (`Articles_Semantic_Issues` + `Review_Coverage`) vào `all-bugs/articles_semantic_issues.json` và `review_state.json`. |
 | `verify_fixes.py` | Flow kiểm chứng sau khi Dev fix: đối chiếu `audit-reports/all-bugs/` với `data/` mới tải lại (`--force`), báo rõ `fixed` vs `still_open`. |
 
 > **Lưu ý khi xuất `hardcoded_js_issues.json`:** luôn decode `\xNN`/`\uNNNN` để lọc bỏ cấu hình `viLabel`, nhãn chọn ngôn ngữ song ngữ (`English (Tiếng Anh)`...), bảng từ điển nội bộ `{vi, en, ...}` và chuỗi so sánh logic (`===`) trước khi bàn giao cho Dev.

@@ -63,6 +63,20 @@ Hãy đọc `scripts/agy/HANDOFF.md` và skill `normalize-suggestions`, sau đó
 5. Chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs` xác nhận `[PASS]` cả 4 file, rồi commit và push lên `main` để chuẩn bị cho Bước 5.
 ```
 
+> **Mẹo chia tải (tuỳ chọn) — Chạy Bước 4 bằng Gemini Web rồi import về AGY:**
+> Nếu muốn dùng **Gemini Web** chạy một phần các batch (vd Batch 1–5) để tiết kiệm quota AGY, copy-paste prompt sau cho Gemini Web, sau đó tải file `.xlsx` về và bảo AGY chạy `python scripts/agy/import_excel_results.py <file.xlsx> --out-dir audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs`:
+> ```text
+> Hãy clone repo <LINK_GITHUB_REPO> và đọc `scripts/agy/HANDOFF.md` + `scripts/agy/batches.json`.
+> Chạy Phase 3b review ngữ nghĩa song song cho Batch <X> đến Batch <Y> trong `scripts/agy/batches.json` (mỗi item chỉ đối chiếu `vi` với đúng các ngôn ngữ trong `item["locales"]`).
+>
+> QUY TẮC BẮT BUỘC:
+> 1. Bỏ qua phần thẻ đề xuất cuối trang ("ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN") và bỏ qua `description` nếu bản `vi` bị cắt `...`.
+> 2. `Suggestion` CHỈ chứa bản dịch thay thế hoàn chỉnh trực tiếp (0 rỗng, 0 NO-OP, 0 cắt `...`, 0 câu hướng dẫn tiếng Việt/Anh, không sót chữ Việt có dấu trong ja/ko/zh, không sót Hanzi ngoài ngoặc trong ko).
+> 3. Xuất kết quả thành 1 file Excel (.xlsx) gồm tối thiểu 2 sheet đúng tên & đúng tên cột sau để script import tự động đọc được:
+>    - Sheet `Articles_Semantic_Issues` với các cột: `STT`, `Batch`, `Slug`, `Route`, `URL`, `VI Title`, `Locale`, `Severity`, `Error Type`, `Field`, `VI Text`, `Target Text`, `Reason`, `Suggestion`
+>    - Sheet `Review_Coverage` (liệt kê đủ 100% bài đã review, kể cả bài 0 lỗi) với các cột: `Batch`, `Slug`, `Route`, `Reviewed Locales`, `Pairs Count`, `Issue Count`, `Status`
+> ```
+
 ---
 
 ### Bước 5 — Phản biện chéo độc lập (Lặp 2–3 vòng trước khi gộp)
