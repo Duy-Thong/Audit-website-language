@@ -1,0 +1,1086 @@
+{
+  "batch": 28,
+  "part": "b",
+  "articles": {
+    "van-hoa__quang-ninh__chua-bac-ma": [
+      {
+        "locale": "en",
+        "field": "headings[7]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh Pagoda",
+        "severity": "HIGH",
+        "error_type": "missing_text_and_untranslated",
+        "reason": "Từ 'Chùa' bị rơi mất và '- quán' còn nguyên tiếng Việt có dấu trong bản tiếng Anh.",
+        "suggestion": "Ngoc Thanh Pagoda and Shrine"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[16]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh Pagoda",
+        "severity": "HIGH",
+        "error_type": "missing_text_and_untranslated",
+        "reason": "Từ 'Chùa' bị rơi mất và '- quán' còn nguyên tiếng Việt có dấu trong bản tiếng Anh.",
+        "suggestion": "Ngoc Thanh Pagoda and Shrine"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh寺",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép trực tiếp với chữ Hán '寺'.",
+        "suggestion": "ゴックタイン寺・観"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép trực tiếp với chữ Hán '祠'.",
+        "suggestion": "アンビエン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép trực tiếp với chữ Hán '寺'.",
+        "suggestion": "クインラム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh寺",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép trực tiếp với chữ Hán '寺'.",
+        "suggestion": "ゴックタイン寺・観"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[17]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép trực tiếp với chữ Hán '祠'.",
+        "suggestion": "アンビエン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[18]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép trực tiếp với chữ Hán '寺'.",
+        "suggestion": "クインラム寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh 사찰",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "응옥타인 사찰·관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép với tiếng Hàn '사당'.",
+        "suggestion": "안비엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "꾸인럼 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh 사찰",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "응옥타인 사찰·관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[17]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép với tiếng Hàn '사당'.",
+        "suggestion": "안비엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[18]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "꾸인럼 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh寺",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép với chữ Hán '寺'.",
+        "suggestion": "玉清寺观"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép với chữ Hán '庙'.",
+        "suggestion": "安边庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép với chữ Hán '寺'.",
+        "suggestion": "琼林寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[16]",
+        "vi_text": "Chùa - quán Ngọc Thanh",
+        "target_text": "- quán Ngọc Thanh寺",
+        "severity": "HIGH",
+        "error_type": "mixed_script_and_missing_text",
+        "reason": "Mất từ 'Chùa', còn sót tiếng Việt có dấu '- quán Ngọc Thanh' ghép với chữ Hán '寺'.",
+        "suggestion": "玉清寺观"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[17]",
+        "vi_text": "Đền An Biên",
+        "target_text": "An Biên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'An Biên' ghép với chữ Hán '庙'.",
+        "suggestion": "安边庙"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[18]",
+        "vi_text": "Chùa Quỳnh Lâm",
+        "target_text": "Quỳnh Lâm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tên tiếng Việt có dấu 'Quỳnh Lâm' ghép với chữ Hán '寺'.",
+        "suggestion": "琼林寺"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "trong đó nổi bật là các hình chạm rồng trên đá và bia đá.",
+        "target_text": "darunter insbesondere Drachenreliefs auf Stein und Steinstele.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Danh từ 'Steinstele' dùng số ít không mạo từ thay vì số nhiều 'Steinstelen'.",
+        "suggestion": "darunter insbesondere Drachenreliefs auf Stein und Steinstelen."
+      }
+    ],
+    "van-hoa__quang-ninh__chua-bao-hai-linh-thong": [
+      {
+        "locale": "en",
+        "field": "headings[7]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai Cathedral",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm 'Giáo xứ' còn nguyên tiếng Việt có dấu trong tên tiếng Anh.",
+        "suggestion": "Hon Gai Parish Church"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "Lầu Chuông, Lầu Khánh",
+        "target_text": "the Bell Tower, the Drum Tower",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Lầu Khánh' (lầu treo khánh đá) bị dịch sai thành 'Drum Tower' (Lầu Trống).",
+        "suggestion": "the Bell Tower, the Stone Chime Tower"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[16]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai Cathedral",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Cụm 'Giáo xứ' còn nguyên tiếng Việt có dấu trong tên tiếng Anh.",
+        "suggestion": "Hon Gai Parish Church"
+      },
+      {
+        "locale": "ja",
+        "field": "title",
+        "vi_text": "Chùa Bảo Hải Linh Thông - Quảng Ninh | Deep Culture",
+        "target_text": "バオハイリンhton寺 - クアンニン省 | Deep Culture",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana ('バオハイリンhton寺').",
+        "suggestion": "バオハイリントン寺 - クアンニン省 | Deep Culture"
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "Ẩn mình giữa rừng thông xanh mát, chùa Bảo Hải Linh Thông Tự là công trình kiến trúc tâm linh...",
+        "target_text": "緑豊かな松林に隠れるように佇むバオハイリンhton寺は、後黎朝時代の伝統様式にインスピレーションを得た...",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana ('バオハイリンhton寺').",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "h1",
+        "vi_text": "Chùa Bảo Hải Linh Thông",
+        "target_text": "バオハイリンhton寺",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[0]",
+        "vi_text": "Chùa Bảo Hải Linh Thông",
+        "target_text": "バオハイリンhton寺",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[2]",
+        "vi_text": "Bảo Hải Linh Thông Tự – “Bảo vật” giữa rừng thông bên vịnh Hạ Long",
+        "target_text": "バオハイリンhton寺 – ハロン湾沿いの松林の中の「宝物」",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺 – ハロン湾沿いの松林の中の「宝物」"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大聖堂'.",
+        "suggestion": "ホンガイ教区教会"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '祠'.",
+        "suggestion": "チャン・クオック・ギエン神廟"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物館'.",
+        "suggestion": "クアンニン博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[2]",
+        "vi_text": "Chùa Bảo Hải Linh Thông",
+        "target_text": "バオハイリンhton寺",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Bảo Hải Linh Thông Tự – “Bảo vật” giữa rừng thông bên vịnh Hạ Long",
+        "target_text": "バオハイリンhton寺 – ハロン湾沿いの松林の中の「宝物」",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[5]",
+        "vi_text": "Bảo Hải Linh Thông Tự tọa lạc trên đỉnh Ba Đèo...",
+        "target_text": "バオハイリンhton寺はクアンニン省バイチャイ街区のバデオ山頂に位置し...",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[7]",
+        "vi_text": "Điểm nhấn nổi bật của Bảo Hải Linh Thông Tự là Ngũ Phương Bảo Tháp...",
+        "target_text": "バオハイリンhton寺の最大の見どころは、五方仏のモデルに基づいて設計された五方宝塔です。",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "Trên diện tích khoảng 4.000 m², Bảo Hải Linh Thông Tự gồm...",
+        "target_text": "約4,000m²の敷地に、バオハイリンhton寺は三関、三宝、祖師堂、母堂...",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[13]",
+        "vi_text": "Bảo Hải Linh Thông Tự lấy kiến trúc chùa Việt truyền thống làm nền tảng...",
+        "target_text": "バオハイリンhton寺は伝統的なベトナム寺院建築を基盤としつつ...",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大聖堂'.",
+        "suggestion": "ホンガイ教区教会"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[17]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '祠'.",
+        "suggestion": "チャン・クオック・ギエン神廟"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[18]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物館'.",
+        "suggestion": "クアンニン博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với tiếng Hàn '대성당'.",
+        "suggestion": "혼가이 본당 성당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với tiếng Hàn '사당'.",
+        "suggestion": "쩐 꾸옥 응이엔 덕 옹 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với tiếng Hàn '박물관'.",
+        "suggestion": "꽝닌 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "phường Bãi Cháy",
+        "target_text": "바이짜이坊",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' trực tiếp vào văn bản tiếng Hàn.",
+        "suggestion": "바이짜이 방"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với tiếng Hàn '대성당'.",
+        "suggestion": "혼가이 본당 성당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[17]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với tiếng Hàn '사당'.",
+        "suggestion": "쩐 꾸옥 응이엔 덕 옹 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[18]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với tiếng Hàn '박물관'.",
+        "suggestion": "꽝닌 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大教堂'.",
+        "suggestion": "鸿基教区教堂"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '庙'.",
+        "suggestion": "陈国砚德翁祠"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物馆'.",
+        "suggestion": "广宁博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "Lầu Chuông, Lầu Khánh",
+        "target_text": "钟楼、鼓楼",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Lầu Khánh' bị dịch nhầm thành '鼓楼' (Lầu Trống) thay vì '磬楼'.",
+        "suggestion": "钟楼、磬楼"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[11]",
+        "vi_text": "kết hợp kết cấu giá chiêng, chồng rường",
+        "target_text": "并结合了 giá chiêng、chồng rường 等结构",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Thuật ngữ kiến trúc 'giá chiêng, chồng rường' còn nguyên tiếng Việt có dấu trong câu tiếng Trung.",
+        "suggestion": "并结合了斗拱、叠梁等结构"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[16]",
+        "vi_text": "Nhà thờ Giáo xứ Hòn Gai",
+        "target_text": "Giáo xứ Hòn Gai大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大教堂'.",
+        "suggestion": "鸿基教区教堂"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[17]",
+        "vi_text": "Đền Đức Ông Trần Quốc Nghiễn",
+        "target_text": "Đức Ông Trần Quốc Nghiễn庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '庙'.",
+        "suggestion": "陈国砚德翁祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[18]",
+        "vi_text": "Bảo Tàng Quảng Ninh",
+        "target_text": "Quảng Ninh博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物馆'.",
+        "suggestion": "广宁博物馆"
+      }
+    ],
+    "van-hoa__quang-ninh__chua-cai-bau": [
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với chữ Hán '祠'.",
+        "suggestion": "カップティエン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với chữ Hán '祠'.",
+        "suggestion": "クアオン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với chữ Hán '寺'.",
+        "suggestion": "パーティエン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[12]",
+        "vi_text": "Chùa Bảo Hải Linh Thông",
+        "target_text": "バオハイリンhton寺",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[17]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với chữ Hán '祠'.",
+        "suggestion": "カップティエン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[18]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với chữ Hán '祠'.",
+        "suggestion": "クアオン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[19]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với chữ Hán '寺'.",
+        "suggestion": "パーティエン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[22]",
+        "vi_text": "Chùa Bảo Hải Linh Thông",
+        "target_text": "バオハイリンhton寺",
+        "severity": "HIGH",
+        "error_type": "garbled_text",
+        "reason": "Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana.",
+        "suggestion": "バオハイリントン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[3]",
+        "vi_text": "Phúc Linh Tự và dấu ấn lịch sử nhà Trần ở Vân Đồn",
+        "target_text": "푹린 사당과 번돈의 쩐 왕조 역사적 흔적",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'Phúc Linh Tự' là ngôi chùa cổ (Tự) nhưng dịch thành '사당' (đền/miếu thờ).",
+        "suggestion": "푹린사와 번돈의 쩐 왕조 역사적 흔적"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với tiếng Hàn '사당'.",
+        "suggestion": "깝띠엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với tiếng Hàn '사당'.",
+        "suggestion": "끄어옹 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "파티엔 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "Chùa Cái Bầu được xây dựng trên nền Phúc Linh Tự, một ngôi chùa cổ từng tồn tại tại khu vực này.",
+        "target_text": "까이바우 사원은 이 지역에 존재했던 고찰 푹린 사당 터 위에 세워졌다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'Phúc Linh Tự' là ngôi chùa cổ nhưng dịch thành '푹린 사당' (đền thờ).",
+        "suggestion": "고찰 푹린사 터 위에 세워졌다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[9]",
+        "vi_text": "Trải qua nhiều biến động, Phúc Linh Tự xuống cấp và hư hỏng.",
+        "target_text": "여러 변란을 겪으며 푹린 사당은 낡고 훼손되었다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "'Phúc Linh Tự' là chùa nhưng dịch thành '푹린 사당' (đền thờ).",
+        "suggestion": "푹린사는 낡고 훼손되었다."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[17]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với tiếng Hàn '사당'.",
+        "suggestion": "깝띠엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[18]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với tiếng Hàn '사당'.",
+        "suggestion": "끄어옹 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[19]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "파티엔 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với chữ Hán '庙'.",
+        "suggestion": "双仙庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với chữ Hán '庙'.",
+        "suggestion": "翁门庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với chữ Hán '寺'.",
+        "suggestion": "普天寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[17]",
+        "vi_text": "Đền Cặp Tiên",
+        "target_text": "Cặp Tiên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cặp Tiên' ghép với chữ Hán '庙'.",
+        "suggestion": "双仙庙"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[18]",
+        "vi_text": "Đền Cửa Ông",
+        "target_text": "Cửa Ông庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Cửa Ông' ghép với chữ Hán '庙'.",
+        "suggestion": "翁门庙"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[19]",
+        "vi_text": "Chùa Phả Thiên",
+        "target_text": "Phả Thiên寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Phả Thiên' ghép với chữ Hán '寺'.",
+        "suggestion": "普天寺"
+      }
+    ],
+    "van-hoa__quang-ninh__chua-chanh": [
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với chữ Hán '寺'.",
+        "suggestion": "ドンフック寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '亭'.",
+        "suggestion": "イエンザン亭"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[15]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với chữ Hán '寺'.",
+        "suggestion": "ドンフック寺"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[16]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '亭'.",
+        "suggestion": "イエンザン亭"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "xã Quỳnh Lâu, tổng Hà Bắc, huyện Yên Hưng, phủ Sơn Định trước đây...",
+        "target_text": "꽝라우 사, 하박 총, 옌흥 현, 선딘 부에 속했다가...",
+        "severity": "MEDIUM",
+        "error_type": "place_name_error",
+        "reason": "Tên xã 'Quỳnh Lâu' bị phiên âm sai thành '꽝라우' (Quang Lâu).",
+        "suggestion": "꾸인러우 사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "동푹사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang 정자",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với tiếng Hàn '정자'.",
+        "suggestion": "옌장 사당(정)"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "trong đó cây gạo nở hoa đỏ vào tháng ba",
+        "target_text": "3월에 붉은 꽃을 피우는 자엽목 면화나무를 포함한 고목들로",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_and_addition",
+        "reason": "Thêm từ '자엽목' không có trong bản gốc và dịch 'cây gạo' thành '면화나무' (cây bông vải) thay vì '목면나무'.",
+        "suggestion": "3월에 붉은 꽃을 피우는 목면나무"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[15]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với tiếng Hàn '사찰'.",
+        "suggestion": "동푹사"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[16]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang 정자",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với tiếng Hàn '정자'.",
+        "suggestion": "옌장 사당(정)"
+      },
+      {
+        "locale": "zh",
+        "field": "description",
+        "vi_text": "huyện Yên Hưng, phủ Sơn Định trước đây...",
+        "target_text": "先安兴县，山定府，后为共和社。",
+        "severity": "MEDIUM",
+        "error_type": "place_name_error",
+        "reason": "Tên huyện 'Yên Hưng' bị dịch thừa chữ '先' thành '先安兴县'.",
+        "suggestion": "安兴县"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với chữ Hán '寺'.",
+        "suggestion": "同福寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang古亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '古亭'.",
+        "suggestion": "安江亭"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "hồ bán nguyệt rộng hơn một sào",
+        "target_text": "庭院中面积超过一亩的半月湖",
+        "severity": "MEDIUM",
+        "error_type": "unit_mistranslation",
+        "reason": "Đơn vị 'một sào' (360 m²) bị dịch thành '一亩' (1 mẫu = 10 sào).",
+        "suggestion": "面积超过一高（约360平方米）的半月湖"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[15]",
+        "vi_text": "Chùa Đống Phúc",
+        "target_text": "Đống Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Đống Phúc' ghép với chữ Hán '寺'.",
+        "suggestion": "同福寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[16]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang古亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '古亭'.",
+        "suggestion": "安江亭"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "bờ hồ xây bằng đá xanh",
+        "target_text": "con orillas construidas en piedra verde",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'đá xanh' (bluestone) bị dịch theo nghĩa đen là 'piedra verde' (đá màu xanh lá).",
+        "suggestion": "con orillas construidas en piedra azul"
+      }
+    ],
+    "van-hoa__quang-ninh__chua-dong-phuc": [
+      {
+        "locale": "en",
+        "field": "blocks[11]",
+        "vi_text": "có cây thị gần 900 năm tuổi",
+        "target_text": "include a nearly 900-year-old star apple tree",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cây thị' (Diospyros decandra) bị dịch nhầm thành 'star apple tree' (cây vú sữa).",
+        "suggestion": "include a nearly 900-year-old Diospyros decandra (thi) tree"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '亭'.",
+        "suggestion": "イエンザン亭"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[15]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '亭'.",
+        "suggestion": "イエンザン亭"
+      },
+      {
+        "locale": "ko",
+        "field": "description",
+        "vi_text": "Chùa Đống Phúc nằm sát bến Rừng",
+        "target_text": "동푹사는 바익당강 좌안 삼거리, 럼선착장 인근에 위치하며",
+        "severity": "LOW",
+        "error_type": "place_name_error",
+        "reason": "'bến Rừng' bị phiên âm nhầm thành '럼선착장' (bến Lâm).",
+        "suggestion": "렁 선착장"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang 정자",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với tiếng Hàn '정자'.",
+        "suggestion": "옌장 정"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[7]",
+        "vi_text": "Hưng Đạo Đại Vương Trần Quốc Tuấn",
+        "target_text": "흥도아 대왕 쩐 꾸옥 뚜언",
+        "severity": "MEDIUM",
+        "error_type": "person_name_typo",
+        "reason": "Danh hiệu 'Hưng Đạo' bị viết sai thành '흥도아' (Hưng Đoa) thay vì '흥다오'.",
+        "suggestion": "흥다오 대왕 쩐 꾸옥 뚜언"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[11]",
+        "vi_text": "có cây thị gần 900 năm tuổi",
+        "target_text": "경내에는 약 900년 된 씨나무와",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cây thị' bị dịch sai thành '씨나무' (cây hạt giống).",
+        "suggestion": "티(thị) 나무"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[15]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang 정자",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với tiếng Hàn '정자'.",
+        "suggestion": "옌장 정"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang古亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '古亭'.",
+        "suggestion": "安江亭"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[15]",
+        "vi_text": "Đình Yên Giang",
+        "target_text": "Yên Giang古亭",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót tiếng Việt có dấu 'Yên Giang' ghép với chữ Hán '古亭'.",
+        "suggestion": "安江亭"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "bậc thềm, hành lang bằng đá xanh",
+        "target_text": "las escaleras y el corredor de piedra verde",
+        "severity": "LOW",
+        "error_type": "mistranslation",
+        "reason": "'đá xanh' (bluestone) bị dịch theo nghĩa đen là 'piedra verde' (đá màu xanh lá).",
+        "suggestion": "las escaleras y el corredor de piedra azul"
+      }
+    ]
+  }
+}
