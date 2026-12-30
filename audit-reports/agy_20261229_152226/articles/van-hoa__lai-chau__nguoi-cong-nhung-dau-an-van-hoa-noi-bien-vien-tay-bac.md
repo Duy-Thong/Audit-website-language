@@ -9,10 +9,10 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 7 | 3 | 3 | 1 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 3 | 2 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 4 | 3 | 1 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 4 | 1 | 3 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 6 | 3 | 2 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 2 | 2 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 3 | 3 | 0 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 3 | 2 | 0 | 1 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac | 🟠 HIGH | 1 | 1 | 0 | 0 |
@@ -36,11 +36,7 @@
 | `zh` | 🟠 HIGH | `description, blocks[4]` | Nếu Tây Bắc là một bức tranh nhiều sắc độ... trong ánh cúc bạc lấp lánh trên ngực áo chàm | Nếu Tây Bắc是一幅色彩斑斓的画卷... 保存在靛蓝衣襟上闪烁的银菊纹饰里 | `mistranslation` | Sót cụm tiếng Việt 'Nếu Tây Bắc' ở đầu câu và dịch sai 'cúc bạc' (khuy áo bằng bạc) thành '银菊纹饰' (họa tiết hoa cúc bạc). | 如果说西北是一幅色彩斑斓的画卷……保存在靛蓝衣襟上闪烁的银扣光芒里 |
 | `en` | 🟡 MEDIUM | `blocks[15]` | nhà sàn dựng bằng gỗ rừng, tre, nứa, lá cọ... buộc chum rượu cần | stilt houses built of forest wood, bamboo, nứa and palm leaves... a jar of rượu cần is tied | `untranslated_fragment` | Từ tiếng Việt 'nứa' và 'rượu cần' bị sót nguyên dạng giữa câu tiếng Anh không giải thích. | thin bamboo (nứa) ... a jar of stem-wine (rượu cần) |
 | `en` | 🟡 MEDIUM | `blocks[22]` | và điệu múa giỏ Pê lêm gian nối dài vòng tay bè bạn. | and the giỏ Pê lêm dance that extends the circle of friendship. | `untranslated_fragment` | Sót từ tiếng Việt 'giỏ' (chiếc giỏ) và làm rơi mất từ 'gian' trong tên điệu múa 'Pê lêm gian'. | and the Pê lêm gian basket dance that extends the circle of friendship. |
-| `en` | 🟡 MEDIUM | `headings[11], blocks[31]` | Bảo tàng tỉnh Lai Châu | tỉnh Lai Châu Museum | `untranslated_fragment` | Từ tiếng Việt 'tỉnh' bị sót chưa dịch trong tên bảo tàng. | Lai Chau Provincial Museum |
-| `ja` | 🟡 MEDIUM | `headings[11], blocks[31]` | Bảo tàng tỉnh Lai Châu | tỉnh Lai Châu博物館 | `untranslated_fragment` | Từ tiếng Việt 'tỉnh' bị sót chưa dịch trong tên bảo tàng. | ライチャウ省博物館 |
-| `ko` | 🟡 MEDIUM | `headings[11], blocks[31]` | Bảo tàng tỉnh Lai Châu | tỉnh Lai Châu 박물관 | `untranslated_fragment` | Từ tiếng Việt 'tỉnh' bị sót chưa dịch trong tên bảo tàng. | 라이쩌우성 박물관 |
 | `zh` | 🟡 MEDIUM | `blocks[18]` | hình người múa cách điệu | stylized 舞蹈人物图案 | `untranslated_fragment` | Sót từ tiếng Anh 'stylized' chưa dịch giữa câu tiếng Trung. | 风格化的舞蹈人物图案 |
 | `zh` | 🟡 MEDIUM | `blocks[20]` | bên nồi bánh chưng gói dài nhỏ xinh | 在细长小巧的方形粽旁 | `mistranslation` | Dịch 'gói dài' thành '方形粽' (bánh chưng vuông), mâu thuẫn với '细长' (thon dài). | 在细长小巧的长条粽旁 |
-| `zh` | 🟡 MEDIUM | `headings[11], blocks[31]` | Bảo tàng tỉnh Lai Châu | tỉnh Lai Châu博物馆 | `untranslated_fragment` | Từ tiếng Việt 'tỉnh' bị sót chưa dịch trong tên bảo tàng. | 莱州省博物馆 |
 | `de` | 🔵 LOW | `blocks[15]` | buộc chum rượu cần | an die ein Krug mit Rượu cần gebunden ist | `untranslated_fragment` | Giữ nguyên từ tiếng Việt 'Rượu cần' giữa câu tiếng Đức mà không giải thích. | an die ein Krug mit Rượu cần (traditionellem Reiswein) gebunden ist |
 | `en` | 🔵 LOW | `blocks[27]` | Các nguyên liệu như tre, mây và giang được sử dụng | Materials such as bamboo, rattan, and giang were used | `untranslated_fragment` | Từ tiếng Việt 'giang' (cây giang) bị sót giữa câu tiếng Anh mà không có giải thích. | Materials such as bamboo, rattan, and giang (a type of bamboo) were used |

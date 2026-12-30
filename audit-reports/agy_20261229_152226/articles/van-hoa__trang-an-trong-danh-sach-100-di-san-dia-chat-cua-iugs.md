@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `en, ja, ko, zh` | 🟡 MEDIUM | `title, h1, headings[0], blocks[2]` | Tràng An trong danh sách 100 di sản địa chất của IUGS | Tràng An trong danh sách 100 di sản địa chất của IUGS | `untranslated_title` | Thân bài đã dịch sang en, ja, ko, zh nhưng tiêu đề bài viết vẫn giữ nguyên tiếng Việt. | Dịch tiêu đề bài viết sang các ngôn ngữ en, ja, ko, zh. |
-| `en, ja, ko, zh` | 🔵 LOW | `headings[6..8], blocks[19..21]` | Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy... | Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy... | `untranslated_related_articles` | Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt. | Dịch 3 tiêu đề bài viết liên quan sang ngôn ngữ đích tương ứng. |

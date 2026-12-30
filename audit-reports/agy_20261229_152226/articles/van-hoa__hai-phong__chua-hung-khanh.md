@@ -9,10 +9,10 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/chua-hung-khanh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/chua-hung-khanh | 🟠 HIGH | 5 | 1 | 4 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-hung-khanh | 🟠 HIGH | 6 | 1 | 4 | 1 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/chua-hung-khanh | 🟡 MEDIUM | 4 | 0 | 4 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/chua-hung-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/chua-hung-khanh | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/chua-hung-khanh | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/chua-hung-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/chua-hung-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/chua-hung-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/hai-phong/chua-hung-khanh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,18 +22,4 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟠 HIGH | `blocks[5]` | Chùa Hưng Khánh, còn được quen gọi là Chùa Trung Hành | 興慶寺は中和寺としても親しまれ | `wrong_proper_name` | Tên gọi 'Chùa Trung Hành' (中行) bị dịch sai Hán tự thành '中和寺' (Trung Hòa). | Đổi '中和寺' thành '中行寺' hoặc 'チュンハイン寺'. |
-| `ko` | 🟠 HIGH | `headings[13],blocks[23]` | Chùa Dư Hàng | 즈하당 사원 | `wrong_proper_name` | Tên riêng 'Dư Hàng' bị phiên âm sai thành '즈하당' ở mục địa điểm gần đây. | Đổi thành '즈항 사원'. |
-| `en` | 🟡 MEDIUM | `blocks[17]` | Đình Hàng Kênh | Hàng Kênh Communal House | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh Communal House' \| Chuẩn H1='Hang Kenh Communal House' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ja` | 🟡 MEDIUM | `blocks[16]` | Từ Lương Xâm | Từ Lương Xâm | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Từ, Lương) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
-| `ja` | 🟡 MEDIUM | `blocks[17]` | Đình Hàng Kênh | Hàng Kênh亭 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh亭' \| Chuẩn H1='ハンケン亭' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phổ, Chiếu寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
-| `ja` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phổ Chiếu' \| Thực tế='Phổ Chiếu寺' \| Chuẩn H1='普照寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ko` | 🟡 MEDIUM | `blocks[16]` | Từ Lương Xâm | Từ Lương Xâm | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Từ, Lương) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[17]` | Đình Hàng Kênh | Hàng Kênh 정자 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh 정자' \| Chuẩn H1='딘 항껜' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `ko` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu 사찰 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phổ, Chiếu) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu 사찰 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phổ Chiếu' \| Thực tế='Phổ Chiếu 사찰' \| Chuẩn H1='포찌에우 사원' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `zh` | 🟡 MEDIUM | `blocks[16]` | Từ Lương Xâm | Từ Lương Xâm | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Từ, Lương) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `zh` | 🟡 MEDIUM | `blocks[17]` | Đình Hàng Kênh | Hàng Kênh古亭 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' \| Thực tế='Hàng Kênh古亭' \| Chuẩn H1='行渠亭' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
-| `zh` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Phổ, Chiếu寺) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `zh` | 🟡 MEDIUM | `blocks[18]` | Chùa Phổ Chiếu | Phổ Chiếu寺 | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phổ Chiếu' \| Thực tế='Phổ Chiếu寺' \| Chuẩn H1='普照寺' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🔵 LOW | `title` | Chùa Hưng Khánh - Hải Phòng \| Deep Culture | 흥카인 사 - 하이퐁 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

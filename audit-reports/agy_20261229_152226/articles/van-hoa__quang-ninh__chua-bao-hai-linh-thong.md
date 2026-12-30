@@ -9,10 +9,10 @@
 
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
-| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟠 HIGH | 17 | 11 | 6 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 7 | 0 | 7 | 0 |
-| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 8 | 0 | 8 | 0 |
+| `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟠 HIGH | 11 | 11 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `es` (Spanish (Español)) | https://v3-deepculture.vercel.app/es/van-hoa/quang-ninh/chua-bao-hai-linh-thong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -33,26 +33,6 @@
 | `ja` | 🟠 HIGH | `headings[2]` | Bảo Hải Linh Thông Tự – “Bảo vật” giữa rừng thông bên vịnh Hạ Long | バオハイリンhton寺 – ハロン湾沿いの松林の中の「宝物」 | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana. | バオハイリントン寺 – ハロン湾沿いの松林の中の「宝物」 |
 | `ja` | 🟠 HIGH | `title` | Chùa Bảo Hải Linh Thông - Quảng Ninh \| Deep Culture | バオハイリンhton寺 - クアンニン省 \| Deep Culture | `garbled_text` | Tên chùa bị lỗi ký tự Latin 'hton' lẫn vào Katakana ('バオハイリンhton寺'). | バオハイリントン寺 - クアンニン省 \| Deep Culture |
 | `en` | 🟡 MEDIUM | `blocks[11]` | Lầu Chuông, Lầu Khánh | the Bell Tower, the Drum Tower | `mistranslation` | 'Lầu Khánh' (lầu treo khánh đá) bị dịch sai thành 'Drum Tower' (Lầu Trống). | the Bell Tower, the Stone Chime Tower |
-| `en` | 🟡 MEDIUM | `blocks[16]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai Cathedral | `untranslated_fragment` | Cụm 'Giáo xứ' còn nguyên tiếng Việt có dấu trong tên tiếng Anh. | Hon Gai Parish Church |
-| `en` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai Cathedral | `untranslated_fragment` | Cụm 'Giáo xứ' còn nguyên tiếng Việt có dấu trong tên tiếng Anh. | Hon Gai Parish Church |
-| `ja` | 🟡 MEDIUM | `blocks[16]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai大聖堂 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大聖堂'. | ホンガイ教区教会 |
-| `ja` | 🟡 MEDIUM | `blocks[17]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn祠 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '祠'. | チャン・クオック・ギエン神廟 |
-| `ja` | 🟡 MEDIUM | `blocks[18]` | Bảo Tàng Quảng Ninh | Quảng Ninh博物館 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物館'. | クアンニン博物館 |
-| `ja` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai大聖堂 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大聖堂'. | ホンガイ教区教会 |
-| `ja` | 🟡 MEDIUM | `headings[8]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn祠 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '祠'. | チャン・クオック・ギエン神廟 |
-| `ja` | 🟡 MEDIUM | `headings[9]` | Bảo Tàng Quảng Ninh | Quảng Ninh博物館 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物館'. | クアンニン博物館 |
-| `ko` | 🟡 MEDIUM | `blocks[16]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai 대성당 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với tiếng Hàn '대성당'. | 혼가이 본당 성당 |
-| `ko` | 🟡 MEDIUM | `blocks[17]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn 사당 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với tiếng Hàn '사당'. | 쩐 꾸옥 응이엔 덕 옹 사당 |
-| `ko` | 🟡 MEDIUM | `blocks[18]` | Bảo Tàng Quảng Ninh | Quảng Ninh 박물관 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với tiếng Hàn '박물관'. | 꽝닌 박물관 |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | phường Bãi Cháy | 바이짜이坊 | `mixed_script` | Trộn chữ Hán '坊' trực tiếp vào văn bản tiếng Hàn. | 바이짜이 방 |
-| `ko` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai 대성당 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với tiếng Hàn '대성당'. | 혼가이 본당 성당 |
-| `ko` | 🟡 MEDIUM | `headings[8]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn 사당 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với tiếng Hàn '사당'. | 쩐 꾸옥 응이엔 덕 옹 사당 |
-| `ko` | 🟡 MEDIUM | `headings[9]` | Bảo Tàng Quảng Ninh | Quảng Ninh 박물관 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với tiếng Hàn '박물관'. | 꽝닌 박물관 |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | Lầu Chuông, Lầu Khánh | 钟楼、鼓楼 | `mistranslation` | 'Lầu Khánh' bị dịch nhầm thành '鼓楼' (Lầu Trống) thay vì '磬楼'. | 钟楼、磬楼 |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | kết hợp kết cấu giá chiêng, chồng rường | 并结合了 giá chiêng、chồng rường 等结构 | `untranslated_fragment` | Thuật ngữ kiến trúc 'giá chiêng, chồng rường' còn nguyên tiếng Việt có dấu trong câu tiếng Trung. | 并结合了斗拱、叠梁等结构 |
-| `zh` | 🟡 MEDIUM | `blocks[16]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai大教堂 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大教堂'. | 鸿基教区教堂 |
-| `zh` | 🟡 MEDIUM | `blocks[17]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn庙 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '庙'. | 陈国砚德翁祠 |
-| `zh` | 🟡 MEDIUM | `blocks[18]` | Bảo Tàng Quảng Ninh | Quảng Ninh博物馆 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物馆'. | 广宁博物馆 |
-| `zh` | 🟡 MEDIUM | `headings[7]` | Nhà thờ Giáo xứ Hòn Gai | Giáo xứ Hòn Gai大教堂 | `mixed_script` | Sót tiếng Việt có dấu 'Giáo xứ Hòn Gai' ghép với chữ Hán '大教堂'. | 鸿基教区教堂 |
-| `zh` | 🟡 MEDIUM | `headings[8]` | Đền Đức Ông Trần Quốc Nghiễn | Đức Ông Trần Quốc Nghiễn庙 | `mixed_script` | Sót tiếng Việt có dấu 'Đức Ông Trần Quốc Nghiễn' ghép với chữ Hán '庙'. | 陈国砚德翁祠 |
-| `zh` | 🟡 MEDIUM | `headings[9]` | Bảo Tàng Quảng Ninh | Quảng Ninh博物馆 | `mixed_script` | Sót tiếng Việt có dấu 'Quảng Ninh' ghép với chữ Hán '博物馆'. | 广宁博物馆 |
