@@ -16,6 +16,8 @@ Mở thư mục **[`audit-reports/agy_20261229_152226/all-bugs/`](./audit-report
 ## Tài liệu quy trình & hướng dẫn
 
 - **[PLAYBOOK.md](./PLAYBOOK.md)** — Hướng dẫn dựng quy trình từ con số 0 (prompt trinh sát web → cào & lưu trữ data → chạy AGY review → prompt phản biện chéo → đóng gói `all-bugs/`).
+- **[docs/how_to_review_from_scratch.xlsx](./docs/how_to_review_from_scratch.xlsx)** — Checklist Excel từng bước dựng & audit từ con số 0 (`Quy_Trinh_From_Scratch`, `Rule_Loc_False_Positive`).
+- **[docs/how_to_review_incremental.xlsx](./docs/how_to_review_incremental.xlsx)** — Checklist Excel khi có thêm bài viết mới, thêm ngôn ngữ mới, hoặc kiểm chứng sau fix.
 - **[scripts/README.md](./scripts/README.md)** — Hướng dẫn chi tiết cách chạy từng script trong `scripts/crawl/` và `scripts/agy/`.
 
 ## Cấu trúc thư mục
