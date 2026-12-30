@@ -55844,5 +55844,3215 @@
       "reason": "Tên 3 địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
       "suggestion": "Sitio Histórico del Templo Hùng / Templo del Ancestro Nacional Lạc Long Quân / Pueblo Antiguo de Hùng Lô"
     }
+  ],
+  "van-hoa__phu-tho__chua-ha-tien": [
+    {
+      "locale": "ja",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Chùa Tích Sơn / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Tích Sơn寺 / Hương Canh亭 / Bắc Cung祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu (Tích Sơn, Hương Canh, Bắc Cung) với chữ Hán (寺, 亭, 祠) trong mục địa điểm gần đây.",
+      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán (ví dụ: 積山寺 / ティクソン寺)."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Chùa Tích Sơn / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Tích Sơn 사찰 / Hương Canh 정자 / Bắc Cung 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu (Tích Sơn, Hương Canh, Bắc Cung) với Hangul trong mục địa điểm gần đây.",
+      "suggestion": "Phiên âm sang Hangul nhất quán (ví dụ: 틱선 사원 / 흐엉까인 사당 / 박궁 사당)."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8] / blocks[19]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
+      "target_text": "죽림 대이전 선원",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai địa danh 'Tây Thiên' thành '대이전' (trong khi mục ngay sau đó dùng đúng '떠이티엔').",
+      "suggestion": "Sửa thành '죽림 떠이티엔 선원' (또는 '쭉럼 떠이티엔 선원')."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11] / blocks[22]",
+      "vi_text": "Đền Ngự Dội",
+      "target_text": "응오이 사원",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai tên 'Ngự Dội' thành '응오이' (thiếu âm '으' và '조').",
+      "suggestion": "Sửa thành '응으조이 사당'."
+    },
+    {
+      "locale": "ko",
+      "field": "description / blocks[8]",
+      "vi_text": "sư Tịnh Huân",
+      "target_text": "딘후언 스님",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai pháp danh 'Tịnh Huân' thành '딘후언' (dễ nhầm với Đình/Định).",
+      "suggestion": "Sửa thành '띤후언 스님'."
+    },
+    {
+      "locale": "zh",
+      "field": "description / blocks[7]",
+      "vi_text": "Thánh Mẫu Lăng Thị Tiêu",
+      "target_text": "圣母女郎氏娇",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai tên nhân vật lịch sử 'Lăng Thị Tiêu' thành '女郎氏娇' (Nữ Lang Thị Kiều).",
+      "suggestion": "Sửa thành '圣母凌氏椒' (hoặc '圣母凌氏箫')."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Chùa Tích Sơn / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Tích Sơn寺 / Hương Canh古亭 / Bắc Cung庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (寺, 古亭, 庙) trong mục địa điểm gần đây.",
+      "suggestion": "Dịch hoàn toàn sang chữ Hán (积山寺 / 香粳亭 / 北宫祠)."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7] / blocks[18]",
+      "vi_text": "Đình Thổ Tang",
+      "target_text": "土江亭",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang).",
+      "suggestion": "Sửa thành '土唐亭' hoặc '土桑亭'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[9]",
+      "vi_text": "khi đến lễ Phật và vãn cảnh tại Chùa Hà Tiên.",
+      "target_text": "die zur Buddhaverehrung und zum Besichtigung der Landschaft zur Pagode Hà Tiên kommen.",
+      "severity": "LOW",
+      "error_type": "grammar",
+      "reason": "Sai giống mạo từ tiếng Đức: 'Besichtigung' là giống cái nên phải dùng 'zur', không dùng 'zum'.",
+      "suggestion": "Sửa 'zum Besichtigung' thành 'zur Besichtigung'."
+    },
+    {
+      "locale": "es",
+      "field": "headings / blocks",
+      "vi_text": "12 headings / 23 blocks (có 8 địa điểm gần đây)",
+      "target_text": "7 headings / 18 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây ở cuối cả headings và blocks: Đình Thổ Tang, Thiền viện Trúc Lâm Tây Thiên, Khu di tích Quốc Gia Đặc Biệt Tây Thiên, Đền Tam Giang Bạch Hạc, Đền Ngự Dội.",
+      "suggestion": "Bổ sung đầy đủ 5 địa điểm gần đây còn thiếu vào cuối headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__chua-khanh": [
+    {
+      "locale": "ja",
+      "field": "blocks[10]",
+      "vi_text": "Sự giao thoa giữa không gian tâm linh, dấu ấn cách mạng và cảnh quan vùng Mường",
+      "target_text": "精神的空间、革命の刻印、ムオン地方の景観の交差は",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Dùng chữ Hán giản thể '间' (Trung Quốc) lẫn trong văn bản tiếng Nhật thay vì '間'.",
+      "suggestion": "Sửa '精神的空间' thành '精神的空間'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Hang Xóm Trại / Đền Thượng Bồng Lai / Động Tiên Phi",
+      "target_text": "Xóm Trại洞窟 / Thượng Bồng Lai祠 / Tiên Phi洞窟",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (洞窟, 祠) trong mục địa điểm gần đây.",
+      "suggestion": "Chuyển tên riêng sang Katakana nhất quán (ví dụ: ソムチャイ洞窟, トゥオンボンライ祠, ティエンフィー洞窟)."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "tại đây còn ghi nhận một cây đại cổ",
+      "target_text": "이곳에는 ... 고대 대수(大樹) 한 그루와 ... 남아 있는 것으로 기록되었다.",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'cây đại' (cây hoa đại/sứ) thành '대수(大樹)' (cây to/đại thụ).",
+      "suggestion": "Sửa thành '오래된 플루메리아(꽃대나무) 한 그루'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Hang Xóm Trại / Đền Thượng Bồng Lai / Động Tiên Phi",
+      "target_text": "Xóm Trại 동굴 / Thượng Bồng Lai 사당 / Tiên Phi 동굴",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
+      "suggestion": "Phiên âm sang Hangul nhất quán (솜짜이 동굴, 트엉봉라이 사당, 띠엔피 동굴)."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "tại đây còn ghi nhận một cây đại cổ",
+      "target_text": "这里还记录有一棵古树",
+      "severity": "LOW",
+      "error_type": "omission",
+      "reason": "Dịch thiếu tên loài cây 'cây đại' (cây hoa đại/鸡蛋花), chỉ dịch chung thành '古树' (cây cổ thụ).",
+      "suggestion": "Sửa thành '一棵古鸡蛋花树' (hoặc '一棵古缅栀树')."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Hang Xóm Trại / Đền Thượng Bồng Lai / Động Tiên Phi",
+      "target_text": "Xóm Trại洞 / Thượng Bồng Lai庙 / Tiên Phi洞",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (洞, 庙) trong mục địa điểm gần đây.",
+      "suggestion": "Dịch hoàn toàn sang chữ Hán (ví dụ: 村寨洞 / 上蓬莱庙 / 仙妃洞)."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[5]",
+      "vi_text": "tại đây còn ghi nhận một cây đại cổ",
+      "target_text": "se registró allí un árbol đại antiguo",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt có dấu 'đại' giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch sang 'árbol frangipani antiguo' (hoặc 'plumeria')."
+    }
+  ],
+  "van-hoa__phu-tho__chua-tich-son": [
+    {
+      "locale": "ja",
+      "field": "headings[4..6] / blocks[12..14]",
+      "vi_text": "Chùa Hà Tiên / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Hà Tiên寺 / Hương Canh亭 / Bắc Cung祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (寺, 亭, 祠) trong mục địa điểm gần đây.",
+      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán."
+    },
+    {
+      "locale": "ko",
+      "field": "title / h1 / description / blocks[2,4,5,6,7]",
+      "vi_text": "Chùa Tích Sơn / phường Tích Sơn",
+      "target_text": "뚝선 사원 / 뚝선 방",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai tên 'Tích Sơn' thành '뚝선' (Túc Sơn/Đúc Sơn) thay vì '틱선' hoặc '적산(積山)'.",
+      "suggestion": "Sửa '뚝선' thành '틱선'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "tại vùng trung du Bắc Bộ",
+      "target_text": "북부 중부 지역 불교의 발전 과정을 반영하고",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai 'vùng trung du Bắc Bộ' (vùng đồi núi chuyển tiếp) thành '북부 중부 지역' (miền trung Bắc Bộ).",
+      "suggestion": "Sửa thành '북부 중류(구릉) 지역'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6] / blocks[12..14]",
+      "vi_text": "Chùa Hà Tiên / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Hà Tiên 사찰 / Hương Canh 정자 / Bắc Cung 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
+      "suggestion": "Phiên âm sang Hangul nhất quán (하띠엔 사찰 / 흐엉까인 사당 / 박궁 사당)."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9] / blocks[17]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
+      "target_text": "죽림 대이전 선원",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai địa danh 'Tây Thiên' thành '대이전' thay vì '떠이티엔'.",
+      "suggestion": "Sửa thành '죽림 떠이티엔 선원'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11] / blocks[19]",
+      "vi_text": "Đền Ngự Dội",
+      "target_text": "응오이 사원",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai tên 'Ngự Dội' thành '응오이'.",
+      "suggestion": "Sửa thành '응으조이 사당'."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[4]",
+      "vi_text": "thành phố Vĩnh Yên, tỉnh Vĩnh Phúc",
+      "target_text": "此前属永福省永安 city 积山坊",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Lẫn từ tiếng Anh 'city' vào giữa câu tiếng Trung thay vì chữ '市'.",
+      "suggestion": "Sửa '永安 city' thành '永安市'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6] / blocks[12..14]",
+      "vi_text": "Chùa Hà Tiên / Đình Hương Canh / Đền Bắc Cung",
+      "target_text": "Hà Tiên寺 / Hương Canh古亭 / Bắc Cung庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
+      "suggestion": "Dịch hoàn toàn sang chữ Hán (河仙寺 / 香粳亭 / 北宫祠)."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7] / blocks[15]",
+      "vi_text": "Đình Thổ Tang",
+      "target_text": "土江亭",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang).",
+      "suggestion": "Sửa thành '土唐亭' hoặc '土桑亭'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "vùng trung du Bắc Bộ",
+      "target_text": "dans la région du moyen delta du Nord",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai 'trung du' (vùng đồi/bán sơn địa) thành 'moyen delta' (đồng bằng).",
+      "suggestion": "Sửa thành 'dans la moyenne région du Nord'."
+    },
+    {
+      "locale": "es",
+      "field": "headings / blocks",
+      "vi_text": "12 headings / 20 blocks (có 8 địa điểm gần đây)",
+      "target_text": "7 headings / 15 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây ở cuối cả headings và blocks: Đình Thổ Tang, Đền Tam Giang Bạch Hạc, Thiền viện Trúc Lâm Tây Thiên, Khu di tích Quốc Gia Đặc Biệt Tây Thiên, Đền Ngự Dội.",
+      "suggestion": "Bổ sung đầy đủ 5 địa điểm gần đây còn thiếu vào cuối headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__chua-vinh-ninh": [
+    {
+      "locale": "en",
+      "field": "headings[4] / blocks[14]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word",
+      "reason": "Sót chữ 'thờ' tiếng Việt viết thường ở đầu tên riêng tiếng Anh.",
+      "suggestion": "Sửa thành 'Quốc Tổ Lạc Long Quân Temple' (hoặc 'Lạc Long Quân National Ancestor Temple')."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..5] / blocks[14..15]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân / Bảo tàng Hùng Vương",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân祠 / Hùng Vương博物館",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tiếng Việt có dấu (và sót chữ 'thờ') với chữ Hán (祠, 博物館) trong mục địa điểm gần đây.",
+      "suggestion": "Sửa thành '国祖ラック・ロン・クアン祠 / フン王博物館'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..5] / blocks[14..15]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân / Bảo tàng Hùng Vương",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân 사당 / Hùng Vương 박물관",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tiếng Việt có dấu (và sót chữ 'thờ') với Hangul trong mục địa điểm gần đây.",
+      "suggestion": "Sửa thành '국조 락롱꾸언 사당 / 훙브엉 박물관'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..5] / blocks[14..15]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân / Bảo tàng Hùng Vương",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân庙 / Hùng Vương博物馆",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tiếng Việt có dấu (và sót chữ 'thờ') với chữ Hán (庙, 博物馆) trong mục địa điểm gần đây.",
+      "suggestion": "Sửa thành '国祖貉龙君庙 / 雄王博物馆'."
+    }
+  ],
+  "van-hoa__phu-tho__den-bac-cung": [
+    {
+      "locale": "ja",
+      "field": "description / blocks[4]",
+      "vi_text": "Đền Bắc Cung, còn gọi là Đền Thính",
+      "target_text": "北宮殿は別名丁殿とも呼ばれ",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Dịch sai tên 'Đền Thính' thành '丁殿' (Đinh điện).",
+      "suggestion": "Sửa thành 'ティン殿' (hoặc 'ティン・デン')."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Đình Thổ Tang / Chùa Tích Sơn / Đền Ngự Dội",
+      "target_text": "Thổ Tang亭 / Tích Sơn寺 / Ngự Dội祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (亭, 寺, 祠) trong mục địa điểm gần đây.",
+      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán."
+    },
+    {
+      "locale": "ko",
+      "field": "description / blocks[4]",
+      "vi_text": "Đền Bắc Cung, còn gọi là Đền Thính",
+      "target_text": "박궁 사당은 딘 사당이라고도 불리며",
+      "severity": "HIGH",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai tên 'Đền Thính' thành '딘 사당' (Đinh/Đình).",
+      "suggestion": "Sửa thành '틴 사당'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Đình Thổ Tang / Chùa Tích Sơn / Đền Ngự Dội",
+      "target_text": "Thổ Tang 정자 / Tích Sơn 사찰 / Ngự Dội 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
+      "suggestion": "Phiên âm sang Hangul nhất quán (토땅 사당 / 틱선 사찰 / 응으조이 사당)."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11] / blocks[22]",
+      "vi_text": "Làng cổ Đường Lâm",
+      "target_text": "동라암 고대 마을",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation_proper_noun",
+      "reason": "Phiên âm sai địa danh 'Đường Lâm' thành '동라암' (Đông La Am).",
+      "suggestion": "Sửa thành '드엉럼 고대 마을'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6] / blocks[15..17]",
+      "vi_text": "Đình Thổ Tang / Chùa Tích Sơn / Đền Ngự Dội",
+      "target_text": "Thổ Tang古亭 / Tích Sơn寺 / Ngự Dội庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn tên tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
+      "suggestion": "Dịch hoàn toàn sang chữ Hán (土唐古亭 / 积山寺 / 御濑庙)."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[9]",
+      "vi_text": "các hoạt động có thể kéo dài trong nhiều ngày của tháng Giêng.",
+      "target_text": "les activités peuvent s'étendre sur plusieurs jours du mois de Giêng.",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'Giêng' chưa dịch trong câu tiếng Pháp.",
+      "suggestion": "Sửa thành 'du premier mois lunaire'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[9]",
+      "vi_text": "các hoạt động có thể kéo dài trong nhiều ngày của tháng Giêng.",
+      "target_text": "las actividades pueden prolongarse durante varios días del mes de Giêng.",
+      "severity": "LOW",
+      "error_type": "untranslated_word",
+      "reason": "Sót từ tiếng Việt 'Giêng' chưa dịch trong câu tiếng Tây Ban Nha.",
+      "suggestion": "Sửa thành 'del primer mes lunar'."
+    },
+    {
+      "locale": "es",
+      "field": "headings / blocks",
+      "vi_text": "12 headings / 23 blocks (có 8 địa điểm gần đây)",
+      "target_text": "7 headings / 18 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây ở cuối cả headings và blocks: Đình Hương Canh, Chùa Hà Tiên, Thành cổ Sơn Tây, Đình Tây Đằng, Làng cổ Đường Lâm.",
+      "suggestion": "Bổ sung đầy đủ 5 địa điểm gần đây còn thiếu vào cuối headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__den-di-nau": [
+    {
+      "locale": "en",
+      "field": "headings[5], blocks[14]",
+      "vi_text": "Làng cổ Sơn Vi",
+      "target_text": "cổ Sơn Vi Village",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' trong tên tiếng Anh thay vì dịch thành 'Ancient'.",
+      "suggestion": "Sơn Vi Ancient Village"
+    },
+    {
+      "locale": "en",
+      "field": "headings[6], blocks[15]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót động từ tiếng Việt 'thờ' ở đầu tên địa điểm tiếng Anh.",
+      "suggestion": "Lạc Long Quân Ancestral Father Temple"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Vĩnh Ninh / Làng cổ Sơn Vi / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Vĩnh Ninh寺 / cổ Sơn Vi村 / thờ Quốc Tổ Lạc Long Quân祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn chữ Latin có dấu tiếng Việt (kể cả 'cổ', 'thờ') với Hán tự tiếng Nhật.",
+      "suggestion": "ヴィン・ニン寺 / ソンヴィ古村 / ラク・ロン・クアン国祖祠"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Vĩnh Ninh / Làng cổ Sơn Vi / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Vĩnh Ninh 사찰 / cổ Sơn Vi 마을 / thờ Quốc Tổ Lạc Long Quân 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ', 'thờ') với tiếng Hàn.",
+      "suggestion": "빈닌 사찰 / 선비 고대 마을 / 락롱꾸언 국조 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[6]",
+      "vi_text": "ngai thờ, án gian, kiệu bát cống và kinh sách",
+      "target_text": "신좌, 안장, 팔각 가마, 경전",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'án gian' (bàn thờ) bị dịch nhầm thành '안장' (yên ngựa); 'kiệu bát cống' (8 người khiêng) dịch nhầm thành '팔각 가마' (kiệu bát giác).",
+      "suggestion": "신좌, 제단(안잔), 팔인교(바트꽁 가마), 경전"
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[4]",
+      "vi_text": "di tích lịch sử – văn hóa",
+      "target_text": "历文化遗迹",
+      "severity": "MEDIUM",
+      "error_type": "typo",
+      "reason": "Lỗi chính tả tiếng Trung thiếu chữ '史' trong cụm '历史文化遗迹'.",
+      "suggestion": "历史文化遗迹"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Vĩnh Ninh / Làng cổ Sơn Vi / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Vĩnh Ninh寺 / cổ Sơn Vi村 / thờ Quốc Tổ Lạc Long Quân庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn chữ Latin có dấu tiếng Việt (gồm cả 'cổ', 'thờ') với chữ Hán.",
+      "suggestion": "永宁寺 / 山围古村 / 貉龙君国祖庙"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "cấy lúa",
+      "target_text": "la repiquage du riz",
+      "severity": "LOW",
+      "error_type": "grammar",
+      "reason": "Sai giống danh từ tiếng Pháp: 'repiquage' là giống đực (le repiquage), không phải 'la'.",
+      "suggestion": "le repiquage du riz"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "vật liệu truyền thống như đá ong, gỗ lim, gạch và ngói",
+      "target_text": "Materialien wie Laterit, Limettenholz, Ziegel und Dachziegel",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'gỗ lim' (ironwood/Eisenholz) bị dịch sai hoàn toàn thành 'Limettenholz' (gỗ chanh/gỗ đoạn).",
+      "suggestion": "Eisenholz (Lim-Holz)"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[6]",
+      "vi_text": "kiệu bát cống",
+      "target_text": "achteckige Sänften",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'kiệu bát cống' (kiệu 8 người khiêng) bị dịch nhầm thành 'achteckige Sänften' (kiệu hình bát giác).",
+      "suggestion": "achtträgrige Sänften (Bát-cống-Sänften)"
+    }
+  ],
+  "van-hoa__phu-tho__den-du-yen": [
+    {
+      "locale": "en",
+      "field": "headings[6], blocks[15]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót động từ tiếng Việt 'thờ' ở đầu tên địa điểm tiếng Anh.",
+      "suggestion": "Lạc Long Quân Ancestral Father Temple"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[5..6], blocks[14..15]",
+      "vi_text": "Bảo tàng Hùng Vương / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Hùng Vương博物館 / thờ Quốc Tổ Lạc Long Quân祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'thờ') với Hán tự tiếng Nhật.",
+      "suggestion": "雄王博物館 / ラク・ロン・クアン国祖祠"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[5..6], blocks[14..15]",
+      "vi_text": "Bảo tàng Hùng Vương / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Hùng Vương 박물관 / thờ Quốc Tổ Lạc Long Quân 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'thờ') với tiếng Hàn.",
+      "suggestion": "흥왕 박물관 / 락롱꾸언 국조 사당"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[5..6], blocks[14..15]",
+      "vi_text": "Bảo tàng Hùng Vương / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Hùng Vương博物馆 / thờ Quốc Tổ Lạc Long Quân庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'thờ') với chữ Hán.",
+      "suggestion": "雄王博物馆 / 貉龙君国祖庙"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[4]",
+      "vi_text": "tòa tiền tế 5 gian và hậu cung 3 gian",
+      "target_text": "einer fünfjährigen Vorhalle und einem dreijährigen Hinterheiligtum",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'5 gian' và '3 gian' (đơn vị kiến trúc) bị dịch sai nghiêm trọng thành 'fünfjährigen' (5 năm tuổi) và 'dreijährigen' (3 năm tuổi).",
+      "suggestion": "einer fünfjochigen Vorhalle und einem dreijochigen Hinterheiligtum"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[7]",
+      "vi_text": "kiệu bát cống",
+      "target_text": "achteckige Sänften",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'kiệu bát cống' (kiệu 8 người khiêng) bị dịch nhầm thành 'achteckige Sänften' (kiệu bát giác).",
+      "suggestion": "achtträgrige Sänften"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "kiệu bát cống",
+      "target_text": "palanquines de ocho patas",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'kiệu bát cống' (8 đòn/8 người khiêng) bị dịch nhầm thành 'de ocho patas' (8 chân).",
+      "suggestion": "palanquines de ocho barrotes"
+    }
+  ],
+  "van-hoa__phu-tho__den-lang-suong": [
+    {
+      "locale": "en",
+      "field": "headings[4], blocks[10]",
+      "vi_text": "Làng cổ Sơn Vi",
+      "target_text": "cổ Sơn Vi Village",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' trong tên tiếng Anh thay vì 'Ancient'.",
+      "suggestion": "Sơn Vi Ancient Village"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4,8,10], blocks[10,14,16]",
+      "vi_text": "Làng cổ Sơn Vi / Động Tiên Phi / Đền Ngự Dội",
+      "target_text": "cổ Sơn Vi村 / Tiên Phi洞窟 / Ngự Dội祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ') với Hán tự tiếng Nhật.",
+      "suggestion": "ソンヴィ古村 / ティエン・フィ洞窟 / グー・ゾイ祠"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4,8,10], blocks[10,14,16]",
+      "vi_text": "Làng cổ Sơn Vi / Động Tiên Phi / Đền Ngự Dội",
+      "target_text": "cổ Sơn Vi 마을 / Tiên Phi 동굴 / Ngự Dội 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ') với tiếng Hàn.",
+      "suggestion": "선비 고대 마을 / 띠엔피 동굴 / 응으조이 사당"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[4]",
+      "vi_text": "huyện Thanh Xuyên",
+      "target_text": "清川縣",
+      "severity": "LOW",
+      "error_type": "mixed_script",
+      "reason": "Lẫn chữ Hán phồn thể '縣' trong văn bản tiếng Trung giản thể.",
+      "suggestion": "清川县"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4,8,10], blocks[10,14,16]",
+      "vi_text": "Làng cổ Sơn Vi / Động Tiên Phi / Đền Ngự Dội",
+      "target_text": "cổ Sơn Vi村 / Tiên Phi洞 / Ngự Dội庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ') với chữ Hán.",
+      "suggestion": "山围古村 / 仙妃洞 / 御濑庙"
+    }
+  ],
+  "van-hoa__phu-tho__den-ngu-doi": [
+    {
+      "locale": "ja",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Đền Bắc Cung / Đình Thổ Tang / Đền Tam Giang Bạch Hạc",
+      "target_text": "Bắc Cung祠 / Thổ Tang亭 / Tam Giang Bạch Hạc祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu với Hán tự tiếng Nhật.",
+      "suggestion": "バック・クン祠 / トー・タン亭 / 三江白鶴神社"
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks[4,5,10]",
+      "vi_text": "đỉnh non Tản / núi Tản",
+      "target_text": "땀산",
+      "severity": "MEDIUM",
+      "error_type": "wrong_proper_name",
+      "reason": "Núi Tản (Tản Viên) bị phiên âm sai thành '땀산' (Tam Sơn), đúng phải là '딴산'.",
+      "suggestion": "딴산"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[10]",
+      "vi_text": "những lá cờ Tổ quốc, cờ thần, cờ hội",
+      "target_text": "태극기, 신기(神旗), 축제 깃발",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "'cờ Tổ quốc' (quốc kỳ Việt Nam) bị dịch sai nghiêm trọng thành '태극기' (Thái Cực Kỳ - quốc kỳ Hàn Quốc).",
+      "suggestion": "국기, 신기(神旗), 축제 깃발"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Đền Bắc Cung / Đình Thổ Tang / Đền Tam Giang Bạch Hạc",
+      "target_text": "Bắc Cung 사당 / Thổ Tang 정자 / Tam Giang Bạch Hạc 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu với tiếng Hàn.",
+      "suggestion": "박궁 사당 / 토탕 정자 / 땀장 백학 사원"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8..10], blocks[18..20]",
+      "vi_text": "Đền Bắc Cung / Đình Thổ Tang / Đền Tam Giang Bạch Hạc",
+      "target_text": "Bắc Cung庙 / Thổ Tang古亭 / Tam Giang Bạch Hạc庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
+      "suggestion": "北宫祠 / 土塘古亭 / 三江白鹤庙"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "tế đốn",
+      "target_text": "Tế đốn (Ritual des Baumstumpfes)",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Chú thích sai nghĩa 'tế đốn' thành 'Ritual des Baumstumpfes' (nghi lễ gốc cây/khúc gỗ).",
+      "suggestion": "Tế đốn"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "headings (12), blocks (22): Thành cổ Sơn Tây, Đình Tây Đằng, Làng cổ Đường Lâm, Chùa Chu Quyến, Chùa Tây Phương",
+      "target_text": "headings (7), blocks (17): chỉ còn Đền Bắc Cung, Đình Thổ Tang, Đền Tam Giang Bạch Hạc",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Lệch số phần tử (headings 7 vs 12; blocks 17 vs 22) do thiếu 5 địa điểm gần đây: Thành cổ Sơn Tây, Đình Tây Đằng, Làng cổ Đường Lâm, Chùa Chu Quyến, Chùa Tây Phương.",
+      "suggestion": "Bổ sung đầy đủ và dịch 5 địa điểm gần đây bị thiếu trong headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__den-tam-giang-bach-hac": [
+    {
+      "locale": "en",
+      "field": "headings[5,7], blocks[11,13]",
+      "vi_text": "Làng cổ Hùng Lô / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "cổ Hùng Lô Village / thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' và 'thờ' trong tên tiếng Anh.",
+      "suggestion": "Hùng Lô Ancient Village / Lạc Long Quân Ancestral Father Temple"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4,5,7], blocks[10,11,13]",
+      "vi_text": "Đình Thổ Tang / Làng cổ Hùng Lô / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Thổ Tang亭 / cổ Hùng Lô村 / thờ Quốc Tổ Lạc Long Quân祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ', 'thờ') với Hán tự tiếng Nhật.",
+      "suggestion": "トー・タン亭 / フンロー古村 / ラク・ロン・クアン国祖祠"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4,5,7], blocks[10,11,13]",
+      "vi_text": "Đình Thổ Tang / Làng cổ Hùng Lô / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Thổ Tang 정자 / cổ Hùng Lô 마을 / thờ Quốc Tổ Lạc Long Quân 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ', 'thờ') với tiếng Hàn.",
+      "suggestion": "토탕 정자 / 흥로 고대 마을 / 락롱꾸언 국조 사당"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4,5,7], blocks[10,11,13]",
+      "vi_text": "Đình Thổ Tang / Làng cổ Hùng Lô / Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Thổ Tang古亭 / cổ Hùng Lô村 / thờ Quốc Tổ Lạc Long Quân庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa điểm gần đây trộn tiếng Việt có dấu (gồm cả 'cổ', 'thờ') với chữ Hán.",
+      "suggestion": "土塘古亭 / 雄炉古村 / 貉龙君国祖庙"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "headings (12), blocks (18): Chùa Chu Quyến, Chùa Vĩnh Ninh, Tháp Bình Sơn, Bảo tàng Hùng Vương, Đền Bắc Cung",
+      "target_text": "headings (7), blocks (13): chỉ còn Đình Thổ Tang, Làng cổ Hùng Lô, Đền thờ Quốc Tổ Lạc Long Quân",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Lệch số phần tử (headings 7 vs 12; blocks 13 vs 18) do thiếu 5 địa điểm gần đây: Chùa Chu Quyến, Chùa Vĩnh Ninh, Tháp Bình Sơn, Bảo tàng Hùng Vương, Đền Bắc Cung.",
+      "suggestion": "Bổ sung đầy đủ và dịch 5 địa điểm gần đây bị thiếu trong headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__den-tho-quoc-to-lac-long-quan": [
+    {
+      "locale": "en",
+      "field": "blocks[7]",
+      "vi_text": "mình khoác long bào",
+      "target_text": "draped in a long robe",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "'long bào' nghĩa là áo bào thêu rồng (dragon robe), không phải áo dài ('long robe').",
+      "suggestion": "draped in a dragon robe"
+    },
+    {
+      "locale": "en",
+      "field": "headings[6], blocks[14]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô Village",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Việt 'cổ' (viết thường) giữa cụm tiếng Anh, đồng thời mất chữ 'Làng'.",
+      "suggestion": "Hung Lo Ancient Village"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[6], blocks[14]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' và tên riêng Latin lẫn với chữ Hán '村'.",
+      "suggestion": "フンロー古村"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "bức đại tự “Xích quang mãn địa”",
+      "target_text": "「Xích quang mãn địa」の大額",
+      "severity": "LOW",
+      "error_type": "untranslated_fragment",
+      "reason": "Bức đại tự Hán tự để nguyên chữ Quốc ngữ có dấu trong văn bản tiếng Nhật thay vì Kanji.",
+      "suggestion": "「赤光満地」の大額"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[4], blocks[9]",
+      "vi_text": "của vùng Đất Tổ / hành trình về Đất Tổ",
+      "target_text": "땅의 조상 지역의 / 땅의 조상 지역을 찾는",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch ngược trật tự thành 'tổ tiên của đất' (땅의 조상) thay vì 'vùng đất Tổ' (조상의 땅 / 시조의 땅).",
+      "suggestion": "조상의 땅(시조의 땅)"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "đoàn hành lễ gồm tiêu binh rước Quốc kỳ và cờ Hội",
+      "target_text": "국기와 회기를 봉송하는 시범병",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "'tiêu binh' (lính danh dự/tiêu binh) bị dịch nhầm thành '시범병' (lính làm mẫu/biểu diễn).",
+      "suggestion": "의장병 (또는 표병)"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[6], blocks[14]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô 마을",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' lẫn với Hangul.",
+      "suggestion": "흥로 고촌"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6], blocks[14]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Sót từ tiếng Việt có dấu 'cổ' và tên riêng Latin lẫn với chữ Hán '村'.",
+      "suggestion": "雄炉古村"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "mình khoác long bào",
+      "target_text": "le corps revêtu d'un long manteau",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch nhầm 'long bào' (áo rồng) thành 'long manteau' (áo khoác dài).",
+      "suggestion": "le corps revêtu d'une robe impériale (long bào)"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "tiêu binh rước Quốc kỳ và cờ Hội",
+      "target_text": "portant le drapeau national et le drapeau de l'Association",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'cờ Hội' là cờ lễ hội, bị dịch nhầm thành 'drapeau de l'Association' (cờ của Hiệp hội).",
+      "suggestion": "le drapeau national et le drapeau du festival"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[6]",
+      "vi_text": "phương đình",
+      "target_text": "das quadratische Pavillon",
+      "severity": "LOW",
+      "error_type": "grammar_error",
+      "reason": "Sai giống danh từ tiếng Đức: 'Pavillon' là giống đực (der/den Pavillon), không phải giống trung (das).",
+      "suggestion": "den quadratischen Pavillon"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[7]",
+      "vi_text": "chân đi dép cỏ",
+      "target_text": "Grasandalen an den Füßen",
+      "severity": "LOW",
+      "error_type": "typo",
+      "reason": "Thiếu một chữ 's' trong từ ghép tiếng Đức 'Grassandalen'.",
+      "suggestion": "Grassandalen an den Füßen"
+    }
+  ],
+  "van-hoa__phu-tho__den-thuong-bong-lai": [
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Khánh / Động Tiên Phi / Hang Xóm Trại",
+      "target_text": "Khánh寺 / Tiên Phi洞窟 / Xóm Trại洞窟",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (寺, 洞窟) trong phần Địa điểm gần đây.",
+      "suggestion": "カイン寺 / ティエンフィ洞窟 / ソムチャイ洞窟"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Khánh / Động Tiên Phi / Hang Xóm Trại",
+      "target_text": "Khánh 사찰 / Tiên Phi 동굴 / Xóm Trại 동굴",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với Hangul trong phần Địa điểm gần đây.",
+      "suggestion": "카인 사찰 / 티엔피 동굴 / 솜짜이 동굴"
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[5], blocks[6], blocks[9]",
+      "vi_text": "Cô Đôi Thượng Ngàn",
+      "target_text": "两位上元圣女",
+      "severity": "HIGH",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "'Cô Đôi Thượng Ngàn' là một vị thánh cô (Đệ nhị Thượng Ngàn), không phải 'hai vị' (两位), và 'Thượng Ngàn' bị dịch nhầm thành '上元' (Thượng Nguyên).",
+      "suggestion": "上千双圣姑（或高对上千仙娘）"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[13..15]",
+      "vi_text": "Chùa Khánh / Động Tiên Phi / Hang Xóm Trại",
+      "target_text": "Khánh寺 / Tiên Phi洞 / Xóm Trại洞",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (寺, 洞) trong phần Địa điểm gần đây.",
+      "suggestion": "庆寺 / 仙飞洞 / 村寨洞"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "12 headings / 21 blocks (8 địa điểm gần đây)",
+      "target_text": "7 headings / 16 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây cuối cùng trong cả headings và blocks: Đền Lăng Sương, Chùa Tây Phương, Làng cổ Sơn Vi, Chùa Thầy, Làng Ước Lễ.",
+      "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__dinh-huong-canh": [
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "các hiệp thợ ngoã Hương Canh",
+      "target_text": "フオンカインの陶工組合",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'thợ ngoã' là thợ lợp ngói/thợ nề (瓦職人), bị dịch nhầm thành '陶工' (thợ gốm).",
+      "suggestion": "フオンカインの瓦職人組合"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[12..14]",
+      "vi_text": "Chùa Tích Sơn / Chùa Hà Tiên / Đền Bắc Cung",
+      "target_text": "Tích Sơn寺 / Hà Tiên寺 / Bắc Cung祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (寺, 祠) trong phần Địa điểm gần đây.",
+      "suggestion": "ティックソン寺 / ハーティエン寺 / バッククン祠"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "thế kỷ XVII – XVIII",
+      "target_text": "1718세기",
+      "severity": "MEDIUM",
+      "error_type": "typo",
+      "reason": "Thiếu dấu gạch nối/ngã giữa 17 và 18 thành 'thế kỷ 1718'.",
+      "suggestion": "17~18세기"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[12..14]",
+      "vi_text": "Chùa Tích Sơn / Chùa Hà Tiên / Đền Bắc Cung",
+      "target_text": "Tích Sơn 사찰 / Hà Tiên 사찰 / Bắc Cung 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với Hangul trong phần Địa điểm gần đây.",
+      "suggestion": "틱선 사찰 / 하띠엔 사찰 / 박꿍 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Đền Ngự Dội",
+      "target_text": "응오이 사원",
+      "severity": "LOW",
+      "error_type": "wrong_proper_noun",
+      "reason": "Phiên âm sai tên 'Ngự Dội' thành '응오이' (ngô-i).",
+      "suggestion": "응으조이 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11], blocks[19]",
+      "vi_text": "Làng cổ Đường Lâm",
+      "target_text": "동라암 고대 마을",
+      "severity": "LOW",
+      "error_type": "wrong_proper_noun",
+      "reason": "Phiên âm sai 'Đường Lâm' thành '동라암' (Đông La Am).",
+      "suggestion": "드엉럼 고촌"
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[5]",
+      "vi_text": "vua Ngô Xương Ngập, vua Ngô Xương Văn",
+      "target_text": "吴权帝、吴昌文帝",
+      "severity": "HIGH",
+      "error_type": "wrong_person_name",
+      "reason": "Dịch nhầm tên nhân vật lịch sử: vua Ngô Xương Ngập (吴昌岌) bị đổi thành Ngô Quyền (吴权帝 - cha của Ngô Xương Ngập).",
+      "suggestion": "吴昌岌帝、吴昌文帝"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Đình Thổ Tang",
+      "target_text": "土江亭",
+      "severity": "MEDIUM",
+      "error_type": "wrong_proper_noun",
+      "reason": "Dịch sai âm Hán-Việt của 'Thổ Tang' (土桑/土唐) thành '土江' (Thổ Giang).",
+      "suggestion": "土唐亭（或土桑亭）"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[12..14]",
+      "vi_text": "Chùa Tích Sơn / Chùa Hà Tiên / Đền Bắc Cung",
+      "target_text": "Tích Sơn寺 / Hà Tiên寺 / Bắc Cung庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (寺, 庙) trong phần Địa điểm gần đây.",
+      "suggestion": "积山寺 / 河仙寺 / 北宫庙"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "12 headings / 20 blocks (8 địa điểm gần đây)",
+      "target_text": "7 headings / 15 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây cuối cùng trong cả headings và blocks: Đình Thổ Tang, Đền Ngự Dội, Thành cổ Sơn Tây, Đình Tây Đằng, Làng cổ Đường Lâm.",
+      "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__dinh-tho-tang": [
+    {
+      "locale": "ko",
+      "field": "blocks[5]",
+      "vi_text": "Cảnh vui chơi giải trí có: “đá cầu”",
+      "target_text": "오락과 놀이 장면으로는 '축구'",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch trò chơi dân gian 'đá cầu' (shuttlecock) thành '축구' (bóng đá hiện đại).",
+      "suggestion": "'제기차기'"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4,5,7], blocks[9,10,12]",
+      "vi_text": "Đền Tam Giang Bạch Hạc / Đền Bắc Cung / Đền Ngự Dội",
+      "target_text": "Tam Giang Bạch Hạc 사당 / Bắc Cung 사당 / Ngự Dội 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với Hangul trong phần Địa điểm gần đây.",
+      "suggestion": "땀장 백학 사당 / 박꿍 사당 / 응으조이 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[10], blocks[15]",
+      "vi_text": "Làng cổ Đường Lâm",
+      "target_text": "동라암 고대 마을",
+      "severity": "LOW",
+      "error_type": "wrong_proper_noun",
+      "reason": "Phiên âm sai 'Đường Lâm' thành '동라암'.",
+      "suggestion": "드엉럼 고촌"
+    },
+    {
+      "locale": "zh",
+      "field": "title, h1, description, blocks[4..6]",
+      "vi_text": "Đình Thổ Tang",
+      "target_text": "土江亭",
+      "severity": "MEDIUM",
+      "error_type": "wrong_proper_noun",
+      "reason": "Dịch sai âm Hán-Việt của 'Thổ Tang' (土唐/土桑) thành '土江' (Thổ Giang) xuyên suốt toàn bài.",
+      "suggestion": "土唐亭（或土桑亭）"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "Phê phán những thói hư tật xấu có: “đánh ghen”",
+      "target_text": "批判恶习的有：“打醋”",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'đánh ghen' bị dịch sai thành '打醋' (nghĩa tiếng Trung là mua giấm/làm giấm).",
+      "suggestion": "“争风吃醋”（或“打小三/斗醋”）"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4,5,7], blocks[9,10,12]",
+      "vi_text": "Đền Tam Giang Bạch Hạc / Đền Bắc Cung / Đền Ngự Dội",
+      "target_text": "Tam Giang Bạch Hạc庙 / Bắc Cung庙 / Ngự Dội庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (庙) trong phần Địa điểm gần đây.",
+      "suggestion": "三江白鹤庙 / 北宫庙 / 御濑庙"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "“đá cầu”",
+      "target_text": "„Fußballspiel“",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch trò chơi dân gian 'đá cầu' thành 'Fußballspiel' (bóng đá).",
+      "suggestion": "„Federfußballspiel“"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "12 headings / 17 blocks (8 địa điểm gần đây)",
+      "target_text": "7 headings / 12 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây trong headings và blocks: Chùa Chu Quyến, Chùa Tích Sơn, Thành cổ Sơn Tây, Làng cổ Đường Lâm, Đình Tây Đằng.",
+      "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__dong-tien-phi": [
+    {
+      "locale": "en",
+      "field": "blocks[7]",
+      "vi_text": "những giọt nước thánh thót từ trên vòm trần nhỏ xuống",
+      "target_text": "holy water drops dripping from the ceiling",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'thánh thót' là từ tượng thanh (tiếng nước nhỏ giọt), bị dịch nhầm thành 'holy' (nước thánh).",
+      "suggestion": "melodious water drops dripping from the ceiling"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "con voi phục cõng trên lưng sư tử",
+      "target_text": "獅子の背に乗る伏せた象",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch ngược chủ-bị động: 'voi cõng sư tử' bị dịch thành 'voi cưỡi trên lưng sư tử'.",
+      "suggestion": "背中に獅子を乗せて伏せた象"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[7]",
+      "vi_text": "những giọt nước thánh thót từ trên vòm trần nhỏ xuống",
+      "target_text": "聖なる水滴が一滴一滴と滴り落ちます",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'thánh thót' (từ tượng thanh) bị dịch nhầm thành '聖なる' (thánh thiện/nước thánh).",
+      "suggestion": "軽やかな音を立てて水滴が一滴一滴と滴り落ちます"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[10..12]",
+      "vi_text": "Đền Thượng Bồng Lai / Đền Lăng Sương / Chùa Khánh",
+      "target_text": "Thượng Bồng Lai祠 / Lăng Sương祠 / Khánh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (祠, 寺) trong phần Địa điểm gần đây.",
+      "suggestion": "蓬萊上殿 / ラン・スオン祠 / カイン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[7]",
+      "vi_text": "con voi phục cõng trên lưng sư tử",
+      "target_text": "사자 등에 업힌 코끼리",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch ngược: 'voi cõng sư tử' bị dịch thành 'voi được cõng trên lưng sư tử'.",
+      "suggestion": "등에 사자를 업고 엎드린 코끼리"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[10..12]",
+      "vi_text": "Đền Thượng Bồng Lai / Đền Lăng Sương / Chùa Khánh",
+      "target_text": "Thượng Bồng Lai 사당 / Lăng Sương 사당 / Khánh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với Hangul trong phần Địa điểm gần đây.",
+      "suggestion": "트엉봉라이 사당 / 랭스엉 사당 / 카인 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[14]",
+      "vi_text": "Làng cổ Đường Lâm",
+      "target_text": "동라암 고대 마을",
+      "severity": "LOW",
+      "error_type": "wrong_proper_noun",
+      "reason": "Phiên âm sai 'Đường Lâm' thành '동라암'.",
+      "suggestion": "드엉럼 고촌"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "con voi phục cõng trên lưng sư tử",
+      "target_text": "狮子背上驮着俯伏的大象",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch ngược: 'voi cõng sư tử' bị dịch thành 'sư tử cõng voi'.",
+      "suggestion": "俯伏的大象背上驮着狮子"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[7]",
+      "vi_text": "những giọt nước thánh thót từ trên vòm trần nhỏ xuống",
+      "target_text": "圣水从洞顶一滴一滴地滴落",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'thánh thót' (từ tượng thanh) bị dịch nhầm thành '圣水' (nước thánh).",
+      "suggestion": "水滴叮咚作响地从洞顶一滴一滴地滴落"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[10..12]",
+      "vi_text": "Đền Thượng Bồng Lai / Đền Lăng Sương / Chùa Khánh",
+      "target_text": "Thượng Bồng Lai庙 / Lăng Sương庙 / Khánh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script_untranslated",
+      "reason": "Tên địa danh tiếng Việt có dấu trộn lẫn với chữ Hán (庙, 寺) trong phần Địa điểm gần đây.",
+      "suggestion": "蓬莱上庙 / 陵霜祠 / 庆寺"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[6]",
+      "vi_text": "hình ông Bụt râu tóc bạc phơ, nét mặt hiền từ",
+      "target_text": "la silhouette du Père Noël à la barbe et aux cheveux blancs",
+      "severity": "HIGH",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch 'ông Bụt' trong hang động văn hóa Việt Nam thành 'Père Noël' (Ông già Noel).",
+      "suggestion": "la silhouette d'un Bouddha bienveillant (Ông Bụt) à la barbe et aux cheveux blancs"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "những giọt nước thánh thót từ trên vòm trần nhỏ xuống",
+      "target_text": "gouttes d'eau sacrées tombant une à une de la voûte",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'thánh thót' (từ tượng thanh) bị dịch nhầm thành 'sacrées' (linh thiêng).",
+      "suggestion": "gouttes d'eau tombant mélodieusement une à une de la voûte"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[7]",
+      "vi_text": "con voi phục cõng trên lưng sư tử",
+      "target_text": "einen Elefanten, der auf dem Rücken eines Löwen hockt",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch ngược: 'voi cõng sư tử' bị dịch thành 'voi ngồi trên lưng sư tử'.",
+      "suggestion": "einen hockenden Elefanten, der einen Löwen auf dem Rücken trägt"
+    },
+    {
+      "locale": "es",
+      "field": "headings, blocks",
+      "vi_text": "12 headings / 18 blocks (8 địa điểm gần đây)",
+      "target_text": "7 headings / 13 blocks (chỉ có 3 địa điểm gần đây)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Thiếu 5 địa điểm gần đây cuối cùng trong cả headings và blocks: Làng cổ Sơn Vi, Chùa Tây Phương, Làng cổ Đường Lâm, Đình Tây Đằng, Thành cổ Sơn Tây.",
+      "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+    }
+  ],
+  "van-hoa__phu-tho__hang-xom-trai": [
+    {
+      "locale": "ja",
+      "field": "blocks[4]",
+      "vi_text": "thuộc Xóm Trại (hay còn gọi là xóm Trại Sào), xã Mường Vang, trên độ cao 15m",
+      "target_text": "ソム・チャイ集落（別名ソム・チャイ・サオ）に位置し、谷底から15mの高さにあり",
+      "severity": "LOW",
+      "error_type": "missing_info",
+      "reason": "Bản dịch tiếng Nhật bỏ sót địa danh hành chính 'xã Mường Vang'.",
+      "suggestion": "ムオン・ヴァン社のソム・チャイ集落（別名ソム・チャイ・サオ）に位置し..."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[14..16]",
+      "vi_text": "Chùa Khánh; Đền Thượng Bồng Lai; Động Tiên Phi",
+      "target_text": "Khánh寺; Thượng Bồng Lai祠; Tiên Phi洞窟",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán/Nhật trong mục địa điểm gần đây.",
+      "suggestion": "カイン寺 (Khánh寺); トゥオン・ボン・ライ祠; ティエン・フィ洞窟"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "Hang Xóm Trại là di tích khảo cổ tiêu biểu của Văn hóa Hòa Bình",
+      "target_text": "행 쏨 짜이는 호아빈 문화의 대표적인 고고학 유적으로",
+      "severity": "LOW",
+      "error_type": "transliteration_inconsistency",
+      "reason": "Phiên âm 'Hang' thành '행' thay vì '항' như ở title, h1 và thân bài ('항 쏨 짜이').",
+      "suggestion": "항 쏨 짜이는 호아빈 문화의 대표적인 고고학 유적으로"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[14..16]",
+      "vi_text": "Chùa Khánh; Đền Thượng Bồng Lai; Động Tiên Phi",
+      "target_text": "Khánh 사찰; Thượng Bồng Lai 사당; Tiên Phi 동굴",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót tên tiếng Việt có dấu trộn với tiếng Hàn trong mục địa điểm gần đây.",
+      "suggestion": "카인 사찰; 트엉봉라이 사당; 티엔피 동굴"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[14..16]",
+      "vi_text": "Chùa Khánh; Đền Thượng Bồng Lai; Động Tiên Phi",
+      "target_text": "Khánh寺; Thượng Bồng Lai庙; Tiên Phi洞",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
+      "suggestion": "庆寺; 上蓬莱庙; 仙飞洞"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[11], blocks[21]",
+      "vi_text": "Chùa Bầu",
+      "target_text": "ầu寺",
+      "severity": "HIGH",
+      "error_type": "typo_mixed_script",
+      "reason": "Lỗi mất chữ 'B' của 'Bầu' và trộn chữ Latin có dấu với chữ Hán.",
+      "suggestion": "宝寺"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[7]",
+      "vi_text": "lửng, cầy giông, cầy hương, lợn rừng, bò rừng, nai, tê giác…",
+      "target_text": "blaireau, civette, loutre, sanglier, bœuf sauvage, cerf, rhinocéros…",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch nhầm 'cầy hương' thành 'loutre' (rái cá) thay vì civette.",
+      "suggestion": "blaireau, grande civette de l'Inde, civette palmiste, sanglier..."
+    },
+    {
+      "locale": "es",
+      "field": "headings",
+      "vi_text": "Chùa Tam Chúc; Chùa Bà Đanh; Đình Chùa Lương Trung; Làng khảm trai Chuyên Mỹ; Chùa Bầu",
+      "target_text": "(thiếu 5 phần tử cuối trong headings: es có 7 phần tử so với 12 của vi)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Mảng headings tiếng Tây Ban Nha thiếu 5 địa điểm gần đây cuối cùng (dừng ở Động Tiên Phi).",
+      "suggestion": "Bổ sung đủ 5 mục: Pagoda Tam Chúc, Pagoda Bà Đanh, Casa comunal y Pagoda Lương Trung, Pueblo de nácar Chuyên Mỹ, Pagoda Bầu."
+    },
+    {
+      "locale": "es",
+      "field": "blocks",
+      "vi_text": "Chùa Tam Chúc; Chùa Bà Đanh; Đình Chùa Lương Trung; Làng khảm trai Chuyên Mỹ; Chùa Bầu",
+      "target_text": "(thiếu 5 phần tử cuối trong blocks: es có 17 phần tử so với 22 của vi)",
+      "severity": "HIGH",
+      "error_type": "array_length_mismatch",
+      "reason": "Mảng blocks tiếng Tây Ban Nha thiếu 5 địa điểm gần đây cuối cùng (dừng ở Động Tiên Phi).",
+      "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào cuối mảng blocks."
+    }
+  ],
+  "van-hoa__phu-tho__khu-di-tich-lich-su-den-hung": [
+    {
+      "locale": "en",
+      "field": "headings[5..6], blocks[12..13]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân; Làng cổ Hùng Lô",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple; cổ Hùng Lô Village",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese",
+      "reason": "Sót động từ 'thờ' và tính từ 'cổ' tiếng Việt viết thường trong tên địa điểm tiếng Anh.",
+      "suggestion": "Quốc Tổ Lạc Long Quân Temple; Hùng Lô Ancient Village"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..6], blocks[11..13]",
+      "vi_text": "Bảo tàng Hùng Vương; Đền thờ Quốc Tổ Lạc Long Quân; Làng cổ Hùng Lô",
+      "target_text": "Hùng Vương博物館; thờ Quốc Tổ Lạc Long Quân祠; cổ Hùng Lô村",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ tiếng Việt ('thờ', 'cổ') và trộn chữ Latin có dấu với chữ Hán/Nhật.",
+      "suggestion": "雄王博物館; 国祖ラク・ロン・クアン祠; フンロー古村"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..6], blocks[11..13]",
+      "vi_text": "Bảo tàng Hùng Vương; Đền thờ Quốc Tổ Lạc Long Quân; Làng cổ Hùng Lô",
+      "target_text": "Hùng Vương 박물관; thờ Quốc Tổ Lạc Long Quân 사당; cổ Hùng Lô 마을",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ tiếng Việt ('thờ', 'cổ') và trộn chữ Latin có dấu với tiếng Hàn.",
+      "suggestion": "흥왕 박물관; 국조 락롱꾸언 사당; 흥로 고대 마을"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..6], blocks[11..13]",
+      "vi_text": "Bảo tàng Hùng Vương; Đền thờ Quốc Tổ Lạc Long Quân; Làng cổ Hùng Lô",
+      "target_text": "Hùng Vương博物馆; thờ Quốc Tổ Lạc Long Quân庙; cổ Hùng Lô村",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ tiếng Việt ('thờ', 'cổ') và trộn chữ Latin có dấu với chữ Hán.",
+      "suggestion": "雄王博物馆; 国祖雒龙君庙; 雄炉古村"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[5]",
+      "vi_text": "Đền Quốc Tổ Lạc Long Quân",
+      "target_text": "le temple des Ancêtres Nationaux Lạc Long Quân",
+      "severity": "LOW",
+      "error_type": "grammar_number",
+      "reason": "Lạc Long Quân là một nhân vật (Quốc Tổ số ít), nhưng lại dịch số nhiều 'des Ancêtres Nationaux'.",
+      "suggestion": "le temple de l'Ancêtre National Lạc Long Quân"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "Đền Quốc Tổ Lạc Long Quân",
+      "target_text": "den Tempel der Nationalahnen Lạc Long Quân",
+      "severity": "LOW",
+      "error_type": "grammar_number",
+      "reason": "Lạc Long Quân là một nhân vật (số ít), nhưng dịch số nhiều 'der Nationalahnen'.",
+      "suggestion": "den Tempel des Nationalahns Lạc Long Quân"
+    }
+  ],
+  "van-hoa__phu-tho__khu-di-tich-quoc-gia-dac-biet-tay-thien": [
+    {
+      "locale": "ja",
+      "field": "headings[4,6,7], blocks[12,14,15]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên; Tháp Bình Sơn; Chùa Hà Tiên",
+      "target_text": "Trúc Lâm Tây Thiên禅寺; Bình Sơn塔; Hà Tiên寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán/Nhật trong mục địa điểm gần đây.",
+      "suggestion": "タイティエン竹林禅院; ビンソン塔; ハーティエン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4,6,7], blocks[12,14,15]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên; Tháp Bình Sơn; Chùa Hà Tiên",
+      "target_text": "Trúc Lâm Tây Thiên 선사; Bình Sơn 탑; Hà Tiên 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với tiếng Hàn trong mục địa điểm gần đây.",
+      "suggestion": "죽림선원 떠이티엔; 빈선 탑; 하띠엔 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4,6,7], blocks[12,14,15]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên; Tháp Bình Sơn; Chùa Hà Tiên",
+      "target_text": "Trúc Lâm Tây Thiên禅院; Bình Sơn塔; Hà Tiên寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
+      "suggestion": "西天竹林禅院; 平山塔; 河仙寺"
+    }
+  ],
+  "van-hoa__phu-tho__lang-co-hung-lo": [
+    {
+      "locale": "en",
+      "field": "headings[5], blocks[11]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese",
+      "reason": "Sót động từ 'thờ' tiếng Việt viết thường trong tên địa điểm tiếng Anh.",
+      "suggestion": "Quốc Tổ Lạc Long Quân Temple"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[5]",
+      "vi_text": "đình được xây dựng năm 1647, dưới thời Lê Trung Hưng",
+      "target_text": "亭は黎中兴期の1647年に建立され",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Dùng chữ Hán giản thể Trung Quốc '兴' trong văn bản tiếng Nhật thay vì chữ Nhật '興'.",
+      "suggestion": "亭は黎中興期の1647年に建立され"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4..5], blocks[10..11]",
+      "vi_text": "Tháp Bình Sơn; Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Bình Sơn塔; thờ Quốc Tổ Lạc Long Quân祠",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ 'thờ' tiếng Việt và trộn chữ Latin có dấu với chữ Hán/Nhật.",
+      "suggestion": "ビンソン塔; 国祖ラク・ロン・クアン祠"
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks[4]",
+      "vi_text": "phường Vân Phú",
+      "target_text": "번푸坊",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Lẫn chữ Hán '坊' trực tiếp vào câu tiếng Hàn (không phải chú thích trong ngoặc đơn).",
+      "suggestion": "번푸동"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4..5], blocks[10..11]",
+      "vi_text": "Tháp Bình Sơn; Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Bình Sơn 탑; thờ Quốc Tổ Lạc Long Quân 사당",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ 'thờ' tiếng Việt và trộn chữ Latin có dấu với tiếng Hàn.",
+      "suggestion": "빈선 탑; 국조 락롱꾸언 사당"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4..5], blocks[10..11]",
+      "vi_text": "Tháp Bình Sơn; Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "Bình Sơn塔; thờ Quốc Tổ Lạc Long Quân庙",
+      "severity": "HIGH",
+      "error_type": "leftover_vietnamese_mixed_script",
+      "reason": "Sót từ 'thờ' tiếng Việt và trộn chữ Latin có dấu với chữ Hán.",
+      "suggestion": "平山塔; 国祖雒龙君庙"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[10], blocks[16]",
+      "vi_text": "Đình Thổ Tang",
+      "target_text": "土江亭",
+      "severity": "MEDIUM",
+      "error_type": "wrong_place_name",
+      "reason": "Dịch sai địa danh 'Thổ Tang' thành '土江' (Thổ Giang).",
+      "suggestion": "土唐亭"
+    }
+  ],
+  "van-hoa__phu-tho__lang-co-son-vi": [
+    {
+      "locale": "ja",
+      "field": "headings[4,5,7], blocks[11,12,14]",
+      "vi_text": "Đền Lăng Sương; Đền Dị Nậu; Chùa Vĩnh Ninh",
+      "target_text": "Lăng Sương祠; Dị Nậu祠; Vĩnh Ninh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán/Nhật trong mục địa điểm gần đây.",
+      "suggestion": "ラン・スオン祠; ジ・ナウ祠; ヴィン・ニン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks[4]",
+      "vi_text": "tên Nôm là Kẻ Vầy... sự tích “Chiến lũy làng Vầy”... chống giặc Thục",
+      "target_text": "베트남어 옛 이름은 Kẻ Vầy... 쭉족의 침입에 맞서 싸운 '께이 마을 전투 보루' 설화",
+      "severity": "HIGH",
+      "error_type": "mistranslation_wrong_name",
+      "reason": "Để nguyên 'Kẻ Vầy' trong câu tiếng Hàn; dịch sai 'làng Vầy' thành '께이 마을' và 'giặc Thục' thành '쭉족' (Thục là nước Thục, không phải tộc Trúc).",
+      "suggestion": "고유어 이름은 깨바이(Kẻ Vầy)... 촉(Thục) 군대에 맞서 싸운 '바이 마을 전투 보루' 설화"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4,5,7], blocks[11,12,14]",
+      "vi_text": "Đền Lăng Sương; Đền Dị Nậu; Chùa Vĩnh Ninh",
+      "target_text": "Lăng Sương 사당; Dị Nậu 사당; Vĩnh Ninh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với tiếng Hàn trong mục địa điểm gần đây.",
+      "suggestion": "랑스엉 사당; 지냐우 사당; 빈닌 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[15]",
+      "vi_text": "Làng cổ Đường Lâm",
+      "target_text": "동라암 고대 마을",
+      "severity": "MEDIUM",
+      "error_type": "wrong_place_name",
+      "reason": "Phiên âm sai địa danh 'Đường Lâm' thành '동라암'.",
+      "suggestion": "즈엉럼 고대 마을"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4,5,7], blocks[11,12,14]",
+      "vi_text": "Đền Lăng Sương; Đền Dị Nậu; Chùa Vĩnh Ninh",
+      "target_text": "Lăng Sương庙; Dị Nậu庙; Vĩnh Ninh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
+      "suggestion": "陵霜庙; 迪那庙; 永宁寺"
+    }
+  ],
+  "van-hoa__phu-tho__thap-binh-son": [
+    {
+      "locale": "en",
+      "field": "headings[4], blocks[17]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô Village",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Từ tiếng Việt 'cổ' bị sót lại trước tên riêng trong câu tiếng Anh.",
+      "suggestion": "Hung Lo Ancient Village"
+    },
+    {
+      "locale": "en",
+      "field": "headings[6], blocks[19]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân Temple",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_fragment",
+      "reason": "Từ tiếng Việt 'thờ' bị sót lại trước tên riêng trong câu tiếng Anh.",
+      "suggestion": "Quoc To Lac Long Quan Temple"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[4], blocks[17]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('cổ Hùng Lô') ghép với chữ Hán '村'.",
+      "suggestion": "フンロー古村"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[6], blocks[19]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân祠",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('thờ Quốc Tổ Lạc Long Quân') ghép với chữ Hán '祠'.",
+      "suggestion": "国祖ラック・ロン・クアン祠"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[4], blocks[17]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô 마을",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('cổ Hùng Lô') ghép với tiếng Hàn '마을'.",
+      "suggestion": "흥로 고대 마을"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[6], blocks[19]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân 사당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('thờ Quốc Tổ Lạc Long Quân') ghép với tiếng Hàn '사당'.",
+      "suggestion": "국조 락롱꾸언 사당"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11], blocks[24]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
+      "target_text": "죽림 대이전 선원",
+      "severity": "HIGH",
+      "error_type": "proper_noun_mistranslation",
+      "reason": "'Tây Thiên' bị dịch sai thành '대이전' (âm Hán-Hàn sai, đúng phải là 떠이티엔 hoặc 서천).",
+      "suggestion": "죽림 떠이티엔 선원"
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[4]",
+      "vi_text": "tại xã Tam Sơn, tỉnh Phú Thọ",
+      "target_text": "富寿省三山县",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Đơn vị hành chính cấp 'xã' (社/乡) bị dịch nhầm thành '县' (huyện).",
+      "suggestion": "富寿省三山社"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4], blocks[17]",
+      "vi_text": "Làng cổ Hùng Lô",
+      "target_text": "cổ Hùng Lô村",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('cổ Hùng Lô') ghép với chữ Hán '村'.",
+      "suggestion": "雄炉古村"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6], blocks[19]",
+      "vi_text": "Đền thờ Quốc Tổ Lạc Long Quân",
+      "target_text": "thờ Quốc Tổ Lạc Long Quân庙",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('thờ Quốc Tổ Lạc Long Quân') ghép với chữ Hán '庙'.",
+      "suggestion": "国祖貉龙君庙"
+    }
+  ],
+  "van-hoa__phu-tho__thien-vien-truc-lam-tay-thien": [
+    {
+      "locale": "ja",
+      "field": "headings[6], blocks[17]",
+      "vi_text": "Chùa Hà Tiên",
+      "target_text": "Hà Tiên寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Hà Tiên') ghép với chữ Hán '寺'.",
+      "suggestion": "ハーティエン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[18]",
+      "vi_text": "Chùa Tích Sơn",
+      "target_text": "Tích Sơn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Tích Sơn') ghép với chữ Hán '寺'.",
+      "suggestion": "ティックソン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "title, h1, headings[0], blocks[2], blocks[6], blocks[7], blocks[9], blocks[10]",
+      "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
+      "target_text": "죽림 대이전 선원",
+      "severity": "HIGH",
+      "error_type": "proper_noun_mistranslation",
+      "reason": "'Tây Thiên' bị dịch sai thành '대이전' (trong khi blocks[4], [5] dùng '떠이티엔'), gây sai tên địa danh và thiếu nhất quán.",
+      "suggestion": "죽림 떠이티엔 선원"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[6], blocks[17]",
+      "vi_text": "Chùa Hà Tiên",
+      "target_text": "Hà Tiên 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Hà Tiên') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "하띠엔 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[18]",
+      "vi_text": "Chùa Tích Sơn",
+      "target_text": "Tích Sơn 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Tích Sơn') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "띡선 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6], blocks[17]",
+      "vi_text": "Chùa Hà Tiên",
+      "target_text": "Hà Tiên寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Hà Tiên') ghép với chữ Hán '寺'.",
+      "suggestion": "河仙寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[18]",
+      "vi_text": "Chùa Tích Sơn",
+      "target_text": "Tích Sơn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Tích Sơn') ghép với chữ Hán '寺'.",
+      "suggestion": "积山寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-bao-linh": [
+    {
+      "locale": "ja",
+      "field": "blocks[11]",
+      "vi_text": "do Hòa thượng Như Lợi Huyền Đạt làm Đường đầu.",
+      "target_text": "ニュー・ロイ・フエン・ダット和尚が頭領を務めました。",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "'Đường đầu' (Đường đầu Hòa thượng - 堂頭和尚 / 戒和尚 trong Phật giáo) bị dịch thành '頭領' (thủ lĩnh băng nhóm).",
+      "suggestion": "ニュー・ロイ・フエン・ダット和尚が戒和尚（堂頭）を務めました。"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin ('Long An') với chữ Hán '寺' trong tiếng Nhật.",
+      "suggestion": "ロンアン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Phước Lộc",
+      "target_text": "Phước Lộc寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Phước Lộc') ghép với chữ Hán '寺'.",
+      "suggestion": "フオックロック寺"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[8]",
+      "vi_text": "chùa ban đầu nằm trên khu đất khoảng 3 sào",
+      "target_text": "사원은 처음에 짱로의 한 불자가 헌납한 약 3사오(약 3,600㎡)의 땅에 있었습니다.",
+      "severity": "HIGH",
+      "error_type": "factual_error",
+      "reason": "Quy đổi sai đơn vị diện tích: 1 sào Trung Bộ là 500 m² (3 sào = 1.500 m²), Bắc Bộ là 360 m², không phải 3.600 m².",
+      "suggestion": "사원은 처음에 짱로의 한 불자가 헌납한 약 3사오(약 1,500㎡)의 땅에 있었습니다."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin ('Long An') với tiếng Hàn '사찰'.",
+      "suggestion": "롱안 사원"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Phước Lộc",
+      "target_text": "Phước Lộc 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Phước Lộc') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "프억록 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin ('Long An') với chữ Hán '寺' trong tiếng Trung.",
+      "suggestion": "隆安寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Phước Lộc",
+      "target_text": "Phước Lộc寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Phước Lộc') ghép với chữ Hán '寺'.",
+      "suggestion": "福禄寺"
+    },
+    {
+      "locale": "fr",
+      "field": "description, headings[2..3], blocks[4..12]",
+      "vi_text": "Chùa Bảo Linh là một trong những chốn tổ đình Phật giáo trang nghiêm...",
+      "target_text": "Le pagode Bảo Linh est l'un des temples ancestraux bouddhiques les plus solennels...",
+      "severity": "MEDIUM",
+      "error_type": "grammar_error",
+      "reason": "Sai giống ngữ pháp xuyên suốt toàn bài: danh từ 'pagode' trong tiếng Pháp là giống cái (la pagode), không phải giống đực (le/du/au pagode).",
+      "suggestion": "Dùng 'La pagode' / 'de la pagode' / 'à la pagode' thay cho 'Le pagode' / 'du pagode' / 'au pagode'."
+    }
+  ],
+  "van-hoa__quang-ngai__chua-buu-chau": [
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Hoà') ghép với chữ Hán '寺'.",
+      "suggestion": "ブウホア寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Thiên Ấn",
+      "target_text": "Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Thiên Ấn') ghép với chữ Hán '寺'.",
+      "suggestion": "ティエンアン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với chữ Hán '寺'.",
+      "suggestion": "ミンドゥック寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[2..3], blocks[4..7]",
+      "vi_text": "Ngôi chùa mang dấu tích “chùa Ông” xưa",
+      "target_text": "옛 “오 사원”의 흔적을 간직한 사찰",
+      "severity": "MEDIUM",
+      "error_type": "proper_noun_mistranslation",
+      "reason": "'chùa Ông' bị phiên âm sai thành '오 사원' (thiếu âm cuối -ng, đúng phải là '옹 사원').",
+      "suggestion": "옛 “옹 사원”의 흔적을 간직한 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[11]",
+      "vi_text": "Mái chùa sử dụng hệ thống đầu đao cong",
+      "target_text": "사원 지붕은 굽은 두공 체계를 사용하고",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "'đầu đao cong' (phần góc mái uốn cong) bị dịch nhầm thành '두공' (đấu củng - hệ thống con sơn đỡ mái).",
+      "suggestion": "사원 지붕은 끝이 굽은 추녀 양식을 사용하고"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Hoà') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "부우호아 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Thiên Ấn",
+      "target_text": "Thiên Ấn 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Thiên Ấn') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "티엔언 사원"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "민득 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Hoà') ghép với chữ Hán '寺'.",
+      "suggestion": "宝和寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Thiên Ấn",
+      "target_text": "Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Thiên Ấn') ghép với chữ Hán '寺'.",
+      "suggestion": "天印寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với chữ Hán '寺'.",
+      "suggestion": "明德寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-buu-hoa": [
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Châu') ghép với chữ Hán '寺'.",
+      "suggestion": "ブーチャウ寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Khánh Vân') ghép với chữ Hán '寺'.",
+      "suggestion": "カインヴァン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với chữ Hán '寺'.",
+      "suggestion": "ミンドゥック寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Châu') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "부우쩌우 사원"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Khánh Vân') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "카인반 사원"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với tiếng Hàn '사찰'.",
+      "suggestion": "민득 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[19]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Bửu Châu') ghép với chữ Hán '寺'.",
+      "suggestion": "宝珠寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[20]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Khánh Vân') ghép với chữ Hán '寺'.",
+      "suggestion": "庆云寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[21]",
+      "vi_text": "Chùa Minh Đức",
+      "target_text": "Minh Đức寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót chữ Latin có dấu tiếng Việt ('Minh Đức') ghép với chữ Hán '寺'.",
+      "suggestion": "明德寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-dieu-giac": [
+    {
+      "locale": "ja",
+      "field": "description",
+      "vi_text": "Chùa Diệu Giác là ngôi cổ tự hơn 400 năm tuổi tại huyện Bình Sơn... nổi bật với kiến trúc cổ kính linh...",
+      "target_text": "妙覚寺はビンソン県にある樹齢400年以上の古刹で...古風で神聖な建築と、玄珍公主を祀る庵で知られています。",
+      "severity": "HIGH",
+      "error_type": "mistranslation_and_hallucination",
+      "reason": "Dùng sai '樹齢' (tuổi cây) cho tuổi ngôi chùa và bịa thêm chi tiết '玄珍公主を祀る庵' (am thờ Công chúa Huyền Trân) không có trong bài.",
+      "suggestion": "妙覚寺はビンソン県にある創建400年以上の古刹で、阮主から勅賜の額を授かり、阮朝時代に改名されました。古風で神聖な建築で知られています。"
+    },
+    {
+      "locale": "ko",
+      "field": "description",
+      "vi_text": "Chùa Diệu Giác là ngôi cổ tự hơn 400 năm tuổi... nổi bật với kiến trúc cổ kính linh...",
+      "target_text": "지에우 지악 사원은 빈선 현에 위치한 400년 이상 된 고찰로... 고풍스럽고 신성한 건축과 후옌쩐 공주를 모시는 암자로 유명합니다.",
+      "severity": "HIGH",
+      "error_type": "hallucination",
+      "reason": "Bịa thêm nội dung '후옌쩐 공주를 모시는 암자' (am thờ Công chúa Huyền Trân) không hề tồn tại trong bản gốc tiếng Việt hay lịch sử Chùa Diệu Giác.",
+      "suggestion": "...고풍스럽고 신성한 건축으로 유명합니다."
+    },
+    {
+      "locale": "zh",
+      "field": "description",
+      "vi_text": "Chùa Diệu Giác là ngôi cổ tự hơn 400 năm tuổi... nổi bật với kiến trúc cổ kính linh...",
+      "target_text": "妙觉寺是位于平山县的一座拥有400多年历史的古寺...以其古老神圣的建筑和玄珍公主庵而闻名。",
+      "severity": "HIGH",
+      "error_type": "hallucination",
+      "reason": "Bịa thêm chi tiết '玄珍公主庵' (am Huyền Trân Công chúa) không có trong bản gốc tiếng Việt.",
+      "suggestion": "...以其古老神圣的建筑而闻名。"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Khánh Vân / Chùa Bửu Hoà / Chùa Thiên Ấn",
+      "target_text": "Khánh Vân寺 / Bửu Hoà寺 / Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Kanji '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "カインヴァン寺 / ブウホア寺 / ティエンアン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Khánh Vân / Chùa Bửu Hoà / Chùa Thiên Ấn",
+      "target_text": "Khánh Vân 사찰 / Bửu Hoà 사찰 / Thiên Ấn 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Hangul '사찰' ở phần Địa điểm gần đây.",
+      "suggestion": "카인반 사원 / 부우호아 사찰 / 티엔언 사원"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Khánh Vân / Chùa Bửu Hoà / Chùa Thiên Ấn",
+      "target_text": "Khánh Vân寺 / Bửu Hoà寺 / Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "庆云寺 / 宝和寺 / 天印寺"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8], blocks[10]",
+      "vi_text": "Đại Hùng Bửu Điện",
+      "target_text": "le Grand Bouddha Hall (Đại Hùng Bửu Điện)",
+      "severity": "LOW",
+      "error_type": "mixed_language",
+      "reason": "Lẫn cụm từ tiếng Anh 'Grand Bouddha Hall' trong văn bản tiếng Pháp.",
+      "suggestion": "la grande salle du Bouddha (Đại Hùng Bửu Điện)"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[5]",
+      "vi_text": "dưới triều Thiệu Trị",
+      "target_text": "unter der Thiệu-Trị-Dynastie",
+      "severity": "MEDIUM",
+      "error_type": "historical_error",
+      "reason": "Thiệu Trị là niên hiệu/triều vua thuộc nhà Nguyễn, không phải một triều đại riêng biệt ('Dynastie').",
+      "suggestion": "unter der Herrschaft von Kaiser Thiệu Trị"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-hai-lam": [
+    {
+      "locale": "ja",
+      "field": "description",
+      "vi_text": "Chùa Hải Lâm là ngôi cổ tự gần 100 năm tuổi tại xã An Hải",
+      "target_text": "ハイラム寺は、リソン島アンハイ社にある樹齢約100年の古刹で",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dùng sai từ '樹齢' (tuổi thọ của cây) để chỉ tuổi đời ngôi chùa.",
+      "suggestion": "ハイラム寺は、リソン島アンハイ社にある創建約100年の古刹で"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[13]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Kanji '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "ヴィンアン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[13]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Hangul '사찰' ở phần Địa điểm gần đây.",
+      "suggestion": "빈언 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11], blocks[16]",
+      "vi_text": "Điện Thờ Phật Mẫu Lý Sơn",
+      "target_text": "리선 리선 불모전",
+      "severity": "MEDIUM",
+      "error_type": "duplication",
+      "reason": "Lặp từ '리선' (Lý Sơn) hai lần liên tiếp.",
+      "suggestion": "리선 불모전"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[13]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "永恩寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[10], blocks[15]",
+      "vi_text": "Thánh thất Lý Sơn",
+      "target_text": "理山圣室",
+      "severity": "MEDIUM",
+      "error_type": "wrong_place_name",
+      "reason": "Dùng sai chữ Hán '理山' (Lý Sơn) thay vì '李山' như các chỗ khác trong bài.",
+      "suggestion": "李山圣室"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-hoa-nghiem": [
+    {
+      "locale": "ja",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phổ Quang / Nhà thờ Quảng Ngãi",
+      "target_text": "Phổ Quang寺 / Quảng Ngãi大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Kanji '寺' và '大聖堂' ở phần Địa điểm gần đây.",
+      "suggestion": "普光寺 / クアンガイ大聖堂"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[2], blocks[4]",
+      "vi_text": "Chùa Hoa Nghiêm, ngôi chùa gắn với dấu ấn Thiền sư Trí Lương ở Quảng Ngãi",
+      "target_text": "꽝응아이의 티엔 사사 찌르엉의 흔적이 깃든 호아응히엠 사찰",
+      "severity": "HIGH",
+      "error_type": "cultural_term_error",
+      "reason": "Dịch sai danh xưng 'Thiền sư' thành '티엔 사사' (vô nghĩa trong tiếng Hàn) thay vì '선사'.",
+      "suggestion": "꽝응아이의 찌르엉 선사의 흔적이 깃든 호아응히엠 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phổ Quang / Nhà thờ Quảng Ngãi",
+      "target_text": "Phổ Quang 사찰 / Quảng Ngãi 대성당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Hangul '사찰' và '대성당' ở phần Địa điểm gần đây.",
+      "suggestion": "포광 사찰 / 꽝응아이 대성당"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phổ Quang / Nhà thờ Quảng Ngãi",
+      "target_text": "Phổ Quang寺 / Quảng Ngãi大教堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' và '大教堂' ở phần Địa điểm gần đây.",
+      "suggestion": "普光寺 / 广义大教堂"
+    },
+    {
+      "locale": "de",
+      "field": "headings[3], blocks[6], blocks[12]",
+      "vi_text": "hệ rồng chầu",
+      "target_text": "Drachenprozession / Drachenprozessionssystem",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Rồng chầu' là hình tượng đôi rồng chầu vào giữa (flankierende Drachen), không phải 'Drachenprozession' (đoàn rước rồng).",
+      "suggestion": "flankierende Drachen / System flankierender Drachen"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-khanh-van": [
+    {
+      "locale": "ja",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Bửu Hoà / Chùa Bửu Châu / Chùa Thiên Ấn",
+      "target_text": "Bửu Hoà寺 / Bửu Châu寺 / Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Kanji '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "ブウホア寺 / ブウチャウ寺 / ティエンアン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Bửu Hoà / Chùa Bửu Châu / Chùa Thiên Ấn",
+      "target_text": "Bửu Hoà 사찰 / Bửu Châu 사찰 / Thiên Ấn 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Hangul '사찰' ở phần Địa điểm gần đây.",
+      "suggestion": "부우호아 사찰 / 부우쩌우 사찰 / 티엔언 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7..9], blocks[14..16]",
+      "vi_text": "Chùa Bửu Hoà / Chùa Bửu Châu / Chùa Thiên Ấn",
+      "target_text": "Bửu Hoà寺 / Bửu Châu寺 / Thiên Ấn寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "宝和寺 / 宝珠寺 / 天印寺"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[10]",
+      "vi_text": "theo kiểu nhà rường ba gian hai chái",
+      "target_text": "dans le style de maison sur pilotis à trois travées et deux ailes",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_error",
+      "reason": "'Nhà rường' là kiến trúc nhà gỗ truyền thống có hệ rường cột, không phải 'maison sur pilotis' (nhà sàn).",
+      "suggestion": "dans le style de maison traditionnelle en bois (nhà rường) à trois travées et deux ailes"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-long-an": [
+    {
+      "locale": "ja",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phước Lộc / Chùa Bảo Linh",
+      "target_text": "Phước Lộc寺 / Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Kanji '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "フォックロック寺 / バオリン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phước Lộc / Chùa Bảo Linh",
+      "target_text": "Phước Lộc 사찰 / Bảo Linh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với Hangul '사찰' ở phần Địa điểm gần đây.",
+      "suggestion": "프억록 사원 / 바오린 사원"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[4], blocks[9]",
+      "vi_text": "Đại Hùng Điện với mái cong và sắc đỏ nâu đặc trưng",
+      "target_text": "大雄宝殿，具有 characteristic 的翘角屋顶与红褐色调",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_word_in_sentence",
+      "reason": "Sót từ tiếng Anh 'characteristic' chưa dịch giữa câu tiếng Trung.",
+      "suggestion": "大雄宝殿，具有特色的翘角屋顶与红褐色调"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7..8], blocks[15..16]",
+      "vi_text": "Chùa Phước Lộc / Chùa Bảo Linh",
+      "target_text": "Phước Lộc寺 / Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' ở phần Địa điểm gần đây.",
+      "suggestion": "福禄寺 / 宝灵寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-minh-duc": [
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ブウホア寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ブウチャウ寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "カインヴァン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[3], blocks[5], blocks[6], blocks[8]",
+      "vi_text": "cửa biển Cửa Đại",
+      "target_text": "쩌우다이 해구",
+      "severity": "MEDIUM",
+      "error_type": "wrong_name",
+      "reason": "Phiên âm sai tên địa danh 'Cửa Đại' thành '쩌우다이' (nhầm với Châu Đại).",
+      "suggestion": "끄어다이 해구"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "부우호아 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "부우쩌우 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "카인번 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[3], blocks[6]",
+      "vi_text": "Tượng Quán Thế Âm cao 125m nhìn ra cửa biển Cửa Đại",
+      "target_text": "高125米、面向大 Cửa 海口的观世音像",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Sót từ tiếng Việt có dấu 'Cửa' trong câu tiếng Trung và đảo ngược trật tự tên riêng 'Cửa Đại'.",
+      "suggestion": "高125米、面向大岱海口的观世音像"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[5]",
+      "vi_text": "...tỉnh Quảng Ngãi... cầu Cổ Lũy... cửa biển Cửa Đại...",
+      "target_text": "...广 Ngãi省... 古 Lũy 桥... 大 Cửa 海口...",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Sót nhiều từ tiếng Việt có dấu (Ngãi, Lũy, Cửa) giữa đoạn văn tiếng Trung.",
+      "suggestion": "...广义省... 古垒桥... 大岱海口..."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[8]",
+      "vi_text": "...gần cầu Cổ Lũy và cửa biển Cửa Đại...",
+      "target_text": "...靠近古 Lũy 桥和大 Cửa 海口...",
+      "severity": "HIGH",
+      "error_type": "mixed_script",
+      "reason": "Sót từ tiếng Việt có dấu 'Lũy' và 'Cửa' giữa câu tiếng Trung.",
+      "suggestion": "...靠近古垒桥和大岱海口..."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[10]",
+      "vi_text": "Theo Báo Quảng Ngãi...",
+      "target_text": "据《广 Ngãi报》报道...",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót từ tiếng Việt có dấu 'Ngãi' trong tên tờ báo tiếng Trung.",
+      "suggestion": "据《广义报》报道..."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[12]",
+      "vi_text": "...thuộc xã Tịnh Khê, tỉnh Quảng Ngãi.",
+      "target_text": "...现属广 Ngãi省静溪社。",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Sót từ tiếng Việt có dấu 'Ngãi' trong tên tỉnh.",
+      "suggestion": "...现属广义省静溪社。"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Bửu Hoà",
+      "target_text": "Bửu Hoà寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "宝和寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "宝珠寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Khánh Vân",
+      "target_text": "Khánh Vân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "庆云寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-pho-hai": [
+    {
+      "locale": "en",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "Phổ Hải Pagoda – Where Buddhist practice is intertwined with the life of the people bold text",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'bold text' ở cuối tiêu đề.",
+      "suggestion": "Phổ Hải Pagoda – Where Buddhist practice is intertwined with the life of the people"
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "普海寺 – 道と人々の暮らしが結びつく場所 太字",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '太字' ở cuối tiêu đề.",
+      "suggestion": "普海寺 – 道と人々の暮らしが結びつく場所"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[14]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大聖堂) trong phần Địa điểm gần đây.",
+      "suggestion": "クアンガイ大聖堂"
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "포하이 사찰 – 주민들의 삶과 함께하는 도의 실천 굵은 글씨",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '굵은 글씨' ở cuối tiêu đề.",
+      "suggestion": "포하이 사찰 – 주민들의 삶과 함께하는 도의 실천"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[14]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi 대성당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (대성당) trong phần Địa điểm gần đây.",
+      "suggestion": "꽝응아이 대성당"
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "普海寺——道法与民众生活相融之地 粗体字",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '粗体字' ở cuối tiêu đề.",
+      "suggestion": "普海寺——道法与民众生活相融之地"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[14]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi大教堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大教堂) trong phần Địa điểm gần đây.",
+      "suggestion": "广义大教堂"
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "Pagode Phổ Hải – Là où la vie religieuse s'unit à la vie des habitants en gras",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'en gras' ở cuối tiêu đề.",
+      "suggestion": "Pagode Phổ Hải – Là où la vie religieuse s'unit à la vie des habitants"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "Pagode Phổ Hải – Wo der Weg des Glaubens mit dem Leben der Menschen verbunden ist Fettdruck",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'Fettdruck' ở cuối tiêu đề.",
+      "suggestion": "Pagode Phổ Hải – Wo der Weg des Glaubens mit dem Leben der Menschen verbunden ist"
+    },
+    {
+      "locale": "es",
+      "field": "blocks[4]",
+      "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+      "target_text": "Pagoda Phổ Hải – Donde la vida religiosa se une a la vida de la gente texto en negrita",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'texto en negrita' ở cuối tiêu đề.",
+      "suggestion": "Pagoda Phổ Hải – Donde la vida religiosa se une a la vida de la gente"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-pho-quang": [
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Hoa Nghiêm",
+      "target_text": "Hoa Nghiêm寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ホアギエム寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大聖堂) trong phần Địa điểm gần đây.",
+      "suggestion": "クアンガイ大聖堂"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Hoa Nghiêm",
+      "target_text": "Hoa Nghiêm 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "호아응히엠 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi 대성당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (대성당) trong phần Địa điểm gần đây.",
+      "suggestion": "꽝응아이 대성당"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Hoa Nghiêm",
+      "target_text": "Hoa Nghiêm寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "华严寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Nhà thờ Quảng Ngãi",
+      "target_text": "Quảng Ngãi大教堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大教堂) trong phần Địa điểm gần đây.",
+      "suggestion": "广义大教堂"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-phuoc-loc": [
+    {
+      "locale": "ja",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ロンアン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "バオリン寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "롱안 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "바오린 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7], blocks[15]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "隆安寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "宝灵寺"
+    },
+    {
+      "locale": "de",
+      "field": "blocks[7]",
+      "vi_text": "...có thời gian gắn bó với Tổ đình Thiên Ấn.",
+      "target_text": "...und war einige Zeit mit der Ahnentempel Thiên Ấn verbunden.",
+      "severity": "LOW",
+      "error_type": "grammar",
+      "reason": "Sai giống danh từ tiếng Đức: 'Tempel' là giống đực (der Tempel), ở cách tặng (Dativ) sau 'mit' phải dùng 'dem', không phải 'der'.",
+      "suggestion": "...und war einige Zeit mit dem Ahnentempel Thiên Ấn verbunden."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[8]",
+      "vi_text": "...trùng hưng Tổ đình Thiên Ấn... và Tổ đình Quảng Ân...",
+      "target_text": "...die Ahnentempel Thiên Ấn wiederbelebte... sowie die Ahnentempel Quảng Ân...",
+      "severity": "LOW",
+      "error_type": "grammar",
+      "reason": "Sai giống danh từ tiếng Đức: 'Ahnentempel' số ít giống đực ở đối cách (Akkusativ) phải là 'den Ahnentempel', không phải 'die'.",
+      "suggestion": "...den Ahnentempel Thiên Ấn wiederbelebte... sowie den Ahnentempel Quảng Ân..."
+    }
+  ],
+  "van-hoa__quang-ngai__chua-thien-an": [
+    {
+      "locale": "ja",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ロンアン寺"
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "ブウチャウ寺"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "롱안 사찰"
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+      "suggestion": "부우쩌우 사찰"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[8], blocks[16]",
+      "vi_text": "Chùa Long An",
+      "target_text": "Long An寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "隆安寺"
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[17]",
+      "vi_text": "Chùa Bửu Châu",
+      "target_text": "Bửu Châu寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+      "suggestion": "宝珠寺"
+    }
+  ],
+  "van-hoa__quang-ngai__chua-vinh-an": [
+    {
+      "locale": "en",
+      "field": "headings[4], blocks[9], blocks[11]",
+      "vi_text": "con nghê đá cổ",
+      "target_text": "Ancient Stone Nghi / ancient stone nghi",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_typo",
+      "reason": "Từ 'nghê' (linh vật truyền thống) bị viết sai chính tả thành 'nghi' trong tiếng Anh.",
+      "suggestion": "Sửa thành 'nghê' (hoặc 'nghe' / 'stone mythical lion-dog (nghê)')."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[7]",
+      "vi_text": "vách đá vôi và tam hợp chất",
+      "target_text": "limestone walls, and tam hop chat",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Thuật ngữ vật liệu xây dựng 'tam hợp chất' để nguyên tiếng Việt không dấu, người đọc tiếng Anh khó hiểu.",
+      "suggestion": "Dịch hoặc chú thích thành 'traditional lime-sand-molasses mortar (tam hợp chất)'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[10], blocks[18]",
+      "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+      "target_text": "박사 북해 황사대 전시관",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Tên địa danh bị dịch sai/thêm từ '박사' (tiến sĩ) không có trong bản gốc tiếng Việt.",
+      "suggestion": "Sửa thành '호앙사-박하이 해대 전시관' (hoặc '황사 북해대 전시관')."
+    },
+    {
+      "locale": "fr",
+      "field": "description, headings[3..4], blocks[5..12]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Le pagode Vĩnh Ân / du pagode Vĩnh Ân / au pagode Vĩnh Ân",
+      "severity": "MEDIUM",
+      "error_type": "grammar_gender",
+      "reason": "Danh từ 'pagode' trong tiếng Pháp là giống cái (la pagode), nhưng toàn bài dùng sai mạo từ giống đực 'le/du/au'.",
+      "suggestion": "Đổi tất cả 'le pagode', 'du pagode', 'au pagode' thành 'la pagode', 'de la pagode', 'à la pagode'."
+    },
+    {
+      "locale": "fr",
+      "field": "blocks[8]",
+      "vi_text": "binh phu Hải đội Hoàng Sa",
+      "target_text": "les coolies de la Flotte de Hoàng Sa",
+      "severity": "MEDIUM",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch 'binh phu' thành 'coolies' (cu li) mang sắc thái miệt thị và không chính xác về mặt lịch sử.",
+      "suggestion": "Dịch thành 'les soldats et marins de la Flotte de Hoàng Sa'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[7]",
+      "vi_text": "vách đá vôi và tam hợp chất",
+      "target_text": "paredes de caliza y tam hợp chất",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Cụm từ tiếng Việt 'tam hợp chất' bị sót nguyên văn giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch hoặc giải thích là 'mortero tradicional (tam hợp chất)'."
+    }
+  ],
+  "van-hoa__quang-ngai__dien-tho-phat-mau-ly-son": [
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[16]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Tên địa danh gần đây trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺'.",
+      "suggestion": "Chuyển sang katakana nhất quán như bài 1: 'ヴィンアン寺'."
+    },
+    {
+      "locale": "ko",
+      "field": "title, h1, headings[0], blocks[2]",
+      "vi_text": "Điện Thờ Phật Mẫu Lý Sơn",
+      "target_text": "리선 리선 불모전",
+      "severity": "HIGH",
+      "error_type": "duplication",
+      "reason": "Lặp từ '리선' (Lý Sơn) hai lần liên tiếp trong tiêu đề và H1.",
+      "suggestion": "Sửa thành '리선 불모전'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[16]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' trong mục Địa điểm gần đây.",
+      "suggestion": "Chuyển thành '빈안 사원' (hoặc '빈안 사찰')."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[11], blocks[18]",
+      "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+      "target_text": "박사 북해 황사대 전시관",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai/thêm từ '박사' (tiến sĩ) không có trong tên gốc.",
+      "suggestion": "Sửa thành '호앙사-박하이 해대 전시관'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[16]",
+      "vi_text": "Chùa Vĩnh Ân",
+      "target_text": "Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' trong mục Địa điểm gần đây.",
+      "suggestion": "Dịch hoàn toàn sang chữ Hán như bài 1: '永安寺'."
+    }
+  ],
+  "van-hoa__quang-ngai__nha-tho-quang-ngai": [
+    {
+      "locale": "en",
+      "field": "description, headings[4], blocks[5], blocks[9]",
+      "vi_text": "kiến trúc Roman",
+      "target_text": "Roman architectural style / Roman architecture / Roman style",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Kiến trúc Roman' trong tiếng Việt (từ tiếng Pháp 'roman') chỉ kiến trúc Romanesque (Trung cổ), không phải kiến trúc La Mã cổ đại (Roman).",
+      "suggestion": "Đổi 'Roman' thành 'Romanesque' trong các ngữ cảnh chỉ phong cách kiến trúc."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[9], blocks[15]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺' ở mục Địa điểm gần đây.",
+      "suggestion": "Phiên âm sang katakana: 'バオリン寺'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[9], blocks[15]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' ở mục Địa điểm gần đây.",
+      "suggestion": "Phiên âm sang tiếng Hàn: '바오린 사찰'."
+    },
+    {
+      "locale": "zh",
+      "field": "description, headings[4], blocks[5], blocks[9]",
+      "vi_text": "kiến trúc Roman",
+      "target_text": "罗马式建筑风格 / 罗马式建筑 / 罗马式风格",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'罗马式' chỉ kiến trúc La Mã cổ đại (Roman), còn 'kiến trúc Roman' (Romanesque) trong tiếng Trung là '罗曼式'.",
+      "suggestion": "Đổi '罗马式' thành '罗曼式'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[9], blocks[15]",
+      "vi_text": "Chùa Bảo Linh",
+      "target_text": "Bảo Linh寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' ở mục Địa điểm gần đây.",
+      "suggestion": "Dịch sang chữ Hán: '宝灵寺'."
+    },
+    {
+      "locale": "de",
+      "field": "description, headings[4], blocks[5], blocks[9]",
+      "vi_text": "kiến trúc Roman",
+      "target_text": "römischen Baustil / Römische Architektur / römischen Stil",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Römisch' nghĩa là La Mã cổ đại, trong khi 'kiến trúc Roman' (Romanesque) trong tiếng Đức phải là 'romanisch'.",
+      "suggestion": "Đổi 'römisch-' thành 'romanisch-' (ví dụ: 'romanischen Baustil', 'Romanische Architektur')."
+    }
+  ],
+  "van-hoa__quang-ngai__nha-trung-bay-doi-hoang-sa-bac-hai": [
+    {
+      "locale": "en",
+      "field": "blocks[9]",
+      "vi_text": "vị cai đội đặt tay lên cột mốc",
+      "target_text": "with the cai doi placing his hand on a milestone",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Danh từ chức vụ 'cai đội' bị để nguyên tiếng Việt không dấu giữa câu tiếng Anh.",
+      "suggestion": "Dịch thành 'flotilla commander' hoặc 'captain (cai đội)'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[7..8], blocks[14..15]",
+      "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+      "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺' ở mục Địa điểm gần đây.",
+      "suggestion": "Chuyển sang katakana: 'ハイラム寺', 'ヴィンアン寺'."
+    },
+    {
+      "locale": "ko",
+      "field": "title, h1, headings[0], headings[2], blocks[2], blocks[4..5]",
+      "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+      "target_text": "박사 북해 황사대 전시관",
+      "severity": "HIGH",
+      "error_type": "mistranslation",
+      "reason": "Tiêu đề và tên công trình xuyên suốt bài bị dịch sai/thêm từ '박사' (tiến sĩ).",
+      "suggestion": "Sửa thành '호앙사-박하이 해대 전시관'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[7..8], blocks[14..15]",
+      "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+      "target_text": "Hải Lâm 사찰 / Vĩnh Ân 사찰",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' ở mục Địa điểm gần đây.",
+      "suggestion": "Chuyển thành '하이럼 사원', '빈안 사원'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[10], blocks[17]",
+      "vi_text": "Điện Thờ Phật Mẫu Lý Sơn",
+      "target_text": "리선 리선 불모전",
+      "severity": "HIGH",
+      "error_type": "duplication",
+      "reason": "Lặp từ '리선' (Lý Sơn) hai lần liên tiếp trong mục Địa điểm gần đây.",
+      "suggestion": "Sửa thành '리선 불모전'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[7..8], blocks[14..15]",
+      "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+      "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' ở mục Địa điểm gần đây.",
+      "suggestion": "Dịch sang chữ Hán: '海林寺', '永安寺'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[11], blocks[18]",
+      "vi_text": "Thánh thất Lý Sơn",
+      "target_text": "理山圣室",
+      "severity": "MEDIUM",
+      "error_type": "wrong_place_name",
+      "reason": "Tên đảo 'Lý Sơn' bị dịch sai chữ Hán thành '理山' thay vì '李山' như toàn bộ phần còn lại của bài.",
+      "suggestion": "Sửa thành '李山圣室'."
+    }
+  ],
+  "van-hoa__quang-ngai__sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi": [
+    {
+      "locale": "en",
+      "field": "blocks[19], blocks[20]",
+      "vi_text": "măng, đọt mây",
+      "target_text": "bamboo shoots, đọt mây",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Sót từ tiếng Việt 'đọt mây' chưa dịch trong câu tiếng Anh.",
+      "suggestion": "Dịch thành 'rattan shoots'."
+    },
+    {
+      "locale": "en",
+      "field": "blocks[48], blocks[50]",
+      "vi_text": "diễn tấu cồng chiêng",
+      "target_text": "playing the cồng chiêng / performing the cồng chiêng",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Sót từ tiếng Việt 'cồng chiêng' chưa dịch trong câu tiếng Anh.",
+      "suggestion": "Dịch thành 'gongs'."
+    },
+    {
+      "locale": "ja",
+      "field": "description, blocks[4]",
+      "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+      "target_text": "Việt Nam、ラオス、カンボジアの三国国境の地で",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên quốc gia 'Việt Nam' bị sót nguyên tiếng Việt có dấu giữa câu tiếng Nhật.",
+      "suggestion": "Sửa thành 'ベトナム'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[19], blocks[20]",
+      "vi_text": "đọt mây",
+      "target_text": "マタタビの若芽",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Dịch sai thực vật: 'đọt mây' (ngọn mây/đọt cây mây) bị dịch thành 'マタタビの若芽' (chồi cây matatabi/silver vine).",
+      "suggestion": "Dịch thành 'トウ（籐）の若芽'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[22], blocks[23], blocks[24]",
+      "vi_text": "rượu cần",
+      "target_text": "チューハイ（竹筒酒） / チューハイ",
+      "severity": "HIGH",
+      "error_type": "cultural_term_mistranslation",
+      "reason": "Dịch 'rượu cần' thành 'チューハイ' (Chūhai - đồ uống có cồn pha chế kiểu Nhật), gây hiểu lầm hoàn toàn về văn hóa ẩm thực.",
+      "suggestion": "Dịch thành 'ルオウ・カン（壺酒）' hoặc '壺酒（ルオウ・カン）'."
+    },
+    {
+      "locale": "ja",
+      "field": "blocks[49], blocks[50], blocks[51]",
+      "vi_text": "người Brâu",
+      "target_text": "Brâu族",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu 'Brâu' với chữ Hán Nhật '族', không nhất quán với 'ブラウ族' ở các đoạn trên.",
+      "suggestion": "Đổi thành 'ブラウ族'."
+    },
+    {
+      "locale": "ja",
+      "field": "headings[10..12], blocks[53..55]",
+      "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+      "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大聖堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ở mục Địa điểm gần đây.",
+      "suggestion": "Chuyển sang katakana/chữ Hán nhất quán: 'カインヴァン寺', 'フォハイ寺', 'クアンガイ教会'."
+    },
+    {
+      "locale": "ko",
+      "field": "description, blocks[4]",
+      "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+      "target_text": "Việt Nam, 라오스, 캄보디아의 국경 삼합점에서",
+      "severity": "MEDIUM",
+      "error_type": "untranslated_term",
+      "reason": "Tên quốc gia 'Việt Nam' bị sót nguyên tiếng Việt có dấu giữa câu tiếng Hàn.",
+      "suggestion": "Sửa thành '베트남'."
+    },
+    {
+      "locale": "ko",
+      "field": "blocks[19], blocks[20]",
+      "vi_text": "măng, đọt mây",
+      "target_text": "죽순, 산죽순",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "'Đọt mây' (đọt cây mây/song) bị dịch nhầm thành '산죽순' (măng trúc núi).",
+      "suggestion": "Dịch thành '등나무 순'."
+    },
+    {
+      "locale": "ko",
+      "field": "headings[10..12], blocks[53..55]",
+      "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+      "target_text": "Khánh Vân 사찰 / Phổ Hải 사찰 / Quảng Ngãi 대성당",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn ở mục Địa điểm gần đây.",
+      "suggestion": "Chuyển sang tiếng Hàn nhất quán: '카인반 사원', '포하이 사찰', '꽝응아이 성당'."
+    },
+    {
+      "locale": "zh",
+      "field": "description, blocks[4]",
+      "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+      "target_text": "在越南、老挝和柬埔寨三国边境的Việt Nam",
+      "severity": "HIGH",
+      "error_type": "mistranslation_and_untranslated",
+      "reason": "Vừa dịch '越南' vừa giữ thừa '的Việt Nam' ở cuối cụm từ, khiến câu tối nghĩa và sót từ tiếng Việt có dấu.",
+      "suggestion": "Sửa thành '在越南、老挝和柬埔寨三国交界处'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[6], blocks[27], blocks[33], blocks[34], blocks[39]",
+      "vi_text": "Nhà rông",
+      "target_text": "communal house",
+      "severity": "HIGH",
+      "error_type": "untranslated_english_leak",
+      "reason": "Từ tiếng Anh 'communal house' bị lọt nguyên văn vào trong bản dịch tiếng Trung ở nhiều đoạn và tiêu đề.",
+      "suggestion": "Dịch sang tiếng Trung là '公共屋' hoặc '公房' (như đã dùng ở blocks[49])."
+    },
+    {
+      "locale": "zh",
+      "field": "blocks[33]",
+      "vi_text": "những ngôi nhà ở được bố trí thành hình vành khuyên",
+      "target_text": "住房被 arranged 成环形",
+      "severity": "HIGH",
+      "error_type": "untranslated_english_leak",
+      "reason": "Động từ tiếng Anh 'arranged' bị lọt nguyên văn vào giữa câu tiếng Trung.",
+      "suggestion": "Sửa thành '排列' hoặc '布置'."
+    },
+    {
+      "locale": "zh",
+      "field": "headings[10..12], blocks[53..55]",
+      "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+      "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大教堂",
+      "severity": "MEDIUM",
+      "error_type": "mixed_script",
+      "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục Địa điểm gần đây.",
+      "suggestion": "Dịch sang chữ Hán nhất quán: '庆云寺', '普海寺', '广义教堂'."
+    },
+    {
+      "locale": "de",
+      "field": "blocks[13]",
+      "vi_text": "áo chui đầu, tay ngắn, khoét cổ",
+      "target_text": "ein ärmelloses Überziehgewand mit kurzen Ärmeln",
+      "severity": "MEDIUM",
+      "error_type": "mistranslation",
+      "reason": "Tự mâu thuẫn về nghĩa: 'ärmelloses' (không tay) đi cùng 'mit kurzen Ärmeln' (tay ngắn) trong khi bản gốc chỉ nói 'tay ngắn'.",
+      "suggestion": "Xóa 'ärmelloses', sửa thành 'ein Überziehgewand mit kurzen Ärmeln'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[47]",
+      "vi_text": "nghề dệt thổ cẩm",
+      "target_text": "El tejido de thổ cẩm",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Sót từ tiếng Việt 'thổ cẩm' chưa dịch trong câu tiếng Tây Ban Nha (các đoạn trên đều dịch là 'brocado').",
+      "suggestion": "Sửa thành 'El tejido de brocado'."
+    },
+    {
+      "locale": "es",
+      "field": "blocks[48], blocks[50]",
+      "vi_text": "diễn tấu cồng chiêng",
+      "target_text": "interpretar el cồng chiêng / interpretan juntos el cồng chiêng",
+      "severity": "LOW",
+      "error_type": "untranslated_term",
+      "reason": "Sót từ tiếng Việt 'cồng chiêng' chưa dịch giữa câu tiếng Tây Ban Nha.",
+      "suggestion": "Dịch thành 'gongs'."
+    }
   ]
 }

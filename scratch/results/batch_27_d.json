@@ -1,0 +1,426 @@
+{
+  "batch": 27,
+  "part": "d",
+  "articles": {
+    "van-hoa__quang-ngai__chua-vinh-an": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[9], blocks[11]",
+        "vi_text": "con nghê đá cổ",
+        "target_text": "Ancient Stone Nghi / ancient stone nghi",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_typo",
+        "reason": "Từ 'nghê' (linh vật truyền thống) bị viết sai chính tả thành 'nghi' trong tiếng Anh.",
+        "suggestion": "Sửa thành 'nghê' (hoặc 'nghe' / 'stone mythical lion-dog (nghê)')."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[7]",
+        "vi_text": "vách đá vôi và tam hợp chất",
+        "target_text": "limestone walls, and tam hop chat",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ vật liệu xây dựng 'tam hợp chất' để nguyên tiếng Việt không dấu, người đọc tiếng Anh khó hiểu.",
+        "suggestion": "Dịch hoặc chú thích thành 'traditional lime-sand-molasses mortar (tam hợp chất)'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[18]",
+        "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+        "target_text": "박사 북해 황사대 전시관",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Tên địa danh bị dịch sai/thêm từ '박사' (tiến sĩ) không có trong bản gốc tiếng Việt.",
+        "suggestion": "Sửa thành '호앙사-박하이 해대 전시관' (hoặc '황사 북해대 전시관')."
+      },
+      {
+        "locale": "fr",
+        "field": "description, headings[3..4], blocks[5..12]",
+        "vi_text": "Chùa Vĩnh Ân",
+        "target_text": "Le pagode Vĩnh Ân / du pagode Vĩnh Ân / au pagode Vĩnh Ân",
+        "severity": "MEDIUM",
+        "error_type": "grammar_gender",
+        "reason": "Danh từ 'pagode' trong tiếng Pháp là giống cái (la pagode), nhưng toàn bài dùng sai mạo từ giống đực 'le/du/au'.",
+        "suggestion": "Đổi tất cả 'le pagode', 'du pagode', 'au pagode' thành 'la pagode', 'de la pagode', 'à la pagode'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[8]",
+        "vi_text": "binh phu Hải đội Hoàng Sa",
+        "target_text": "les coolies de la Flotte de Hoàng Sa",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch 'binh phu' thành 'coolies' (cu li) mang sắc thái miệt thị và không chính xác về mặt lịch sử.",
+        "suggestion": "Dịch thành 'les soldats et marins de la Flotte de Hoàng Sa'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[7]",
+        "vi_text": "vách đá vôi và tam hợp chất",
+        "target_text": "paredes de caliza y tam hợp chất",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Cụm từ tiếng Việt 'tam hợp chất' bị sót nguyên văn giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch hoặc giải thích là 'mortero tradicional (tam hợp chất)'."
+      }
+    ],
+    "van-hoa__quang-ngai__dien-tho-phat-mau-ly-son": [
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Ân",
+        "target_text": "Vĩnh Ân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Tên địa danh gần đây trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺'.",
+        "suggestion": "Chuyển sang katakana nhất quán như bài 1: 'ヴィンアン寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Điện Thờ Phật Mẫu Lý Sơn",
+        "target_text": "리선 리선 불모전",
+        "severity": "HIGH",
+        "error_type": "duplication",
+        "reason": "Lặp từ '리선' (Lý Sơn) hai lần liên tiếp trong tiêu đề và H1.",
+        "suggestion": "Sửa thành '리선 불모전'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Ân",
+        "target_text": "Vĩnh Ân 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' trong mục Địa điểm gần đây.",
+        "suggestion": "Chuyển thành '빈안 사원' (hoặc '빈안 사찰')."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[11], blocks[18]",
+        "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+        "target_text": "박사 북해 황사대 전시관",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai/thêm từ '박사' (tiến sĩ) không có trong tên gốc.",
+        "suggestion": "Sửa thành '호앙사-박하이 해대 전시관'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Vĩnh Ân",
+        "target_text": "Vĩnh Ân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' trong mục Địa điểm gần đây.",
+        "suggestion": "Dịch hoàn toàn sang chữ Hán như bài 1: '永安寺'."
+      }
+    ],
+    "van-hoa__quang-ngai__nha-tho-quang-ngai": [
+      {
+        "locale": "en",
+        "field": "description, headings[4], blocks[5], blocks[9]",
+        "vi_text": "kiến trúc Roman",
+        "target_text": "Roman architectural style / Roman architecture / Roman style",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Kiến trúc Roman' trong tiếng Việt (từ tiếng Pháp 'roman') chỉ kiến trúc Romanesque (Trung cổ), không phải kiến trúc La Mã cổ đại (Roman).",
+        "suggestion": "Đổi 'Roman' thành 'Romanesque' trong các ngữ cảnh chỉ phong cách kiến trúc."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺' ở mục Địa điểm gần đây.",
+        "suggestion": "Phiên âm sang katakana: 'バオリン寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' ở mục Địa điểm gần đây.",
+        "suggestion": "Phiên âm sang tiếng Hàn: '바오린 사찰'."
+      },
+      {
+        "locale": "zh",
+        "field": "description, headings[4], blocks[5], blocks[9]",
+        "vi_text": "kiến trúc Roman",
+        "target_text": "罗马式建筑风格 / 罗马式建筑 / 罗马式风格",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'罗马式' chỉ kiến trúc La Mã cổ đại (Roman), còn 'kiến trúc Roman' (Romanesque) trong tiếng Trung là '罗曼式'.",
+        "suggestion": "Đổi '罗马式' thành '罗曼式'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[15]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' ở mục Địa điểm gần đây.",
+        "suggestion": "Dịch sang chữ Hán: '宝灵寺'."
+      },
+      {
+        "locale": "de",
+        "field": "description, headings[4], blocks[5], blocks[9]",
+        "vi_text": "kiến trúc Roman",
+        "target_text": "römischen Baustil / Römische Architektur / römischen Stil",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Römisch' nghĩa là La Mã cổ đại, trong khi 'kiến trúc Roman' (Romanesque) trong tiếng Đức phải là 'romanisch'.",
+        "suggestion": "Đổi 'römisch-' thành 'romanisch-' (ví dụ: 'romanischen Baustil', 'Romanische Architektur')."
+      }
+    ],
+    "van-hoa__quang-ngai__nha-trung-bay-doi-hoang-sa-bac-hai": [
+      {
+        "locale": "en",
+        "field": "blocks[9]",
+        "vi_text": "vị cai đội đặt tay lên cột mốc",
+        "target_text": "with the cai doi placing his hand on a milestone",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Danh từ chức vụ 'cai đội' bị để nguyên tiếng Việt không dấu giữa câu tiếng Anh.",
+        "suggestion": "Dịch thành 'flotilla commander' hoặc 'captain (cai đội)'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..8], blocks[14..15]",
+        "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+        "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺' ở mục Địa điểm gần đây.",
+        "suggestion": "Chuyển sang katakana: 'ハイラム寺', 'ヴィンアン寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], headings[2], blocks[2], blocks[4..5]",
+        "vi_text": "Nhà trưng bày Đội Hoàng Sa Bắc Hải",
+        "target_text": "박사 북해 황사대 전시관",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Tiêu đề và tên công trình xuyên suốt bài bị dịch sai/thêm từ '박사' (tiến sĩ).",
+        "suggestion": "Sửa thành '호앙사-박하이 해대 전시관'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7..8], blocks[14..15]",
+        "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+        "target_text": "Hải Lâm 사찰 / Vĩnh Ân 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' ở mục Địa điểm gần đây.",
+        "suggestion": "Chuyển thành '하이럼 사원', '빈안 사원'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[17]",
+        "vi_text": "Điện Thờ Phật Mẫu Lý Sơn",
+        "target_text": "리선 리선 불모전",
+        "severity": "HIGH",
+        "error_type": "duplication",
+        "reason": "Lặp từ '리선' (Lý Sơn) hai lần liên tiếp trong mục Địa điểm gần đây.",
+        "suggestion": "Sửa thành '리선 불모전'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..8], blocks[14..15]",
+        "vi_text": "Chùa Hải Lâm / Chùa Vĩnh Ân",
+        "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' ở mục Địa điểm gần đây.",
+        "suggestion": "Dịch sang chữ Hán: '海林寺', '永安寺'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[18]",
+        "vi_text": "Thánh thất Lý Sơn",
+        "target_text": "理山圣室",
+        "severity": "MEDIUM",
+        "error_type": "wrong_place_name",
+        "reason": "Tên đảo 'Lý Sơn' bị dịch sai chữ Hán thành '理山' thay vì '李山' như toàn bộ phần còn lại của bài.",
+        "suggestion": "Sửa thành '李山圣室'."
+      }
+    ],
+    "van-hoa__quang-ngai__sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi": [
+      {
+        "locale": "en",
+        "field": "blocks[19], blocks[20]",
+        "vi_text": "măng, đọt mây",
+        "target_text": "bamboo shoots, đọt mây",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'đọt mây' chưa dịch trong câu tiếng Anh.",
+        "suggestion": "Dịch thành 'rattan shoots'."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[48], blocks[50]",
+        "vi_text": "diễn tấu cồng chiêng",
+        "target_text": "playing the cồng chiêng / performing the cồng chiêng",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'cồng chiêng' chưa dịch trong câu tiếng Anh.",
+        "suggestion": "Dịch thành 'gongs'."
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[4]",
+        "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+        "target_text": "Việt Nam、ラオス、カンボジアの三国国境の地で",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Tên quốc gia 'Việt Nam' bị sót nguyên tiếng Việt có dấu giữa câu tiếng Nhật.",
+        "suggestion": "Sửa thành 'ベトナム'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[19], blocks[20]",
+        "vi_text": "đọt mây",
+        "target_text": "マタタビの若芽",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai thực vật: 'đọt mây' (ngọn mây/đọt cây mây) bị dịch thành 'マタタビの若芽' (chồi cây matatabi/silver vine).",
+        "suggestion": "Dịch thành 'トウ（籐）の若芽'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[22], blocks[23], blocks[24]",
+        "vi_text": "rượu cần",
+        "target_text": "チューハイ（竹筒酒） / チューハイ",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch 'rượu cần' thành 'チューハイ' (Chūhai - đồ uống có cồn pha chế kiểu Nhật), gây hiểu lầm hoàn toàn về văn hóa ẩm thực.",
+        "suggestion": "Dịch thành 'ルオウ・カン（壺酒）' hoặc '壺酒（ルオウ・カン）'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[49], blocks[50], blocks[51]",
+        "vi_text": "người Brâu",
+        "target_text": "Brâu族",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu 'Brâu' với chữ Hán Nhật '族', không nhất quán với 'ブラウ族' ở các đoạn trên.",
+        "suggestion": "Đổi thành 'ブラウ族'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10..12], blocks[53..55]",
+        "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+        "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ở mục Địa điểm gần đây.",
+        "suggestion": "Chuyển sang katakana/chữ Hán nhất quán: 'カインヴァン寺', 'フォハイ寺', 'クアンガイ教会'."
+      },
+      {
+        "locale": "ko",
+        "field": "description, blocks[4]",
+        "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+        "target_text": "Việt Nam, 라오스, 캄보디아의 국경 삼합점에서",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Tên quốc gia 'Việt Nam' bị sót nguyên tiếng Việt có dấu giữa câu tiếng Hàn.",
+        "suggestion": "Sửa thành '베트남'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[19], blocks[20]",
+        "vi_text": "măng, đọt mây",
+        "target_text": "죽순, 산죽순",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'Đọt mây' (đọt cây mây/song) bị dịch nhầm thành '산죽순' (măng trúc núi).",
+        "suggestion": "Dịch thành '등나무 순'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10..12], blocks[53..55]",
+        "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+        "target_text": "Khánh Vân 사찰 / Phổ Hải 사찰 / Quảng Ngãi 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn ở mục Địa điểm gần đây.",
+        "suggestion": "Chuyển sang tiếng Hàn nhất quán: '카인반 사원', '포하이 사찰', '꽝응아이 성당'."
+      },
+      {
+        "locale": "zh",
+        "field": "description, blocks[4]",
+        "vi_text": "Nơi ngã ba biên giới Việt Nam, Lào và Campuchia",
+        "target_text": "在越南、老挝和柬埔寨三国边境的Việt Nam",
+        "severity": "HIGH",
+        "error_type": "mistranslation_and_untranslated",
+        "reason": "Vừa dịch '越南' vừa giữ thừa '的Việt Nam' ở cuối cụm từ, khiến câu tối nghĩa và sót từ tiếng Việt có dấu.",
+        "suggestion": "Sửa thành '在越南、老挝和柬埔寨三国交界处'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[27], blocks[33], blocks[34], blocks[39]",
+        "vi_text": "Nhà rông",
+        "target_text": "communal house",
+        "severity": "HIGH",
+        "error_type": "untranslated_english_leak",
+        "reason": "Từ tiếng Anh 'communal house' bị lọt nguyên văn vào trong bản dịch tiếng Trung ở nhiều đoạn và tiêu đề.",
+        "suggestion": "Dịch sang tiếng Trung là '公共屋' hoặc '公房' (như đã dùng ở blocks[49])."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[33]",
+        "vi_text": "những ngôi nhà ở được bố trí thành hình vành khuyên",
+        "target_text": "住房被 arranged 成环形",
+        "severity": "HIGH",
+        "error_type": "untranslated_english_leak",
+        "reason": "Động từ tiếng Anh 'arranged' bị lọt nguyên văn vào giữa câu tiếng Trung.",
+        "suggestion": "Sửa thành '排列' hoặc '布置'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10..12], blocks[53..55]",
+        "vi_text": "Chùa Khánh Vân / Chùa Phổ Hải / Nhà thờ Quảng Ngãi",
+        "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục Địa điểm gần đây.",
+        "suggestion": "Dịch sang chữ Hán nhất quán: '庆云寺', '普海寺', '广义教堂'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[13]",
+        "vi_text": "áo chui đầu, tay ngắn, khoét cổ",
+        "target_text": "ein ärmelloses Überziehgewand mit kurzen Ärmeln",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Tự mâu thuẫn về nghĩa: 'ärmelloses' (không tay) đi cùng 'mit kurzen Ärmeln' (tay ngắn) trong khi bản gốc chỉ nói 'tay ngắn'.",
+        "suggestion": "Xóa 'ärmelloses', sửa thành 'ein Überziehgewand mit kurzen Ärmeln'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[47]",
+        "vi_text": "nghề dệt thổ cẩm",
+        "target_text": "El tejido de thổ cẩm",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'thổ cẩm' chưa dịch trong câu tiếng Tây Ban Nha (các đoạn trên đều dịch là 'brocado').",
+        "suggestion": "Sửa thành 'El tejido de brocado'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[48], blocks[50]",
+        "vi_text": "diễn tấu cồng chiêng",
+        "target_text": "interpretar el cồng chiêng / interpretan juntos el cồng chiêng",
+        "severity": "LOW",
+        "error_type": "untranslated_term",
+        "reason": "Sót từ tiếng Việt 'cồng chiêng' chưa dịch giữa câu tiếng Tây Ban Nha.",
+        "suggestion": "Dịch thành 'gongs'."
+      }
+    ]
+  }
+}

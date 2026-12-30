@@ -1,0 +1,466 @@
+{
+  "batch": 27,
+  "part": "c",
+  "articles": {
+    "van-hoa__quang-ngai__chua-minh-duc": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Bửu Hoà",
+        "target_text": "Bửu Hoà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ブウホア寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ブウチャウ寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Khánh Vân",
+        "target_text": "Khánh Vân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "カインヴァン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[3], blocks[5], blocks[6], blocks[8]",
+        "vi_text": "cửa biển Cửa Đại",
+        "target_text": "쩌우다이 해구",
+        "severity": "MEDIUM",
+        "error_type": "wrong_name",
+        "reason": "Phiên âm sai tên địa danh 'Cửa Đại' thành '쩌우다이' (nhầm với Châu Đại).",
+        "suggestion": "끄어다이 해구"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Bửu Hoà",
+        "target_text": "Bửu Hoà 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "부우호아 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "부우쩌우 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Khánh Vân",
+        "target_text": "Khánh Vân 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "카인번 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[3], blocks[6]",
+        "vi_text": "Tượng Quán Thế Âm cao 125m nhìn ra cửa biển Cửa Đại",
+        "target_text": "高125米、面向大 Cửa 海口的观世音像",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Sót từ tiếng Việt có dấu 'Cửa' trong câu tiếng Trung và đảo ngược trật tự tên riêng 'Cửa Đại'.",
+        "suggestion": "高125米、面向大岱海口的观世音像"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "...tỉnh Quảng Ngãi... cầu Cổ Lũy... cửa biển Cửa Đại...",
+        "target_text": "...广 Ngãi省... 古 Lũy 桥... 大 Cửa 海口...",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Sót nhiều từ tiếng Việt có dấu (Ngãi, Lũy, Cửa) giữa đoạn văn tiếng Trung.",
+        "suggestion": "...广义省... 古垒桥... 大岱海口..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[8]",
+        "vi_text": "...gần cầu Cổ Lũy và cửa biển Cửa Đại...",
+        "target_text": "...靠近古 Lũy 桥和大 Cửa 海口...",
+        "severity": "HIGH",
+        "error_type": "mixed_script",
+        "reason": "Sót từ tiếng Việt có dấu 'Lũy' và 'Cửa' giữa câu tiếng Trung.",
+        "suggestion": "...靠近古垒桥和大岱海口..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "Theo Báo Quảng Ngãi...",
+        "target_text": "据《广 Ngãi报》报道...",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ tiếng Việt có dấu 'Ngãi' trong tên tờ báo tiếng Trung.",
+        "suggestion": "据《广义报》报道..."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[12]",
+        "vi_text": "...thuộc xã Tịnh Khê, tỉnh Quảng Ngãi.",
+        "target_text": "...现属广 Ngãi省静溪社。",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Sót từ tiếng Việt có dấu 'Ngãi' trong tên tỉnh.",
+        "suggestion": "...现属广义省静溪社。"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Bửu Hoà",
+        "target_text": "Bửu Hoà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "宝和寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "宝珠寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Khánh Vân",
+        "target_text": "Khánh Vân寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "庆云寺"
+      }
+    ],
+    "van-hoa__quang-ngai__chua-pho-hai": [
+      {
+        "locale": "en",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "Phổ Hải Pagoda – Where Buddhist practice is intertwined with the life of the people bold text",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'bold text' ở cuối tiêu đề.",
+        "suggestion": "Phổ Hải Pagoda – Where Buddhist practice is intertwined with the life of the people"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "普海寺 – 道と人々の暮らしが結びつく場所 太字",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '太字' ở cuối tiêu đề.",
+        "suggestion": "普海寺 – 道と人々の暮らしが結びつく場所"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大聖堂) trong phần Địa điểm gần đây.",
+        "suggestion": "クアンガイ大聖堂"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "포하이 사찰 – 주민들의 삶과 함께하는 도의 실천 굵은 글씨",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '굵은 글씨' ở cuối tiêu đề.",
+        "suggestion": "포하이 사찰 – 주민들의 삶과 함께하는 도의 실천"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (대성당) trong phần Địa điểm gần đây.",
+        "suggestion": "꽝응아이 대성당"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "普海寺——道法与民众生活相融之地 粗体字",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành '粗体字' ở cuối tiêu đề.",
+        "suggestion": "普海寺——道法与民众生活相融之地"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[14]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大教堂) trong phần Địa điểm gần đây.",
+        "suggestion": "广义大教堂"
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "Pagode Phổ Hải – Là où la vie religieuse s'unit à la vie des habitants en gras",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'en gras' ở cuối tiêu đề.",
+        "suggestion": "Pagode Phổ Hải – Là où la vie religieuse s'unit à la vie des habitants"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "Pagode Phổ Hải – Wo der Weg des Glaubens mit dem Leben der Menschen verbunden ist Fettdruck",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'Fettdruck' ở cuối tiêu đề.",
+        "suggestion": "Pagode Phổ Hải – Wo der Weg des Glaubens mit dem Leben der Menschen verbunden ist"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[4]",
+        "vi_text": "Chùa Phổ Hải – Nơi nếp đạo gắn cùng đời sống người dân chữ đậm",
+        "target_text": "Pagoda Phổ Hải – Donde la vida religiosa se une a la vida de la gente texto en negrita",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch máy nguyên văn ghi chú định dạng thừa 'chữ đậm' ở bản gốc thành 'texto en negrita' ở cuối tiêu đề.",
+        "suggestion": "Pagoda Phổ Hải – Donde la vida religiosa se une a la vida de la gente"
+      }
+    ],
+    "van-hoa__quang-ngai__chua-pho-quang": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Hoa Nghiêm",
+        "target_text": "Hoa Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ホアギエム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi大聖堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大聖堂) trong phần Địa điểm gần đây.",
+        "suggestion": "クアンガイ大聖堂"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Hoa Nghiêm",
+        "target_text": "Hoa Nghiêm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "호아응히엠 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi 대성당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (대성당) trong phần Địa điểm gần đây.",
+        "suggestion": "꽝응아이 대성당"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Hoa Nghiêm",
+        "target_text": "Hoa Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "华严寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Nhà thờ Quảng Ngãi",
+        "target_text": "Quảng Ngãi大教堂",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (大教堂) trong phần Địa điểm gần đây.",
+        "suggestion": "广义大教堂"
+      }
+    ],
+    "van-hoa__quang-ngai__chua-phuoc-loc": [
+      {
+        "locale": "ja",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ロンアン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "バオリン寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "롱안 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "바오린 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7], blocks[15]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "隆安寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Bảo Linh",
+        "target_text": "Bảo Linh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "宝灵寺"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "...có thời gian gắn bó với Tổ đình Thiên Ấn.",
+        "target_text": "...und war einige Zeit mit der Ahnentempel Thiên Ấn verbunden.",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Đức: 'Tempel' là giống đực (der Tempel), ở cách tặng (Dativ) sau 'mit' phải dùng 'dem', không phải 'der'.",
+        "suggestion": "...und war einige Zeit mit dem Ahnentempel Thiên Ấn verbunden."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[8]",
+        "vi_text": "...trùng hưng Tổ đình Thiên Ấn... và Tổ đình Quảng Ân...",
+        "target_text": "...die Ahnentempel Thiên Ấn wiederbelebte... sowie die Ahnentempel Quảng Ân...",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Sai giống danh từ tiếng Đức: 'Ahnentempel' số ít giống đực ở đối cách (Akkusativ) phải là 'den Ahnentempel', không phải 'die'.",
+        "suggestion": "...den Ahnentempel Thiên Ấn wiederbelebte... sowie den Ahnentempel Quảng Ân..."
+      }
+    ],
+    "van-hoa__quang-ngai__chua-thien-an": [
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ロンアン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "ブウチャウ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "롱안 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hangul (사찰) trong phần Địa điểm gần đây.",
+        "suggestion": "부우쩌우 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Chùa Long An",
+        "target_text": "Long An寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự Latin với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "隆安寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[17]",
+        "vi_text": "Chùa Bửu Châu",
+        "target_text": "Bửu Châu寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn ký tự tiếng Việt có dấu với chữ Hán (寺) trong phần Địa điểm gần đây.",
+        "suggestion": "宝珠寺"
+      }
+    ]
+  }
+}
