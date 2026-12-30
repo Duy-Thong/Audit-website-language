@@ -12,7 +12,7 @@ from render_articles import LOCALE_NAMES, LOCALES, OUT_DIR, SEV_BADGE, SEV_RANK,
 
 MARKERS = ("ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN")
 DATA_DIR = Path("data/articles/by-slug")
-WAVE_FILE = Path("scripts/agy_phase3b/wave_results.json")
+WAVE_FILE = Path("scripts/agy/wave_results.json")
 
 
 def load_cutoffs() -> tuple[dict[str, int], dict[str, int], dict[str, list[str]]]:
@@ -186,7 +186,7 @@ def main() -> None:
     idx_path.write_text(idx_text, encoding="utf-8")
 
     # Save cleaned main wave_results too? Keep original or save separate
-    Path("scripts/agy_phase3b/wave_results_main.json").write_text(
+    Path("scripts/agy/wave_results_main.json").write_text(
         json.dumps(main_results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 

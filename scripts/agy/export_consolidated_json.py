@@ -9,7 +9,7 @@ from pathlib import Path
 from dedup_recommendations import is_recommendation_issue, load_cutoffs
 from render_articles import OUT_DIR, SEV_RANK
 
-WAVE_FILE = Path("scripts/agy_phase3b/wave_results.json")
+WAVE_FILE = Path("scripts/agy/wave_results.json")
 DATA_DIR = Path("data/articles/by-slug")
 
 

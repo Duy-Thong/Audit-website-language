@@ -1,52 +1,101 @@
-# Hướng dẫn Sử dụng Bộ Script (`scripts/`)
+# Hướng dẫn Quy Trình Audit Đa Ngôn Ngữ Bằng AGY (`scripts/`)
 
-Thư mục này chứa 2 nhóm công cụ:
-1. **Script cào & extract dữ liệu** từ `https://v3-deepculture.vercel.app/` (chạy local/VM, không cần trình duyệt).
-2. **2 script AI Audit độc lập** (hoạt động đầy đủ cả khi repo **Private**, tự đọc `Colab Secrets` khi chạy trên Colab hoặc biến môi trường khi chạy local, tự động push báo cáo lên GitHub vào `audit-reports/<run_id>/`).
+Tài liệu này hướng dẫn từng bước để người sau có thể **cào lại dữ liệu mới nhất** từ `https://v3-deepculture.vercel.app/` và chạy lại **toàn bộ quy trình audit bằng AGY** (Antigravity + subagents).
 
-> **Yêu cầu môi trường (nhóm cào & extract)**: Python 3.10+ (chỉ dùng thư viện chuẩn và `urllib3`). Chạy lệnh từ thư mục gốc của repo.
+> **Yêu cầu môi trường**: Python 3.10+ (thư viện chuẩn + `urllib3`). Luôn chạy lệnh từ thư mục gốc của repo.
 
 ---
 
-## 1. Nhóm Script Cào & Extract dữ liệu
+## Tổng quan quy trình 3 bước
 
-```bash
-python3 scripts/extract_i18n.py
-python3 scripts/discover_and_chunks.py
-python3 scripts/download_all_pages.py
-python3 scripts/scan_js_chunks.py
-python3 scripts/extract_articles.py
+```text
+[1] scripts/crawl/ (01 → 05)  ──▶  [2] AGY Audit (Phase 1, 2, 3a, 3b)  ──▶  [3] scripts/agy/ (Render & All-Bugs JSON)
 ```
 
-| # | Script | Mục đích | Đầu vào | Đầu ra |
-|---|---|---|---|---|
-| 1 | `extract_i18n.py` | Fetch HTML của 8 locale (`/vi`, `/en`, `/ja`, `/ko`, `/zh`, `/fr`, `/de`, `/es`), parse luồng RSC `self.__next_f.push(...)` truyền vào `LanguageProvider` để tách bộ từ điển UI `messages` JSON. | `https://v3-deepculture.vercel.app/<locale>` | `data/i18n/<locale>.json` (8 files, `723` keys/file) |
-| 2 | `discover_and_chunks.py` | Đọc `sitemap.xml`, crawl các liên kết nội bộ từ các trang chức năng chính, tổng hợp danh sách toàn bộ route duy nhất và tải các file JS chunks tĩnh (`/_next/static/chunks/*.js`). | `sitemap.xml` + HTML các trang chức năng | `data/routes.json`, `data/chunks/*.js` |
-| 3 | `download_all_pages.py` | Tải toàn bộ `675` routes × `8` locales = `5.400` trang HTML bằng `urllib3` connection pooling (hỗ trợ resume nếu file đã tồn tại). | `data/routes.json` | `data/pages/<locale>/**/*.html`, `data/download_manifest.json` |
-| 4 | `scan_js_chunks.py` | Extract sạch chuỗi tiếng Việt hardcode trong JS chunks client-side (decode `\xNN`/`\uNNNN`, lọc nhiễu code/regex). | `data/chunks/*.js`, `data/i18n/vi.json` | `data/hardcoded_js_strings.json`, `data/hardcoded/js_hardcoded.json` |
-| 5 | `extract_articles.py` | Bóc tách nội dung sạch (`url`, `title`, `description`, `h1`, `headings`, `blocks`) từ thẻ `<main>` của toàn bộ `666` bài viết **và `9` trang chức năng chính** trên cả 8 ngôn ngữ. | `data/pages/<locale>/...`, `data/routes.json` | `data/articles/by-locale/*.json`, `data/articles/by-slug/*.json` (666), `data/functional/by-slug/*.json` (9) |
-
 ---
 
-## 2. Nhóm AI Audit Toàn Website (`i18n` + `functional` + `articles`)
+## Bước 1: Crawl & trích xuất dữ liệu mới (`scripts/crawl/`)
 
-| # | File | Mục đích | Đầu ra (tự push lên GitHub) |
+Chạy tuần tự 5 script sau để kéo toàn bộ HTML, JS chunks, từ điển i18n, 9 trang chức năng và toàn bộ bài viết:
+
+```bash
+python3 scripts/crawl/01_extract_i18n.py
+python3 scripts/crawl/02_discover_routes_and_chunks.py
+python3 scripts/crawl/03_download_all_pages.py
+python3 scripts/crawl/04_scan_js_hardcoded.py
+python3 scripts/crawl/05_extract_articles_and_functional.py
+```
+
+| Thứ tự | Script | Mục đích | Đầu ra chính |
 |---|---|---|---|
-| 6 | `colab_audit_gemini.ipynb` | **Notebook Colab tự chứa 100% code (upload thẳng lên Colab, chạy tốt cả khi repo Private)** — dùng Gemini API (`gemini-3.5-flash-lite` → `3.1-flash-lite`), CPU thường, chỉ 1 ô bấm ▶ Play. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
-| 7 | `colab_llm_audit_articles_gemini.py` | Bản CLI chạy local/terminal cho Gemini API. | `audit-reports/gemini_YYYYMMDD_HHMMSS/` |
+| 1 | `01_extract_i18n.py` | Tải 8 trang gốc `/vi`..`/es`, parse luồng RSC lấy từ điển `LanguageProvider`. | `data/i18n/<locale>.json` (`723` keys/file) |
+| 2 | `02_discover_routes_and_chunks.py` | Đọc `sitemap.xml`, crawl liên kết nội bộ và tải các file JS chunk tĩnh. | `data/routes.json`, `data/chunks/*.js` |
+| 3 | `03_download_all_pages.py` | Tải toàn bộ routes × 8 locales bằng `urllib3` (có follow redirect & resume). | `data/pages/<locale>/**/*.html`, `data/download_manifest.json` |
+| 4 | `04_scan_js_hardcoded.py` | Quét chuỗi tiếng Việt hardcode trong JS chunks (decode `\xNN`/`\uNNNN`). | `data/hardcoded/js_hardcoded.json`, `data/hardcoded_js_strings.json` |
+| 5 | `05_extract_articles_and_functional.py` | Bóc tách sạch `url`, `title`, `description`, `h1`, `headings`, `blocks` từ `<main>`. | `data/articles/by-slug/*.json`, `data/functional/by-slug/*.json` |
 
-### Cách 1 — Google Colab (Upload trực tiếp file `.ipynb`, hoạt động cả khi repo Private)
-1. Trên Colab chọn **File → Upload notebook**, chọn `scripts/colab_audit_gemini.ipynb` (CPU thường).
-2. Bật `GITHUB_TOKEN` và `GEMINI_API_KEY` trong **Colab Secrets** (biểu tượng chìa khóa bên trái).
-3. Chọn `SCOPE` (`all`, `i18n`, `functional`, hoặc `articles`) rồi bấm **Runtime → Run all** — toàn bộ code nằm sẵn bên trong file `.ipynb`, không tải raw URL nên không bao giờ lỗi khi repo Private. Mỗi đợt chạy sẽ tạo 1 folder mới (`audit-reports/gemini_YYYYMMDD_HHMMSS/`), chạy xong mới push **1 lần duy nhất** lên GitHub và không ghi đè các đợt chạy cũ.
+---
 
-### Cách 2 — Local / Terminal CLI
-```bash
-# Bản Gemini API (chạy xong push 1 lần vào folder mới)
-export GEMINI_API_KEY="..."
-export GITHUB_TOKEN="..."
-python3 scripts/colab_llm_audit_articles_gemini.py --scope all
+## Bước 2: Chạy AGY Audit (4 giai đoạn)
 
-# (Tuỳ chọn) Nếu muốn chạy tiếp vào một folder đã có mà không ghi đè file đã tạo:
-python3 scripts/colab_llm_audit_articles_gemini.py --run-id latest
+Tạo thư mục báo cáo mới `audit-reports/agy_YYYYMMDD_HHMMSS/` (hoặc cập nhật thư mục hiện tại) và chạy AGY rà soát theo thứ tự:
+
+### Giai đoạn 1 — Audit từ điển i18n (`data/i18n/*.json`)
+- Chia 723 keys thành 7 nhóm theo namespace (`common`, `home`, `restore`, `vanHoa`, `chatbot`, `heritage`, `keChuyen`).
+- Đối chiếu `vi` với 7 ngôn ngữ (`en`, `ja`, `ko`, `zh`, `fr`, `de`, `es`), xuất ra `i18n/<group>.md` đủ **8 cột**:
+  `Locale | Mức độ | Key | Nguồn / Vị trí sửa | Tiếng Việt (vi) | Bản dịch hiện tại | Loại lỗi | Lý do & Gợi ý sửa`.
+
+### Giai đoạn 2 — Audit 9 trang chức năng (`data/functional/by-slug/*.json`)
+- Kiểm tra từng trang (`home`, `chat`, `cong-dong`, `cong-dong__khoanh-khac`, `dong-chay-thoi-gian`, `hoc-tieng-viet`, `ke-chuyen`, `tet-viet-2027`, `van-hoa`), xuất ra `functional/<slug>.md`.
+- Lưu ý kiểm tra kỹ trộn chữ Việt có dấu trong tên địa danh ở `ja`/`ko`/`zh`.
+
+### Giai đoạn 3a — Quét lọc cứng toàn bộ bài viết (`articles_hard_check.md`)
+- Dùng script/kiểm tra cơ học để phân loại 4 nhóm lỗi nặng:
+  1. Trang ngoại ngữ bị redirect / `0` blocks (`CRITICAL`)
+  2. Bài chưa dịch nội dung thân bài (`>= 5` đoạn còn tiếng Việt, `CRITICAL`)
+  3. Đã dịch thân bài nhưng sót `h1` / `title` / `description` (`CRITICAL`)
+  4. Sót `1–4` đoạn nội dung tiếng Việt (`HIGH`)
+
+### Giai đoạn 3b — Review ngữ nghĩa bài viết bằng subagent AGY song song
+1. Chia bài viết có bản dịch thành các batch 20 bài:
+   ```bash
+   python3 scripts/agy/make_batches.py
+   ```
+2. Chạy song song từng wave ~8–10 subagent (`research`), mỗi subagent xử lý 1 batch index trong `scripts/agy/batches.json`.
+   > **Lưu ý quan trọng:** Yêu cầu mỗi subagent **ghi kết quả JSON trực tiếp ra file** `results/batch_N.json` (không chỉ trả lời qua tin nhắn), rồi gộp lại thành `scripts/agy/wave_results.json` và commit sau mỗi wave.
+
+#### Prompt chuẩn cho subagent AGY (Phase 3b)
+```text
+Bạn review chất lượng dịch cho website Deep Culture (văn hóa Việt Nam).
+Đọc batch số N (index N-1) trong scripts/agy/batches.json (list 20 file).
+Với mỗi file trong data/articles/by-slug/, so sánh bản tiếng Việt (vi) với 7 bản dịch en, ja, ko, zh, fr, de, es.
+
+QUY TẮC BẮT BUỘC (tránh false positive và trùng lặp):
+1. BỎ QUA phần thẻ đề xuất cuối trang: dừng kiểm tra blocks/headings từ mốc "ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN" trở về cuối (hoặc tách riêng).
+2. BỎ QUA field `description` nếu bản `vi` bị cắt cụt kết thúc bằng `...` hoặc `…`.
+3. BỎ QUA nội dung hoàn toàn chưa dịch (đã có ở Phase 3a), tên riêng tiếng Việt giữ nguyên hợp lệ, quy ước UX ("(VI)", "100 %"), và số hiệu quyết định hành chính (vd "2499/QĐ-TTg").
+4. TẬP TRUNG BẮT LỖI THẬT:
+   - Sai tên địa danh/nhân vật, sai thuật ngữ văn hóa, sai mốc lịch sử/số liệu.
+   - Dịch sai nghĩa, thiếu/thừa ý, lệch mảng (index shift).
+   - Sai ngữ pháp rõ (vd giống của "pagode" tiếng Pháp).
+   - Trộn chữ Việt có dấu ngoài ngoặc trong thân bài `ja`/`ko`/`zh`, hoặc sót chữ Hán ngoài ngoặc trong `ko`, hoặc lẫn cụm tiếng Anh/không dấu.
+5. Kiểm tra ĐÚNG chỉ số `blocks[i]` / `headings[i]` trong JSON gốc.
+
+Mỗi lỗi gồm: locale, field, vi_text, target_text (<=120 ký tự), severity (HIGH/MEDIUM/LOW), error_type, reason, suggestion (chỉ ghi text chuẩn đề xuất thay thế).
+Ghi kết quả vào file `results/batch_N.json` dạng `{"batch": N, "articles": {"<slug>": [issues]}}` (bài không lỗi để mảng rỗng).
 ```
+
+---
+
+## Bước 3: Hậu xử lý, khử trùng & xuất `all-bugs/*.json` (`scripts/agy/`)
+
+Sau khi có `scripts/agy/wave_results.json`, chạy lần lượt để sinh báo cáo Markdown chi tiết và bộ JSON tổng hợp cho Dev:
+
+| Script | Tác dụng |
+|---|---|
+| `render_articles.py` | Render `articles/<slug>.md`, `articles_semantic_index.md` và cập nhật `INDEX.md`. |
+| `dedup_recommendations.py` | Tách lỗi thẻ đề xuất cuối trang ra khỏi từng bài và gộp trùng theo `(locale, vi_text, target_text)`. |
+| `export_consolidated_json.py` | Gom toàn bộ lỗi vào `i18n_issues.json`, `functional_issues.json`, `articles_issues.json`. |
+| `apply_qa_v3.py` | Áp dụng bộ lọc QA sạch (loại `description` cắt `...`, sửa lệch index, tách lỗi cấu trúc, bổ sung kiểm tra cơ học CJK/Hanzi/EN) và xuất bộ `all-bugs/*.json`. |
+
+> **Lưu ý khi xuất `hardcoded_js_issues.json`:** luôn decode `\xNN`/`\uNNNN` để lọc bỏ cấu hình `viLabel`, nhãn chọn ngôn ngữ song ngữ (`English (Tiếng Anh)`...), bảng từ điển nội bộ `{vi, en, ...}` và chuỗi so sánh logic (`===`) trước khi bàn giao cho Dev.

@@ -20,7 +20,7 @@ from render_articles import LOCALE_NAMES, LOCALES, OUT_DIR, SEV_BADGE, SEV_RANK,
 XLSX_PATH = Path("/home/antigravity/upload/a4888507-6a16-4595-b73c-7fa583a7882e/review_agy_v3_sai_va_thieu_sach.xlsx")
 BUGS_DIR = OUT_DIR / "all-bugs"
 DATA_DIR = Path("data/articles/by-slug")
-WAVE_FILE = Path("scripts/agy_phase3b/wave_results.json")
+WAVE_FILE = Path("scripts/agy/wave_results.json")
 
 
 def load_xlsx_sheets(path: Path) -> dict[str, list[list[str]]]:
