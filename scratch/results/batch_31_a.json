@@ -1,0 +1,326 @@
+{
+  "batch": 31,
+  "part": "a",
+  "articles": {
+    "van-hoa__tay-ninh__chua-thien-lam-chua-go-ken": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Chùa Quan Âm | Quan Âm Tự (15 headings, 22 blocks)",
+        "target_text": "Quan Am Pagoda (14 headings, 21 blocks)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 1 phần tử ở mục Địa điểm gần đây: 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục 'Quan Am Pagoda'.",
+        "suggestion": "Giữ đủ 15 headings và 22 blocks, phân biệt 'Quan Am Pagoda' và 'Quan Am Tu Pagoda'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings, blocks",
+        "vi_text": "Chùa Quan Âm | Quan Âm Tự (15 headings, 22 blocks)",
+        "target_text": "観音寺 (14 headings, 21 blocks)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 1 phần tử ở mục Địa điểm gần đây: 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '観音寺'.",
+        "suggestion": "Giữ đủ 15 headings và 22 blocks, phân biệt hai địa điểm."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Hòa Đồng",
+        "target_text": "Hòa Đồng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên địa điểm trộn chữ Latin có dấu tiếng Việt 'Hòa Đồng' với chữ Hán Nhật '寺'.",
+        "suggestion": "Dịch hoặc phiên âm katakana đồng nhất, ví dụ: ホアドン寺."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Hòa Đồng",
+        "target_text": "Hòa Đồng 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên địa điểm trộn chữ Latin có dấu tiếng Việt 'Hòa Đồng' với tiếng Hàn '사찰'.",
+        "suggestion": "Phiên âm tiếng Hàn đồng nhất: 호아동 사찰."
+      },
+      {
+        "locale": "zh",
+        "field": "title, h1, headings, blocks",
+        "vi_text": "Chùa Thiền Lâm (Chùa Gò Kén)",
+        "target_text": "禅林寺（高棉丘寺）",
+        "severity": "HIGH",
+        "error_type": "mistranslation_proper_name",
+        "reason": "Dịch sai tên 'Gò Kén' (gò đất nhiều dây kén) thành '高棉丘寺' (chùa gò Cao Miên/Khmer).",
+        "suggestion": "Sửa thành '鹅茧寺' hoặc '茧丘寺' theo đúng nghĩa 'Gò Kén' trong bài."
+      },
+      {
+        "locale": "zh",
+        "field": "headings, blocks",
+        "vi_text": "Chùa Quan Âm | Quan Âm Tự (15 headings, 22 blocks)",
+        "target_text": "观音寺 (14 headings, 21 blocks)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 1 phần tử ở mục Địa điểm gần đây: 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '观音寺'.",
+        "suggestion": "Giữ đủ 15 headings và 22 blocks, phân biệt hai địa điểm."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Hòa Đồng",
+        "target_text": "Hòa Đồng寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên địa điểm trộn chữ Latin có dấu tiếng Việt 'Hòa Đồng' với chữ Hán '寺'.",
+        "suggestion": "Dịch sang tiếng Trung đồng nhất: 和同寺."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[7]",
+        "vi_text": "Xung quanh chùa khi ấy có nhiều bụi dây kén mọc dày",
+        "target_text": "Rund um die Pagode wuchsen damals viele dichte Kokosranken",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'dây kén' (loài cây dây leo, gắn với chữ kén/tơ tằm) thành 'Kokosranken' (dây dừa).",
+        "suggestion": "Sửa 'Kokosranken' thành 'Kokonranken' hoặc 'Schlingpflanzen (Dây kén)'."
+      }
+    ],
+    "van-hoa__tay-ninh__dia-dao-an-thoi": [
+      {
+        "locale": "ja",
+        "field": "blocks[8], blocks[11]",
+        "vi_text": "những hàng tre gai, tầm vông",
+        "target_text": "竹の棘、タムボン（カラスザンショウ）",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Chú thích sai 'tầm vông' (một loài tre đặc ruột) thành 'カラスザンショウ' (cây muồng truổng/hoàng mộc).",
+        "suggestion": "Sửa thành 'タムボン（竹の一種）' hoặc 'タムボン竹'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7,10,11], blocks[15,18,19]",
+        "vi_text": "Chùa Long An / Chùa Hiệp Long / Chùa Bảo Pháp",
+        "target_text": "Long An寺 / Hiệp Long寺 / Bảo Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với chữ Hán Nhật '寺'.",
+        "suggestion": "Phiên âm katakana đồng nhất: ロンアン寺, ヒエップロン寺, バオファップ寺."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[8], blocks[9]",
+        "vi_text": "hệ thống công sự, giao thông hào",
+        "target_text": "그 위에는 토치, 교통호, 전투 위치가 있었습니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch 'công sự' thành '토치' (ngọn đuốc/đèn khò), có thể do viết thiếu từ '토치카' (lô cốt) hoặc dùng sai từ.",
+        "suggestion": "Sửa '토치' thành '방어 진지' hoặc '진지'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7,10,11], blocks[15,18,19]",
+        "vi_text": "Chùa Long An / Chùa Hiệp Long / Chùa Bảo Pháp",
+        "target_text": "Long An 사찰 / Hiệp Long 사찰 / Bảo Pháp 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với tiếng Hàn '사찰'.",
+        "suggestion": "Phiên âm tiếng Hàn đồng nhất: 롱안 사찰, 히엡롱 사찰, 바오팝 사찰."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7,10,11], blocks[15,18,19]",
+        "vi_text": "Chùa Long An / Chùa Hiệp Long / Chùa Bảo Pháp",
+        "target_text": "Long An寺 / Hiệp Long寺 / Bảo Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với chữ Hán '寺'.",
+        "suggestion": "Dịch sang tiếng Trung đồng nhất: 隆安寺, 协隆寺, 宝法寺."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[12]",
+        "vi_text": "Ngày 23/7/1993, Địa đạo An Thới được Bộ Văn hóa – Thông tin xếp hạng",
+        "target_text": "Am 23.7.1993 wurde die An-Thới-Tunnel vom Ministerium für Kultur und Information...",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Sai hòa hợp số nhiều-ít trong tiếng Đức: 'die An-Thới-Tunnel' là số nhiều nhưng chia động từ 'wurde' (số ít).",
+        "suggestion": "Sửa 'wurde' thành 'wurden'."
+      }
+    ],
+    "van-hoa__tay-ninh__khu-di-tich-lich-su-can-cu-trung-uong-cuc-mien-nam": [
+      {
+        "locale": "en",
+        "field": "headings, blocks",
+        "vi_text": "Quan Âm Tự | Chùa Quan Âm (15 headings, 22 blocks)",
+        "target_text": "Quan Am Pagoda (14 headings, 21 blocks)",
+        "severity": "MEDIUM",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 1 phần tử ở mục Địa điểm gần đây: 'Quan Âm Tự' và 'Chùa Quan Âm' bị gộp thành 1 mục 'Quan Am Pagoda'.",
+        "suggestion": "Giữ đủ 15 headings và 22 blocks, phân biệt hai địa điểm."
+      },
+      {
+        "locale": "ja",
+        "field": "description",
+        "vi_text": "nhiều nhà làm việc và hầm chông được phục dựng nguyên trạng... địa chỉ đỏ",
+        "target_text": "多くの作業小屋や蟻地獄が当時のまま復元された... 誇りをもって教育する赤い地址です。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai 'hầm chông' thành '蟻地獄' (hố kiến sư tử) và dịch máy móc 'địa chỉ đỏ' thành chữ Hán '赤い地址'.",
+        "suggestion": "Sửa '蟻地獄' thành '落とし穴（竹槍の罠）' và '赤い地址' thành '革命の聖地'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Núi Bà Đen",
+        "target_text": "Bà Đen山",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Bà Đen' với chữ Hán Nhật '山'.",
+        "suggestion": "Phiên âm đồng nhất thành 'バーデン山'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Núi Bà Đen",
+        "target_text": "Bà Đen산",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Bà Đen' với chữ Hàn '산'.",
+        "suggestion": "Phiên âm đồng nhất thành '바덴산'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[14], blocks[21]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "떠이닌 성당",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '성당' (nhà thờ Công giáo).",
+        "suggestion": "Sửa thành '떠이닌 성좌 (까오다이교 성지)' hoặc '떠이닌 성좌'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[16]",
+        "vi_text": "Núi Bà Đen",
+        "target_text": "Bà Đen山",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Bà Đen' với chữ Hán '山'.",
+        "suggestion": "Dịch đồng nhất thành '黑婆山'."
+      }
+    ],
+    "van-hoa__tay-ninh__linh-son-phuoc-trung-tu": [
+      {
+        "locale": "ja",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Quan Âm",
+        "target_text": "Quan Âm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Quan Âm' với chữ Hán Nhật '寺'.",
+        "suggestion": "Sửa thành '観音寺' hoặc 'クアンアム寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Quan Âm",
+        "target_text": "Quan Âm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Quan Âm' với tiếng Hàn '사찰'.",
+        "suggestion": "Sửa thành '관음 사찰' hoặc '꽌암 사찰'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[12], blocks[18]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "떠이닌 성당",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '성당' (nhà thờ Công giáo).",
+        "suggestion": "Sửa thành '떠이닌 성좌'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9], blocks[16]",
+        "vi_text": "Chùa Quan Âm",
+        "target_text": "Quan Âm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Trộn chữ Latin có dấu tiếng Việt 'Quan Âm' với chữ Hán '寺'.",
+        "suggestion": "Sửa thành '观音寺'."
+      },
+      {
+        "locale": "es",
+        "field": "headings, blocks",
+        "vi_text": "Quan Âm Tự, Núi Bà Đen, Tòa Thánh Tây Ninh, Chùa Thiền Lâm (Chùa Gò Kén), Linh Sơn Tiên Thạch Tự",
+        "target_text": "(Chỉ có 10 headings và 16 blocks thay vì 15 và 21)",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 5 phần tử cuối ở mục Địa điểm gần đây: Quan Âm Tự, Núi Bà Đen, Tòa Thánh Tây Ninh, Chùa Thiền Lâm, Linh Sơn Tiên Thạch Tự.",
+        "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+      }
+    ],
+    "van-hoa__tay-ninh__linh-son-tien-thach-tu": [
+      {
+        "locale": "ja",
+        "field": "headings[7..9], blocks[15..17]",
+        "vi_text": "Chùa Hòa Đồng / Chùa Thiền Lâm / Chùa Bảo Pháp",
+        "target_text": "Hòa Đồng寺 / Thiền Lâm寺 / Bảo Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺'.",
+        "suggestion": "Phiên âm katakana đồng nhất: ホアドン寺, ティエンラム寺, バオファップ寺."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "Linh Sơn Tiên Thạch Tự, còn gọi là Chùa Bà, Chùa Phật hay Chùa Thượng",
+        "target_text": "린선띠엔탁뜨는 바 사찰, 프엣 사찰 또는 트엉 사찰이라고도 불리며",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation_transliteration",
+        "reason": "Phiên âm sai 'Chùa Phật' thành '프엣 사찰' (phát âm không khớp với 'Phật').",
+        "suggestion": "Sửa '프엣 사찰' thành '펏 사찰' hoặc '불교 사찰'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7..9], blocks[15..17]",
+        "vi_text": "Chùa Hòa Đồng / Chùa Thiền Lâm / Chùa Bảo Pháp",
+        "target_text": "Hòa Đồng 사찰 / Thiền Lâm 사찰 / Bảo Pháp 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰'.",
+        "suggestion": "Phiên âm tiếng Hàn đồng nhất: 호아동 사찰, 티엔럼 사찰, 바오팝 사찰."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10], blocks[18]",
+        "vi_text": "Tòa Thánh Tây Ninh",
+        "target_text": "떠이닌 성당",
+        "severity": "HIGH",
+        "error_type": "mistranslation_cultural_term",
+        "reason": "Dịch 'Tòa Thánh Tây Ninh' (đạo Cao Đài) thành '성당' (nhà thờ Công giáo).",
+        "suggestion": "Sửa thành '떠이닌 성좌'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..9], blocks[15..17]",
+        "vi_text": "Chùa Hòa Đồng / Chùa Thiền Lâm / Chùa Bảo Pháp",
+        "target_text": "Hòa Đồng寺 / Thiền Lâm寺 / Bảo Pháp寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_untranslated",
+        "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺'.",
+        "suggestion": "Dịch sang tiếng Trung đồng nhất: 和同寺, 禅林寺, 宝法寺."
+      },
+      {
+        "locale": "es",
+        "field": "headings, blocks",
+        "vi_text": "Tòa Thánh Tây Ninh, Chùa Cẩm Phong, Chùa Pháp Bảo, Chùa Hiệp Long, Long Châu Phước Trung Tự",
+        "target_text": "(Chỉ có 10 headings và 17 blocks thay vì 15 và 22)",
+        "severity": "HIGH",
+        "error_type": "array_length_mismatch",
+        "reason": "Thiếu 5 phần tử cuối ở mục Địa điểm gần đây: Tòa Thánh Tây Ninh, Chùa Cẩm Phong, Chùa Pháp Bảo, Chùa Hiệp Long, Long Châu Phước Trung Tự.",
+        "suggestion": "Bổ sung đủ 5 địa điểm gần đây còn thiếu vào headings và blocks."
+      }
+    ]
+  }
+}
