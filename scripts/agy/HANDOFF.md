@@ -46,13 +46,19 @@ QUY TẮC BẮT BUỘC:
 
 ---
 
-## 4. Đánh dấu đã review & xuất lại `all-bugs/*.json`
-Sau khi gộp kết quả mới vào `scripts/agy/wave_results.json`:
+## 4. Đánh dấu đã review, xuất riêng đợt mới & gộp `all-bugs/`
+1. Xuất kết quả **riêng của lần chạy mới** vào thư mục `audit-reports/agy_<run_id>/all-bugs/` (cập nhật `OUT_DIR` trong `scripts/config.py` trước khi xuất):
 ```bash
 python scripts/agy/mark_reviewed.py --from-batches
 python scripts/agy/render_articles.py
 python scripts/agy/export_consolidated_json.py
-python scripts/agy/validate_all_bugs.py
+python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<run_id>/all-bugs
+```
+2. Sau khi đã review & validate xong lần chạy mới, gộp toàn bộ các đợt `agy_*/all-bugs/` ra thư mục tổng `audit-reports/all-bugs/` cho Dev:
+```bash
+python scripts/agy/merge_all_bugs.py --dry-run
+python scripts/agy/merge_all_bugs.py
+python scripts/agy/validate_all_bugs.py --dir audit-reports/all-bugs
 ```
 - `mark_reviewed.py --from-batches` cập nhật `scripts/agy/review_state.json` để các bài/ngôn ngữ vừa xong **không bao giờ bị chạy lại** ở các lần sau.
-- `validate_all_bugs.py` xác nhận 100% file trong `all-bugs/*.json` đạt chuẩn (`total_issues`, `1` item = `1` `locale`, `0` lỗi `suggestion`).
+- `validate_all_bugs.py --dir ...` xác nhận 100% file trong `all-bugs/*.json` đạt chuẩn (`total_issues`, `1` item = `1` `locale`, `0` lỗi `suggestion`).

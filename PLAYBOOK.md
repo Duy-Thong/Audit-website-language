@@ -171,7 +171,9 @@ Khi website có thêm bài viết hoặc thêm ngôn ngữ mới, **không cần
 3. **Review phần mới:**
    - Chạy Phase 3a (quét lọc cứng) trên các bài mới.
    - Đưa danh sách bài mới vào batch và giao subagent AGY review (7 ngôn ngữ) theo prompt chuẩn ở Giai đoạn 3b.
-4. **Gộp & xuất lại `all-bugs/*.json`:** Gộp kết quả bài mới vào `scripts/agy/wave_results.json`, sau đó chạy lại `dedup_recommendations.py` và `export_consolidated_json.py`.
+4. **Xuất riêng đợt mới, validate & gộp vào bản tổng:**
+   - Xuất kết quả riêng của lần chạy mới vào `audit-reports/agy_<run_id>/all-bugs/` và kiểm tra bằng `python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<run_id>/all-bugs`.
+   - Sau khi duyệt xong lần chạy mới, chạy `python scripts/agy/merge_all_bugs.py` để gộp tất cả `agy_*/all-bugs/` vào thư mục tổng `audit-reports/all-bugs/` cho Dev, rồi chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/all-bugs`.
 
 ### Trường hợp B — Có thêm ngôn ngữ mới (vd `th`, `id`, `ru`...)
 1. **Khai báo mã ngôn ngữ mới** vào `TARGET_LOCALES` và `LOCALE_NAMES` trong **1 file duy nhất**: [`scripts/config.py`](./scripts/config.py) (toàn bộ script `crawl/` và `agy/` đều đọc từ đây).

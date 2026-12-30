@@ -28,5 +28,7 @@ Mở thư mục **[`audit-reports/agy_20261229_152226/all-bugs/`](./audit-report
 - `data/pages/<locale>/` — Toàn bộ `677` routes × `8` locales = `5.416` file HTML gốc.
 - `data/chunks/` — `30` file JS chunks tĩnh từ `/_next/static/chunks/`.
 - `data/routes.json`, `data/download_manifest.json`, `data/hardcoded/` — Danh sách routes, manifest HTTP và chuỗi JS hardcode.
-- `audit-reports/agy_20261229_152226/` — Báo cáo kiểm thử chi tiết theo từng giai đoạn và thư mục `all-bugs/`.
+- `audit-reports/agy_20261229_152226/` — Báo cáo kiểm thử đợt 1 (8 ngôn ngữ, 677 routes) và thư mục `all-bugs/`.
+- `audit-reports/agy_20261230_222000/` — Báo cáo kiểm thử bổ sung (8 ngôn ngữ mới + 59 bài mới) để review/validate độc lập trước khi gộp.
+- `audit-reports/all-bugs/` — Thư mục tổng hợp sau khi gộp tất cả các đợt bằng `scripts/agy/merge_all_bugs.py`.
 - `scripts/` — Bộ script cào dữ liệu (`scripts/crawl/`) và hậu xử lý AGY Audit (`scripts/agy/`). Xem hướng dẫn chạy lại toàn bộ quy trình tại **[`scripts/README.md`](./scripts/README.md)**.

@@ -93,11 +93,13 @@ Sau khi có `scripts/agy/wave_results.json`, chạy lần lượt để sinh bá
 
 | Script | Tác dụng |
 |---|---|
-| `sync_status.py` | Kiểm tra nhanh trang nào đã tải HTML (`data/pages/`), bài nào đã review (`wave_results.json`), bài nào mới/chưa review. |
-| `make_batches.py --only-new` | Chia batch riêng các bài viết mới chưa có trong `wave_results.json` (bỏ `--only-new` để chia toàn bộ). |
+| `sync_status.py` | Kiểm tra nhanh trang nào đã tải HTML (`data/pages/`), bài nào đã review (`review_state.json`), phần nào mới/chưa review. |
+| `make_batches.py --only-new` | Chia batch riêng các bài/ngôn ngữ mới chưa có trong `review_state.json` (bỏ `--only-new` để chia toàn bộ). |
+| `mark_reviewed.py` | Cập nhật `review_state.json` sau khi review xong (`--from-batches`, `--i18n-locales`, `--func-page`). |
 | `render_articles.py` | Render `articles/<slug>.md`, `articles_semantic_index.md` và cập nhật `INDEX.md`. |
 | `dedup_recommendations.py` | Tách lỗi thẻ đề xuất cuối trang ra khỏi từng bài và gộp trùng theo `(locale, vi_text, target_text)`. |
-| `export_consolidated_json.py` | Xuất trực tiếp bộ `all-bugs/*.json` theo chuẩn thống nhất (`summary.total_issues`, `1` item = `1` `locale` đơn, 8 trường lõi). |
-| `validate_all_bugs.py` | Kiểm tra schema & chất lượng `suggestion` trên `all-bugs/*.json` (`0` rỗng, `0` NO-OP, `0` cắt `...`, `0` multi-locale). |
+| `export_consolidated_json.py` | Xuất bộ `all-bugs/*.json` cho lần chạy hiện tại (`audit-reports/agy_<run_id>/all-bugs/`) theo chuẩn thống nhất (`summary.total_issues`, `1` item = `1` `locale` đơn, 8 trường lõi). |
+| `merge_all_bugs.py` | Gộp toàn bộ các đợt `audit-reports/agy_*/all-bugs/` thành bản tổng hợp duy nhất tại `audit-reports/all-bugs/` (hỗ trợ `--dry-run`). |
+| `validate_all_bugs.py` | Kiểm tra schema & chất lượng `suggestion` trên `all-bugs/*.json` (hỗ trợ `--dir <path>`, mặc định kiểm tra `OUT_DIR/all-bugs`). |
 
 > **Lưu ý khi xuất `hardcoded_js_issues.json`:** luôn decode `\xNN`/`\uNNNN` để lọc bỏ cấu hình `viLabel`, nhãn chọn ngôn ngữ song ngữ (`English (Tiếng Anh)`...), bảng từ điển nội bộ `{vi, en, ...}` và chuỗi so sánh logic (`===`) trước khi bàn giao cho Dev.

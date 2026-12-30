@@ -1,122 +1,202 @@
 {
   "i18n": {
     "reviewed_locales": [
+      "ar",
+      "cs",
+      "de",
       "en",
+      "es",
+      "fr",
+      "id",
+      "it",
       "ja",
       "ko",
-      "zh",
-      "fr",
-      "de",
-      "es"
+      "lo",
+      "pl",
+      "ru",
+      "th",
+      "zh"
     ],
     "last_reviewed": "2026-12-30"
   },
   "functional": {
     "chat": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "cong-dong": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "cong-dong__khoanh-khac": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "dong-chay-thoi-gian": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "hoc-tieng-viet": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "home": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "ke-chuyen": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "tet-viet-2027": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     },
     "van-hoa": {
       "reviewed_locales": [
+        "ar",
+        "cs",
+        "de",
         "en",
+        "es",
+        "fr",
+        "id",
+        "it",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
       ],
       "last_reviewed": "2026-12-30"
     }

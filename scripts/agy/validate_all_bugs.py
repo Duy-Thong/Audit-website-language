@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate all translation-issue JSON files in all-bugs/ against the unified schema."""
 
+import argparse
 import json
 import re
 import sys
@@ -51,13 +52,21 @@ def validate_file(path: Path) -> bool:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Validate all-bugs/*.json against unified schema.")
+    parser.add_argument("--dir", type=Path, default=BUGS_DIR, help="Path to all-bugs directory to validate")
+    args = parser.parse_args()
+
     targets = [
         "i18n_issues.json",
         "functional_issues.json",
         "articles_semantic_issues.json",
         "recommendation_cards_issues.json",
     ]
-    all_ok = all(validate_file(BUGS_DIR / fn) for fn in targets if (BUGS_DIR / fn).exists())
+    found = [args.dir / fn for fn in targets if (args.dir / fn).exists()]
+    if not found:
+        print(f"No target JSON files found in {args.dir}")
+        sys.exit(1)
+    all_ok = all(validate_file(p) for p in found)
     sys.exit(0 if all_ok else 1)
 
 

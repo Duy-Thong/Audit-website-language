@@ -1,0 +1,6822 @@
+{
+  "summary": {
+    "total_unique_strings": 480,
+    "by_priority": {
+      "HIGH_VISIBLE_ON_EN": 50,
+      "MEDIUM_MATCHED_VI": 23,
+      "LOW_SHARED_OR_DATA": 407
+    }
+  },
+  "unique_strings": [
+    {
+      "text": "Huế",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/dong-chay-thoi-gian"
+      ],
+      "still_visible_on_en": [
+        "/dong-chay-thoi-gian"
+      ],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Tháp Đôi",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/dong-chay-thoi-gian"
+      ],
+      "still_visible_on_en": [
+        "/dong-chay-thoi-gian"
+      ],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Những dấu chân khám phá được người dùng chia sẻ",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac",
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js",
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Đại Nội Huế",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/dong-chay-thoi-gian"
+      ],
+      "still_visible_on_en": [
+        "/dong-chay-thoi-gian"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "địa điểm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js",
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Bảng xếp hạng Deep Culture",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Chùa Thiên Mụ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/dong-chay-thoi-gian"
+      ],
+      "still_visible_on_en": [
+        "/dong-chay-thoi-gian"
+      ],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Chụp cùng bạn bè hoặc hiện vật",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Chụp ảnh checkin",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Các bước thực hiện Checkin",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Các khoảnh khắc nổi bật",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Cầu Long Biên",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [
+        "/dong-chay-thoi-gian"
+      ],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Cập nhật bảng xếp hạng mới nhất từ các thành viên trên Deep Culture",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Du xuân chợ Bến Thành: Thướt tha tà áo dài truyền thống",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Dọn nhà đón Tết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "GAME TẾT",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Gieo quẻ 2027",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Giữ hồn Tết Việt: Quây quần gói bánh chưng bên bếp lửa hồng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Hân hoan bánh chưng xanh: Lời chúc năm mới ấm no, sung túc",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Hạng cá nhân của bạn:",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Học tiếng Việt cùng Tiếng Việt TV",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong",
+        "/hoc-tieng-viet"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong",
+        "/hoc-tieng-viet"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Hỗ trợ: JPG, PNG (tối đa 10MB)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Khoảnh khắc đoàn viên: Sum họp gia đình ấm áp ngày Tết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Khoảnh khắc ấm cúng khi ông bà, cha mẹ cùng con cháu chung tay gói bánh chưng xanh, gìn giữ nét đẹp văn hóa",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Lan tỏa văn hóa đến cộng đồng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Mẹo nhỏ: Hãy đảm bảo ảnh rõ nét, có bạn và địa điểm để checkin được xác nhận nhanh chóng nhé!",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "NGƯỜI CHECKIN NHIỀU NHẤT",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Nhận điểm di sản",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Nhộn nhịp phố Tết: Người dân tấp nập sắm hoa, sắm Tết.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Những cái ôm siết chặt, nụ cười rạng rỡ của người thân khi gặp lại nhau sau những tháng ngày xa cách",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Nấu bánh chưng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Rộn ràng hội xuân: Văn nghệ truyền thống đón Tết Nguyên Đán",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Rộn ràng múa lân: Tiếng cười rộn rã rước lộc đầu xuân",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "THIỆP TẾT",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Tìm và chọn địa điểm bạn muốn check-in",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Tìm địa điểm cần checkin",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Tải ảnh checkin của bạn",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Tất cả khoảnh khắc",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong/khoanh-khac"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong/khoanh-khac"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "TẾT NGUYÊN ĐÁN",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "TỈNH CHECKIN NHIỀU NHẤT",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong",
+        "/hoc-tieng-viet"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong",
+        "/hoc-tieng-viet"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Xem trước ảnh",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Xác định địa điểm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "hạng",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "ĐỊA ĐIỂM CHECKIN NHIỀU NHẤT",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "điểm di sản",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Ảnh check-in",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Ảnh check-in sẽ hiển thị ở đây",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [
+        "/cong-dong"
+      ],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Ấm áp Tết sum vầy: Cả gia đình quây quần gói bánh chưng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Ẩm thực Tết Việt",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "still_visible_on_en": [
+        "/",
+        "/tet-viet-2027"
+      ],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "HIGH_VISIBLE_ON_EN"
+    },
+    {
+      "text": "Hà Nội",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Hải Phòng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Đà Nẵng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Hà Tĩnh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Quảng Ngãi",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Điện Biên",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Đắk Lắk",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Đồng Nai",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Đồng Tháp",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Bắc Ninh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Cao Bằng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Trái tim văn hoá nghìn năm, hội tụ di sản vật thể và phi vật thể đặc sắc.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Chùa Một Cột",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [
+        "/dong-chay-thoi-gian"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Hòa mình vào không khí Tết cổ truyền ấm cúng bên mái nhà xưa, cùng những chú mèo đáng yêu chuẩn bị đón xuân và khám phá nét đẹp ngày Tết Việt.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Hồ sơ văn hoá",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [
+        "/"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Khám phá Tết cổ truyền và sắc màu 54 dân tộc Việt Nam qua các trò chơi tương tác, chơi trực tiếp ngay trên Deep Culture.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Khám phá trang phục truyền thống và văn hóa đặc sắc của 54 dân tộc Việt Nam, làm nhiệm vụ tương tác và sưu tầm ảnh thật tại các điểm đến di sản.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Sắc Việt · Hành trình 54 dân tộc",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Trò chơi văn hóa Việt",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Trải nghiệm tương tác",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Trở về mái nhà thân thương của bà những ngày giáp Tết, tận hưởng không khí sum họp ấm áp bên nồi bánh chưng và những ký ức xuân bình dị.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Tết Nhà Bà",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Tết Nhà Mèo",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [
+        "/cong-dong"
+      ],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "MEDIUM_MATCHED_VI"
+    },
+    {
+      "text": "Hồ Chí Minh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cần Thơ",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hưng Yên",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Lâm Đồng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nghệ An",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phú Thọ",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quảng Ninh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sơn La",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__9603-9fde7987af809835.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Dinh Độc Lập",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Lạng Sơn",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quảng Trị",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "TP. Hồ Chí Minh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js",
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Văn Miếu Quốc Tử Giám",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vĩnh Long",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "(gồm Côn Đảo)",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "(gồm Phú Quốc)",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "(gồm QĐ. Hoàng Sa)",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "(gồm QĐ. Trường Sa)",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Biểu tượng Thủ đô Hà Nội",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Biểu tượng giao thương đa văn hóa Việt - Nhật - Hoa tại thương cảng Hội An suốt hơn 400 năm lịch sử.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bà Rịa - Vũng Tàu",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bê tông cốt thép, rèm hoa đá cách điệu đốt trúc",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bình Dương",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bình Phước",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bình Thuận",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bình Định",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bạc Liêu",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bảo tồn nguyên vẹn, di sản UNESCO",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bắc Giang",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bắc Kạn",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bến Tre",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chiều dài 18m bắc qua lạch nước Hoài Giang",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chiều dài mặt chính ~58m, lầu Ngũ Phụng hai tầng",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chùa Cầu",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chưa có khoảnh khắc nào phù hợp với bộ lọc hiện tại.",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac",
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js",
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Côn Đảo",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cố đô Hoa Lư và quần thể danh thắng Tràng An đậm dấu ấn lịch sử ngàn năm.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Di tích quốc gia đặc biệt",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Diện tích xây dựng 4.500 m², cao 26m",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gia Lai (Quy Nhơn)",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gạch nung Chăm Pa, đá sa thạch",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gồm tám mái hai tầng, vuông vắn kiểu chồng diêm",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gỗ lim, trụ đá, mái ngói âm dương",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gỗ sơn son thếp vàng, gạch Bát Tràng",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hải Dương",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hậu Giang",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khuê Văn Các",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không gian cồng chiêng Tây Nguyên hòa quyện cùng tháp cổ Chăm Pa ven biển.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không thể tải danh sách khoảnh khắc. Vui lòng thử lại.",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac",
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js",
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kiến trúc Hiện đại Việt Nam, 1962-1966",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Miền đất biên viễn hữu tình gồm đảo ngọc Phú Quốc, đậm bản sắc văn hóa sông nước và hải đảo.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Miền đất địa linh nhân kiệt với dân ca ví, giặm và nhiều di tích lịch sử cách mạng.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nam Định",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ngọ Môn",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ninh Thuận",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phú Quốc",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quảng Bình",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quảng Nam",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quần đảo Hoàng Sa",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quần đảo Trường Sa",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "QĐ Hoàng Sa",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "QĐ Trường Sa",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sóc Trăng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "TP Hồ Chí Minh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thiết kế bởi kiến trúc sư Ngô Viết Thụ, kết hợp hài hòa giữa triết lý phương Đông cổ điển và ngôn ngữ kiến trúc hiện đại.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thuộc TP. Hồ Chí Minh",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thuộc TP. Đà Nẵng",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thuộc tỉnh An Giang",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thuộc tỉnh Khánh Hòa (Nha Trang)",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thành phố Huế",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thành phố Hà Nội",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thành phố Hồ Chí Minh",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thành phố di sản miền Trung gồm cả quần đảo Hoàng Sa, kết nối Ngũ Hành Sơn và văn hóa biển đảo.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tháp Bắc cao khoảng 20m, Tháp Nam cao khoảng 18m",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tiền Giang",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Triều Nguyễn, năm 1805",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Triều Nguyễn, năm 1833",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tốc độ phát",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js",
+        "_next__static__chunks__4178-e1c4ef5aeea0b745.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Văn Miếu - Quốc Tử Giám",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Văn hóa Chăm Pa, Thế kỷ XII-XIII",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vĩnh Phúc",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vừa hoàn tất trùng tu tổng thể năm 2024",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xóa bộ lọc",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac",
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js",
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xứ trầm hương Nha Trang - Khánh Hòa cùng quần đảo Trường Sa, hội tụ Tháp Bà Ponagar và văn hóa biển đảo.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đà Nẵng (Phố cổ Hội An)",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đá thanh, gạch vồ, gỗ lim và ngói lưu ly",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đô thị phương Nam năng động gồm cả đặc khu Côn Đảo, giao thoa kiến trúc lịch sử và hiện đại.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Được bảo tồn và trùng tu một phần",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đất Tổ cội nguồn dân tộc với tín ngưỡng thờ cúng Hùng Vương và hát Xoan cổ.",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đầu thế kỷ XVII",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian",
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js",
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đắk Nông",
+      "route_hints": [
+        "(shared/vendor)",
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js",
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "\" đang phát triển.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "(mở trong thẻ mới)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "- Dòng chảy thời gian | Deep Culture",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "- xưa và nay",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": ". Nhấn để đổi địa phương.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "467+ công trình kiến trúc & lịch sử",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Biên tập viên Deep Culture",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Biểu tượng nghìn năm văn hiến",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bưu điện Trung tâm Sài Gòn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản Che Căn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản Cát Cát",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản Lao Chải",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản Lao Chải 1",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản Lồng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bản thu âm thuyết minh về {name}.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bảo tàng Chứng tích Chiến tranh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bỏ lưu",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Bức tranh đa sắc 54 dân tộc anh em",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Caption của bạn (tuỳ chọn)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Check-in thành công! Bài viết đang chờ kiểm duyệt.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chi tiết khoảnh khắc",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chia sẻ bài viết",
+      "route_hints": [
+        "/[locale]/ke-chuyen/bai-viet/[slug]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__ke-chuyen__bai-viet__[slug]__page-eaf3e810eec8c2f0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chia sẻ liên kết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chiều dài hơn 2.290m bắc qua sông Hồng",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chùa Bái Đính",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chùa Hương",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chùa Trấn Quốc",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chơi ngay",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chơi trực tiếp",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chưa có bình luận nào.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chưa có dữ liệu xếp hạng.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chưa có hình ảnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chưa có mô tả chi tiết.",
+      "route_hints": [
+        "/[locale]/chat"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__chat__page-5a3c572a978de7a3.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chỉ hỗ trợ file ảnh JPG hoặc PNG.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chỉ đường tới",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chọn chủ đề văn hoá",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chọn tỉnh hoặc thành phố",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chọn địa điểm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chọn ảnh từ thiết bị",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chọn...",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chợ Bến Thành",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chụp ảnh cùng địa điểm",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Chủ đề văn hoá",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cuối thế kỷ XIX (1877-1880)",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Các loại hình nghệ thuật trình diễn cổ truyền và di sản phi vật thể được UNESCO vinh danh.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cây cầu thép đầu tiên bắc qua sông Hồng, chứng nhân lịch sử hào hùng của Thủ đô Hà Nội qua ba thế kỷ.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Công trình kiến trúc Roman kết hợp Gothic tiêu biểu giữa trung tâm Sài Gòn với mặt đứng gạch đỏ Marseille không tô trát.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cầu Long Biên - Hà Nội",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cầu Rồng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cầu Vàng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cố đô Huế",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cổng chính phía Nam của Hoàng thành Huế, nơi diễn ra những nghi lễ trọng đại nhất của vương triều Nguyễn và chứng nhân lịch sử năm 1945.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cổng chính phía Nam của Hoàng thành Huế, nơi diễn ra những nghi lễ trọng đại nhất của vương triều Nguyễn.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cụm hai ngọn tháp Chăm Pa cổ kính mang dấu ấn giao thoa kiến trúc Chăm - Khmer tại Quy Nhơn.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Cụm tháp Hưng Thạnh nằm giữa lòng Quy Nhơn, nổi bật với cấu trúc hai ngọn tháp song hành cùng phù điêu đá sa thạch tinh xảo của vương quốc Chăm Pa.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Di sản lịch sử đang khai thác và bảo tồn",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Dinh I Bảo Đại",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Diện mạo hiện nay",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Diện mạo sau trùng tu",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Diện tích khuôn viên",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Dài 93m, rộng 35m, hai tháp chuông cao 57,6m",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Email này đã có tài khoản DeepCulture. Vui lòng đăng nhập tài khoản đó để liên kết Google trong mục Thông tin tài khoản.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Giải trí",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gác Khuê Văn tựa ngôi sao Khuê tỏa sáng đạo học trong quần thể Văn Miếu - Quốc Tử Giám.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gác Khuê Văn tựa ngôi sao Khuê tỏa sáng đạo học, kết tinh tư tưởng trọng hiền tài trong quần thể Văn Miếu - Quốc Tử Giám.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gạch nung, gỗ lim, đá xanh chạm khắc",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gạch trần Marseille, đá xanh Biên Hòa, kính màu",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gốm sứ, lụa tơ tằm, tranh dân gian, đúc đồng và những bàn tay nghệ nhân giữ lửa di sản.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Gửi",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hiển Lâm Sơn Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hoàng thành Thăng Long",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hình ảnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4178-e1c4ef5aeea0b745.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hình ảnh văn hoá",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hương vị di sản & mỹ vị ba miền",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hệ thống đền đài, lăng tẩm, thành lũy và kiến trúc cổ mang đậm dấu ấn các triều đại Việt Nam.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hồ Gươm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hồ Gươm - Đền Ngọc Sơn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hồ Hoàn Kiếm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Hội An xưa",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kho tàng hiện vật & ký ức lịch sử",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khoảnh khắc của bạn đã được ghi nhận và đang chờ kiểm duyệt để hiển thị trên không gian cộng đồng Deep Culture.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá Tiếng Việt TV",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá chủ đề văn hóa -",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá thêm về",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá trang phục & văn hóa 54 dân tộc Việt Nam",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá {name} thuộc chủ đề {categories} tại {province}.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khám phá {name} tại {province}.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Khánh thành năm 1902",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không có lựa chọn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không có ảnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không gian bảo tồn hiện nay",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không gian hội hè & nghi lễ truyền thống",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không nhận được mã xác thực từ Google",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không thể gửi bình luận. Vui lòng thử lại.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không thể gửi check-in lúc này. Vui lòng thử lại.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không thể tải hình ảnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4178-e1c4ef5aeea0b745.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không thể tải tư liệu dòng chảy thời gian của di sản này.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không tìm thấy địa điểm phù hợp.",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Không tìm thấy địa điểm trong \"",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kéo ngang để xoay và quan sát toàn cảnh không gian.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kéo thả ảnh vào đây",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ký ức Việt",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kết cấu thép dầm công-xôn, trụ đá xây",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Kết hợp công nghệ số hóa, tái hiện dòng chảy thời gian và kể chuyện đa phương tiện cho thế hệ mới.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Linh Sơn Cổ Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Linh Sơn Phước Trung Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Linh Sơn Thủy Từ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Linh Sơn Tiên Thạch Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Long Châu Phước Trung Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Lăng Ông Bà Chiểu",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Lưu giữ bảo vật quốc gia, cổ vật khảo cổ và câu chuyện dựng nước, giữ nước hào hùng.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Lượt checkin",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Mật khẩu mới cần tối thiểu 6 ký tự.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Mật khẩu tài khoản không đúng. Vui lòng kiểm tra lại.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Mới nhất",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Mở toàn màn hình ảnh 360°",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nam Thiên Nhất Trụ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nghệ thuật chế biến bánh chưng, cốm làng Vòng, ẩm thực cung đình và phong vị từng miền đất.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nguồn địa điểm:",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1593-b2c3cc44a7dcd4b7.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ngôn ngữ, thổ cẩm, nhạc cụ và tri thức bản địa giàu bản sắc từ vùng cao đến hải đảo.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Người dùng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Người dùng ẩn danh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nhà thờ Lớn Hà Nội",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nhà thờ Đức Bà Sài Gòn",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nhập caption cho ảnh checkin của bạn",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Những mùa lễ hội dân gian, rước kiệu và sinh hoạt tín ngưỡng đặc sắc trải dài ba miền.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Niên đại xây dựng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nên xoay ngang trên điện thoại để có trải nghiệm tốt nhất",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Nếp sống, phong tục & trang phục Việt",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phiên xác thực đã hết hạn. Hãy thử lại.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phiên đăng nhập Google không hợp lệ hoặc đã hết hạn. Vui lòng thử lại.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phong Nha - Kẻ Bàng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Pháp Bảo Tự - Theravāda",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phân trang khoảnh khắc",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phố cổ Hội An",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phổ biến",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Phủ Giầy",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Podcast về {name}",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quan Âm Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quay lại xem ảnh đối chiếu của",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quy Nhơn",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quần thể Di tích Cố đô Huế",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Quần thể rộng hơn 54.000 m²",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "So sánh xưa và nay của",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sum vầy",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sì Thâu Chải",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sắp xếp bài viết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sắp xếp theo",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Sắp xếp:",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thanh đối chiếu ảnh xưa và nay của",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thay đổi ảnh",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thiệp Tết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4786-6ba92e54b661b213.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thành phố",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thánh địa Mỹ Sơn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Thừa Thiên Huế",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tinh hoa thủ công mỹ nghệ ngàn đời",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tiếng Việt TV (mở trong thẻ mới)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Toàn cảnh {name} 360°",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trang phục",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trang trước",
+      "route_hints": [
+        "/[locale]/cong-dong/khoanh-khac"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__khoanh-khac__page-e64da2af4fc602a7.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Triều Lý, năm 1070",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Triều đại / Giai đoạn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trình phát thuyết minh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4178-e1c4ef5aeea0b745.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trình phát thuyết minh cho",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trúc Lâm Hàng Tếch",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trúc Lâm Hưng Quốc",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trường Sa",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Trường đại học đầu tiên của Việt Nam, lưu giữ 82 bia Tiến sĩ - Di sản tư liệu thế giới UNESCO.",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tuồng, chèo, ca trù, nhã nhạc & mỹ thuật",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tái hiện di sản 3D & tư liệu tương tác",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tây An Cổ Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tên tỉnh thành",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tên địa điểm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tìm địa điểm cần check-in",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tìm địa điểm cần check-in (tuỳ chọn)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tình trạng di sản",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tính năng tìm kiếm \"",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tư liệu kiến trúc thập niên 1960",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tư liệu xưa (Thế kỷ XIX-XX)",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tải lại",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tải ứng dụng",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tệp ảnh không hợp lệ.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tỉnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tỉnh / Thành phố",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Tịnh Xá Ngọc Hòa",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Video dòng chảy thời gian -",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Viết bình luận...",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vui lòng chọn di sản ở bộ lọc bên trái trước khi",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vui lòng chọn ảnh để check-in.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vui lòng nhập mật khẩu tài khoản hiện tại trước khi liên kết Google.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Văn Miếu",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Văn Miếu cuối thế kỷ XIX",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Vịnh Hạ Long",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xem chi tiết bài viết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xem khoảnh khắc",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xem trước ảnh check-in",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xem video chuyển cảnh xưa - nay của",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xem ảnh check-in của",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xóa địa điểm đã chọn",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xưa & Nay",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Xếp",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "bảo tàng & không gian trưng bày",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "công trình kiến trúc & lịch sử",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "cấp quốc gia",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "cấp tỉnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "di tích cấp quốc gia",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "di tích cấp tỉnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "di tích quốc gia đặc biệt",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "di tích được bảo tồn và đang hoạt động đào tạo",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tín ngưỡng ổn định, di tích lịch sử - văn hóa tâm linh đặc sắc của nghệ an",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tín ngưỡng ổn định, di tích lịch sử cấp quốc gia, cội nguồn dòng họ hồ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tôn giáo phục hồi ổn định; đang từng bước trùng tu, hoàn thiện kiến thiết",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tôn giáo phục hồi, thuộc danh mục đề nghị khôi phục di tích của tỉnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tôn giáo ổn định, danh lam thắng cảnh tâm linh nắm giữ 4 kỷ lục việt nam",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tôn giáo ổn định, di tích phật giáo cổ kính thanh tịnh huyện nam đàn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động tôn giáo ổn định, tự viện bắc tông liền kề di tích đình đồng nổ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động ổn định, không gian trong lành và thu hút đông đảo du khách tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hoạt động ổn định, mở cửa hàng ngày phục vụ tham quan và nghiên cứu khoa học",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "hồ sơ văn hóa dân tộc",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "không gian đời sống văn hóa",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "loại hình khác:",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "loại hình nghệ thuật di sản",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "là trụ sở giáo hội phật giáo tỉnh, không gian kiến trúc được bảo tồn trang nghiêm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "làng nghề thủ công mỹ nghệ",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "lượt thích",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "lễ hội & nghi lễ truyền thống",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "mở cửa đón khách tham quan, di tích lịch sử quốc gia, địa chỉ đỏ cách mạng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "mở cửa đón khách tham quan, di tích quốc gia đặc biệt lưu giữ tư liệu danh nhân",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "ngừng hoạt động",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "nét ẩm thực di sản ba miền",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "phút đọc",
+      "route_hints": [
+        "/[locale]/ke-chuyen/bai-viet/[slug]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__ke-chuyen__bai-viet__[slug]__page-eaf3e810eec8c2f0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "quốc gia đặc biệt",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "tư liệu & địa điểm văn hóa số",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "tạm đóng cửa",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "useAuth phải được sử dụng bên trong AuthProvider",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__6410-fdec37dec548c0bc.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "x. Nhấn để đổi tốc độ.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Áo dài, phong tục tập quán, kiến trúc nhà ở và nét sinh hoạt cộng đồng đặc trưng từng vùng.",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ô Quy Hồ Tự",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ông Núi Pagoda (Linh Phong Thiền Tự)",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ông Pagoda (Hồng Long Tự)",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang chơi trò chơi",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang cập nhật",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__4215-34b6158bd85b13f9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang lưu check-in...",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tìm kiếm...",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tải bình luận...",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tải podcast...",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__2408-79adc374b480682a.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tải trò chơi...",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tải ảnh lên...",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang tải ảnh đối chiếu \"",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang xử lý...",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đang được trùng tu bảo tồn nguyên bản",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Điểm số sao",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đã bỏ lưu \"",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đã lưu tư liệu đối chiếu \"",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đình Chùa Lương Trung",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đón xuân rộn ràng cùng gia đình mèo Việt",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đăng nhập để bình luận",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đăng nhập để thích",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đặt lại",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đền Bà Đế",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đền Cả - Dinh Đô Quan Hoàng Mười",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đền Ngọc Sơn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Địa phương hiện tại:",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__1704-22a871d8544ef78e.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Địa điểm",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Địa đạo Củ Chi",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Đối chiếu toàn màn hình -",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Độ tin cậy AI:",
+      "route_hints": [
+        "/[locale]/dong-chay-thoi-gian"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__dong-chay-thoi-gian__page-064475d3e5de515d.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động kinh doanh, phục vụ mua sắm và tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động lưu trữ, nghiên cứu và tổ chức trưng bày",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động tôn giáo, cử hành thánh lễ và sinh hoạt giáo xứ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động tôn giáo, cử hành thánh lễ và đón khách tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động tôn giáo, phục vụ tín đồ và khách tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động tôn giáo, đón khách chiêm bái và tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động, mở cửa phục vụ tham quan và nghiên cứu",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang hoạt động, đón khách tham quan và bảo tồn kiến trúc",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang khai thác du lịch",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang khai thác du lịch, vận hành tàu đà lạt - trại mát",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang khai thác du lịch, đón khách tham quan và vui chơi",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang mở cửa tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang nghiên cứu khoa học; bảo tàng đã khánh thành sau nâng cấp",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang sinh hoạt tôn giáo, cử hành thánh lễ và đón khách tham quan",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang sản xuất hoa và phục vụ khách du lịch canh nông",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang tu bổ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đang được khai thác phục vụ du lịch",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "điểm tham quan, kinh doanh đặc sản",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã trải qua nhiều lần tu bổ, giữ được khung văn hóa cốt lõi và kiến trúc chuẩn mực",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được phục dựng, tôn tạo và giữ gìn khang trang",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được trùng tu quy mô lớn, khang trang, bề thế trên nền di sản cũ",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được trùng tu, mở rộng và được bảo tồn bề thế, lưu giữ nguyên vẹn đến hiện nay",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được tu bổ tôn tạo khang trang",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được tu bổ tôn tạo năm 2023",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được tu bổ và đang hoạt động",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "đã được tu bổ, tôn tạo khang trang",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được bảo tồn khang trang, sạch đẹp và giữ nguyên dáng vẻ kiến trúc cổ thời nguyễn",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được bảo tồn nguyên vẹn, vẫn duy trì dáng vẻ cổ kính và thanh tịnh",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được khánh thành từ năm 2020, mở cửa phục vụ tham quan và hành hương",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được lưu giữ tốt, bảo tồn nguyên vẹn cấu trúc và hệ thống hiện vật quý",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được quy hoạch, phục dựng khang trang; duy trì lễ bái, sinh hoạt tâm linh thường nhật",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được trùng tu, tôn tạo năm 2009-2010",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "được tu bổ, tôn tạo và mở rộng quy mô lớn, khánh thành ngày 21/12/2018",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ảnh check-in cộng đồng",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ảnh check-in di sản",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ảnh sau",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ảnh tư liệu lịch sử",
+      "route_hints": [
+        "/[locale]"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__page-04ba7700f5bb24e9.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "Ảnh tối đa 10MB.",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__5438-c92d37f69fc046d4.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "おばあちゃんの家のテト（Tết Nhà Bà）",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "外婆家的春节（Tết Nhà Bà）",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "庙寺（Mõ寺）",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "猫の家のテト（Tết Nhà Mèo）",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "猫咪之家过春节（Tết Nhà Mèo）",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "고양이네 설날 (Tết Nhà Mèo)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "석굴사 (Thạch Động Tự)",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "탑사(Thập Tháp, 십탑사)",
+      "route_hints": [
+        "(shared/vendor)"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__8547-570c96ec1f98f3a9.js"
+      ],
+      "is_app_chunk": false,
+      "priority": "LOW_SHARED_OR_DATA"
+    },
+    {
+      "text": "할머니 댁의 설날 (Tết Nhà Bà)",
+      "route_hints": [
+        "/[locale]/cong-dong"
+      ],
+      "matched_pages_vi": [],
+      "still_visible_on_en": [],
+      "chunks": [
+        "_next__static__chunks__app__[locale]__cong-dong__page-7451d715dc2da7c0.js"
+      ],
+      "is_app_chunk": true,
+      "priority": "LOW_SHARED_OR_DATA"
+    }
+  ]
+}
