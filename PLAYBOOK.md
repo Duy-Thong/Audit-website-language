@@ -147,6 +147,8 @@ Sau khi xử lý xong các điểm sai/thiếu từ bước phản biện, gom t
 5. `articles_semantic_issues.json`: lỗi ngữ nghĩa nội dung chính của từng bài (đã tách thẻ đề xuất và loại FP).
 6. `recommendation_cards_issues.json`: lỗi thẻ đề xuất cuối trang **đã gộp trùng** theo `(locale, vi_text, target_text)` và **chuẩn hóa 100% `suggestion` thành text thay thế trực tiếp**, tách riêng `structural_mismatches`.
 7. `README.md`: bảng tổng hợp số liệu mới nhất để Dev nắm bức tranh toàn cảnh ngay khi mở thư mục.
+
+> **Quy chuẩn JSON thống nhất (lấy `articles_semantic_issues.json` làm chuẩn):** Mọi file lỗi dịch (`i18n_issues.json`, `functional_issues.json`, `articles_semantic_issues.json`, `recommendation_cards_issues.json`) đều dùng `summary.total_issues`, `1` item = `1` `locale` (string đơn, không dùng mảng `locales`), và đủ 8 trường lõi: `locale`, `field`, `vi_text`, `target_text`, `severity`, `error_type`, `reason`, `suggestion` (chỉ chứa text thay thế trực tiếp).
 ---
 
 ## Giai đoạn 6: Bảo Trì Khi Có Thay Đổi (Thêm Bài Viết / Thêm Ngôn Ngữ Mới)

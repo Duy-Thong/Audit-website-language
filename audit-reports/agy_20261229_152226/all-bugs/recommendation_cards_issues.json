@@ -1,12 +1,13 @@
 {
   "summary": {
-    "unique_issues": 2100,
+    "total_issues": 2103,
+    "unique_issues": 2103,
     "structural_mismatches_separated": 34,
     "excluded_en_es_diacritic_only": 142,
     "by_severity": {
       "HIGH": 246,
       "MEDIUM": 1713,
-      "LOW": 141
+      "LOW": 144
     }
   },
   "issues": [
@@ -27592,13 +27593,52 @@
       "repeat_count": 1
     },
     {
-      "locale": "en, ja, ko, zh",
+      "locale": "en",
       "severity": "LOW",
       "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_related_articles",
       "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
-      "suggestion": "en: From the Communal House Roof... | ja: 北部農村の亭の屋根から... | ko: 북부 시골 마을 정자 지붕에서... | zh: 从北部乡村亭檐到邻里深情...",
+      "suggestion": "From the Communal House Roof to Village Affection in the Northern Countryside / Concept of 'Settling Down and Thriving' / Eating by the Season...",
+      "routes": [
+        "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "ja",
+      "severity": "LOW",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "error_type": "untranslated_related_articles",
+      "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
+      "suggestion": "北部農村の亭の屋根から村の情愛へ / 「安居楽業」の観念 / 旬のものを食べる習慣...",
+      "routes": [
+        "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "ko",
+      "severity": "LOW",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "error_type": "untranslated_related_articles",
+      "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
+      "suggestion": "북부 시골 마을 정자 지붕에서 이웃의 정까지 / '안거락업(安居樂業)'의 관념 / 제철 음식을 먹는 습관...",
+      "routes": [
+        "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "zh",
+      "severity": "LOW",
+      "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+      "error_type": "untranslated_related_articles",
+      "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
+      "suggestion": "从北部乡村亭檐到邻里深情 / “安居乐业”的观念 / 顺应时节的饮食习惯...",
       "routes": [
         "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs"
       ],
