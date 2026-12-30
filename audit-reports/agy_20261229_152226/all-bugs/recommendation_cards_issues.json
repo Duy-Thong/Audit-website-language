@@ -1,11 +1,11 @@
 {
   "summary": {
-    "unique_issues": 2258,
-    "structural_mismatches_separated": 22,
+    "unique_issues": 2249,
+    "structural_mismatches_separated": 31,
     "by_severity": {
-      "HIGH": 343,
-      "MEDIUM": 1769,
-      "LOW": 146
+      "HIGH": 342,
+      "MEDIUM": 1762,
+      "LOW": 145
     }
   },
   "issues": [
@@ -1394,7 +1394,7 @@
       "target_text": "香寺",
       "error_type": "wrong_proper_name",
       "reason": "Dịch nhầm 'Chùa Hang' thành '香寺' (Chùa Hương).",
-      "suggestion": "Đổi thành '洞寺' hoặc '岩寺'.",
+      "suggestion": "hang寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-am-dien-quang-tu",
         "/van-hoa/ha-tinh/chua-kim-lien",
@@ -3455,19 +3455,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam)",
-      "target_text": "46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối)",
-      "error_type": "array_mismatch",
-      "reason": "Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử.",
-      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en.",
-      "routes": [
-        "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Bản Hon",
       "target_text": "Hon Village",
       "error_type": "glossary_mismatch",
@@ -4655,7 +4642,7 @@
       "target_text": "Pagoda Thanh Lương",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='Pagoda Thanh Lương' | Chuẩn H1='Pagoda Thanh Luong'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Pagoda Thanh Lương",
       "routes": [
         "/van-hoa/dak-lak/chua-bao-lam",
         "/van-hoa/dak-lak/chua-hoa-son",
@@ -4681,7 +4668,7 @@
       "target_text": "ハン寺（洞窟寺院）",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='ハン寺（洞窟寺院）' | Chuẩn H1='ハン寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ハン寺",
       "routes": [
         "/van-hoa/an-giang/chua-ong-bac-bac-de-mieu",
         "/van-hoa/an-giang/den-phat-ngoc",
@@ -4705,7 +4692,7 @@
       "target_text": "항 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='항 사찰' | Chuẩn H1='축항 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "쭈아 항",
       "routes": [
         "/van-hoa/an-giang/chua-ong-bac-bac-de-mieu",
         "/van-hoa/an-giang/den-phat-ngoc",
@@ -4821,7 +4808,7 @@
       "target_text": "洞寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='洞寺' | Chuẩn H1='杭寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "hang寺",
       "routes": [
         "/van-hoa/an-giang/chua-ong-bac-bac-de-mieu",
         "/van-hoa/an-giang/den-phat-ngoc",
@@ -4889,7 +4876,7 @@
       "target_text": "Ấp Bắc胜利遗址区",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Ấp, Bắc胜利遗址区) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "Ấp Bắc胜利遗址区",
       "routes": [
         "/van-hoa/dong-thap/chua-linh-quang",
         "/van-hoa/dong-thap/chua-phat-an",
@@ -4947,7 +4934,7 @@
       "target_text": "Hàng Kênh Communal House",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh Communal House' | Chuẩn H1='Hang Kenh Communal House'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hang Kenh Communal House",
       "routes": [
         "/van-hoa/hai-phong/chua-do",
         "/van-hoa/hai-phong/chua-du-hang",
@@ -5197,7 +5184,7 @@
       "target_text": "Hưng Thiền Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Thiền' | Thực tế='Hưng Thiền Pagoda' | Chuẩn H1='Hung Thien Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hung Thien Pagoda",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-buu-lam-chua-to",
@@ -5215,7 +5202,7 @@
       "target_text": "Nguyễn Huệ Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nguyễn Huệ' | Thực tế='Nguyễn Huệ Pagoda' | Chuẩn H1='Nguyen Hue Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Nguyen Hue Pagoda",
       "routes": [
         "/van-hoa/gia-lai/chua-long-khanh",
         "/van-hoa/gia-lai/chua-minh-tinh",
@@ -5233,7 +5220,7 @@
       "target_text": "Đá (Thach Dong Tu) Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Đá (Thạch Động Tự)' | Thực tế='Đá (Thach Dong Tu) Pagoda' | Chuẩn H1='Stone Pagoda (Thach Dong Tu)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Stone Pagoda (Thach Dong Tu)",
       "routes": [
         "/van-hoa/ha-tinh/chua-dai-hung",
         "/van-hoa/ha-tinh/chua-hang",
@@ -5445,7 +5432,7 @@
       "target_text": "Hàng Kênh亭",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh亭' | Chuẩn H1='ハンケン亭'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ハンケン亭",
       "routes": [
         "/van-hoa/hai-phong/chua-do",
         "/van-hoa/hai-phong/chua-du-hang",
@@ -5706,7 +5693,7 @@
       "target_text": "Hàng Kênh 정자",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh 정자' | Chuẩn H1='딘 항껜'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "딘 항껜",
       "routes": [
         "/van-hoa/hai-phong/chua-do",
         "/van-hoa/hai-phong/chua-du-hang",
@@ -5923,7 +5910,7 @@
       "target_text": "清涼寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='清涼寺' | Chuẩn H1='清凉寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "清凉寺",
       "routes": [
         "/van-hoa/dak-lak/chua-bao-lam",
         "/van-hoa/dak-lak/chua-hoa-son",
@@ -5985,7 +5972,7 @@
       "target_text": "Hàng Kênh古亭",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh古亭' | Chuẩn H1='行渠亭'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "行渠亭",
       "routes": [
         "/van-hoa/hai-phong/chua-do",
         "/van-hoa/hai-phong/chua-du-hang",
@@ -6082,7 +6069,7 @@
       "target_text": "Nam Hải Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nam Hải' | Thực tế='Nam Hải Pagoda' | Chuẩn H1='Nam Hai Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Nam Hai Pagoda",
       "routes": [
         "/van-hoa/hai-phong/bao-tang-hai-phong",
         "/van-hoa/hai-phong/chua-du-hang",
@@ -6099,7 +6086,7 @@
       "target_text": "Ngọc Hoàng Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng Pagoda' | Chuẩn H1='Ngoc Hoang Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ngoc Hoang Pagoda",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh",
         "/van-hoa/ho-chi-minh/chua-vinh-nghiem",
@@ -6116,7 +6103,7 @@
       "target_text": "Thiên Hưng Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thiên Hưng' | Thực tế='Thiên Hưng Pagoda' | Chuẩn H1='Thien Hung Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Thien Hung Pagoda",
       "routes": [
         "/van-hoa/gia-lai/chua-bich-nam",
         "/van-hoa/gia-lai/chua-giac-hai",
@@ -6133,7 +6120,7 @@
       "target_text": "Vạn Đức Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vạn Đức' | Thực tế='Vạn Đức Pagoda' | Chuẩn H1='Van Duc Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Van Duc Pagoda",
       "routes": [
         "/van-hoa/an-giang/bao-tang-an-giang",
         "/van-hoa/an-giang/chua-quang-te",
@@ -6338,7 +6325,7 @@
       "target_text": "タンロン遺跡",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hoàng thành Thăng Long' | Thực tế='タンロン遺跡' | Chuẩn H1='タンロン皇城'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "タンロン皇城",
       "routes": [
         "/van-hoa/ha-noi/chua-mot-cot",
         "/van-hoa/ha-noi/den-bach-ma",
@@ -6646,7 +6633,7 @@
       "target_text": "일주사",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Một Cột' | Thực tế='일주사' | Chuẩn H1='못탑사'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "못탑사",
       "routes": [
         "/van-hoa/ha-noi/den-quan-thanh",
         "/van-hoa/ha-noi/den-voi-phuc",
@@ -6714,7 +6701,7 @@
       "target_text": "Thanh Quang 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Quang' | Thực tế='Thanh Quang 사찰' | Chuẩn H1='타인꽝 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "타인꽝 사원",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-giai-lam",
@@ -7074,7 +7061,7 @@
       "target_text": "一柱寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Một Cột' | Thực tế='一柱寺' | Chuẩn H1='独柱寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "独柱寺",
       "routes": [
         "/van-hoa/ha-noi/den-quan-thanh",
         "/van-hoa/ha-noi/den-voi-phuc",
@@ -7378,7 +7365,7 @@
       "target_text": "大庙-黄十官祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Cả - Dinh Đô Quan Hoàng Mười' | Thực tế='大庙-黄十官祠' | Chuẩn H1='大庙 - 十皇爷都城'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "大庙 - 十皇爷都城",
       "routes": [
         "/van-hoa/ha-tinh/chua-am-dien-quang-tu",
         "/van-hoa/ha-tinh/chua-da-thach-dong-tu",
@@ -7454,7 +7441,7 @@
       "target_text": "Nhân Trai Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nhân Trai' | Thực tế='Nhân Trai Pagoda' | Chuẩn H1='Nhan Trai Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Nhan Trai Pagoda",
       "routes": [
         "/van-hoa/hai-phong/chua-vinh-dinh",
         "/van-hoa/hai-phong/den-chua-mo",
@@ -7470,7 +7457,7 @@
       "target_text": "Pháp Hoa Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa' | Thực tế='Pháp Hoa Pagoda' | Chuẩn H1='Phap Hoa Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Phap Hoa Pagoda",
       "routes": [
         "/van-hoa/an-giang/chua-phat-quang",
         "/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the",
@@ -7486,7 +7473,7 @@
       "target_text": "Phật Ân Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phật Ân' | Thực tế='Phật Ân Pagoda' | Chuẩn H1='Phat An Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Phat An Pagoda",
       "routes": [
         "/van-hoa/dong-thap/chua-linh-quang",
         "/van-hoa/dong-thap/chua-vinh-trang",
@@ -7502,7 +7489,7 @@
       "target_text": "Từ Tâm Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Từ Tâm' | Thực tế='Từ Tâm Pagoda' | Chuẩn H1='Tu Tam Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tu Tam Pagoda",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son",
         "/van-hoa/da-nang/chua-quan-the-am",
@@ -7518,7 +7505,7 @@
       "target_text": "Ông Bắc (Bac De Mieu) Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Bắc (Bắc Đế Miếu)' | Thực tế='Ông Bắc (Bac De Mieu) Pagoda' | Chuẩn H1='Chua Ong Bac (Bac De Mieu)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Chua Ong Bac (Bac De Mieu)",
       "routes": [
         "/van-hoa/an-giang/chua-hang",
         "/van-hoa/an-giang/den-phat-ngoc",
@@ -7534,7 +7521,7 @@
       "target_text": "Đức Mẹ Vô Nhiễm Nguyên Tội Cathedral",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Đức Mẹ Vô Nhiễm Nguyên Tội' | Thực tế='Đức Mẹ Vô Nhiễm Nguyên Tội Cathedral' | Chuẩn H1='Immaculate Conception Cathedral'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Immaculate Conception Cathedral",
       "routes": [
         "/van-hoa/dong-thap/chua-phat-an",
         "/van-hoa/dong-thap/chua-vinh-trang",
@@ -7550,7 +7537,7 @@
       "target_text": "Tây Đằng Communal House",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Tây Đằng' | Thực tế='Tây Đằng Communal House' | Chuẩn H1='Tay Dang Communal House'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tay Dang Communal House",
       "routes": [
         "/van-hoa/ha-noi/chua-chu-quyen",
         "/van-hoa/ha-noi/chua-tay-phuong",
@@ -7685,7 +7672,7 @@
       "target_text": "Linh Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='Linh Quang寺' | Chuẩn H1='リン・クアン寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "リン・クアン寺",
       "routes": [
         "/van-hoa/dien-bien/ban-men",
         "/van-hoa/dong-thap/chua-sac-tu-linh-thuu",
@@ -7730,7 +7717,7 @@
       "target_text": "Long Khánh寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Long Khánh' | Thực tế='Long Khánh寺' | Chuẩn H1='ロンカイン寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ロンカイン寺",
       "routes": [
         "/van-hoa/gia-lai/chua-minh-tinh",
         "/van-hoa/gia-lai/chua-nguyen-hue",
@@ -7775,7 +7762,7 @@
       "target_text": "Pháp Hoa寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa' | Thực tế='Pháp Hoa寺' | Chuẩn H1='ファップホア寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ファップホア寺",
       "routes": [
         "/van-hoa/an-giang/chua-phat-quang",
         "/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the",
@@ -7791,7 +7778,7 @@
       "target_text": "Phượng Hoàng寺",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Phượng Hoàng) với chữ Hán/Nhật (寺) ở phần Địa điểm gần đây.",
-      "suggestion": "Dùng phiên âm katakana hoặc Hán tự nhất quán như 「フオンホアン寺」 hoặc 「鳳凰寺」.",
+      "suggestion": "鳳凰寺",
       "routes": [
         "/van-hoa/son-la/ban-vat",
         "/van-hoa/son-la/cho-dem-moc-chau",
@@ -7852,7 +7839,7 @@
       "target_text": "Thanh Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Quang' | Thực tế='Thanh Quang寺' | Chuẩn H1='タインヴァン寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "タインヴァン寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-kim-quang",
@@ -8009,7 +7996,7 @@
       "target_text": "統一会堂",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Dinh Độc Lập' | Thực tế='統一会堂' | Chuẩn H1='独立宮殿'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "独立宮殿",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh",
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh",
@@ -8447,7 +8434,7 @@
       "target_text": "전쟁 증적 박물관",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Chứng tích Chiến tranh' | Thực tế='전쟁 증적 박물관' | Chuẩn H1='전쟁 증거 박물관'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "전쟁 증거 박물관",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh",
         "/van-hoa/ho-chi-minh/bao-tang-my-thuat-thanh-pho-ho-chi-minh",
@@ -8553,7 +8540,7 @@
       "target_text": "추아 항",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='추아 항' | Chuẩn H1='축항 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "쭈아 항",
       "routes": [
         "/van-hoa/ha-tinh/chua-am-dien-quang-tu",
         "/van-hoa/ha-tinh/chua-kim-lien",
@@ -8569,7 +8556,7 @@
       "target_text": "Kim Quang 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Quang' | Thực tế='Kim Quang 사찰' | Chuẩn H1='김광사'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "김광사",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-giai-lam",
@@ -8598,7 +8585,7 @@
       "target_text": "Linh Quang 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='Linh Quang 사찰' | Chuẩn H1='린광 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "린꽝 사원",
       "routes": [
         "/van-hoa/dien-bien/ban-men",
         "/van-hoa/dong-thap/chua-sac-tu-linh-thuu",
@@ -8614,7 +8601,7 @@
       "target_text": "린꽝 사원",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='린꽝 사원' | Chuẩn H1='린광 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "린꽝 사원",
       "routes": [
         "/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi",
         "/van-hoa/dien-bien/doi-him-lam",
@@ -8659,7 +8646,7 @@
       "target_text": "Long Khánh 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Long Khánh' | Thực tế='Long Khánh 사찰' | Chuẩn H1='롱카인 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "롱카인 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-minh-tinh",
         "/van-hoa/gia-lai/chua-nguyen-hue",
@@ -8704,7 +8691,7 @@
       "target_text": "Pháp Hoa 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa' | Thực tế='Pháp Hoa 사찰' | Chuẩn H1='파프화 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "파프화 사원",
       "routes": [
         "/van-hoa/an-giang/chua-phat-quang",
         "/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the",
@@ -8720,7 +8707,7 @@
       "target_text": "Phượng Hoàng 사찰",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Phượng Hoàng) với tiếng Hàn (사찰) ở phần Địa điểm gần đây.",
-      "suggestion": "Đổi sang tiếng Hàn nhất quán như 「프엉호앙 사원」.",
+      "suggestion": "프엉호앙 사원",
       "routes": [
         "/van-hoa/son-la/ban-vat",
         "/van-hoa/son-la/cho-dem-moc-chau",
@@ -8781,7 +8768,7 @@
       "target_text": "타인르엉 사",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='타인르엉 사' | Chuẩn H1='타인르엉 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "타인르엉 사원",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-huong-sa-dec",
@@ -8967,7 +8954,7 @@
       "target_text": "통일궁",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Dinh Độc Lập' | Thực tế='통일궁' | Chuẩn H1='독립궁'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "독립궁",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh",
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh",
@@ -9540,7 +9527,7 @@
       "target_text": "Linh Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='Linh Quang寺' | Chuẩn H1='灵光寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "灵光寺",
       "routes": [
         "/van-hoa/dien-bien/ban-men",
         "/van-hoa/dong-thap/chua-sac-tu-linh-thuu",
@@ -9585,7 +9572,7 @@
       "target_text": "Long Khánh寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Long Khánh' | Thực tế='Long Khánh寺' | Chuẩn H1='隆庆寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "隆庆寺",
       "routes": [
         "/van-hoa/gia-lai/chua-minh-tinh",
         "/van-hoa/gia-lai/chua-nguyen-hue",
@@ -9630,7 +9617,7 @@
       "target_text": "Pháp Hoa寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa' | Thực tế='Pháp Hoa寺' | Chuẩn H1='法华寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "法华寺",
       "routes": [
         "/van-hoa/an-giang/chua-phat-quang",
         "/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the",
@@ -9646,7 +9633,7 @@
       "target_text": "Phượng Hoàng寺",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Phượng Hoàng) với chữ Hán (寺) ở phần Địa điểm gần đây.",
-      "suggestion": "Dịch thống nhất thành 「凤凰寺」.",
+      "suggestion": "凤凰寺",
       "routes": [
         "/van-hoa/son-la/ban-vat",
         "/van-hoa/son-la/cho-dem-moc-chau",
@@ -9707,7 +9694,7 @@
       "target_text": "Thanh Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Quang' | Thực tế='Thanh Quang寺' | Chuẩn H1='清光寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "清光寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-kim-quang",
@@ -9877,7 +9864,7 @@
       "target_text": "统一宫",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Dinh Độc Lập' | Thực tế='统一宫' | Chuẩn H1='独立宫'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "独立宫",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh",
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh",
@@ -10311,7 +10298,7 @@
       "target_text": "Bích Nam Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bích Nam' | Thực tế='Bích Nam Pagoda' | Chuẩn H1='Bich Nam Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Bich Nam Pagoda",
       "routes": [
         "/van-hoa/gia-lai/chua-thap-thap",
         "/van-hoa/gia-lai/chua-thien-hung",
@@ -10326,7 +10313,7 @@
       "target_text": "Chu Quyến Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Chu Quyến' | Thực tế='Chu Quyến Pagoda' | Chuẩn H1='Chu Quyen Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Chu Quyen Pagoda",
       "routes": [
         "/van-hoa/ha-noi/dinh-tay-dang",
         "/van-hoa/ha-noi/lang-co-duong-lam",
@@ -10341,7 +10328,7 @@
       "target_text": "Linh Sơn Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Sơn' | Thực tế='Linh Sơn Pagoda' | Chuẩn H1='Linh Son Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Linh Son Pagoda",
       "routes": [
         "/van-hoa/gia-lai/chua-ong-nui-linh-phong-thien-tu",
         "/van-hoa/gia-lai/chua-phuoc-sa",
@@ -10356,7 +10343,7 @@
       "target_text": "Liên Hoa Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Liên Hoa' | Thực tế='Liên Hoa Pagoda' | Chuẩn H1='Lien Hoa Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Lien Hoa Pagoda",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-hung-thien",
@@ -10371,7 +10358,7 @@
       "target_text": "Pháp Hoa Long Thành Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa Long Thành' | Thực tế='Pháp Hoa Long Thành Pagoda' | Chuẩn H1='Phap Hoa Long Thanh Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Phap Hoa Long Thanh Pagoda",
       "routes": [
         "/van-hoa/dong-nai/chua-co-dam",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -10386,7 +10373,7 @@
       "target_text": "Thập Tháp Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thập Tháp' | Thực tế='Thập Tháp Pagoda' | Chuẩn H1='Thap Thap Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Thap Thap Pagoda",
       "routes": [
         "/van-hoa/gia-lai/bao-tang-quang-trung",
         "/van-hoa/gia-lai/chua-giac-hai",
@@ -10401,7 +10388,7 @@
       "target_text": "Vân Sơn Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vân Sơn' | Thực tế='Vân Sơn Pagoda' | Chuẩn H1='Van Son Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Van Son Pagoda",
       "routes": [
         "/van-hoa/gia-lai/bao-tang-gia-lai",
         "/van-hoa/gia-lai/bao-tang-quang-trung",
@@ -10416,7 +10403,7 @@
       "target_text": "Ông Núi (Linh Phong Thien Tu) Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Núi (Linh Phong Thiền Tự)' | Thực tế='Ông Núi (Linh Phong Thien Tu) Pagoda' | Chuẩn H1='Ong Nui Pagoda (Linh Phong Zen Pagoda)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ong Nui Pagoda (Linh Phong Zen Pagoda)",
       "routes": [
         "/van-hoa/gia-lai/chua-linh-son",
         "/van-hoa/gia-lai/chua-phuoc-sa",
@@ -10536,7 +10523,7 @@
       "target_text": "Cần Xây Cathedral",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Cần Xây' | Thực tế='Cần Xây Cathedral' | Chuẩn H1='Can Xay Church'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Can Xay Church",
       "routes": [
         "/van-hoa/an-giang/chua-phuoc-thanh",
         "/van-hoa/an-giang/chua-serey-meang-kolsakor",
@@ -10551,7 +10538,7 @@
       "target_text": "Lòng Sông Cathedral",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lòng Sông' | Thực tế='Lòng Sông Cathedral' | Chuẩn H1='Lòng Sông Church'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Lòng Sông Church",
       "routes": [
         "/van-hoa/gia-lai/chua-hien-nam",
         "/van-hoa/gia-lai/chua-long-phuoc",
@@ -10566,7 +10553,7 @@
       "target_text": "Trúc Lâm An Giang Zen Monastery",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền Viện Trúc Lâm An Giang' | Thực tế='Trúc Lâm An Giang Zen Monastery' | Chuẩn H1='Truc Lam An Giang Zen Monastery'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Truc Lam An Giang Zen Monastery",
       "routes": [
         "/van-hoa/an-giang/chua-huynh-dao",
         "/van-hoa/an-giang/chua-phat-quang",
@@ -10581,7 +10568,7 @@
       "target_text": "Trúc Lâm Trí Đức Zen Monastery",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền viện Trúc Lâm Trí Đức' | Thực tế='Trúc Lâm Trí Đức Zen Monastery' | Chuẩn H1='Truc Lam Tri Duc Zen Monastery'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Truc Lam Tri Duc Zen Monastery",
       "routes": [
         "/van-hoa/dong-nai/chua-co-dam",
         "/van-hoa/dong-nai/chua-phap-hoa-long-thanh",
@@ -10596,7 +10583,7 @@
       "target_text": "Tường Long Tower",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Tháp Tường Long' | Thực tế='Tường Long Tower' | Chuẩn H1='Tuong Long Tower'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tuong Long Tower",
       "routes": [
         "/van-hoa/hai-phong/chua-hang",
         "/van-hoa/hai-phong/den-ba-de",
@@ -10611,7 +10598,7 @@
       "target_text": "Tay An Ancient Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Tây An Cổ Tự' | Thực tế='Tay An Ancient Pagoda' | Chuẩn H1='Tây An Ancient Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tây An Ancient Pagoda",
       "routes": [
         "/van-hoa/an-giang/chua-ong-bac-bac-de-mieu",
         "/van-hoa/an-giang/dien-preah-vihear",
@@ -10641,7 +10628,7 @@
       "target_text": "Chợ Củi Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Chợ Củi' | Thực tế='Chợ Củi Temple' | Chuẩn H1='Cho Cui Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Cho Cui Temple",
       "routes": [
         "/van-hoa/ha-tinh/chua-am-dien-quang-tu",
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
@@ -10656,7 +10643,7 @@
       "target_text": "Kim Liên Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kim Liên' | Thực tế='Kim Liên Temple' | Chuẩn H1='Kim Lien Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Kim Lien Temple",
       "routes": [
         "/van-hoa/ha-noi/ho-guom-den-ngoc-son",
         "/van-hoa/ha-noi/lang-lua-van-phuc",
@@ -10701,7 +10688,7 @@
       "target_text": "An Giang博物館",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng An Giang' | Thực tế='An Giang博物館' | Chuẩn H1='アンザン博物館'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "アンザン博物館",
       "routes": [
         "/van-hoa/an-giang/chua-phuoc-thanh",
         "/van-hoa/an-giang/chua-van-duc",
@@ -10716,7 +10703,7 @@
       "target_text": "Bích Nam寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bích Nam' | Thực tế='Bích Nam寺' | Chuẩn H1='ビックナム寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ビックナム寺",
       "routes": [
         "/van-hoa/gia-lai/chua-thap-thap",
         "/van-hoa/gia-lai/chua-thien-hung",
@@ -10774,7 +10761,7 @@
       "target_text": "Chantarangsay寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Chantarangsay' | Thực tế='Chantarangsay寺' | Chuẩn H1='チャンタランサイ寺院'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "チャンタランサイ寺院",
       "routes": [
         "/van-hoa/ho-chi-minh/chua-phap-hoa",
         "/van-hoa/ho-chi-minh/chua-vinh-nghiem",
@@ -10804,7 +10791,7 @@
       "target_text": "Cồ Đàm寺",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]).",
-      "suggestion": "Phiên âm sang katakana 'コーダム寺' hoặc dùng tên Hán-Việt '瞿曇寺'.",
+      "suggestion": "コーダム寺",
       "routes": [
         "/van-hoa/dong-nai/chua-phap-hoa-long-thanh",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -10847,7 +10834,7 @@
       "target_text": "Giai Lam寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Giai Lam' | Thực tế='Giai Lam寺' | Chuẩn H1='ザイラム寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ザイラム寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-thanh-quang",
@@ -10888,7 +10875,7 @@
       "target_text": "Kim Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Quang' | Thực tế='Kim Quang寺' | Chuẩn H1='金光学寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "金光学寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-thanh-quang",
@@ -10916,7 +10903,7 @@
       "target_text": "Liên Hoa寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Liên Hoa' | Thực tế='Liên Hoa寺' | Chuẩn H1='蓮華寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "蓮華寺",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-hung-thien",
@@ -10931,7 +10918,7 @@
       "target_text": "Pháp Hoa Long Thành寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa Long Thành' | Thực tế='Pháp Hoa Long Thành寺' | Chuẩn H1='ロンタイン・ファップホア寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ロンタイン・ファップホア寺",
       "routes": [
         "/van-hoa/dong-nai/chua-co-dam",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -11064,7 +11051,7 @@
       "target_text": "Ông Nhiêu寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Nhiêu' | Thực tế='Ông Nhiêu寺' | Chuẩn H1='オンニエウ寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "オンニエウ寺",
       "routes": [
         "/van-hoa/gia-lai/chua-long-khanh",
         "/van-hoa/gia-lai/chua-minh-tinh",
@@ -11079,7 +11066,7 @@
       "target_text": "Ông Núi寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Núi (Linh Phong Thiền Tự)' | Thực tế='Ông Núi寺' | Chuẩn H1='オンヌイ寺（霊峰禅寺）'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "オンヌイ寺（霊峰禅寺）",
       "routes": [
         "/van-hoa/gia-lai/chua-linh-son",
         "/van-hoa/gia-lai/chua-phuoc-sa",
@@ -11285,7 +11272,7 @@
       "target_text": "Lòng Sông大聖堂",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lòng Sông' | Thực tế='Lòng Sông大聖堂' | Chuẩn H1='ロンソン教会'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ロンソン教会",
       "routes": [
         "/van-hoa/gia-lai/chua-hien-nam",
         "/van-hoa/gia-lai/chua-long-phuoc",
@@ -11328,7 +11315,7 @@
       "target_text": "Trúc Lâm An Giang禅寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền Viện Trúc Lâm An Giang' | Thực tế='Trúc Lâm An Giang禅寺' | Chuẩn H1='ティエン・ヴィエン・チュック・ラム・アンザン'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ティエン・ヴィエン・チュック・ラム・アンザン",
       "routes": [
         "/van-hoa/an-giang/chua-huynh-dao",
         "/van-hoa/an-giang/chua-phat-quang",
@@ -11554,7 +11541,7 @@
       "target_text": "バーデー祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Bà Đế' | Thực tế='バーデー祠' | Chuẩn H1='バー・デー廟'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "バー・デー廟",
       "routes": [
         "/van-hoa/hai-phong/chua-hang",
         "/van-hoa/hai-phong/dinh-thu-vua-bao-dai",
@@ -11625,7 +11612,7 @@
       "target_text": "Cả祠 - Quan Hoàng Mười邸",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Cả祠, Mười邸) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "Cả祠 - Quan Hoàng Mười邸",
       "routes": [
         "/van-hoa/ha-tinh/chua-kim-lien",
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
@@ -11668,7 +11655,7 @@
       "target_text": "Kim Liên祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kim Liên' | Thực tế='Kim Liên祠' | Chuẩn H1='キムリエン祠'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "キムリエン祠",
       "routes": [
         "/van-hoa/ha-noi/ho-guom-den-ngoc-son",
         "/van-hoa/ha-noi/lang-lua-van-phuc",
@@ -11722,7 +11709,7 @@
       "target_text": "Nàng Han祠",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Nàng Han) với chữ Hán/Nhật (祠) ở phần Địa điểm gần đây.",
-      "suggestion": "Dịch thống nhất thành 「ナンハン祠」 hoặc 「ナンハン廟」.",
+      "suggestion": "ナン・ハン祠",
       "routes": [
         "/van-hoa/son-la/den-ha",
         "/van-hoa/son-la/linh-son-thuy-tu",
@@ -11791,7 +11778,7 @@
       "target_text": "An Giang 박물관",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng An Giang' | Thực tế='An Giang 박물관' | Chuẩn H1='안장 박물관'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "안장 박물관",
       "routes": [
         "/van-hoa/an-giang/chua-phuoc-thanh",
         "/van-hoa/an-giang/chua-van-duc",
@@ -11806,7 +11793,7 @@
       "target_text": "Bích Nam 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bích Nam' | Thực tế='Bích Nam 사찰' | Chuẩn H1='빅남 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "빅남 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-thap-thap",
         "/van-hoa/gia-lai/chua-thien-hung",
@@ -11864,7 +11851,7 @@
       "target_text": "Chantarangsay 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Chantarangsay' | Thực tế='Chantarangsay 사찰' | Chuẩn H1='쩐따랑사이 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "쩐따랑사이 사원",
       "routes": [
         "/van-hoa/ho-chi-minh/chua-phap-hoa",
         "/van-hoa/ho-chi-minh/chua-vinh-nghiem",
@@ -11937,7 +11924,7 @@
       "target_text": "Giai Lam 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Giai Lam' | Thực tế='Giai Lam 사찰' | Chuẩn H1='자이람 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "자이람 사원",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-thanh-quang",
@@ -11965,7 +11952,7 @@
       "target_text": "쭈아 항",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='쭈아 항' | Chuẩn H1='축항 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "쭈아 항",
       "routes": [
         "/van-hoa/hai-phong/chua-nhan-trai",
         "/van-hoa/hai-phong/chua-vinh-dinh",
@@ -12006,7 +11993,7 @@
       "target_text": "Liên Hoa 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Liên Hoa' | Thực tế='Liên Hoa 사찰' | Chuẩn H1='리엔호아 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "리엔호아 사원",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-hung-thien",
@@ -12021,7 +12008,7 @@
       "target_text": "Pháp Hoa Long Thành 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa Long Thành' | Thực tế='Pháp Hoa Long Thành 사찰' | Chuẩn H1='파프호아롱타인 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "파프호아롱타인 사원",
       "routes": [
         "/van-hoa/dong-nai/chua-co-dam",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -12124,7 +12111,7 @@
       "target_text": "뚜이응이엠 사찰",
       "error_type": "mistranslation",
       "reason": "Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[21]).",
-      "suggestion": "Sửa '뚜이응이엠 사찰' thành '띤응이엠 사찰' hoặc '정엄사'.",
+      "suggestion": "뚜이응이엠 사찰",
       "routes": [
         "/van-hoa/dong-nai/chua-phap-hoa-long-thanh",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -12169,7 +12156,7 @@
       "target_text": "Ông Nhiêu 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Nhiêu' | Thực tế='Ông Nhiêu 사찰' | Chuẩn H1='오 니에우 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "오 니에우 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-long-khanh",
         "/van-hoa/gia-lai/chua-minh-tinh",
@@ -12184,7 +12171,7 @@
       "target_text": "Ông Núi 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Núi (Linh Phong Thiền Tự)' | Thực tế='Ông Núi 사찰' | Chuẩn H1='오응누이 사원 (린프엉티엔뜨)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "오응누이 사원 (린프엉티엔뜨)",
       "routes": [
         "/van-hoa/gia-lai/chua-linh-son",
         "/van-hoa/gia-lai/chua-phuoc-sa",
@@ -12377,7 +12364,7 @@
       "target_text": "Lòng Sông 대성당",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lòng Sông' | Thực tế='Lòng Sông 대성당' | Chuẩn H1='롱송 성당'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "롱송 성당",
       "routes": [
         "/van-hoa/gia-lai/chua-hien-nam",
         "/van-hoa/gia-lai/chua-long-phuoc",
@@ -12392,7 +12379,7 @@
       "target_text": "Quan Âm Tự",
       "error_type": "untranslated_term",
       "reason": "Sót tên tiếng Việt có dấu 'Quan Âm Tự' chưa dịch trong phần địa điểm gần đây.",
-      "suggestion": "관음사 (hoặc 꽌암뜨)",
+      "suggestion": "관음사",
       "routes": [
         "/van-hoa/tay-ninh/chua-quan-am",
         "/van-hoa/tay-ninh/nui-ba-den",
@@ -12420,7 +12407,7 @@
       "target_text": "Trúc Lâm An Giang 선사",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền Viện Trúc Lâm An Giang' | Thực tế='Trúc Lâm An Giang 선사' | Chuẩn H1='티엔비엔 쭉럼 안장'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "티엔비엔 쭉럼 안장",
       "routes": [
         "/van-hoa/an-giang/chua-huynh-dao",
         "/van-hoa/an-giang/chua-phat-quang",
@@ -12618,7 +12605,7 @@
       "target_text": "바데 사당",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Bà Đế' | Thực tế='바데 사당' | Chuẩn H1='바데 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "바데 사원",
       "routes": [
         "/van-hoa/hai-phong/chua-hang",
         "/van-hoa/hai-phong/dinh-thu-vua-bao-dai",
@@ -12702,7 +12689,7 @@
       "target_text": "Cả 사당 - Quan Hoàng Mười 저택",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Cả, Mười) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ.",
+      "suggestion": "Cả 사당 - Quan Hoàng Mười 저택",
       "routes": [
         "/van-hoa/ha-tinh/chua-kim-lien",
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
@@ -12745,7 +12732,7 @@
       "target_text": "Kim Liên 사당",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kim Liên' | Thực tế='Kim Liên 사당' | Chuẩn H1='낌리엔 사당'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "낌리엔 사당",
       "routes": [
         "/van-hoa/ha-noi/ho-guom-den-ngoc-son",
         "/van-hoa/ha-noi/lang-lua-van-phuc",
@@ -12786,7 +12773,7 @@
       "target_text": "Nàng Han 사당",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Nàng Han) với tiếng Hàn (사당) ở phần Địa điểm gần đây.",
-      "suggestion": "Đổi sang tiếng Hàn nhất quán như 「낭한 사당」.",
+      "suggestion": "낭한 사원",
       "routes": [
         "/van-hoa/son-la/den-ha",
         "/van-hoa/son-la/linh-son-thuy-tu",
@@ -12840,7 +12827,7 @@
       "target_text": "An Giang博物馆",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng An Giang' | Thực tế='An Giang博物馆' | Chuẩn H1='安江博物馆'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "安江博物馆",
       "routes": [
         "/van-hoa/an-giang/chua-phuoc-thanh",
         "/van-hoa/an-giang/chua-van-duc",
@@ -12855,7 +12842,7 @@
       "target_text": "Bích Nam寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bích Nam' | Thực tế='Bích Nam寺' | Chuẩn H1='碧南寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "碧南寺",
       "routes": [
         "/van-hoa/gia-lai/chua-thap-thap",
         "/van-hoa/gia-lai/chua-thien-hung",
@@ -12958,7 +12945,7 @@
       "target_text": "Giai Lam寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Giai Lam' | Thực tế='Giai Lam寺' | Chuẩn H1='嘉林寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "嘉林寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-thanh-quang",
@@ -12986,7 +12973,7 @@
       "target_text": "Kim Quang寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Quang' | Thực tế='Kim Quang寺' | Chuẩn H1='金光寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "金光寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-cam-son",
         "/van-hoa/ha-tinh/chua-thanh-quang",
@@ -13014,7 +13001,7 @@
       "target_text": "Liên Hoa寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Liên Hoa' | Thực tế='Liên Hoa寺' | Chuẩn H1='莲华寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "莲华寺",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu",
         "/van-hoa/dong-thap/chua-hung-thien",
@@ -13029,7 +13016,7 @@
       "target_text": "Pháp Hoa Long Thành寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa Long Thành' | Thực tế='Pháp Hoa Long Thành寺' | Chuẩn H1='法华龙城寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "法华龙城寺",
       "routes": [
         "/van-hoa/dong-nai/chua-co-dam",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -13162,7 +13149,7 @@
       "target_text": "Ông Nhiêu寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Nhiêu' | Thực tế='Ông Nhiêu寺' | Chuẩn H1='翁饶寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "翁饶寺",
       "routes": [
         "/van-hoa/gia-lai/chua-long-khanh",
         "/van-hoa/gia-lai/chua-minh-tinh",
@@ -13177,7 +13164,7 @@
       "target_text": "Ông Núi寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ông Núi (Linh Phong Thiền Tự)' | Thực tế='Ông Núi寺' | Chuẩn H1='翁山寺（灵峰禅寺）'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "翁山寺（灵峰禅寺）",
       "routes": [
         "/van-hoa/gia-lai/chua-linh-son",
         "/van-hoa/gia-lai/chua-phuoc-sa",
@@ -13370,7 +13357,7 @@
       "target_text": "Lòng Sông大教堂",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lòng Sông' | Thực tế='Lòng Sông大教堂' | Chuẩn H1='泷江教堂'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "泷江教堂",
       "routes": [
         "/van-hoa/gia-lai/chua-hien-nam",
         "/van-hoa/gia-lai/chua-long-phuoc",
@@ -13413,7 +13400,7 @@
       "target_text": "Trúc Lâm An Giang禅院",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền Viện Trúc Lâm An Giang' | Thực tế='Trúc Lâm An Giang禅院' | Chuẩn H1='安江竹林禅院'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "安江竹林禅院",
       "routes": [
         "/van-hoa/an-giang/chua-huynh-dao",
         "/van-hoa/an-giang/chua-phat-quang",
@@ -13598,7 +13585,7 @@
       "target_text": "婆帝祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Bà Đế' | Thực tế='婆帝祠' | Chuẩn H1='婆帝庙'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "婆帝庙",
       "routes": [
         "/van-hoa/hai-phong/chua-hang",
         "/van-hoa/hai-phong/dinh-thu-vua-bao-dai",
@@ -13697,7 +13684,7 @@
       "target_text": "Kim Liên庙",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kim Liên' | Thực tế='Kim Liên庙' | Chuẩn H1='金莲祠'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "金莲祠",
       "routes": [
         "/van-hoa/ha-noi/ho-guom-den-ngoc-son",
         "/van-hoa/ha-noi/lang-lua-van-phuc",
@@ -13751,7 +13738,7 @@
       "target_text": "Nàng Han庙",
       "error_type": "mixed_script",
       "reason": "Trộn tiếng Việt có dấu (Nàng Han) với chữ Hán (庙) ở phần Địa điểm gần đây.",
-      "suggestion": "Dịch thống nhất thành 「娘寒庙」 hoặc 「娘寒祠」.",
+      "suggestion": "娘汉庙",
       "routes": [
         "/van-hoa/son-la/den-ha",
         "/van-hoa/son-la/linh-son-thuy-tu",
@@ -13848,7 +13835,7 @@
       "target_text": "Che Can Village",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Che Căn' | Thực tế='Che Can Village' | Chuẩn H1='Ban Che Can'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ban Che Can",
       "routes": [
         "/van-hoa/dien-bien/ban-long",
         "/van-hoa/dien-bien/so-chi-huy-chien-dich-dien-bien-phu"
@@ -13862,7 +13849,7 @@
       "target_text": "Tỉnh Cao Bằng Museum",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo Tàng Tỉnh Cao Bằng' | Thực tế='Tỉnh Cao Bằng Museum' | Chuẩn H1='Cao Bang Provincial Museum'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Cao Bang Provincial Museum",
       "routes": [
         "/van-hoa/cao-bang/den-ky-sam",
         "/van-hoa/cao-bang/di-tich-tham-sat-tong-chup"
@@ -13876,7 +13863,7 @@
       "target_text": "Hải Phòng Museum",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Hải Phòng' | Thực tế='Hải Phòng Museum' | Chuẩn H1='Hai Phong Museum'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hai Phong Museum",
       "routes": [
         "/van-hoa/hai-phong/chua-do",
         "/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong"
@@ -13890,7 +13877,7 @@
       "target_text": "Lịch sử Thành phố Hồ Chí Minh Museum",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Lịch sử Thành phố Hồ Chí Minh' | Thực tế='Lịch sử Thành phố Hồ Chí Minh Museum' | Chuẩn H1='Ho Chi Minh City Museum of History'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ho Chi Minh City Museum of History",
       "routes": [
         "/van-hoa/ho-chi-minh/lang-ong-ba-chieu",
         "/van-hoa/ho-chi-minh/phap-vien-minh-dang-quang"
@@ -13904,7 +13891,7 @@
       "target_text": "Mỹ thuật Đà Nẵng Museum",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Mỹ thuật Đà Nẵng' | Thực tế='Mỹ thuật Đà Nẵng Museum' | Chuẩn H1='Da Nang Museum of Fine Arts'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Da Nang Museum of Fine Arts",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-bai-but",
         "/van-hoa/da-nang/chua-my-khe"
@@ -13932,7 +13919,7 @@
       "target_text": "Bửu Đức Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bửu Đức' | Thực tế='Bửu Đức Pagoda' | Chuẩn H1='Buu Duc Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Buu Duc Pagoda",
       "routes": [
         "/van-hoa/dong-nai/chua-phuc-lam",
         "/van-hoa/dong-nai/van-mieu-tran-bien"
@@ -13946,7 +13933,7 @@
       "target_text": "Huỳnh Đạo Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Huỳnh Đạo' | Thực tế='Huỳnh Đạo Pagoda' | Chuẩn H1='Huynh Dao Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Huynh Dao Pagoda",
       "routes": [
         "/van-hoa/an-giang/dien-preah-vihear",
         "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
@@ -13960,7 +13947,7 @@
       "target_text": "Hương Sa Đéc Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hương Sa Đéc' | Thực tế='Hương Sa Đéc Pagoda' | Chuẩn H1='Huong Sa Dec Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Huong Sa Dec Pagoda",
       "routes": [
         "/van-hoa/dong-thap/kien-an-cung",
         "/van-hoa/dong-thap/to-dinh-phuoc-lam"
@@ -13974,7 +13961,7 @@
       "target_text": "Linh Ứng - Ngũ Hành Sơn Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Ứng - Ngũ Hành Sơn' | Thực tế='Linh Ứng - Ngũ Hành Sơn Pagoda' | Chuẩn H1='Linh Ung Pagoda - Marble Mountains'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Linh Ung Pagoda - Marble Mountains",
       "routes": [
         "/van-hoa/da-nang/chua-tam-thai",
         "/van-hoa/da-nang/chua-tu-tam"
@@ -13988,7 +13975,7 @@
       "target_text": "Phật Quang Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phật Quang' | Thực tế='Phật Quang Pagoda' | Chuẩn H1='Phat Quang Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Phat Quang Pagoda",
       "routes": [
         "/van-hoa/an-giang/chua-huynh-dao",
         "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
@@ -14002,7 +13989,7 @@
       "target_text": "Vĩnh Nghiêm Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vĩnh Nghiêm' | Thực tế='Vĩnh Nghiêm Pagoda' | Chuẩn H1='Vinh Nghiem Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Vinh Nghiem Pagoda",
       "routes": [
         "/van-hoa/ho-chi-minh/chua-phap-hoa",
         "/van-hoa/ho-chi-minh/lang-ong-ba-chieu"
@@ -14016,7 +14003,7 @@
       "target_text": "Xá Lợi Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Xá Lợi' | Thực tế='Xá Lợi Pagoda' | Chuẩn H1='Xa Loi Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Xa Loi Pagoda",
       "routes": [
         "/van-hoa/ho-chi-minh/chua-chantarangsay",
         "/van-hoa/ho-chi-minh/chua-ngoc-hoang"
@@ -14030,7 +14017,7 @@
       "target_text": "Hoan Kiem Lake - Ngoc Son Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='Hoan Kiem Lake - Ngoc Son Temple' | Chuẩn H1='Ho Guom - Ngoc Son Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ho Guom - Ngoc Son Temple",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-kim-lien"
@@ -14058,7 +14045,7 @@
       "target_text": "Cựu Village",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Cựu' | Thực tế='Cựu Village' | Chuẩn H1='Lang Cuu Village'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Lang Cuu Village",
       "routes": [
         "/van-hoa/ha-noi/lang-kham-trai-chuyen-my",
         "/van-hoa/ha-noi/lang-uoc-le"
@@ -14128,7 +14115,7 @@
       "target_text": "Đông Ngạc Village",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Đông Ngạc' | Thực tế='Đông Ngạc Village' | Chuẩn H1='Dong Ngac Village'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Dong Ngac Village",
       "routes": [
         "/van-hoa/ha-noi/chua-thay",
         "/van-hoa/ha-noi/khu-di-tich-quoc-gia-dac-biet-den-soc"
@@ -14142,7 +14129,7 @@
       "target_text": "Ước Lễ Village",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Ước Lễ' | Thực tế='Ước Lễ Village' | Chuẩn H1='Uoc Le Village'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Uoc Le Village",
       "routes": [
         "/van-hoa/ha-noi/lang-cuu",
         "/van-hoa/ha-noi/lang-kham-trai-chuyen-my"
@@ -14156,7 +14143,7 @@
       "target_text": "Chính tòa Hải Phòng Cathedral",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Chính tòa Hải Phòng' | Thực tế='Chính tòa Hải Phòng Cathedral' | Chuẩn H1='Hai Phong Cathedral'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hai Phong Cathedral",
       "routes": [
         "/van-hoa/hai-phong/bao-tang-hai-phong",
         "/van-hoa/hai-phong/chua-do"
@@ -14170,7 +14157,7 @@
       "target_text": "St. Joseph's Cathedral, Hanoi",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lớn Hà Nội' | Thực tế='St. Joseph's Cathedral, Hanoi' | Chuẩn H1='Hanoi Cathedral'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hanoi Cathedral",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-bach-ma"
@@ -14184,7 +14171,7 @@
       "target_text": "Kỳ Sầm Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kỳ Sầm' | Thực tế='Kỳ Sầm Temple' | Chuẩn H1='Ky Sam Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ky Sam Temple",
       "routes": [
         "/van-hoa/cao-bang/bao-tang-tinh-cao-bang",
         "/van-hoa/cao-bang/di-tich-tham-sat-tong-chup"
@@ -14198,7 +14185,7 @@
       "target_text": "Voi Phục Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Voi Phục' | Thực tế='Voi Phục Temple' | Chuẩn H1='Voi Phuc Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Voi Phuc Temple",
       "routes": [
         "/van-hoa/ha-noi/lang-dong-ngac",
         "/van-hoa/ha-noi/lang-lua-van-phuc"
@@ -14282,7 +14269,7 @@
       "target_text": "チェカン村",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Che Căn' | Thực tế='チェカン村' | Chuẩn H1='バン・チェ・カン'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "バン・チェ・カン",
       "routes": [
         "/van-hoa/dien-bien/ban-long",
         "/van-hoa/dien-bien/so-chi-huy-chien-dich-dien-bien-phu"
@@ -14377,7 +14364,7 @@
       "target_text": "Quang Trung博物館",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Quang Trung' | Thực tế='Quang Trung博物館' | Chuẩn H1='クアン・チュン博物館'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "クアン・チュン博物館",
       "routes": [
         "/van-hoa/gia-lai/bao-tang-gia-lai",
         "/van-hoa/gia-lai/chua-huong-mai"
@@ -14500,7 +14487,7 @@
       "target_text": "Bửu Đức寺",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' (cũng lặp lại ở blocks[16]).",
-      "suggestion": "Sửa thành 'ブウドゥック寺' hoặc '宝徳寺'.",
+      "suggestion": "ブー・ドゥック寺",
       "routes": [
         "/van-hoa/dong-nai/chua-phuc-lam",
         "/van-hoa/dong-nai/van-mieu-tran-bien"
@@ -14677,7 +14664,7 @@
       "target_text": "Kim Liên寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Liên' | Thực tế='Kim Liên寺' | Chuẩn H1='金蓮寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "金蓮寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-pho-do",
         "/van-hoa/ha-tinh/nga-ba-dong-loc"
@@ -14843,7 +14830,7 @@
       "target_text": "Serey Meang Kolsakor寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Serey Meang Kolsakor' | Thực tế='Serey Meang Kolsakor寺' | Chuẩn H1='セレイ・ミエン・コルサコル寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "セレイ・ミエン・コルサコル寺",
       "routes": [
         "/van-hoa/an-giang/chua-van-phuoc",
         "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
@@ -14885,7 +14872,7 @@
       "target_text": "Tam Thai寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Tam Thai' | Thực tế='Tam Thai寺' | Chuẩn H1='タムタイ寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "タムタイ寺",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son",
         "/van-hoa/da-nang/chua-tu-tam"
@@ -14941,7 +14928,7 @@
       "target_text": "Viên Giác寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Viên Giác' | Thực tế='Viên Giác寺' | Chuẩn H1='ヴィエンザック寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ヴィエンザック寺",
       "routes": [
         "/van-hoa/dong-nai/nha-tho-giao-xu-dong-vinh",
         "/van-hoa/dong-nai/tinh-xa-ngoc-dang"
@@ -15132,7 +15119,7 @@
       "target_text": "ホアンキエム湖・玉山祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='ホアンキエム湖・玉山祠' | Chuẩn H1='ホアンキエム湖 - 玉山祠'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ホアンキエム湖 - 玉山祠",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-kim-lien"
@@ -15376,7 +15363,7 @@
       "target_text": "Giáo xứ Hòn Gai大聖堂",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin tiếng Việt có dấu 'Giáo xứ Hòn Gai' với tiếng Nhật '大聖堂' trong phần địa điểm gần đây.",
-      "suggestion": "Đổi thành 'ホンガイ小教区大聖堂' hoặc 'ホンガイ教会大聖堂'.",
+      "suggestion": "ホンガイ教区教会",
       "routes": [
         "/van-hoa/quang-ninh/bao-tang-quang-ninh",
         "/van-hoa/quang-ninh/chua-bao-hai-linh-thong"
@@ -15779,7 +15766,7 @@
       "target_text": "체깐 마을",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Che Căn' | Thực tế='체깐 마을' | Chuẩn H1='반 체 껀'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "반 체 껀",
       "routes": [
         "/van-hoa/dien-bien/ban-long",
         "/van-hoa/dien-bien/so-chi-huy-chien-dich-dien-bien-phu"
@@ -15874,7 +15861,7 @@
       "target_text": "Quang Trung 박물관",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Quang Trung' | Thực tế='Quang Trung 박물관' | Chuẩn H1='꽝쭝 박물관'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "꽝쭝 박물관",
       "routes": [
         "/van-hoa/gia-lai/bao-tang-gia-lai",
         "/van-hoa/gia-lai/chua-huong-mai"
@@ -16174,7 +16161,7 @@
       "target_text": "Kim Liên 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Liên' | Thực tế='Kim Liên 사찰' | Chuẩn H1='김련사'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "김련사",
       "routes": [
         "/van-hoa/ha-tinh/chua-pho-do",
         "/van-hoa/ha-tinh/nga-ba-dong-loc"
@@ -16326,7 +16313,7 @@
       "target_text": "Serey Meang Kolsakor 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Serey Meang Kolsakor' | Thực tế='Serey Meang Kolsakor 사찰' | Chuẩn H1='세레이 메앙 콜사코르 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "세레이 메앙 콜사코르 사원",
       "routes": [
         "/van-hoa/an-giang/chua-van-phuoc",
         "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
@@ -16368,7 +16355,7 @@
       "target_text": "Tam Thai 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Tam Thai' | Thực tế='Tam Thai 사찰' | Chuẩn H1='땀타이 사찰'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "땀타이 사찰",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son",
         "/van-hoa/da-nang/chua-tu-tam"
@@ -16437,7 +16424,7 @@
       "target_text": "Viên Giác 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Viên Giác' | Thực tế='Viên Giác 사찰' | Chuẩn H1='비엔자크 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "비엔자크 사원",
       "routes": [
         "/van-hoa/dong-nai/nha-tho-giao-xu-dong-vinh",
         "/van-hoa/dong-nai/tinh-xa-ngoc-dang"
@@ -16614,7 +16601,7 @@
       "target_text": "호안끼엠 호수·응옥썬 사당",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='호안끼엠 호수·응옥썬 사당' | Chuẩn H1='호안끼엠 호수 - 응옥선 사당'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "호안끼엠 호수 - 응옥선 사당",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-kim-lien"
@@ -16898,7 +16885,7 @@
       "target_text": "성 요셉 성당",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lớn Hà Nội' | Thực tế='성 요셉 성당' | Chuẩn H1='하노이 대성당'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "하노이 대성당",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-bach-ma"
@@ -17273,7 +17260,7 @@
       "target_text": "호흥주옌 사당",
       "error_type": "proper_noun",
       "reason": "Phiên âm sai tên nhân vật lịch sử Hồ Hưng Dật ('Dật' thành '주옌' giống Duyên).",
-      "suggestion": "Sửa '호흥주옌 사당' thành '호흥쟛 사당' hoặc '호흥일 사당'.",
+      "suggestion": "호흥주옌 사당",
       "routes": [
         "/van-hoa/nghe-an/chua-lam-son",
         "/van-hoa/nghe-an/dong-yen-co-tu"
@@ -17424,7 +17411,7 @@
       "target_text": "Quang Trung博物馆",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Quang Trung' | Thực tế='Quang Trung博物馆' | Chuẩn H1='光中博物馆'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "光中博物馆",
       "routes": [
         "/van-hoa/gia-lai/bao-tang-gia-lai",
         "/van-hoa/gia-lai/chua-huong-mai"
@@ -17738,7 +17725,7 @@
       "target_text": "Kim Liên寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Kim Liên' | Thực tế='Kim Liên寺' | Chuẩn H1='金莲寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "金莲寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-pho-do",
         "/van-hoa/ha-tinh/nga-ba-dong-loc"
@@ -17918,7 +17905,7 @@
       "target_text": "Tam Thai寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Tam Thai' | Thực tế='Tam Thai寺' | Chuẩn H1='三台寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "三台寺",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son",
         "/van-hoa/da-nang/chua-tu-tam"
@@ -17974,7 +17961,7 @@
       "target_text": "Viên Giác寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Viên Giác' | Thực tế='Viên Giác寺' | Chuẩn H1='圆觉寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "圆觉寺",
       "routes": [
         "/van-hoa/dong-nai/nha-tho-giao-xu-dong-vinh",
         "/van-hoa/dong-nai/tinh-xa-ngoc-dang"
@@ -18165,7 +18152,7 @@
       "target_text": "还剑湖·玉山祠",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Hồ Gươm - Đền Ngọc Sơn' | Thực tế='还剑湖·玉山祠' | Chuẩn H1='还剑湖 - 玉山祠'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "还剑湖 - 玉山祠",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-kim-lien"
@@ -18449,7 +18436,7 @@
       "target_text": "河内圣若瑟主教座堂",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Nhà thờ Lớn Hà Nội' | Thực tế='河内圣若瑟主教座堂' | Chuẩn H1='河内大教堂'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "河内大教堂",
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-bach-ma"
@@ -18930,7 +18917,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | Bảo tàng ATK Định Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch thành \"Gedenkstätte Gefängnis Chợ Chu\", \"Historische Gedenkstätte Phạm Văn Đồng\", \"ATK-Museum Định Hóa\".",
+      "suggestion": "Gedenkstätte Gefängnis Chợ Chu | Historische Gedenkstätte Phạm Văn Đồng | ATK-Museum Định Hóa",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -18956,7 +18943,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch sang tiếng Đức tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Historische Gedenkstätte Gemeindehaus Quặng | Nationale historische Gedenkstätte Bản Ca | Historische Gedenkstätte Phạm Văn Đồng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -18969,7 +18956,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch sang tiếng Đức tương ứng với các địa điểm liên quan.",
+      "suggestion": "Gedenkstätte Hügel Nà Pậu | Gedenkstätte Gefängnis Chợ Chu | Historische Gedenkstätte Gemeindehaus Quặng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -19047,7 +19034,7 @@
       "target_text": "Đình Phương Độ | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch sang tiếng Đức tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Gemeindehaus Phương Độ | Pagode Hộ Lệnh | Tempel Mục zu Ehren König Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -19073,7 +19060,7 @@
       "target_text": "Đình Xuân La | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch sang tiếng Đức tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Gemeindehaus Xuân La | Pagode Hộ Lệnh | Tempel Mục zu Ehren König Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -19086,7 +19073,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_text",
       "reason": "Các địa danh ở phần Địa điểm gần đây bị bỏ sót chưa dịch sang tiếng Đức.",
-      "suggestion": "Dịch sang tiếng Đức (vd: 'Alte Pagode Đông Sơn', 'Denkmal für die vietnamesischen Mütter', 'Museum Thanh Hóa').",
+      "suggestion": "Alte Pagode Đông Sơn / Denkmal für die vietnamesischen Mütter / Museum Thanh Hóa",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -19119,26 +19106,13 @@
       "repeat_count": 1
     },
     {
-      "locale": "de",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "ORTE IN DER NÄHE (8 mục, thêm 5 địa điểm: Pagode Pháp Bảo...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần ORTE IN DER NÄHE có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và de.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
-      ],
-      "repeat_count": 1
-    },
-    {
       "locale": "en",
       "severity": "MEDIUM",
       "vi_text": "Bản Mển",
       "target_text": "Mển Village",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Mển' | Thực tế='Mển Village' | Chuẩn H1='Ban Men'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ban Men",
       "routes": [
         "/van-hoa/dien-bien/tuong-dai-keo-phao"
       ],
@@ -19164,7 +19138,7 @@
       "target_text": "Am - Diên Quang Tự Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Am - Diên Quang Tự' | Thực tế='Am - Diên Quang Tự Pagoda' | Chuẩn H1='Am Pagoda - Dien Quang Tu'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Am Pagoda - Dien Quang Tu",
       "routes": [
         "/van-hoa/ha-tinh/chua-con-son"
       ],
@@ -19177,7 +19151,7 @@
       "target_text": "Bửu Lâm - Chùa Tổ Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bửu Lâm - Chùa Tổ' | Thực tế='Bửu Lâm - Chùa Tổ Pagoda' | Chuẩn H1='Buu Lam Pagoda - Ancestral Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Buu Lam Pagoda - Ancestral Pagoda",
       "routes": [
         "/van-hoa/dong-thap/buu-lam-co-tu"
       ],
@@ -19190,7 +19164,7 @@
       "target_text": "Hưng Khánh Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Khánh' | Thực tế='Hưng Khánh Pagoda' | Chuẩn H1='Hung Khanh Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hung Khanh Pagoda",
       "routes": [
         "/van-hoa/hai-phong/tu-luong-xam"
       ],
@@ -19203,7 +19177,7 @@
       "target_text": "Mỹ Khê Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Mỹ Khê' | Thực tế='Mỹ Khê Pagoda' | Chuẩn H1='My Khe Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "My Khe Pagoda",
       "routes": [
         "/van-hoa/da-nang/chua-linh-ung-bai-but"
       ],
@@ -19216,7 +19190,7 @@
       "target_text": "Pháp Bảo Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Bảo' | Thực tế='Pháp Bảo Pagoda' | Chuẩn H1='Phap Bao Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Phap Bao Pagoda",
       "routes": [
         "/van-hoa/da-nang/hoi-quan-phuoc-kien"
       ],
@@ -19229,7 +19203,7 @@
       "target_text": "Quán Thế Âm Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quán Thế Âm' | Thực tế='Quán Thế Âm Pagoda' | Chuẩn H1='Quan The Am Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Quan The Am Pagoda",
       "routes": [
         "/van-hoa/da-nang/dong-quan-am"
       ],
@@ -19242,7 +19216,7 @@
       "target_text": "Quảng Tế Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quảng Tế' | Thực tế='Quảng Tế Pagoda' | Chuẩn H1='Quang Te Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Quang Te Pagoda",
       "routes": [
         "/van-hoa/an-giang/tinh-xa-ngoc-giang"
       ],
@@ -19255,7 +19229,7 @@
       "target_text": "Quốc Ân Khải Tường Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quốc Ân Khải Tường' | Thực tế='Quốc Ân Khải Tường Pagoda' | Chuẩn H1='Quoc An Khai Tuong Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Quoc An Khai Tuong Pagoda",
       "routes": [
         "/van-hoa/dong-nai/thien-vien-truc-lam-tri-duc"
       ],
@@ -19268,7 +19242,7 @@
       "target_text": "Tây Phương Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Tây Phương' | Thực tế='Tây Phương Pagoda' | Chuẩn H1='Tay Phuong Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tay Phuong Pagoda",
       "routes": [
         "/van-hoa/ha-noi/chua-thay"
       ],
@@ -19281,7 +19255,7 @@
       "target_text": "Vạn Phước Pagoda",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vạn Phước' | Thực tế='Vạn Phước Pagoda' | Chuẩn H1='Van Phuoc Pagoda'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Van Phuoc Pagoda",
       "routes": [
         "/van-hoa/an-giang/chua-serey-meang-kolsakor"
       ],
@@ -19307,7 +19281,7 @@
       "target_text": "Di tích Lam Kinh / thờ Tống Duy Tân Temple",
       "error_type": "leftover_vietnamese",
       "reason": "Địa danh lân cận 'Di tích Lam Kinh' chưa dịch và 'Đền thờ Tống Duy Tân' dịch dở dang còn sót chữ 'thờ' tiếng Việt.",
-      "suggestion": "Sửa thành 'Lam Kinh Relic Site' và 'Tống Duy Tân Temple'.",
+      "suggestion": "Lam Kinh Relic Site / Tống Duy Tân Temple",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tranh"
       ],
@@ -19320,7 +19294,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Hai tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Anh.",
-      "suggestion": "Dịch thành \"Chợ Chu Prison Relic\" và \"Phạm Văn Đồng Historical Relic Site\".",
+      "suggestion": "Chợ Chu Prison Relic | Phạm Văn Đồng Historical Relic Site",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -19346,7 +19320,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan đầu tiên vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Anh.",
-      "suggestion": "Dịch sang tiếng Anh tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Quặng Village Communal House Historical Relic | Bản Ca National Historical Relic | Phạm Văn Đồng Historical Relic Site",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -19359,7 +19333,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Anh.",
-      "suggestion": "Dịch thành \"Nà Pậu Hill Relic\", \"Chợ Chu Prison Relic\", \"Quặng Village Communal House Historical Relic\".",
+      "suggestion": "Nà Pậu Hill Relic | Chợ Chu Prison Relic | Quặng Village Communal House Historical Relic",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -19489,7 +19463,7 @@
       "target_text": "Lang Ong Ba Chieu Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Lăng Ông Bà Chiểu' | Thực tế='Lang Ong Ba Chieu Temple' | Chuẩn H1='Tomb of Le Van Duyet (Lang Ong Ba Chieu)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Tomb of Le Van Duyet (Lang Ong Ba Chieu)",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh"
       ],
@@ -19593,7 +19567,7 @@
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_text",
       "reason": "3 tiêu đề bài viết liên quan ở cuối bài không được dịch sang tiếng Anh.",
-      "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang tiếng Anh.",
+      "suggestion": "From the Communal House Roof to Village Affection in the Northern Countryside / The Concept of \"Settling Down and Thriving\" / Seasonal Eating in Harmony with Nature",
       "routes": [
         "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi"
       ],
@@ -19606,7 +19580,7 @@
       "target_text": "Wat Kal Bo Pruk (Chua Ba The)",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Wat Kal Bo Pruk (Chùa Ba Thê)' | Thực tế='Wat Kal Bo Pruk (Chua Ba The)' | Chuẩn H1='Wat Kal Bo Pruk (Ba The Pagoda)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Wat Kal Bo Pruk (Ba The Pagoda)",
       "routes": [
         "/van-hoa/an-giang/chua-phap-hoa"
       ],
@@ -19619,7 +19593,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam",
       "error_type": "untranslated_text",
       "reason": "Hai địa danh ở phần Địa điểm gần đây bị giữ nguyên tiếng Việt có dấu, không dịch sang tiếng Anh.",
-      "suggestion": "Dịch sang tiếng Anh (vd: 'Dong Son Ancient Pagoda', 'Vietnamese Mother Monument').",
+      "suggestion": "Dong Son Ancient Pagoda / Vietnamese Mother Monument",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -19632,7 +19606,7 @@
       "target_text": "Hoàng Công Chất Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Hoàng Công Chất' | Thực tế='Hoàng Công Chất Temple' | Chuẩn H1='Hoang Cong Chat Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Hoang Cong Chat Temple",
       "routes": [
         "/van-hoa/dien-bien/thanh-ban-phu"
       ],
@@ -19645,7 +19619,7 @@
       "target_text": "Mẫu Ngọc Thanh Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Mẫu Ngọc Thanh' | Thực tế='Mẫu Ngọc Thanh Temple' | Chuẩn H1='Ngoc Thanh Mother Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ngoc Thanh Mother Temple",
       "routes": [
         "/van-hoa/cao-bang/chua-pho-cu"
       ],
@@ -19658,7 +19632,7 @@
       "target_text": "Phật Ngọc Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Phật Ngọc' | Thực tế='Phật Ngọc Temple' | Chuẩn H1='Jade Buddha Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Jade Buddha Temple",
       "routes": [
         "/van-hoa/an-giang/chua-hang"
       ],
@@ -19684,7 +19658,7 @@
       "target_text": "Tưởng niệm Liệt sĩ Bến Dược Temple",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Tưởng niệm Liệt sĩ Bến Dược' | Thực tế='Tưởng niệm Liệt sĩ Bến Dược Temple' | Chuẩn H1='Ben Duoc Martyrs Memorial Temple'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Ben Duoc Martyrs Memorial Temple",
       "routes": [
         "/van-hoa/ho-chi-minh/khu-di-tich-lich-su-dia-dao-cu-chi"
       ],
@@ -19706,24 +19680,11 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục: Chùa Hiệp Long, Chùa Bảo Pháp, Địa đạo An Thới)",
-      "target_text": "NEARBY PLACES (8 mục, thêm 5 địa điểm: Pháp Bảo Pagoda, Cam Phong Pagoda...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần NEARBY PLACES có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và en (3 hoặc 8 mục).",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Động Quan Âm",
       "target_text": "Quan Âm Cave",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Động Quan Âm' | Thực tế='Quan Âm Cave' | Chuẩn H1='Quan Am Cave'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Quan Am Cave",
       "routes": [
         "/van-hoa/da-nang/chua-quan-the-am"
       ],
@@ -19788,7 +19749,7 @@
       "target_text": "Pagoda Hang",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='Pagoda Hang' | Chuẩn H1='Pagoda de la Cueva'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "Pagoda de la Cueva",
       "routes": [
         "/van-hoa/an-giang/dien-preah-vihear"
       ],
@@ -19840,7 +19801,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | Bảo tàng ATK Định Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch thành \"Sitio Histórico de la Prisión de Chợ Chu\", \"Zona de reliquias históricas de Phạm Văn Đồng\", \"Museo ATK Định Hóa\".",
+      "suggestion": "Sitio Histórico de la Prisión de Chợ Chu | Zona de reliquias históricas de Phạm Văn Đồng | Museo ATK Định Hóa",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -19866,7 +19827,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch sang tiếng Tây Ban Nha tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Reliquia Histórica de la Casa Comunal de Quặng | Reliquia Histórica Nacional de Bản Ca | Zona de reliquias históricas de Phạm Văn Đồng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -19879,7 +19840,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch sang tiếng Tây Ban Nha tương ứng với các địa điểm liên quan.",
+      "suggestion": "Reliquia de la Colina Nà Pậu | Sitio Histórico de la Prisión de Chợ Chu | Reliquia Histórica de la Casa Comunal de Quặng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -19957,7 +19918,7 @@
       "target_text": "Đình Phương Độ | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch sang tiếng Tây Ban Nha tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Casa comunal de Phương Độ | Pagoda Hộ Lệnh | Templo Mục dedicado al rey Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -19983,7 +19944,7 @@
       "target_text": "Đình Xuân La | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch sang tiếng Tây Ban Nha tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Casa comunal de Xuân La | Pagoda Hộ Lệnh | Templo Mục dedicado al rey Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -19996,7 +19957,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_text",
       "reason": "Các địa danh ở phần Địa điểm gần đây bị bỏ sót chưa dịch sang tiếng Tây Ban Nha.",
-      "suggestion": "Dịch sang tiếng Tây Ban Nha (vd: 'Pagoda Antigua Dong Son', 'Monumento a las Madres Vietnamitas', 'Museo de Thanh Hoa').",
+      "suggestion": "Pagoda Antigua Dong Son / Monumento a las Madres Vietnamitas / Museo de Thanh Hoa",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -20025,19 +19986,6 @@
       "suggestion": "Templo de An Dương Vương",
       "routes": [
         "/van-hoa/thanh-hoa/chua-lai-thanh"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "es",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "LUGARES CERCANOS (8 mục, thêm 5 địa điểm: Pagoda Pháp Bảo...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần LUGARES CERCANOS có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và es.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
       ],
       "repeat_count": 1
     },
@@ -20139,7 +20087,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | Bảo tàng ATK Định Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch thành \"Site de la Prison de Chợ Chu\", \"Site historique de Phạm Văn Đồng\", \"Musée de l'ATK Định Hóa\".",
+      "suggestion": "Site de la Prison de Chợ Chu | Site historique de Phạm Văn Đồng | Musée de l'ATK Định Hóa",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -20165,7 +20113,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch sang tiếng Pháp tương ứng cho cả 3 địa điểm.",
+      "suggestion": "Site historique de la maison communale de Quặng | Site historique national de Bản Ca | Site historique de Phạm Văn Đồng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -20178,7 +20126,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch sang tiếng Pháp tương ứng với các địa điểm liên quan.",
+      "suggestion": "Site de la colline Nà Pậu | Site de la Prison de Chợ Chu | Site historique de la maison communale de Quặng",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -20256,7 +20204,7 @@
       "target_text": "Đình Phương Độ | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch thành \"Maison communale de Phương Độ\", \"Pagode Hộ Lệnh\", \"Temple Mục dédié au roi Lý Nam Đế\".",
+      "suggestion": "Maison communale de Phương Độ | Pagode Hộ Lệnh | Temple Mục dédié au roi Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -20282,7 +20230,7 @@
       "target_text": "Đình Xuân La | Chùa Hộ Lệnh | Đền Mục thờ Đức Vua Lý Nam Đế",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch thành \"Maison communale de Xuân La\", \"Pagode Hộ Lệnh\", \"Temple Mục dédié au roi Lý Nam Đế\".",
+      "suggestion": "Maison communale de Xuân La | Pagode Hộ Lệnh | Temple Mục dédié au roi Lý Nam Đế",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -20295,7 +20243,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_text",
       "reason": "Các địa danh ở phần Địa điểm gần đây bị bỏ sót chưa dịch sang tiếng Pháp.",
-      "suggestion": "Dịch sang tiếng Pháp (vd: 'Pagode ancienne de Đông Sơn', 'Monument aux Mères vietnamiennes', 'Musée de Thanh Hóa').",
+      "suggestion": "Pagode ancienne de Đông Sơn / Monument aux Mères vietnamiennes / Musée de Thanh Hóa",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -20324,19 +20272,6 @@
       "suggestion": "Temple d'An Dương Vương",
       "routes": [
         "/van-hoa/thanh-hoa/chua-lai-thanh"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "fr",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "LIEUX À PROXIMITÉ (8 mục, thêm 5 địa điểm: Pagode Pháp Bảo...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần LIEUX À PROXIMITÉ có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và fr.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
       ],
       "repeat_count": 1
     },
@@ -20464,7 +20399,7 @@
       "target_text": "Thanh Hóa博物館 / Đại Bi寺 / Đài tưởng niệm Mẹ Việt Nam",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép chữ Hán (Thanh Hóa博物館, Đại Bi寺) hoặc chưa dịch hoàn toàn.",
-      "suggestion": "Dịch thống nhất sang tiếng Nhật: タインホア博物館 / ダイビー寺 / ベトナムの母記念碑.",
+      "suggestion": "タインホア博物館 / ダイビー寺 / ベトナムの母記念碑",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thanh-ha"
       ],
@@ -20516,7 +20451,7 @@
       "target_text": "Bảo Hải Linh Thông寺",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin tiếng Việt có dấu với chữ Hán '寺' trong phần địa điểm gần đây.",
-      "suggestion": "Đổi thành 'バオハイリントン寺' hoặc '宝海霊通寺'.",
+      "suggestion": "バオハイリンhton寺",
       "routes": [
         "/van-hoa/quang-ninh/bao-tang-quang-ninh"
       ],
@@ -20776,7 +20711,7 @@
       "target_text": "Hà Tiên寺 / Hương Canh亭 / Bắc Cung祠",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (寺, 亭, 祠) trong mục địa điểm gần đây.",
-      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán.",
+      "suggestion": "ハーティエン寺 / フオンカイン亭 / バッククン祠",
       "routes": [
         "/van-hoa/phu-tho/chua-tich-son"
       ],
@@ -20841,7 +20776,7 @@
       "target_text": "フンカイン寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Khánh' | Thực tế='フンカイン寺' | Chuẩn H1='興慶寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "興慶寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-con-son"
       ],
@@ -20893,7 +20828,7 @@
       "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺' ở mục Địa điểm gần đây.",
-      "suggestion": "Chuyển sang katakana: 'ハイラム寺', 'ヴィンアン寺'.",
+      "suggestion": "ハイラム寺 / ヴィンアン寺",
       "routes": [
         "/van-hoa/quang-ngai/nha-trung-bay-doi-hoang-sa-bac-hai"
       ],
@@ -20932,7 +20867,7 @@
       "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大聖堂",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật ở mục Địa điểm gần đây.",
-      "suggestion": "Chuyển sang katakana/chữ Hán nhất quán: 'カインヴァン寺', 'フォハイ寺', 'クアンガイ教会'.",
+      "suggestion": "カインヴァン寺 / フォハイ寺 / クアンガイ教会",
       "routes": [
         "/van-hoa/quang-ngai/sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi"
       ],
@@ -21114,7 +21049,7 @@
       "target_text": "Phúc Lâm寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phúc Lâm' | Thực tế='Phúc Lâm寺' | Chuẩn H1='フック・ラム寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "フック・ラム寺",
       "routes": [
         "/van-hoa/dong-nai/chua-buu-duc"
       ],
@@ -21296,7 +21231,7 @@
       "target_text": "タインヴァン寺",
       "error_type": "wrong_name",
       "reason": "Phiên âm sai 'Thanh Quang' thành 'タインヴァン' (Thanh Vân).",
-      "suggestion": "Sửa thành 'タインクアン寺' hoặc '清光寺'.",
+      "suggestion": "タインヴァン寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-pho-do"
       ],
@@ -21504,7 +21439,7 @@
       "target_text": "Tích Sơn寺 / Hương Canh亭 / Bắc Cung祠",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu (Tích Sơn, Hương Canh, Bắc Cung) với chữ Hán (寺, 亭, 祠) trong mục địa điểm gần đây.",
-      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán (ví dụ: 積山寺 / ティクソン寺).",
+      "suggestion": "ティクソン寺 / フオンカイン亭 / バッククン祠",
       "routes": [
         "/van-hoa/phu-tho/chua-ha-tien"
       ],
@@ -21712,7 +21647,7 @@
       "target_text": "Di tích Lam Kinh / thờ Tống Duy Tân祠 / Vồm寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Địa danh lân cận chưa dịch (Di tích Lam Kinh) hoặc dịch nửa vời còn sót tiếng Việt có dấu ('thờ Tống Duy Tân祠', 'Vồm寺').",
-      "suggestion": "Sửa thành: ラムキン遺跡 / トン・ズイ・タン祠 / チュア・ヴォム.",
+      "suggestion": "ラムキン遺跡 / トン・ズイ・タン祠 / チュア・ヴォム",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tranh"
       ],
@@ -21725,7 +21660,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | ATK Định Hóa博物館",
       "error_type": "untranslated_and_mixed_script",
       "reason": "Hai mục đầu còn nguyên tiếng Việt; mục thứ ba trộn chữ Việt có dấu \"Định Hóa\" với chữ Hán Nhật \"博物館\".",
-      "suggestion": "Dịch sang tiếng Nhật: \"チョチュー刑務所跡\", \"ファム・ヴァン・ドン歴史遺跡地区\", \"ATKディンホア博物館\".",
+      "suggestion": "チョチュー刑務所跡 | ファム・ヴァン・ドン歴史遺跡地区 | ATKディンホア博物館",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -21790,7 +21725,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Nhật.",
-      "suggestion": "Dịch thành \"クアン村の亭の歴史的遺跡\", \"国史跡バンカ遺跡\", \"ファム・ヴァン・ドン歴史遺跡地区\".",
+      "suggestion": "クアン村の亭の歴史的遺跡 | 国史跡バンカ遺跡 | ファム・ヴァン・ドン歴史遺跡地区",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -21816,7 +21751,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Nhật.",
-      "suggestion": "Dịch thành \"ナーパウの丘遺跡\", \"チョチュー刑務所跡\", \"クアン村の亭の歴史的遺跡\".",
+      "suggestion": "ナーパウの丘遺跡 | チョチュー刑務所跡 | クアン村の亭の歴史的遺跡",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -21842,7 +21777,7 @@
       "target_text": "Xóm Trại洞窟 / Thượng Bồng Lai祠 / Tiên Phi洞窟",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (洞窟, 祠) trong mục địa điểm gần đây.",
-      "suggestion": "Chuyển tên riêng sang Katakana nhất quán (ví dụ: ソムチャイ洞窟, トゥオンボンライ祠, ティエンフィー洞窟).",
+      "suggestion": "ソムチャイ洞窟 / トゥオンボンライ祠 / ティエンフィー洞窟",
       "routes": [
         "/van-hoa/phu-tho/chua-khanh"
       ],
@@ -22193,7 +22128,7 @@
       "target_text": "オンバーチウ廟",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Lăng Ông Bà Chiểu' | Thực tế='オンバーチウ廟' | Chuẩn H1='ラン・オン・バー・チエウ'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ラン・オン・バー・チエウ",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh"
       ],
@@ -22557,7 +22492,7 @@
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_text",
       "reason": "3 tiêu đề bài viết liên quan ở cuối bài không được dịch sang tiếng Nhật.",
-      "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang tiếng Nhật.",
+      "suggestion": "北部農村の亭の屋根から村の情へ / 「安居楽業」の観念 / 旬のものを食べる自然に沿った食文化",
       "routes": [
         "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi"
       ],
@@ -22570,7 +22505,7 @@
       "target_text": "Wat Kal Bo Pruk",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Wat Kal Bo Pruk (Chùa Ba Thê)' | Thực tế='Wat Kal Bo Pruk' | Chuẩn H1='ワット・カル・ボ・プルック（バ・テー寺）'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "ワット・カル・ボ・プルック（バ・テー寺）",
       "routes": [
         "/van-hoa/an-giang/chua-phap-hoa"
       ],
@@ -22583,7 +22518,7 @@
       "target_text": "hương Phia Thắp村",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (hương, Thắp村) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "フィアタップ線香村",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -22596,7 +22531,7 @@
       "target_text": "Hội quán Hải Nam",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Hội, Hải) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "海南会館",
       "routes": [
         "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
       ],
@@ -22622,7 +22557,7 @@
       "target_text": "Phương Độ亭 | Hộ Lệnh寺 | Mục thờ Đức Vua Lý Nam Đế祠",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt có dấu với chữ Hán Nhật; cụm \"thờ Đức Vua\" chưa dịch.",
-      "suggestion": "Dịch sang tiếng Nhật: \"フオン・ドー亭\", \"ホ・レン寺\", \"リー・ナム・デー帝を祀るムック祠\".",
+      "suggestion": "フオン・ドー亭 | ホ・レン寺 | リー・ナム・デー帝を祀るムック祠",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -22648,7 +22583,7 @@
       "target_text": "Thổ Tang亭 / Tích Sơn寺 / Ngự Dội祠",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (亭, 寺, 祠) trong mục địa điểm gần đây.",
-      "suggestion": "Chuyển sang Katakana hoặc Hán tự tiếng Nhật nhất quán.",
+      "suggestion": "トータン亭 / ティクソン寺 / グゾイ祠",
       "routes": [
         "/van-hoa/phu-tho/den-bac-cung"
       ],
@@ -22674,7 +22609,7 @@
       "target_text": "Xuân La亭 | Hộ Lệnh寺 | Mục thờ Đức Vua Lý Nam Đế祠",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt có dấu với chữ Hán Nhật; cụm \"thờ Đức Vua\" chưa dịch.",
-      "suggestion": "Dịch sang tiếng Nhật: \"スアン・ラ亭\", \"ホ・レン寺\", \"リー・ナム・デー帝を祀るムック祠\".",
+      "suggestion": "スアン・ラ亭 | ホ・レン寺 | リー・ナム・デー帝を祀るムック祠",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -22700,7 +22635,7 @@
       "target_text": "Đông Sơn Cổ Tự / Thanh Hóa博物館 / Đại Bi寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với CJK.",
-      "suggestion": "Dịch hoặc phiên âm katakana đồng nhất: '東山古寺' (ドンソン古寺), 'タインホア博物館', 'ダイビー寺' (大悲寺).",
+      "suggestion": "ドンソン古寺 / タインホア博物館 / ダイビー寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -22726,7 +22661,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Thanh Hóa博物館",
       "error_type": "mixed_script_untranslated",
       "reason": "Sót tiếng Việt có dấu ở phần Địa điểm gần đây và trộn Latin có dấu với chữ Kanji ('Thanh Hóa博物館').",
-      "suggestion": "Dịch đầy đủ sang tiếng Nhật (vd: 'ドンソン古寺', 'ベトナムの母記念碑', 'タインホア博物館').",
+      "suggestion": "ドンソン古寺 / ベトナムの母記念碑 / タインホア博物館",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -23090,7 +23025,7 @@
       "target_text": "イエンズエ寺",
       "error_type": "mistranslation",
       "reason": "'Đền' (miếu/đền thờ) bị dịch nhầm thành '寺' (chùa Phật giáo), không nhất quán với '祠'/'廟' ở các đền khác (lặp lại ở blocks[22]).",
-      "suggestion": "Sửa 'イエンズエ寺' thành 'イエンズエ廟' hoặc 'イエンズエ祠'.",
+      "suggestion": "イエンズエ寺",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -23168,7 +23103,7 @@
       "target_text": "Cao Bằngのbánh cuốnがPhố đi bộ Kim Đồngの伝統食体験プログラムで紹介される",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Bằngのbánh, cuốnがPhố, đi, bộ, Đồngの伝統食体験プログラムで紹介される) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "カオバンのバインクオンがキムドン歩行者天国の伝統食体験プログラムで紹介される",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -23181,7 +23116,7 @@
       "target_text": "Đà Nẵng市Hải Vân街区Tà Lang - Giàn BíのCơ Tuの女性たちが、Gươlで観光客に機織り体験を指導する",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Đà, Nẵng市Hải, BíのCơ, Tuの女性たちが、Gươlで観光客に機織り体験を指導する) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "ダナン市ハイヴァン街区ターラン・ザンビーのコトゥ族",
       "routes": [
         "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
       ],
@@ -23194,22 +23129,9 @@
       "target_text": "Tịnh Quang寺",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Tịnh) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ja cho đồng bộ.",
+      "suggestion": "ティンクアン寺",
       "routes": [
         "/van-hoa/gia-lai/chua-van-son"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "ja",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "周辺のスポット (8 mục, thêm 5 địa điểm: ファップバオ寺, カムフォン寺...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 周辺のスポット có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và ja.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
       ],
       "repeat_count": 1
     },
@@ -23259,7 +23181,7 @@
       "target_text": "Quan Âm洞窟",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Động Quan Âm' | Thực tế='Quan Âm洞窟' | Chuẩn H1='洞観音'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "洞観音",
       "routes": [
         "/van-hoa/da-nang/chua-quan-the-am"
       ],
@@ -23415,7 +23337,7 @@
       "target_text": "Thanh Hóa 박물관 / Đại Bi 사찰 / Đài tưởng niệm Mẹ Việt Nam",
       "error_type": "leftover_vietnamese",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu (Thanh Hóa, Đại Bi) hoặc chưa dịch (Đài tưởng niệm Mẹ Việt Nam).",
-      "suggestion": "Dịch thống nhất sang tiếng Hàn: 타인호아 박물관 / 다이비 사찰 / 베트남 어머니 기념비.",
+      "suggestion": "타인호아 박물관 / 다이비 사찰 / 베트남 어머니 기념비",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thanh-ha"
       ],
@@ -23675,7 +23597,7 @@
       "target_text": "자각해 사원",
       "error_type": "wrong_place_name",
       "reason": "\"Giác Hải\" (覺海) bị dư âm tiết \"자\" thành \"자각해\".",
-      "suggestion": "각해 사원 (hoặc 작하이 사원)",
+      "suggestion": "자각해 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-huong-mai"
       ],
@@ -23831,7 +23753,7 @@
       "target_text": "흥카인 사원",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Khánh' | Thực tế='흥카인 사원' | Chuẩn H1='흥카인 사'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "흥카인 사",
       "routes": [
         "/van-hoa/ha-tinh/chua-con-son"
       ],
@@ -23883,7 +23805,7 @@
       "target_text": "Hải Lâm 사찰 / Vĩnh Ân 사찰",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰' ở mục Địa điểm gần đây.",
-      "suggestion": "Chuyển thành '하이럼 사원', '빈안 사원'.",
+      "suggestion": "하이럼 사원 / 빈안 사원",
       "routes": [
         "/van-hoa/quang-ngai/nha-trung-bay-doi-hoang-sa-bac-hai"
       ],
@@ -23922,7 +23844,7 @@
       "target_text": "Khánh Vân 사찰 / Phổ Hải 사찰 / Quảng Ngãi 대성당",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với tiếng Hàn ở mục Địa điểm gần đây.",
-      "suggestion": "Chuyển sang tiếng Hàn nhất quán: '카인반 사원', '포하이 사찰', '꽝응아이 성당'.",
+      "suggestion": "카인반 사원 / 포하이 사찰 / 꽝응아이 성당",
       "routes": [
         "/van-hoa/quang-ngai/sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi"
       ],
@@ -24117,7 +24039,7 @@
       "target_text": "Phúc Lâm 사찰",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phúc Lâm' | Thực tế='Phúc Lâm 사찰' | Chuẩn H1='푹럼 사원'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "푹럼 사원",
       "routes": [
         "/van-hoa/dong-nai/chua-buu-duc"
       ],
@@ -24689,7 +24611,7 @@
       "target_text": "Di tích Lam Kinh / thờ Tống Duy Tân 사당 / Vồm 사찰",
       "error_type": "leftover_vietnamese",
       "reason": "Địa danh lân cận chưa dịch (Di tích Lam Kinh) hoặc còn sót từ tiếng Việt có dấu ('thờ Tống Duy Tân 사당', 'Vồm 사찰').",
-      "suggestion": "Sửa thành: 람낀 유적지 / 똥주이떤 사당 / 사원 붐.",
+      "suggestion": "람낀 유적지 / 똥주이떤 사당 / 붐 사원",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tranh"
       ],
@@ -24702,7 +24624,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | ATK Định Hóa 박물관",
       "error_type": "untranslated_and_mixed_script",
       "reason": "Hai mục đầu còn nguyên tiếng Việt; mục thứ ba trộn chữ Việt có dấu \"Định Hóa\" với tiếng Hàn \"박물관\".",
-      "suggestion": "Dịch sang tiếng Hàn: \"쩌쭈 감옥 유적\", \"팜반동 역사 유적지\", \"ATK 딘호아 박물관\".",
+      "suggestion": "쩌쭈 감옥 유적 | 팜반동 역사 유적지 | ATK 딘호아 박물관",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -24767,7 +24689,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Hàn.",
-      "suggestion": "Dịch thành \"꽝 마을 정자의 역사 유적지\", \"반카 국가역사유적지\", \"팜반동 역사 유적지\".",
+      "suggestion": "꽝 마을 정자의 역사 유적지 | 반카 국가역사유적지 | 팜반동 역사 유적지",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -24793,7 +24715,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Hàn.",
-      "suggestion": "Dịch thành \"나 파우 언덕 유적지\", \"쩌쭈 감옥 유적\", \"꽝 마을 정자의 역사 유적지\".",
+      "suggestion": "나 파우 언덕 유적지 | 쩌쭈 감옥 유적 | 꽝 마을 정자의 역사 유적지",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -25495,7 +25417,7 @@
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_text",
       "reason": "3 tiêu đề bài viết liên quan ở cuối bài không được dịch sang tiếng Hàn.",
-      "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang tiếng Hàn.",
+      "suggestion": "북부 시골 마을 정자 지붕에서 마을의 정까지 / “안거낙업”에 대한 관념 / 제철 음식을 먹는 자연의 순리",
       "routes": [
         "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi"
       ],
@@ -25508,7 +25430,7 @@
       "target_text": "Wat Kal Bo Pruk",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Wat Kal Bo Pruk (Chùa Ba Thê)' | Thực tế='Wat Kal Bo Pruk' | Chuẩn H1='왓 깔 보 프륵 (바 테 사원)'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "왓 깔 보 프륵 (바 테 사원)",
       "routes": [
         "/van-hoa/an-giang/chua-phap-hoa"
       ],
@@ -25521,7 +25443,7 @@
       "target_text": "hương Phia Thắp 마을",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (hương, Thắp) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ.",
+      "suggestion": "피아탑 향 마을",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -25534,7 +25456,7 @@
       "target_text": "Hội quán Hải Nam",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Hội, Hải) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ.",
+      "suggestion": "하이남 회관",
       "routes": [
         "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
       ],
@@ -25573,7 +25495,7 @@
       "target_text": "Phương Độ 정자 | Hộ Lệnh 사찰 | Mục thờ Đức Vua Lý Nam Đế 사당",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt có dấu với tiếng Hàn; cụm \"thờ Đức Vua\" chưa dịch.",
-      "suggestion": "Dịch sang tiếng Hàn: \"딘 프엉도\", \"호렌 사찰\", \"리남데 황제 모신 묵 사당\".",
+      "suggestion": "딘 프엉도 | 호렌 사찰 | 리남데 황제 모신 묵 사당",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -25625,7 +25547,7 @@
       "target_text": "Xuân La 정자 | Hộ Lệnh 사찰 | Mục thờ Đức Vua Lý Nam Đế 사당",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt có dấu với tiếng Hàn; cụm \"thờ Đức Vua\" chưa dịch.",
-      "suggestion": "Dịch sang tiếng Hàn: \"딘 쑤언 라\", \"호렌 사찰\", \"리남데 황제 모신 묵 사당\".",
+      "suggestion": "딘 쑤언 라 | 호렌 사찰 | 리남데 황제 모신 묵 사당",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -25651,7 +25573,7 @@
       "target_text": "Đông Sơn Cổ Tự / Thanh Hóa 박물관 / Đại Bi 사찰",
       "error_type": "untranslated_or_mixed_hangul",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với tiếng Hàn.",
-      "suggestion": "Phiên âm Hangul đồng nhất: '동선고사', '타인호아 박물관', '다이비 사찰' (hoặc '대비사').",
+      "suggestion": "동선고사 / 타인호아 박물관 / 다이비 사찰",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -26067,7 +25989,7 @@
       "target_text": "Cao Bằng 반쭈언이 Phố đi bộ Kim Đồng의 전통 음식 체험 프로그램에서 소개되고 있다",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Phố, đi, bộ, Đồng의) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ.",
+      "suggestion": "까오방 반꾸언이 낌동 보행자 거리의 전통 음식 체험 프로그램에서 소개되고 있다",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -26080,22 +26002,9 @@
       "target_text": "Tịnh Quang 사찰",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Tịnh) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang ko cho đồng bộ.",
+      "suggestion": "띤꽝 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-van-son"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "ko",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "주변 장소 (8 mục, thêm 5 địa điểm: 파프바오 사원, 껌퐁 사원...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 주변 장소 có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và ko.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
       ],
       "repeat_count": 1
     },
@@ -26145,7 +26054,7 @@
       "target_text": "Quan Âm 동굴",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Động Quan Âm' | Thực tế='Quan Âm 동굴' | Chuẩn H1='관음동'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "관음동",
       "routes": [
         "/van-hoa/da-nang/chua-quan-the-am"
       ],
@@ -26184,7 +26093,7 @@
       "target_text": "车根村",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bản Che Căn' | Thực tế='车根村' | Chuẩn H1='班车根村'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "班车根村",
       "routes": [
         "/van-hoa/dien-bien/ban-long"
       ],
@@ -26314,7 +26223,7 @@
       "target_text": "Thanh Hóa博物馆 / Đại Bi寺 / Đài tưởng niệm Mẹ Việt Nam",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép chữ Hán hoặc chưa dịch.",
-      "suggestion": "Dịch sang tiếng Trung: 清化博物馆 / 大悲寺 / 越南母亲纪念碑.",
+      "suggestion": "清化博物馆 / 大悲寺 / 越南母亲纪念碑",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thanh-ha"
       ],
@@ -26613,7 +26522,7 @@
       "target_text": "Hà Tiên寺 / Hương Canh古亭 / Bắc Cung庙",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
-      "suggestion": "Dịch hoàn toàn sang chữ Hán (河仙寺 / 香粳亭 / 北宫祠).",
+      "suggestion": "河仙寺 / 香粳亭 / 北宫祠",
       "routes": [
         "/van-hoa/phu-tho/chua-tich-son"
       ],
@@ -26665,7 +26574,7 @@
       "target_text": "Hòa Đồng寺 / Thiền Lâm寺 / Bảo Pháp寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺'.",
-      "suggestion": "Dịch sang tiếng Trung đồng nhất: 和同寺, 禅林寺, 宝法寺.",
+      "suggestion": "和同寺 / 禅林寺 / 宝法寺",
       "routes": [
         "/van-hoa/tay-ninh/linh-son-tien-thach-tu"
       ],
@@ -26717,7 +26626,7 @@
       "target_text": "Hải Lâm寺 / Vĩnh Ân寺",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán '寺' ở mục Địa điểm gần đây.",
-      "suggestion": "Dịch sang chữ Hán: '海林寺', '永安寺'.",
+      "suggestion": "海林寺 / 永安寺",
       "routes": [
         "/van-hoa/quang-ngai/nha-trung-bay-doi-hoang-sa-bac-hai"
       ],
@@ -26756,7 +26665,7 @@
       "target_text": "Khánh Vân寺 / Phổ Hải寺 / Quảng Ngãi大教堂",
       "error_type": "mixed_script",
       "reason": "Trộn chữ Latin có dấu tiếng Việt với chữ Hán ở mục Địa điểm gần đây.",
-      "suggestion": "Dịch sang chữ Hán nhất quán: '庆云寺', '普海寺', '广义教堂'.",
+      "suggestion": "庆云寺 / 普海寺 / 广义教堂",
       "routes": [
         "/van-hoa/quang-ngai/sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi"
       ],
@@ -26808,7 +26717,7 @@
       "target_text": "Long An寺 / Hiệp Long寺 / Bảo Pháp寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với chữ Hán '寺'.",
-      "suggestion": "Dịch sang tiếng Trung đồng nhất: 隆安寺, 协隆寺, 宝法寺.",
+      "suggestion": "隆安寺 / 协隆寺 / 宝法寺",
       "routes": [
         "/van-hoa/tay-ninh/dia-dao-an-thoi"
       ],
@@ -26938,7 +26847,7 @@
       "target_text": "Phúc Lâm寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phúc Lâm' | Thực tế='Phúc Lâm寺' | Chuẩn H1='福林寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "福林寺",
       "routes": [
         "/van-hoa/dong-nai/chua-buu-duc"
       ],
@@ -27120,7 +27029,7 @@
       "target_text": "清良寺",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='清良寺' | Chuẩn H1='清凉寺'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "清凉寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-hang"
       ],
@@ -27198,7 +27107,7 @@
       "target_text": "Thiên Phúc寺 / Đại Bi寺 / Thanh Hà寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
-      "suggestion": "Dịch sang chữ Hán: '天福寺', '大悲寺', '清河寺'.",
+      "suggestion": "天福寺 / 大悲寺 / 清河寺",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -27328,7 +27237,7 @@
       "target_text": "Tích Sơn寺 / Hương Canh古亭 / Bắc Cung庙",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (寺, 古亭, 庙) trong mục địa điểm gần đây.",
-      "suggestion": "Dịch hoàn toàn sang chữ Hán (积山寺 / 香粳亭 / 北宫祠).",
+      "suggestion": "积山寺 / 香粳亭 / 北宫祠",
       "routes": [
         "/van-hoa/phu-tho/chua-ha-tien"
       ],
@@ -27341,7 +27250,7 @@
       "target_text": "Tăng Phúc寺 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅院",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
-      "suggestion": "Dịch sang chữ Hán: '增福寺', '崇严寺', '含龙竹林禅院'.",
+      "suggestion": "增福寺 / 崇严寺 / 含龙竹林禅院",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -27354,7 +27263,7 @@
       "target_text": "Tăng Phúc寺 / Bà Triệu庙 / Lại Thành寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với chữ Hán (寺, 庙).",
-      "suggestion": "Dịch sang Hán-Việt: 增福寺 / 赵夫人庙 / 赖城寺.",
+      "suggestion": "增福寺 / 赵夫人庙 / 赖城寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-sung-nghiem"
       ],
@@ -27536,7 +27445,7 @@
       "target_text": "Di tích Lam Kinh / thờ Tống Duy Tân庙 / Vồm寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Địa danh lân cận chưa dịch (Di tích Lam Kinh) hoặc dịch nửa vời còn sót tiếng Việt có dấu ('thờ Tống Duy Tân庙', 'Vồm寺').",
-      "suggestion": "Sửa thành: 蓝京遗迹 / 宋维新庙 / 拱门寺.",
+      "suggestion": "蓝京遗迹 / 宋维新庙 / 拱门寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tranh"
       ],
@@ -27549,7 +27458,7 @@
       "target_text": "Di tích Nhà tù Chợ Chu | Khu di tích lịch sử Phạm Văn Đồng | ATK Định Hóa博物馆",
       "error_type": "untranslated_and_mixed_script",
       "reason": "Hai mục đầu còn nguyên tiếng Việt; mục thứ ba trộn chữ Việt có dấu \"Định Hóa\" với chữ Hán \"博物馆\".",
-      "suggestion": "Dịch sang tiếng Trung: \"周渚监狱遗址\", \"范文同历史遗迹区\", \"定化安全区博物馆\".",
+      "suggestion": "周渚监狱遗址 | 范文同历史遗迹区 | 定化安全区博物馆",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
       ],
@@ -27614,7 +27523,7 @@
       "target_text": "Di tích lịch sử Đình làng Quặng | Di tích lịch sử Quốc gia Bản Ca | Khu di tích lịch sử Phạm Văn Đồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba địa điểm liên quan vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Trung.",
-      "suggestion": "Dịch thành \"矿村亭历史遗迹\", \"班卡国家历史遗迹\", \"范文同历史遗迹区\".",
+      "suggestion": "矿村亭历史遗迹 | 班卡国家历史遗迹 | 范文同历史遗迹区",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu"
       ],
@@ -27640,7 +27549,7 @@
       "target_text": "Di tích Đồi Nà Pậu | Di tích Nhà tù Chợ Chu | Di tích lịch sử Đình làng Quặng",
       "error_type": "untranslated_nearby_place",
       "reason": "Ba tên địa điểm liên quan ở cuối bài vẫn giữ nguyên tiếng Việt chưa dịch sang tiếng Trung.",
-      "suggestion": "Dịch thành \"那坡山遗址\", \"周渚监狱遗址\", \"矿村亭历史遗迹\".",
+      "suggestion": "那坡山遗址 | 周渚监狱遗址 | 矿村亭历史遗迹",
       "routes": [
         "/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca"
       ],
@@ -27666,7 +27575,7 @@
       "target_text": "Xóm Trại洞 / Thượng Bồng Lai庙 / Tiên Phi洞",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán (洞, 庙) trong mục địa điểm gần đây.",
-      "suggestion": "Dịch hoàn toàn sang chữ Hán (ví dụ: 村寨洞 / 上蓬莱庙 / 仙妃洞).",
+      "suggestion": "村寨洞 / 上蓬莱庙 / 仙妃洞",
       "routes": [
         "/van-hoa/phu-tho/chua-khanh"
       ],
@@ -27731,7 +27640,7 @@
       "target_text": "Khu Di tích Chiến thắng Ấp Bắc",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Chiến, thắng, Bắc) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "Ấp Bắc胜利遗址区",
       "routes": [
         "/van-hoa/dong-thap/chua-sac-tu-linh-thuu"
       ],
@@ -27874,7 +27783,7 @@
       "target_text": "Khu di tích lịch sử Nặm Lìn",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (lịch, sử, Nặm) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "Trên Dìa 手工造纸村",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -28017,7 +27926,7 @@
       "target_text": "巴沼翁陵",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Lăng Ông Bà Chiểu' | Thực tế='巴沼翁陵' | Chuẩn H1='婆沼翁陵'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "婆沼翁陵",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-lich-su-thanh-pho-ho-chi-minh"
       ],
@@ -28173,7 +28082,7 @@
       "target_text": "府鞋遗迹群",
       "error_type": "proper_noun_error",
       "reason": "Dịch máy theo nghĩa đen chữ 'Giầy' thành '鞋' (giày dép) trong tên di tích 'Phủ Giầy'.",
-      "suggestion": "府街 (hoặc 府ầy)",
+      "suggestion": "府秧",
       "routes": [
         "/van-hoa/ninh-binh/chua-pho-minh"
       ],
@@ -28238,7 +28147,7 @@
       "target_text": "Trúc Lâm Hàm Rồng禅院 / Đông Sơn Cổ Tự / Thanh Hóa博物馆",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với chữ Hán.",
-      "suggestion": "Dịch sang chữ Hán: '含龙竹林禅院', '东山古寺', '清化博物馆'.",
+      "suggestion": "含龙竹林禅院 / 东山古寺 / 清化博物馆",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -28394,7 +28303,7 @@
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_text",
       "reason": "3 tiêu đề bài viết liên quan ở cuối bài không được dịch sang tiếng Trung.",
-      "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang tiếng Trung.",
+      "suggestion": "从北部乡村亭檐到邻里深情 / “安居乐业”的观念 / 顺应天时节令的饮食习俗",
       "routes": [
         "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi"
       ],
@@ -28407,7 +28316,7 @@
       "target_text": "Wat Kal Bo Pruk",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Wat Kal Bo Pruk (Chùa Ba Thê)' | Thực tế='Wat Kal Bo Pruk' | Chuẩn H1='瓦卡尔博普鲁寺（巴瑟寺）'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "瓦卡尔博普鲁寺（巴瑟寺）",
       "routes": [
         "/van-hoa/an-giang/chua-phap-hoa"
       ],
@@ -28420,7 +28329,7 @@
       "target_text": "hương Phia Thắp村",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (hương, Thắp村) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "菲亚塔香村",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -28433,7 +28342,7 @@
       "target_text": "Hội quán Hải Nam",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Hội, Hải) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "海南会馆",
       "routes": [
         "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
       ],
@@ -28472,7 +28381,7 @@
       "target_text": "Phương Độ古亭 | Hộ Lệnh寺 | Mục thờ Đức Vua Lý Nam Đế庙 | hang寺",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt với chữ Hán; \"hang寺\" viết chữ Latin thường \"hang\" ghép với \"寺\".",
-      "suggestion": "Dịch sang tiếng Trung: \"芳度亭\", \"护令寺\", \"供奉李南帝的穆祠\", \"杭寺\".",
+      "suggestion": "芳度亭 | 护令寺 | 供奉李南帝的穆祠 | 杭寺",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-xuan-la"
       ],
@@ -28498,7 +28407,7 @@
       "target_text": "Thổ Tang古亭 / Tích Sơn寺 / Ngự Dội庙",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với chữ Hán trong mục địa điểm gần đây.",
-      "suggestion": "Dịch hoàn toàn sang chữ Hán (土唐古亭 / 积山寺 / 御濑庙).",
+      "suggestion": "土桑亭 / 积山寺 / 御濑庙",
       "routes": [
         "/van-hoa/phu-tho/den-bac-cung"
       ],
@@ -28524,7 +28433,7 @@
       "target_text": "Xuân La古亭 | Hộ Lệnh寺 | Mục thờ Đức Vua Lý Nam Đế庙",
       "error_type": "mixed_script_nearby_place",
       "reason": "Trộn chữ Việt có dấu với chữ Hán; cụm \"thờ Đức Vua\" chưa dịch.",
-      "suggestion": "Dịch sang tiếng Trung: \"春罗亭\", \"护令寺\", \"供奉李南帝的穆祠\".",
+      "suggestion": "春罗亭 | 护令寺 | 供奉李南帝的穆祠",
       "routes": [
         "/van-hoa/thai-nguyen/dinh-phuong-do"
       ],
@@ -28550,7 +28459,7 @@
       "target_text": "Đông Sơn Cổ Tự / Thanh Hóa博物馆 / Đại Bi寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với chữ Hán.",
-      "suggestion": "Dịch sang chữ Hán: '东山古寺', '清化博物馆', '大悲寺'.",
+      "suggestion": "东山古寺 / 清化博物馆 / 大悲寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -28563,7 +28472,7 @@
       "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng禅院 / Voi寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với chữ Hán.",
-      "suggestion": "Dịch sang chữ Hán: '东山古寺', '含龙竹林禅院', '象寺'.",
+      "suggestion": "东山古寺 / 含龙竹林禅院 / 象寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -28576,7 +28485,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Thanh Hóa博物馆",
       "error_type": "mixed_script_untranslated",
       "reason": "Sót tiếng Việt có dấu ở phần Địa điểm gần đây và trộn Latin có dấu với chữ Hán ('Thanh Hóa博物馆').",
-      "suggestion": "Dịch sang tiếng Trung (vd: '东山古寺', '越南母亲纪念碑', '清化博物馆').",
+      "suggestion": "东山古寺 / 越南母亲纪念碑 / 清化博物馆",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -28654,7 +28563,7 @@
       "target_text": "Bà Triệu庙 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅院",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với chữ Hán (庙, 寺, 禅院).",
-      "suggestion": "Dịch sang Hán-Việt: 赵夫人庙 / 崇严寺 / 竹林含龙禅院.",
+      "suggestion": "赵夫人庙 / 崇严寺 / 含龙竹林禅院",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tang-phuc"
       ],
@@ -28680,7 +28589,7 @@
       "target_text": "Cô Tiên庙 / Đại Bi寺 / Thanh Hà寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với chữ Hán (庙, 寺).",
-      "suggestion": "Dịch sang Hán-Việt: 姑仙庙 / 大悲寺 / 清河寺.",
+      "suggestion": "姑仙庙 / 大悲寺 / 清河寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thien-phuc"
       ],
@@ -28979,7 +28888,7 @@
       "target_text": "高平粉卷在Kim Đồng步行街的传统美食体验活动中得到推介",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Đồng步行街的传统美食体验活动中得到推介) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "附近地点",
       "routes": [
         "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc"
       ],
@@ -28992,7 +28901,7 @@
       "target_text": "Đà Nẵng市Hải Vân坊Tà Lang - Giàn Bí的Cơ Tu族妇女在Gươl屋指导游客体验织锦",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Đà, Nẵng市Hải, Bí的Cơ, Tu族妇女在Gươl屋指导游客体验织锦) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "附近地点",
       "routes": [
         "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
       ],
@@ -29005,7 +28914,7 @@
       "target_text": "Đồi Him Lam",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Đồi) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "附近地点",
       "routes": [
         "/van-hoa/dien-bien/tran-dia-phao-105mm"
       ],
@@ -29018,22 +28927,9 @@
       "target_text": "Tịnh Quang寺",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Tịnh) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Dịch hoặc phiên âm sang zh cho đồng bộ.",
+      "suggestion": "附近地点",
       "routes": [
         "/van-hoa/gia-lai/chua-van-son"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "zh",
-      "severity": "MEDIUM",
-      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
-      "target_text": "附近地点 (8 mục, thêm 5 địa điểm: 法宝寺, 锦峰寺...)",
-      "error_type": "array_mismatch",
-      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 附近地点 có thêm 5 địa điểm không có trong bản vi.",
-      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và zh.",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-long-an"
       ],
       "repeat_count": 1
     },
@@ -29096,7 +28992,7 @@
       "target_text": "Quan Âm洞",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Động Quan Âm' | Thực tế='Quan Âm洞' | Chuẩn H1='观音洞'",
-      "suggestion": "Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích.",
+      "suggestion": "观音洞",
       "routes": [
         "/van-hoa/da-nang/chua-quan-the-am"
       ],
@@ -29212,7 +29108,7 @@
       "target_text": "ホンソン寺",
       "error_type": "wrong_cultural_term",
       "reason": "Dùng '寺' (chùa Phật giáo) cho 'Đền' thay vì '廟' hoặc '祠'.",
-      "suggestion": "Sửa thành 'ホンソン廟' hoặc 'ホンソン祠'.",
+      "suggestion": "ホンソン寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
         "/van-hoa/ha-tinh/chua-thanh-luong",
@@ -29283,7 +29179,7 @@
       "target_text": "老挝-越南纪念碑",
       "error_type": "omission",
       "reason": "Bỏ sót địa danh trong ngoặc '(Lao Kho)'.",
-      "suggestion": "Bổ sung 「（劳科）」 hoặc 「（Lao Kho）」 thành 「老挝-越南纪念碑（劳科）」.",
+      "suggestion": "老挝-越南纪念碑",
       "routes": [
         "/van-hoa/son-la/ban-vat",
         "/van-hoa/son-la/truc-lam-hung-quoc"
@@ -29311,7 +29207,7 @@
       "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Bảo tàng', 'Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch sang tiếng Đức.",
-      "suggestion": "Dịch thành 'Thanh-Hóa-Museum', 'Pagode Đại Bi', 'Zen-Kloster Trúc Lâm Hàm Rồng'.",
+      "suggestion": "Thanh-Hóa-Museum / Pagode Đại Bi / Zen-Kloster Trúc Lâm Hàm Rồng",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -29350,7 +29246,7 @@
       "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
       "error_type": "untranslated_term",
       "reason": "3 địa danh đầu trong 'Orte in der Nähe' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Tempel/Pagode) (lặp lại ở blocks[19..21]).",
-      "suggestion": "Dịch thống nhất thành 'Pagode Diệc', 'Hồng-Sơn-Tempel', 'Pagode Cần Linh'.",
+      "suggestion": "Pagode Diệc / Hồng-Sơn-Tempel / Pagode Cần Linh",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -29454,7 +29350,7 @@
       "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
       "error_type": "untranslated_nearby_place",
       "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagode Thiên Phúc', 'Pagode Đại Bi', 'Pagode Thanh Hà'.",
+      "suggestion": "Pagode Thiên Phúc / Pagode Đại Bi / Pagode Thanh Hà",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -29493,7 +29389,7 @@
       "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagode Tăng Phúc', 'Pagode Sùng Nghiêm', 'Zen-Kloster Trúc Lâm Hàm Rồng'.",
+      "suggestion": "Pagode Tăng Phúc / Pagode Sùng Nghiêm / Zen-Kloster Trúc Lâm Hàm Rồng",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -29558,7 +29454,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
-      "suggestion": "Dịch thành 'Zen-Kloster Trúc Lâm Hàm Rồng', 'Thanh-Hóa-Museum'.",
+      "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng / Thanh-Hóa-Museum",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -29571,7 +29467,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Zen-Kloster Trúc Lâm Hàm Rồng', 'Elefantenpagode'.",
+      "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng / Elefantenpagode",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -29613,19 +29509,6 @@
       "suggestion": "Ho Chi Minh City Museum of Fine Arts",
       "routes": [
         "/van-hoa/ho-chi-minh/nha-tho-vinh-hoi"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "LOW",
-      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
-      "target_text": "Quan Am Pagoda (1 mục)",
-      "error_type": "ARRAY_MISMATCH",
-      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây vì 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục 'Quan Am Pagoda'.",
-      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc (ví dụ thêm 'Quan Am Tu' hoặc tách 'Quan Am Pagoda' và 'Quan Am Temple').",
-      "routes": [
-        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
       ],
       "repeat_count": 1
     },
@@ -29714,7 +29597,7 @@
       "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
       "error_type": "untranslated_related_articles",
       "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
-      "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang ngôn ngữ đích tương ứng.",
+      "suggestion": "en: From the Communal House Roof... | ja: 北部農村の亭の屋根から... | ko: 북부 시골 마을 정자 지붕에서... | zh: 从北部乡村亭檐到邻里深情...",
       "routes": [
         "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs"
       ],
@@ -29727,7 +29610,7 @@
       "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi",
       "error_type": "untranslated_nearby_place",
       "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
-      "suggestion": "Dịch thành 'Museo de Thanh Hóa', 'Pagoda Đại Bi'.",
+      "suggestion": "Museo de Thanh Hóa / Pagoda Đại Bi",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -29766,7 +29649,7 @@
       "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
       "error_type": "untranslated_term",
       "reason": "3 địa danh đầu trong 'Lugares cercanos' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Templo/Pagoda) (lặp lại ở blocks[19..21]).",
-      "suggestion": "Dịch thống nhất thành 'Pagoda Diệc', 'Templo Hồng Sơn', 'Pagoda Cần Linh'.",
+      "suggestion": "Pagoda Diệc / Templo Hồng Sơn / Pagoda Cần Linh",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -29870,7 +29753,7 @@
       "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
       "error_type": "untranslated_nearby_place",
       "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagoda Thiên Phúc', 'Pagoda Đại Bi', 'Pagoda Thanh Hà'.",
+      "suggestion": "Pagoda Thiên Phúc / Pagoda Đại Bi / Pagoda Thanh Hà",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -29909,7 +29792,7 @@
       "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagoda Tăng Phúc', 'Pagoda Sùng Nghiêm', 'Monasterio Zen Trúc Lâm Hàm Rồng'.",
+      "suggestion": "Pagoda Tăng Phúc / Pagoda Sùng Nghiêm / Monasterio Zen Trúc Lâm Hàm Rồng",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -29974,7 +29857,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
-      "suggestion": "Dịch thành 'Monasterio Zen Trúc Lâm Hàm Rồng', 'Museo de Thanh Hóa'.",
+      "suggestion": "Monasterio Zen Trúc Lâm Hàm Rồng / Museo de Thanh Hóa",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -29987,7 +29870,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Monasterio Zen Trúc Lâm Hàm Rồng', 'Pagoda del Elefante'.",
+      "suggestion": "Monasterio Zen Trúc Lâm Hàm Rồng / Pagoda del Elefante",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -30039,7 +29922,7 @@
       "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Bảo tàng', 'Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch sang tiếng Pháp.",
-      "suggestion": "Dịch thành 'Musée de Thanh Hóa', 'Pagode Đại Bi', 'Monastère zen Trúc Lâm Hàm Rồng'.",
+      "suggestion": "Musée de Thanh Hóa / Pagode Đại Bi / Monastère zen Trúc Lâm Hàm Rồng",
       "routes": [
         "/van-hoa/thanh-hoa/chua-voi"
       ],
@@ -30104,7 +29987,7 @@
       "target_text": "Chùa Diệc / Đền Hồng Sơn / Chùa Cần Linh",
       "error_type": "untranslated_term",
       "reason": "3 địa danh đầu trong mục 'Lieux à proximité' để nguyên 'Chùa'/'Đền', không dịch như 5 địa danh sau (Temple/Pagode) (lặp lại ở blocks[19..21]).",
-      "suggestion": "Dịch thống nhất thành 'Pagode Diệc', 'Temple Hồng Sơn', 'Pagode Cần Linh'.",
+      "suggestion": "Pagode Diệc / Temple Hồng Sơn / Pagode Cần Linh",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -30208,7 +30091,7 @@
       "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
       "error_type": "untranslated_nearby_place",
       "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagode Thiên Phúc', 'Pagode Đại Bi', 'Pagode Thanh Hà'.",
+      "suggestion": "Pagode Thiên Phúc / Pagode Đại Bi / Pagode Thanh Hà",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -30247,7 +30130,7 @@
       "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Pagode Tăng Phúc', 'Pagode Sùng Nghiêm', 'Monastère zen Trúc Lâm Hàm Rồng'.",
+      "suggestion": "Pagode Tăng Phúc / Pagode Sùng Nghiêm / Monastère zen Trúc Lâm Hàm Rồng",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -30312,7 +30195,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
       "error_type": "untranslated_nearby_place",
       "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
-      "suggestion": "Dịch thành 'Monastère zen Trúc Lâm Hàm Rồng', 'Musée de Thanh Hóa'.",
+      "suggestion": "Monastère zen Trúc Lâm Hàm Rồng / Musée de Thanh Hóa",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -30325,7 +30208,7 @@
       "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
       "error_type": "untranslated_nearby_place",
       "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
-      "suggestion": "Dịch thành 'Monastère zen Trúc Lâm Hàm Rồng', 'Pagode de l'Éléphant'.",
+      "suggestion": "Monastère zen Trúc Lâm Hàm Rồng / Pagode de l'Éléphant",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -30598,7 +30481,7 @@
       "target_text": "チョークイ寺",
       "error_type": "wrong_cultural_term",
       "reason": "Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'.",
-      "suggestion": "Sửa thành 'チョークイ祠' hoặc 'チョークイ廟'.",
+      "suggestion": "チョークイ寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-thanh-luong"
       ],
@@ -30767,7 +30650,7 @@
       "target_text": "오황무이 사당",
       "error_type": "transliteration_error",
       "reason": "'Ông' bị phiên âm thiếu phụ âm cuối thành '오' (lặp lại ở blocks[24]).",
-      "suggestion": "Sửa thành '옹 호앙 므어이 사당' hoặc '옹황무이 사당'.",
+      "suggestion": "오황무이 사당",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -31014,7 +30897,7 @@
       "target_text": "集市柴祠",
       "error_type": "mistranslation",
       "reason": "Dịch nghĩa đen từng từ tên riêng 'Chợ Củi' thành '集市柴' (chợ củi).",
-      "suggestion": "Giữ tên riêng 'Chợ Củi庙' hoặc phiên âm phù hợp.",
+      "suggestion": "集市柴祠",
       "routes": [
         "/van-hoa/ha-tinh/chua-thanh-luong"
       ],
@@ -31311,6 +31194,123 @@
       "error_type": "array_length_mismatch",
       "reason": "Thừa 5 địa điểm gần đây ở cuối (Đuổm Temple, ATK Dinh Hoa Museum, Nà Pậu Hill Relic, 27-7, Bờ Đậu) so với bản vi.",
       "suggestion": "Đồng bộ lại danh sách địa điểm gần đây ở headings và blocks cho khớp bản gốc vi (3 địa điểm)."
+    },
+    {
+      "locale": "en",
+      "severity": "HIGH",
+      "vi_text": "45 phần tử (cuối: Phố cổ Hội An, Hội quán Hải Nam)",
+      "target_text": "46 phần tử (thừa 'Quang Minh Pagoda' trước 2 phần tử cuối)",
+      "error_type": "array_mismatch",
+      "reason": "Mảng blocks của en có 46 phần tử trong khi vi chỉ có 45 phần tử.",
+      "suggestion": "Đồng bộ lại số lượng phần tử mảng blocks giữa vi và en.",
+      "routes": [
+        "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "de",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "ORTE IN DER NÄHE (8 mục, thêm 5 địa điểm: Pagode Pháp Bảo...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần ORTE IN DER NÄHE có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và de.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "en",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục: Chùa Hiệp Long, Chùa Bảo Pháp, Địa đạo An Thới)",
+      "target_text": "NEARBY PLACES (8 mục, thêm 5 địa điểm: Pháp Bảo Pagoda, Cam Phong Pagoda...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần NEARBY PLACES có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và en (3 hoặc 8 mục).",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "es",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "LUGARES CERCANOS (8 mục, thêm 5 địa điểm: Pagoda Pháp Bảo...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần LUGARES CERCANOS có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và es.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "fr",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "LIEUX À PROXIMITÉ (8 mục, thêm 5 địa điểm: Pagode Pháp Bảo...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần LIEUX À PROXIMITÉ có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và fr.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "ja",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "周辺のスポット (8 mục, thêm 5 địa điểm: ファップバオ寺, カムフォン寺...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 周辺のスポット có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và ja.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "ko",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "주변 장소 (8 mục, thêm 5 địa điểm: 파프바오 사원, 껌퐁 사원...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 주변 장소 có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và ko.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "zh",
+      "severity": "MEDIUM",
+      "vi_text": "ĐỊA ĐIỂM GẦN ĐÂY (3 mục)",
+      "target_text": "附近地点 (8 mục, thêm 5 địa điểm: 法宝寺, 锦峰寺...)",
+      "error_type": "array_mismatch",
+      "reason": "Lệch độ dài mảng headings (15 vs 10) và blocks (23 vs 18) do phần 附近地点 có thêm 5 địa điểm không có trong bản vi.",
+      "suggestion": "Đồng bộ danh sách Địa điểm gần đây giữa bản vi và zh.",
+      "routes": [
+        "/van-hoa/tay-ninh/chua-long-an"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "en",
+      "severity": "LOW",
+      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
+      "target_text": "Quan Am Pagoda (1 mục)",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây vì 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục 'Quan Am Pagoda'.",
+      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc (ví dụ thêm 'Quan Am Tu' hoặc tách 'Quan Am Pagoda' và 'Quan Am Temple').",
+      "routes": [
+        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
+      ],
+      "repeat_count": 1
     }
   ]
 }

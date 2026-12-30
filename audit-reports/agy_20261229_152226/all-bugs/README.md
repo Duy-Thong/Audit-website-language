@@ -9,4 +9,4 @@ Dev chỉ cần check các file JSON trong thư mục này để xử lý toàn 
 | [functional_issues.json](functional_issues.json) | 9 trang chức năng | `226` dòng (`129` CRITICAL, `97` HIGH) | Đã bổ sung 16 lỗi `/dong-chay-thoi-gian` & chuẩn hóa nhãn |
 | [articles_hard_check.json](articles_hard_check.json) | Lỗi cứng 668 bài viết (3a) | `1` redirect, `72` chưa dịch, `78` sót meta, `51` sót đoạn | Ưu tiên fix trước khi sửa ngữ nghĩa |
 | [articles_semantic_issues.json](articles_semantic_issues.json) | Ngữ nghĩa nội dung chính bài viết (3b) | `578` bài / `3.194` lỗi (`673` HIGH, `1.808` MEDIUM, `713` LOW) | Đã bỏ 123 FP desc cắt `...`, sửa index & thêm 190 lỗi CJK/EN |
-| [recommendation_cards_issues.json](recommendation_cards_issues.json) | Thẻ đề xuất cuối trang (đã gộp trùng) | `2.258` lỗi thẻ + `22` lỗi độ dài mảng | Đã bổ sung 676 lỗi CJK/lệch chuẩn H1 |
+| [recommendation_cards_issues.json](recommendation_cards_issues.json) | Thẻ đề xuất cuối trang (đã gộp trùng) | `2.249` lỗi thẻ + `31` lỗi cấu trúc | 100% `suggestion` đã chuẩn hóa thành text thay thế trực tiếp |
