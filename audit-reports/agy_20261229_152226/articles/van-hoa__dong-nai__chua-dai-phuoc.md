@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/chua-dai-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-dai-phuoc | 🟠 HIGH | 6 | 5 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-dai-phuoc | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-dai-phuoc | 🟠 HIGH | 5 | 5 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-dai-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/chua-dai-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/chua-dai-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/chua-dai-phuoc | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -26,5 +26,3 @@
 | `ja` | 🟠 HIGH | `blocks[8]` | quen gọi đây là chùa Ông Tám... từ đó tên gọi “Ông Tám” được dùng để gọi ngôi chùa. | この寺をオンバット寺と呼び慣れています... 「オンバット」という名称が寺を指すのに使われるようになりました。 | `wrong_name` | Dịch sai tên dân gian 'Ông Tám' thành 'オンバット' (Ông Bát). | オンタム寺 / 「オンタム」 |
 | `ja` | 🟠 HIGH | `blocks[9]` | cái tên chùa Ông Tám vẫn được người dân sử dụng | オンバット寺という名称は正式名称と並行して人々に使われ続け | `wrong_name` | Dịch sai tên dân gian 'Ông Tám' thành 'オンバット' (Ông Bát). | オンタム寺 |
 | `ja` | 🟠 HIGH | `headings[3]` | Câu chuyện phía sau tên gọi “chùa Ông Tám” | 「オンバット寺」という名称の背景にある物語 | `wrong_name` | Dịch sai tên dân gian 'Ông Tám' thành 'オンバット' (Ông Bát - đọc âm Hán-Việt của số 8 'Bát' thay vì 'Tám'). | 「オンタム寺」という名称の背景にある物語 |
-| `ja` | 🔵 LOW | `title` | Chùa Đại Phước - Đồng Nai \| Deep Culture | ダイフオック寺 - ドンナイ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Đại Phước - Đồng Nai \| Deep Culture | 다이프억 사원 - 동나이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟠 HIGH | 3 | 1 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam | 🟠 HIGH | 1 | 1 | 0 | 0 |
@@ -26,5 +26,3 @@
 | `fr` | 🟠 HIGH | `blocks[10]` | lễ Thỉnh sắc, lễ Túc yết – Xây chầu, lễ Chánh tế và lễ Hồi sắc | l'invocation des esprits, les rites de Túc yết – Xây chầu, la grande cérémonie et le retour des esprits | `cultural_term_error` | Dịch nhầm 'Thỉnh sắc / Hồi sắc' thành triệu hồi/đưa linh hồn. | la procession du décret royal (Thỉnh sắc) ... le retour du décret royal (Hồi sắc) |
 | `ko` | 🟠 HIGH | `title` | Miếu Bà Chúa Xứ Núi Sam - An Giang \| Deep Culture | 사미산 바쭈아쓰 사당 - 안장 \| Deep Culture | `mistranslated` | Phiên âm sai tên Núi Sam thành '사미산' xuyên suốt bài viết. | 삼산 바쭈아쓰 사당 - 안장 \| Deep Culture |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Miếu Bà Chúa Xứ Núi Sam tọa lạc dưới chân Núi Sam, phường Vĩnh Tế, tỉnh An Giang, là một trong những điểm đến tâm linh n | 사미산 바쭈아쓰 사당은 안장성 빈테坊 사미산 기슭에 위치하며, 남서부 지역의 유명한 영적 명소 중 하나입니다. 이곳은 주민과 관광객이 참배하러 오는 곳일 뿐만 아니라, 2024년 유네스코에 등재된 쩌우독 지역의 독특 | `hanzi_in_ko` | Lẫn chữ Hán (坊) trong văn bản tiếng Hàn. | Chuyển chữ Hán (坊) sang Hangul tương ứng. |
-| `ja` | 🔵 LOW | `title` | Miếu Bà Chúa Xứ Núi Sam - An Giang \| Deep Culture | サム山のバー・チュア・スー廟 - アンザン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Miếu Bà Chúa Xứ Núi Sam - An Giang \| Deep Culture | 사미산 바쭈아쓰 사당 - 안장 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

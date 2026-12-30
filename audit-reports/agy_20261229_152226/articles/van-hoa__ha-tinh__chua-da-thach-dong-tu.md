@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟠 HIGH | 12 | 1 | 10 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟠 HIGH | 11 | 1 | 10 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/chua-da-thach-dong-tu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -33,4 +33,3 @@
 | `ko` | 🟡 MEDIUM | `blocks[7]` | Theo tư liệu còn lưu lại, tiền thân của Chùa Đá Hà Tĩnh là Huyền Lâm Tự. Sau khi chùa cũ đổ nát, công trình được dựng lạ | 남아 있는 자료에 따르면, Hà Tĩnh 석굴사의 전신은 Huyền Lâm Tự였다. 옛 사찰이 무너진 후 건물은 다시 세워졌고 Thạch Động Tự, 즉 석굴사라는 이름을 갖게 되었다. 이 명칭은 Tam Bảo | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Tĩnh, Huyền, Tự였다, Thạch, Tự, Bảo) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[8]` | Không gian chùa là sự kết hợp giữa kiến trúc Phật giáo và cảnh quan tự nhiên. Qua Tam Quan là tượng Di Lặc, đài Quan Âm, | 사찰 공간은 불교 건축과 자연 경관이 결합된 형태이다. Tam Quan을 지나면 Di Lặc상, Quan Âm대, 18 나한상이 있는 길을 지나 Tam Bảo 전에 이른다. 지붕과 건축 부재에 있는 쌍룡이 달을 희롱 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Lặc상, Bảo) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
 | `ko` | 🟡 MEDIUM | `blocks[9]` | Phía sau chùa từng có am tháp bằng đất nung gắn với xá lợi của các nhà sư như Phan Lĩnh, Mai Phúc Thông và Võ Chân Nhân. | 사찰 뒤편에는 Phan Lĩnh, Mai Phúc Thông, Võ Chân Nhân과 같은 승려들의 사리와 관련된 토기 탑암이 있었다. 이는 고찰의 역사적 깊이를 밝히는 데 기여하는 중요한 유적이다. 2022년에 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Lĩnh, Võ) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🔵 LOW | `title` | Chùa Đá (Thạch Động Tự) - Hà Tĩnh \| Deep Culture | 석굴사 (석동사) - 하띤 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

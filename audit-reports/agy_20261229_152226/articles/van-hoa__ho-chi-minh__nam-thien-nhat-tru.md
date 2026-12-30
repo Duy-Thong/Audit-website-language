@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟠 HIGH | 3 | 1 | 0 | 2 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟠 HIGH | 2 | 1 | 0 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ho-chi-minh/nam-thien-nhat-tru | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟠 HIGH | `blocks[11]` | Đây là điểm dừng chân phù hợp | 적합한 들러리입니다. | `mistranslation` | Dịch sai 'điểm dừng chân' thành '들러리' (phù dâu/kẻ làm nền) do nhầm lẫn từ vựng với '들르다' (ghé qua). | 적합한 방문지입니다. |
 | `ko` | 🔵 LOW | `blocks[5]` | phường Thủ Đức | 투득 프엉 | `untranslated_word` | Sót đơn vị hành chính 'phường' phiên âm sang Hangul ('프엉') thay vì dịch nghĩa ('동'). | 투득동 |
-| `ko` | 🔵 LOW | `title` | Nam Thiên Nhất Trụ - Hồ Chí Minh \| Deep Culture | 남티엔녓쭈 - 호치민시 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

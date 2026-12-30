@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `es` | 🟠 HIGH | `title, h1, blocks[5]` | Hội quán Tuệ Thành | Casa de Reuniones Hui Thanh | `proper_name` | Sai tên riêng 'Tuệ Thành' thành 'Hui Thanh' (không đúng cả âm Việt lẫn bính âm Trung Quốc). | Casa de Reuniones Tue Thanh |
-| `ko` | 🔵 LOW | `title` | Miếu Bà Thiên Hậu - Hội quán Tuệ Thành - Hồ Chí Minh \| Deep Culture | 티엔허우 여신 사당 - 뚜에타인 회관 - 호치민시 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

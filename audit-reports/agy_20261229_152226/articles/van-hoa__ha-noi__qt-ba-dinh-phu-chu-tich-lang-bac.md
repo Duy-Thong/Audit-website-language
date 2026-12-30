@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟠 HIGH | 3 | 2 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -27,4 +27,3 @@
 | `es` | 🟡 MEDIUM | `blocks[4], blocks[8]` | khai sinh nước Việt Nam Dân chủ Cộng hòa | dando origen al Estado de Vietnam Democrático y Republicano | `historical_term` | Dịch tên quốc hiệu 'Việt Nam Dân chủ Cộng hòa' thành 'Estado de Vietnam Democrático y Republicano' không chuẩn. | dando origen a la República Democrática de Vietnam |
 | `fr` | 🟡 MEDIUM | `title, h1, headings[0], blocks[2]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường). | Place Ba Đình - Palais Présidentiel - Mausolée de l'Oncle Hô |
 | `ja` | 🟡 MEDIUM | `title, h1, headings[0], blocks[2]` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác | QT バーディン広場 - 主席府 - ホー・チ・ミン廟 | `untranslated_term` | Sót chữ viết tắt tiếng Việt 'QT' (Quảng trường). | バーディン広場 - 主席府 - ホー・チ・ミン廟 |
-| `ko` | 🔵 LOW | `title` | QT Ba Đình - Phủ Chủ Tịch - Lăng Bác - Hà Nội \| Deep Culture | 바딘광장 - 주석궁 - 호찌민 묘소 - 하노이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

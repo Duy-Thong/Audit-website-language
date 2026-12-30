@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-sac-tu-linh-thuu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -28,5 +28,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[5]` | Chùa Sắc Tứ Linh Thứu tọa lạc tại ấp Chợ, xã Long Hưng, tỉnh Đồng Tháp | 敕赐灵鹫寺坐落于同塔省Long Hưng乡Ấp Chợ | `trộn ký tự lạ` | Tên địa danh 'Long Hưng' và 'Ấp Chợ' giữ nguyên chữ Latin có dấu giữa câu tiếng Trung. | Chuyển sang chữ Hán hoặc phiên âm tiếng Trung, ví dụ '隆兴社市邑'. |
 | `zh` | 🟡 MEDIUM | `blocks[5]` | Chùa Sắc Tứ Linh Thứu tọa lạc tại ấp Chợ, xã Long Hưng, tỉnh Đồng Tháp, là một trong những ngôi chùa cổ nổi bật của vùng | 敕赐灵鹫寺坐落于同塔省Long Hưng乡Ấp Chợ，是昔日美湫—周城地区著名的古寺之一。该寺源于龙泉寺，约形成于18世纪，至今已有近三个世纪的历史。寺中不仅保存了许多建筑、造像和古物价值，还与阮福映（后来的嘉隆帝）在流亡期间曾来此避难的 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Chợ，是昔日美湫—周城地区著名的古寺之一。该寺源于龙泉寺，约形成于18世纪，至今已有近三个世纪的历史。寺中不仅保存了许多建筑、造像和古物价值，还与阮福映（后来的嘉隆帝）在流亡期间曾来此避难的传统说法相关联。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `en` | 🔵 LOW | `headings[3]` | Long Tuyền Tự: ngôi chùa được ban sắc tứ | Long Tuyền Tự: the pagoda that was granted a sắc tứ | `từ tiếng Việt sót` | Thuật ngữ 'sắc tứ' để nguyên tiếng Việt không có chú giải giữa câu tiếng Anh; lặp lại ở blocks[6], blocks[8]. | Dịch hoặc chú giải thành 'a royal decree (sắc tứ)'. |
-| `ja` | 🔵 LOW | `title` | Chùa Sắc Tứ Linh Thứu - Đồng Tháp \| Deep Culture | サク・トゥ・リン・トゥ寺院 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Sắc Tứ Linh Thứu - Đồng Tháp \| Deep Culture | 삭뜨린흐우 사찰 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

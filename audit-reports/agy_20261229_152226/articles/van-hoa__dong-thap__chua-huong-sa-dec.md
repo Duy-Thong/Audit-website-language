@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-huong-sa-dec | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-huong-sa-dec | 🟠 HIGH | 2 | 1 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-huong-sa-dec | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-huong-sa-dec | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-huong-sa-dec | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-huong-sa-dec | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-huong-sa-dec | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-huong-sa-dec | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -26,5 +26,3 @@
 | `zh` | 🟠 HIGH | `blocks[5]` | cùng hệ thống tượng thờ, liễn đối và kinh sách Hán tự có giá trị. | 以及具有价值的汉字匾额、对联和经书系统。 | `dịch sai nghĩa` | Bỏ sót 'tượng thờ' (佛像) và dịch thay bằng '匾额' (hoành phi). | Sửa thành '以及具有价值的佛像、对联和汉字经书系统。' |
 | `es` | 🟡 MEDIUM | `blocks[5]` | cùng hệ thống tượng thờ, liễn đối và kinh sách Hán tự có giá trị. | junto con un sistema de estatuas de culto, biombos y escrituras en caracteres chinos de valor. | `sai thuật ngữ văn hóa` | 'liễn đối' (câu đối) bị dịch nhầm thành 'biombos' (bình phong). | Sửa 'biombos' thành 'pareados' hoặc 'coplas paralelas'. |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | tọa lạc tại 461 Hùng Vương, phường Sa Đéc, tỉnh Đồng Tháp. | 동탑성 사덱 방 461 Hùng Vương에 위치해 있습니다. | `từ tiếng Việt sót` | Địa chỉ '461 Hùng Vương' bị giữ nguyên tiếng Việt chữ Latin giữa câu tiếng Hàn. | Phiên âm sang tiếng Hàn, ví dụ: '훙브엉 거리 461번지'. |
-| `ja` | 🔵 LOW | `title` | Chùa Hương Sa Đéc - Đồng Tháp \| Deep Culture | サデックのフオン寺 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Hương Sa Đéc - Đồng Tháp \| Deep Culture | 사덱 흐엉 사원 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

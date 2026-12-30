@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟠 HIGH | 7 | 1 | 6 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟡 MEDIUM | 6 | 0 | 5 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟡 MEDIUM | 5 | 0 | 5 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟡 MEDIUM | 10 | 0 | 10 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -44,4 +44,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[7]` | Mùa thu ở Hà Nội gắn với hương hoa sữa trên các tuyến phố như Phan Đình Phùng, Quán Thánh, Quang Trung và hương vị cốm m | 河内的秋天与Phan Đình Phùng、Quán Thánh、Quang Trung等街道上的乳花香以及新米绿米糕的滋味紧密相连。阳光洒满街巷的每个角落，为这里的人们染上时光的色彩。一包用荷叶包裹的绿米糕，不仅带着秋天的味道，也承载着河 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Đình) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[8]` | Về phía biển, vịnh Lan Hạ nằm ở khu vực phía nam đảo Cát Bà (Hải Phòng), nổi bật với những đảo đá vôi phủ cây xanh. Chuy | 在海的一侧，Lan Hạ湾位于Cát Bà岛（Hải Phòng）南部区域，以覆盖着绿树的石灰岩岛屿而闻名。游览海湾也是了解捕捞与水产养殖业的机会。Cái Bèo渔村与Cát Bà沿海居住历史相连，展现了世代居民如何适应海岛环境。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Hạ湾位于Cát, Bà岛（Hải) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `es` | 🔵 LOW | `title` | 5 điểm đến mùa thu... - Toàn quốc \| Deep Culture | 5 điểm đến mùa thu... - Todo el pais \| Deep Culture | `unnatural_phrasing` | Thiếu dấu sắc trên chữ 'í' trong 'Todo el país'. | Todo el país |
-| `ko` | 🔵 LOW | `title` | 5 điểm đến mùa thu để khám phá bản sắc văn hóa Việt Nam - Toàn quốc \| Deep Culture | 5 điểm đến mùa thu để khám phá bản sắc văn hóa Việt Nam - 전국 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

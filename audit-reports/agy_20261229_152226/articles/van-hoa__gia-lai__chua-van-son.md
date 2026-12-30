@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 2 | 1 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-van-son | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-van-son | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -26,5 +26,3 @@
 | `zh` | 🟠 HIGH | `headings[3], blocks[6]` | Dấu mốc đổi tên và xây dựng đời sống Phật giáo | 更名与建设佛教生活的里程碑 - 云山寺的历史始于约1900年，当时村民将香会亭迁往东北方向，并在新土地上建造了一... | `array_mismatch` | Gộp tiêu đề headings[3] và đoạn văn blocks[7] vào cùng headings[3] và blocks[6], làm mảng blocks còn 22 phần tử (vi có 23). | Tách đoạn văn 1900年... ra thành blocks[7] riêng, chỉ giữ tiêu đề ở headings[3] và blocks[6]. |
 | `zh` | 🟡 MEDIUM | `blocks[5], blocks[8]` | Hòa thượng Thích Như Hòa, hiệu Tâm Ấn | 释如和和尚（法号心安） | `wrong_name` | Dịch sai pháp hiệu: 'Tâm Ấn' bị dịch thành '心安' (Tâm An) thay vì '心印'. | Sửa '法号心安' thành '法号心印'. |
 | `zh` | 🟡 MEDIUM | `description` | Ngôi chùa trên đỉnh núi Long Bích với tầm nhìn ôm trọn hồ Nhơn Sơn thơ mộng. | （参考）位于龙山山顶的寺庙，可俯瞰诗意的仁山湖全景。 | `wrong_name` | Sai tên núi: 'núi Long Bích' bị dịch thành '龙山' (Long Sơn), thiếu chữ '壁' (Bích). | Sửa '龙山' thành '龙壁山'. |
-| `ja` | 🔵 LOW | `title` | Chùa Vân Sơn - Gia Lai \| Deep Culture | ヴァンソン寺 - ザライ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Vân Sơn - Gia Lai \| Deep Culture | 반선사 - 자라이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

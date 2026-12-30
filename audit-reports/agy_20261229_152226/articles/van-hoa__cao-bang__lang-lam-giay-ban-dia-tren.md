@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -25,5 +25,3 @@
 | `zh` | 🟠 HIGH | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | Trên Dìa 手工造纸村 - 高平 \| Deep Culture | `mixed_script` | Đảo ngược tên làng thành 'Trên Dìa' và trộn chữ Latin có dấu với chữ Hán. | 上夷手工造纸村 - 高平 \| Deep Culture |
 | `ja` | 🟡 MEDIUM | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 \| Deep Culture | `mistranslation` | Phiên âm cả cụm 'Làm Giấy Bản' thành katakana rồi lặp lại '紙製造村'. | ディアチェン伝統手漉き紙の村 - カオバン省 \| Deep Culture |
 | `zh` | 🟡 MEDIUM | `blocks[6]` | Nguyên liệu chính để làm giấy là vỏ cây được người dân địa phương gọi là mạy sla. Từ nguồn nguyên liệu tự nhiên này, ngư | 造纸的主要原料是当地居民称为 mạy sla 的树皮。从这种天然原料出发，工匠必须经过多个工序，如处理树皮、浸泡、煮制、研磨或捣碎成浆、将纸浆与天然粘合剂混合、抄纸和晾干。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (mạy) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `ja` | 🔵 LOW | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | ラム・ザイ・バン・ディア・チャン紙製造村 - カオバン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Làng Làm Giấy Bản Dìa Trên - Cao Bằng \| Deep Culture | 라오까이 디아트렌 전통 종이 마을 - 까오방 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

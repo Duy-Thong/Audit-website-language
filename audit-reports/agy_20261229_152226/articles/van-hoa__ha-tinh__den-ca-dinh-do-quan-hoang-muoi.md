@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟡 MEDIUM | 8 | 0 | 8 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟠 HIGH | 6 | 2 | 3 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟠 HIGH | 5 | 2 | 3 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -35,4 +35,3 @@
 | `ko` | 🟡 MEDIUM | `blocks[11]` | Một trong những hoạt động tạo nên sức sống riêng cho Đền Cả – Dinh Đô Quan Hoàng Mười là lễ hội đua thuyền truyền thống | Một trong những hoạt động tạo nên sức sống riêng cho Cả 사당 – Quan Hoàng Mười 저택 là lễ hội đua thuyền truyền thống trên s | `en_phrase_in_ko` | Lẫn cụm chữ Latin/tiếng Anh (trung theo) trong văn bản tiếng Hàn. | Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ. |
 | `ko` | 🟡 MEDIUM | `blocks[13]` | Bên cạnh hội đua thuyền đầu xuân, tháng 10 âm lịch là thời điểm Đền Cả bước vào mùa lễ tiệc Quan Hoàng Mười. Các nghi th | Bên cạnh hội đua thuyền đầu xuân, tháng 10 âm lịch là thời điểm Cả 사당 bước vào mùa lễ tiệc Quan Hoàng Mười. Các nghi thứ | `en_phrase_in_ko` | Lẫn cụm chữ Latin/tiếng Anh (gian di) trong văn bản tiếng Hàn. | Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ. |
 | `ko` | 🟡 MEDIUM | `blocks[6]` | Mỏ Hạc Linh Từ giữa ngã ba sông | Mỏ Hạc Linh Từ giữa ngã ba sông | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Mỏ, Hạc, Từ, giữa) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ko` | 🔵 LOW | `title` | Đền Cả - Dinh Đô Quan Hoàng Mười - Hà Tĩnh \| Deep Culture | Cả 사당 - Quan Hoàng Mười 저택 - 하띤 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

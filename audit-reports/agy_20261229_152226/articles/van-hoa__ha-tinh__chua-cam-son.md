@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/chua-cam-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/chua-cam-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-cam-son | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-cam-son | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/chua-cam-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/chua-cam-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/chua-cam-son | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟠 HIGH | `title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]` | Chùa Cảm Sơn / núi Nài (Cảm Sơn) | 感応寺 / ナイ山（感応山） | `wrong_proper_name` | Dịch sai tên 'Cảm Sơn' (感山) thành '感応' (Cảm Ứng). | Đổi '感応寺', '感応山' thành '感山寺', '感山'. |
 | `ko` | 🟠 HIGH | `title, description, h1, headings[0], headings[2], blocks[2], blocks[4], blocks[5], blocks[7], blocks[10], blocks[12]` | Chùa Cảm Sơn | 참선사 | `wrong_proper_name` | Phiên âm sai tên 'Cảm Sơn' thành '참선사' ('Cảm' phải là '감', không phải '참'). | Đổi thành '감선사'. |
-| `ko` | 🔵 LOW | `title` | Chùa Cảm Sơn - Hà Tĩnh \| Deep Culture | 참선사 - 하띤 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

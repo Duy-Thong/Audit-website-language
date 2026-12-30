@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/den-tho-nguyen-huu-canh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -25,5 +25,3 @@
 | `ja` | 🟡 MEDIUM | `blocks[8]` | nền lát gạch tàu | 床はタウ砖が敷かれ | `mixed_script` | Dùng chữ Hán giản thể tiếng Trung "砖" lẫn trong câu tiếng Nhật. | 床はタウ煉瓦が敷かれ |
 | `ja` | 🟡 MEDIUM | `blocks[8]` | hoành phi, liễn đối, bao lam và hương án | 横額、対聯、 bao lam、香案があります | `untranslated_word` | Sót cụm từ tiếng Việt "bao lam" giữa câu tiếng Nhật. | 横額、対聯、透かし彫りの欄間（バオラム）、香案があります |
 | `fr` | 🔵 LOW | `blocks[13]` | học sinh, sinh viên và người dân | d'élèves, d'étudiants et de habitants | `grammar_error` | Lỗi ngữ pháp tiếng Pháp: "de habitants" phải viết lược âm thành "d'habitants". | d'élèves, d'étudiants et d'habitants |
-| `ja` | 🔵 LOW | `title` | Đền thờ Nguyễn Hữu Cảnh - Đồng Nai \| Deep Culture | グエン・フー・カイン廟 - ドンナイ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Đền thờ Nguyễn Hữu Cảnh - Đồng Nai \| Deep Culture | 응우옌 흐우 까인 사당 - 동나이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟠 HIGH | 3 | 1 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,5 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟠 HIGH | `blocks[8]` | xôi nếp nương, pa pỉnh tộp, thịt trâu gác bếp | 山地のもち米、パピンtộp、乾燥させた水牛肉 | `mixed_script` | Sót chữ tiếng Việt có dấu 'tộp' ghép trực tiếp vào katakana 'パピンtộp'. | 山地のもち米、パ・ピン・トップ、燻製の水牛肉 |
 | `ja` | 🟡 MEDIUM | `blocks[8]` | Ẩm thực cũng là một phần rõ nét trong trải nghiệm tại Phiêng Lơi. Các hoạt động giới thiệu ẩm thực của bản từng có xôi n | 食もまた、ピエンロイでの体験において明確な要素の一つです。村の食文化紹介活動では、山地のもち米、パピンtộp、乾燥させた水牛肉、焼き川魚、酒などが提供されており、地元の住民が直接飲食および宿泊サービスを提供しています。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (食もまた、ピエンロイでの体験において明確な要素の一つです。村の食文化紹介活動では、山地のもち米、パピンtộp、乾燥させた水牛肉、焼き川魚、酒などが提供されており、地元の住民が直接飲食および宿泊サービスを提供しています。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ja cho đồng bộ. |
-| `ja` | 🔵 LOW | `title` | Bản Văn hóa Du lịch Phiêng Lơi - Điện Biên \| Deep Culture | ピエンロイ文化観光村 - ディエンビエン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Bản Văn hóa Du lịch Phiêng Lơi - Điện Biên \| Deep Culture | 피엥러이 문화관광마을 - 디엔비엔 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

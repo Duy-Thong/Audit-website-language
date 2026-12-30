@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/tinh-xa-ngoc-dang | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `es` | 🟠 HIGH | `blocks[9]` | Tên gọi “tịnh xá” cũng là một dấu ấn quen thuộc của Hệ phái Khất sĩ. | El nombre “pagoda” es también una huella familiar de la Orden Khất sĩ. | `cultural_term` | Dịch thuật ngữ đặc trưng 'tịnh xá' thành từ chung 'pagoda' ngay trong câu giải thích nguồn gốc tên gọi 'tịnh xá' của Hệ phái Khất sĩ, làm sai lệch hoàn toàn ý nghĩa văn hóa. | El nombre “tịnh xá” es también una huella familiar de la Orden Khất sĩ. |
-| `ja` | 🔵 LOW | `title` | Tịnh xá Ngọc Đăng - Đồng Nai \| Deep Culture | ティンサー・ゴックダン - ドンナイ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Tịnh xá Ngọc Đăng - Đồng Nai \| Deep Culture | 정사 응옥당 - 동나이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

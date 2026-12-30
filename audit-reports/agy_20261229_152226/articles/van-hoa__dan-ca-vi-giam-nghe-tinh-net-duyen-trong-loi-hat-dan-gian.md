@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 2 | 1 | 0 | 1 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 4 | 2 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 3 | 2 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟠 HIGH | 15 | 1 | 14 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -42,5 +42,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[7]` | Dân ca ví, giặm được hình thành từ đời sống lao động và sinh hoạt của người dân xứ Nghệ qua nhiều thế hệ. Chưa có mốc th | 据文化遗产局介绍，许多曲调的名称源自其实际演唱环境，例如ví phường vải、ví phường nón、ví đò đưa、giặm ru和giặm kể。民众可以在织布、划船、种田或哄孩子入睡时放声歌唱。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (phường, vải、ví, phường, đò, đưa、giặm, ru和giặm, kể。民众可以在织布、划船、种田或哄孩子入睡时放声歌唱。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[9]` | Ở những phường nghề truyền thống, tiếng hát giúp người lao động vơi bớt sự nhọc nhằn, đồng thời mở ra cơ hội gặp gỡ và t | ví和giặm两种唱法常交替出现在民间生活中。尽管在节奏和歌词结构上存在差异，它们共同反映了乂静地区居民社群的精神生活。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (ví和giặm两种唱法常交替出现在民间生活中。尽管在节奏和歌词结构上存在差异，它们共同反映了乂静地区居民社群的精神生活。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `en` | 🔵 LOW | `blocks[18]` | Tiết mục biểu diễn tại liên hoan dân ca ví, giặm Nghệ Tĩnh | A performance at the liên hoan dân ca ví, giặm Nghệ Tĩnh | `untranslated_term` | Để sót cụm 'liên hoan' tiếng Việt giữa câu tiếng Anh. | Sửa thành 'A performance at the Nghệ Tĩnh ví, giặm folk song festival'. |
-| `ja` | 🔵 LOW | `title` | Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - Hà Tĩnh, Nghệ An \| Deep Culture | Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - ハティン省, ゲアン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - Hà Tĩnh, Nghệ An \| Deep Culture | Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - 하띤, 응에안 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

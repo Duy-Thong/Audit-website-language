@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟠 HIGH | 4 | 2 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟡 MEDIUM | 11 | 0 | 10 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟡 MEDIUM | 10 | 0 | 10 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟠 HIGH | 5 | 2 | 1 | 2 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai | 🟠 HIGH | 4 | 2 | 2 | 0 |
@@ -48,4 +48,3 @@
 | `ko` | 🟡 MEDIUM | `blocks[4]` | Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê qua chữ cổ, nhà sàn, áo cóm - khăn piêu và vị c | Giữa mùa hoa ban Tây Bắc, hơn 1,82 triệu người Thái vẫn nâng niu hồn quê qua chữ cổ, nhà sàn, áo cóm - khăn piêu và vị c | `en_phrase_in_ko` | Lẫn cụm chữ Latin/tiếng Anh (hoa ban) trong văn bản tiếng Hàn. | Kiểm tra và dịch sang tiếng Hàn nếu không phải tên riêng cần giữ. |
 | `fr` | 🔵 LOW | `blocks[24]` | và nhiều lễ cầu mùa giàu tính gắn kết | et de nombreuses fêtes de invocation des saisons riches en cohésion | `grammar` | Lỗi viết tắt mạo từ tiếng Pháp: phải dùng 'd'invocation' thay vì 'de invocation'. | et de nombreuses fêtes d'invocation des saisons riches en cohésion |
 | `fr` | 🔵 LOW | `blocks[35]` | Tận dụng tre, giang, nứa, mây từ rừng núi | Tirant parti du bambou, du giang, du nứa et du rotin des montagnes et forêts | `untranslated_word` | Sót các từ tiếng Việt 'giang', 'nứa' không dịch hoặc chú thích trong câu tiếng Pháp. | Tirant parti du bambou, du giang, du nứa (variétés de bambou) et du rotin |
-| `ko` | 🔵 LOW | `title` | Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc \| Deep Culture | Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - 전국 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

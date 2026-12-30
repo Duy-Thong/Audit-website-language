@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/dinh-hang-kenh | 🔵 LOW | 2 | 0 | 0 | 2 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/dinh-hang-kenh | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/dinh-hang-kenh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 3 | 1 | 2 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/dinh-hang-kenh | 🟠 HIGH | 3 | 1 | 2 | 0 |
@@ -32,4 +32,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[11]` | kết hợp mái ngói mũi hài với đầu đao cong vút | 结合鱼尾瓦屋顶与翘起的飞檐 | `mistranslation` | 'ngói mũi hài' bị dịch sai thành '鱼尾瓦' (ngói đuôi cá). | 结合鞋头瓦屋顶与翘起的飞檐 |
 | `es` | 🔵 LOW | `blocks[10]` | gồm Đại đình, tòa ống muống và Hậu cung | que incluye el Đại đình, el edificio tubular y la Cámara Trasera. | `untranslated_term` | Để sót từ tiếng Việt 'Đại đình' trong câu tiếng Tây Ban Nha. | que incluye el Salón Principal (Đại đình), el edificio de conexión y la Cámara Trasera. |
 | `ko` | 🔵 LOW | `blocks[11]` | Từng bức cốn, đầu dư được chạm trổ công phu | 각각의 꼰과 다우즈는 용과 봉황의 여러 도안으로 정교하게 조각되었습니다. | `untranslated_term` | Thuật ngữ kiến trúc 'cốn', 'đầu dư' chỉ phiên âm '꼰', '다우즈' không giải thích nghĩa. | 각 들보 장식과 서까래 받침(꼰과 다우즈)은 용과 봉황 문양으로 정교하게 조각되었습니다. |
-| `ko` | 🔵 LOW | `title` | Đình Hàng Kênh - Hải Phòng \| Deep Culture | 딘 항껜 - 하이퐁 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

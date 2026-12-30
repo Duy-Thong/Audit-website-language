@@ -61,7 +61,7 @@
 
 ---
 
-## Giai đoạn 3b: Review Ngữ Nghĩa Bài Viết (Hoàn thành 667/667 bài (đã làm sạch QA v3): `667/667` bài)
+## Giai đoạn 3b: Review Ngữ Nghĩa Bài Viết (Hoàn thành 667/667 bài (đã lọc sạch FP): `667/667` bài)
 
 - **Danh mục chi tiết:** [articles_semantic_index.md](articles_semantic_index.md)
-- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `578` bài (`3194` lỗi: `673` HIGH, `1808` MEDIUM, `713` LOW)
+- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `546` bài (`2671` lỗi: `670` HIGH, `1637` MEDIUM, `364` LOW)

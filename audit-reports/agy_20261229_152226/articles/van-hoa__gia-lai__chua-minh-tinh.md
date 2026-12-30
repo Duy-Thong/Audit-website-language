@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-minh-tinh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-minh-tinh | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-minh-tinh | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-minh-tinh | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-minh-tinh | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-minh-tinh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-minh-tinh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-minh-tinh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟠 HIGH | `blocks[5]` | tọa lạc tại số 35 đường Hàm Nghi, phường Quy Nhơn Nam, tỉnh Gia Lai. | 잘라이성 꾸이년남방 껌응이 거리 35번지에 자리 잡고 있습니다. | `wrong_place_name` | Tên đường "Hàm Nghi" bị phiên âm sai thành "껌응이" (trong khi description và blocks[8] viết đúng là "함응이"). | 잘라이성 꾸이년남 방 함응이 거리 35번지에 자리 잡고 있습니다. |
-| `ja` | 🔵 LOW | `title` | Chùa Minh Tịnh - Gia Lai \| Deep Culture | ミン・ティン寺 - ザライ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Minh Tịnh - Gia Lai \| Deep Culture | 민찐 사원 - 자라이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

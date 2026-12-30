@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ho-chi-minh/den-tuong-niem-liet-si-ben-duoc | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `fr` | 🟡 MEDIUM | `blocks[7]` | được khởi công năm 1993 và khánh thành năm 1995 | a été inauguré en 1993 et achevé en 1995 | `mistranslation` | Dịch 'khởi công năm 1993' thành 'inauguré en 1993' (khánh thành năm 1993), gây mâu thuẫn với 'achevé en 1995'. | a été mis en chantier en 1993 et inauguré en 1995 |
-| `ko` | 🔵 LOW | `title` | Đền Tưởng niệm Liệt sĩ Bến Dược - Hồ Chí Minh \| Deep Culture | 벤즈억 열사 기념 사당 - 호치민시 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

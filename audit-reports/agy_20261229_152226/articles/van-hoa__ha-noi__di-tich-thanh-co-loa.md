@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/di-tich-thanh-co-loa | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `es` | 🟠 HIGH | `blocks[4]` | của thời kỳ tiền – sơ sử Việt Nam. | del período protohistórico y protohistórico de Vietnam. | `mistranslation` | Dịch sai và lặp từ: 'tiền – sơ sử' bị dịch thành 'protohistórico y protohistórico' (thiếu 'prehistórico'). | del período prehistórico y protohistórico de Vietnam. |
 | `ko` | 🟡 MEDIUM | `blocks[4]` | thuộc xã Đông Anh, thành phố Hà Nội. | 하노이시 동아인社에 위치합니다. | `mixed_script` | Trộn chữ Hán '社' vào giữa câu tiếng Hàn (Hán lẫn Hàn). | 하노이시 동아인면에 위치합니다. |
-| `ko` | 🔵 LOW | `title` | Di tích Thành Cổ Loa - Hà Nội \| Deep Culture | 꼴로아 성 유적 - 하노이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

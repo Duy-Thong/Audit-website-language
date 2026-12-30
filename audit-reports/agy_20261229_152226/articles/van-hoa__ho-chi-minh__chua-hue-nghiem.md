@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ho-chi-minh/chua-hue-nghiem | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
@@ -29,4 +29,3 @@
 | `ja` | 🟡 MEDIUM | `blocks[10]` | tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn. | 高さ約8メートル、重さ16トンの沈香木（ザンフオン）製阿弥陀仏像 | `mistranslation` | 'gỗ giáng hương' (padauk/rosewood) is mistranslated as '沈香木' (agarwood). | 高さ約8メートル、重さ16トンのカリン木（ザンフオン）製阿弥陀仏像 |
 | `ko` | 🟡 MEDIUM | `blocks[10]` | tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn. | 높이 약 8m, 무게 16톤의 침향목 아미타불상 | `mistranslation` | 'gỗ giáng hương' (padauk/rosewood) is mistranslated as '침향목' (agarwood). | 높이 약 8m, 무게 16톤의 장미목(잔흐엉 목재) 아미타불상 |
 | `zh` | 🟡 MEDIUM | `blocks[10]` | tượng Phật A Di Đà bằng gỗ giáng hương cao khoảng 8 m, nặng 16 tấn. | 高约8米、重16吨的檀香木阿弥陀佛像。 | `mistranslation` | 'gỗ giáng hương' (padauk/rosewood, 花梨木) is mistranslated as '檀香木' (sandalwood). | 高约8米、重16吨的花梨木（降香木）阿弥陀佛像。 |
-| `ko` | 🔵 LOW | `title` | Chùa Huệ Nghiêm - Hồ Chí Minh \| Deep Culture | 후에응히엠 사원 - 호치민시 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

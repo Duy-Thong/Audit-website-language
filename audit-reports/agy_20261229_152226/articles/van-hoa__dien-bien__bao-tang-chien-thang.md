@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/bao-tang-chien-thang | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/bao-tang-chien-thang | 🟠 HIGH | 2 | 1 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/bao-tang-chien-thang | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/bao-tang-chien-thang | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/bao-tang-chien-thang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/bao-tang-chien-thang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/bao-tang-chien-thang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/bao-tang-chien-thang | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟠 HIGH | `blocks[7]` | chiếc mũ lưới ngụy trang của người chiến sĩ Điện Biên | ディエンビエンの兵士の camouflage net 帽子 | `untranslated_fragment` | Để sót cụm tiếng Anh 'camouflage net' chưa dịch trong câu tiếng Nhật. | ディエンビエンの兵士の迷彩ネット付き帽子 |
-| `ja` | 🔵 LOW | `title` | Bảo tàng Chiến thắng - Điện Biên \| Deep Culture | 戦勝博物館 - ディエンビエン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Bảo tàng Chiến thắng - Điện Biên \| Deep Culture | 전승 박물관 - 디엔비엔 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

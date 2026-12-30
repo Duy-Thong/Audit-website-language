@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dak-lak/chua-hoa-son | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dak-lak/chua-hoa-son | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dak-lak/chua-hoa-son | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dak-lak/chua-hoa-son | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dak-lak/chua-hoa-son | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dak-lak/chua-hoa-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dak-lak/chua-hoa-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dak-lak/chua-hoa-son | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,5 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟡 MEDIUM | `blocks[11]` | Chùa Hòa Sơn hiện tọa lạc tại đường Nguyễn Tất Thành, thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, dưới chân phía bắc | 호아선 사원은 현재 닥락성 빈키엔坊 푸방 마을 응우옌 떳 타인 거리에, 쩝짜이산 북쪽 기슭에 위치해 있습니다. 사원의 건축 복합체는 삼관문, 전정, 중앙정, 후정, 대웅전, 종루, 고루, 그리고 대웅전 뒤의 조당으로 | `MIXED_SCRIPT` | Chữ Hán "坊" lẫn trong văn bản tiếng Hàn (빈키엔坊). | Thay "빈키엔坊" bằng "빈키엔방" hoặc "빈키엔동". |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Tọa lạc tại thôn Phú Vang, phường Bình Kiến, tỉnh Đắk Lắk, chùa Hòa Sơn là ngôi bảo tự có lịch sử lâu đời và giá trị văn | 닥락성 빈키엔坊 푸방 마을에 위치한 호아선 사원은 오랜 역사와 독특한 문화적·영적 가치를 지닌 고찰입니다. 쩝짜이산 북쪽 기슭에 자리한 이 사원은 푸방 마을 주민들의 신앙생활과 깊이 연결되어 있을 뿐만 아니라, 지역 | `MIXED_SCRIPT` | Chữ Hán "坊" lẫn trong văn bản tiếng Hàn (빈키엔坊). | Thay "빈키엔坊" bằng "빈키엔방" hoặc "빈키엔동". |
-| `ja` | 🔵 LOW | `title` | Chùa Hòa Sơn - Đắk Lắk \| Deep Culture | ホアソン寺 - ダクラク省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Hòa Sơn - Đắk Lắk \| Deep Culture | 호아선 사원 - 닥락 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-linh-quang | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-linh-quang | 🟠 HIGH | 2 | 1 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-linh-quang | 🟠 HIGH | 3 | 1 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-linh-quang | 🟠 HIGH | 1 | 1 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-linh-quang | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-linh-quang | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-linh-quang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-linh-quang | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,5 +29,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[5]` | Chùa Linh Quang tọa lạc tại xã Bình Trưng, tỉnh Đồng Tháp, nổi bật với công trình mô phỏng Chùa Một Cột Hà Nội giữa vùng | 灵光寺坐落于同塔省平中社，以在南部水乡间仿建河内独柱寺的建筑而闻名。该寺由释广基和尚于1937年创建，曾与革命活动相关联，并遭战争摧毁。数十年后，灵光寺得以重建，并建有独柱寺，成为靠近曾见证Ấp Bắc大捷之地的一处独特景点。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (灵光寺坐落于同塔省平中社，以在南部水乡间仿建河内独柱寺的建筑而闻名。该寺由释广基和尚于1937年创建，曾与革命活动相关联，并遭战争摧毁。数十年后，灵光寺得以重建，并建有独柱寺，成为靠近曾见证Ấp, Bắc大捷之地的一处独特景点。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[7]` | Tháng Giêng năm 1937, Hòa thượng Thích Quảng Cơ từ chùa Linh Phước đến vùng Điềm Hy lập chùa, lấy hiệu Linh Quang Tự. Kh | 1937年正月，释广基和尚从灵福寺来到Điềm Hy地区建寺，取名灵光寺。当时，这是当地少数供民众礼佛和进行信仰活动的场所之一。1940年南圻起义后，寺庙曾庇护革命干部；在抗美战争时期，这里继续被用于支援地方武装力量活动。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (1937年正月，释广基和尚从灵福寺来到Điềm) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[8]` | Chiến tranh khiến ngôi chùa chịu nhiều tổn thất. Theo tư liệu lịch sử của chùa, đến năm 1967, công trình cũ bị phá hủy t | 战争使寺庙遭受诸多损失。根据寺庙的历史资料，到1967年，旧建筑在轰炸中被摧毁。这一地区也靠近Ấp Bắc战场，即1963年1月2日著名战斗发生之地。这些历史痕迹使灵光寺的故事不仅与宗教相关，也反映了这片土地在20世纪的部分变迁。 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (战争使寺庙遭受诸多损失。根据寺庙的历史资料，到1967年，旧建筑在轰炸中被摧毁。这一地区也靠近Ấp, Bắc战场，即1963年1月2日著名战斗发生之地。这些历史痕迹使灵光寺的故事不仅与宗教相关，也反映了这片土地在20世纪的部分变迁。) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `ja` | 🔵 LOW | `title` | Chùa Linh Quang - Đồng Tháp \| Deep Culture | リン・クアン寺 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Linh Quang - Đồng Tháp \| Deep Culture | 린광 사원 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

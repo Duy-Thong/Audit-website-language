@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🔵 LOW | 2 | 0 | 0 | 2 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/ham-chi-huy-tap-doan-cu-diem-dien-bien-phu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,6 +21,4 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `ja` | 🔵 LOW | `title` | Hầm chỉ huy Tập đoàn cứ điểm Điện Biên Phủ - Điện Biên \| Deep Culture | ディエンビエンフー要塞群司令部壕 - ディエンビエン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `ko` | 🔵 LOW | `blocks[5]` | thuộc phường Điện Biên Phủ, tỉnh Điện Biên | 디엔비엔 성 디엔비엔푸 시에 속한 | `wrong_place_name` | Dịch nhầm cấp hành chính 'phường Điện Biên Phủ' thành '디엔비엔푸 시' (thành phố Điện Biên Phủ). | 디엔비엔성 디엔비엔푸방에 속한 |
-| `ko` | 🔵 LOW | `title` | Hầm chỉ huy Tập đoàn cứ điểm Điện Biên Phủ - Điện Biên \| Deep Culture | 디엔비엔푸 집단거점 지휘부 벙커 - 디엔비엔 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

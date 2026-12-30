@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🔵 LOW | 1 | 0 | 0 | 1 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,4 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `en` | 🔵 LOW | `blocks[12]` | Đức cha Phêrô Maria Khuất Văn Tạo | Bishop Pheros Maria Khuat Van Tao | `proper_noun` | Tên thánh 'Phêrô' viết sai thành 'Pheros' (thừa chữ s). | Bishop Phero Maria Khuat Van Tao |
-| `ko` | 🔵 LOW | `title` | Nhà thờ Chính tòa Hải Phòng - Hải Phòng \| Deep Culture | 하이퐁 주교좌 성당 - 하이퐁 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

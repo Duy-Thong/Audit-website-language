@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/da-nang/bao-tang-ho-chi-minh | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/da-nang/bao-tang-ho-chi-minh | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -22,5 +22,3 @@
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Bảo tàng Hồ Chí Minh – Chi nhánh Quân khu 5 tọa lạc tại số 1 đường Duy Tân, phường Hòa Cường, thành phố Đà Nẵng | 호찌민 박물관 – 제5군구 지부는 다낭시 호아끄엉坊 즈이떤 거리 1번지에 위치하며... | `mixed_script` | Trộn chữ Hán '坊' vào văn bản tiếng Hàn. | Thay '호아끄엉坊' bằng '호아끄엉동'. |
-| `ja` | 🔵 LOW | `title` | Bảo tàng Hồ Chí Minh - Đà Nẵng \| Deep Culture | ホー・チ・ミン博物館 - ダナン \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Bảo tàng Hồ Chí Minh - Đà Nẵng \| Deep Culture | 호찌민 박물관 - 다낭 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

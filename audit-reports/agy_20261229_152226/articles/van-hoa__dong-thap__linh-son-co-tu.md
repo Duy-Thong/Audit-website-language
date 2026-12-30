@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/linh-son-co-tu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/linh-son-co-tu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/linh-son-co-tu | 🟠 HIGH | 2 | 1 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/linh-son-co-tu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/linh-son-co-tu | 🟠 HIGH | 1 | 1 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/linh-son-co-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/linh-son-co-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/linh-son-co-tu | 🔵 LOW | 2 | 0 | 0 | 2 |
@@ -25,5 +25,3 @@
 | `de` | 🔵 LOW | `blocks[10]` | hoạt động dạy học của cụ tại Nam Bộ. | seiner Lehrtätigkeit in Nam Bộ verbunden sind. | `untranslated_term` | 'Nam Bộ' is left untranslated in German instead of 'Südvietnam'. | Replace 'Nam Bộ' with 'Südvietnam'. |
 | `de` | 🔵 LOW | `blocks[7]` | gắn chặt với lịch sử Linh Sơn Cổ Tự | eng mit der Geschichte von Alte Pagode Linh Sơn verbunden ist | `grammar` | Uninflected 'von Alte Pagode' (also in blocks[9], blocks[11]) instead of proper German case/article. | Use 'der Alten Pagode Linh Sơn' / 'Die Alte Pagode Linh Sơn'. |
 | `en` | 🔵 LOW | `blocks[10]` | gắn với hoạt động dạy học của cụ tại Nam Bộ. | associated with his teaching activities in Nam Bộ. | `untranslated_term` | 'Nam Bộ' is left untranslated in English instead of 'Southern Vietnam'. | Replace 'Nam Bộ' with 'Southern Vietnam'. |
-| `ja` | 🔵 LOW | `title` | Linh Sơn Cổ Tự - Đồng Tháp \| Deep Culture | リン・ソン古寺 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Linh Sơn Cổ Tự - Đồng Tháp \| Deep Culture | 린선 고사 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

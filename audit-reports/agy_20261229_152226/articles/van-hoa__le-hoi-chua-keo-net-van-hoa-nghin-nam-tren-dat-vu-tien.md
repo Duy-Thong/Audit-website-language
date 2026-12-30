@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟠 HIGH | 3 | 2 | 1 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟠 HIGH | 5 | 3 | 2 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟠 HIGH | 4 | 2 | 2 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -25,7 +25,6 @@
 | `ja` | 🟠 HIGH | `blocks[14]` | chèo cạn, múa ếch vồ | 乾いた田でのチェオ劇、蛙捕まえの踊り | `mistranslation_cultural_term` | Dịch sai hoàn toàn 'chèo cạn' thành 'チェオ劇 trên ruộng khô' (đây là múa chèo thuyền trên cạn) và 'múa ếch vồ' thành 'điệu múa bắt ếch'. | 陸漕ぎ踊り（chèo cạn）、飛びかかる蛙の踊り（múa ếch vồ） |
 | `ja` | 🟠 HIGH | `description, blocks[5], blocks[8], blocks[10]` | Quốc sư Dương Không Lộ | 国師ズオン・コン・ロック | `mistranslation_proper_noun` | Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành 'ロック' (Lộc) thay vì 'ロ' (Lộ). | ズオン・コン・ロ |
 | `ko` | 🟠 HIGH | `blocks[13]` | thi têm trầu cánh phượng | 약혼 잎槟榔 만들기 시합 | `mixed_script` | Trộn chữ Hán giản thể '槟榔' vào giữa câu tiếng Hàn thay vì viết bằng Hangul '빈랑'. | 봉황 날개 모양 빈랑 잎 싸기 대회 |
-| `ko` | 🟠 HIGH | `blocks[13]` | Hội thu – kỳ chính hội lớn nhất – diễn ra từ ngày 10 đến ngày 15 tháng Chín âm lịch. Phần lễ gồm nghi thức khai chỉ, rướ | 가을 축제 – 가장 큰 본축제 – 는 음력 9월 10일부터 15일까지 열린다. 의례 부분은 개지 의식, 성인 가마를 내사에서 외사로 모시는 행렬, 그리고 자로이 좌에서의 불·성인 제례를 포함한다. 축제 부분은 성인 | `hanzi_in_ko` | Sót chữ Hán ngoài ngoặc (榔槟) trong thân bài tiếng Hàn | Chuẩn hóa/dịch lại sang đúng ngôn ngữ đích, không sót chữ Hán/tiếng Anh/chữ Việt có dấu. |
 | `ko` | 🟠 HIGH | `description, blocks[5], blocks[8], blocks[10]` | Quốc sư Dương Không Lộ | 국사 즈엉 콩 록 | `mistranslation_proper_noun` | Sai tên nhân vật lịch sử: phiên âm chữ 'Lộ' thành '록' (Lộc) thay vì '로' (Lộ). | 즈엉 콩 로 |
 | `zh` | 🟠 HIGH | `blocks[20]` | bản sắc văn hóa vùng châu thổ Bắc Bộ. | 丰富了北部湾三角洲地区的文化特色。 | `mistranslation_proper_noun` | Dịch sai địa danh 'vùng châu thổ Bắc Bộ' thành '北部湾三角洲地区' (Vịnh Bắc Bộ là vùng biển, không phải châu thổ Bắc Bộ). | 北部三角洲地区 |
 | `en` | 🟡 MEDIUM | `headings, blocks` | Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên | Keo Pagoda Festival: A Thousand-Year Cultural Heritage in Vu Tien Land | `array_mismatch` | Lệch số phần tử (headings 5 vs 4, blocks 21 vs 20) do lặp bản dịch thứ 2 của tiêu đề ở headings[1] và blocks[4] ngay sau h1 đã dịch. | Xóa phần tử tiêu đề lặp ở headings[1] và blocks[4]. |

@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/chua-kim-lien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/chua-kim-lien | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-kim-lien | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-kim-lien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/chua-kim-lien | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/chua-kim-lien | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/chua-kim-lien | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `de` | 🟡 MEDIUM | `blocks[12]` | Pháp đàn hướng về thân quyến... | Das Pháp đàn richtete sich an Verwandte... | `untranslated_term` | Sót danh từ tiếng Việt "Pháp đàn" chưa dịch trong câu tiếng Đức. | Der Gebetsaltar richtete sich an Verwandte... |
 | `fr` | 🟡 MEDIUM | `blocks[12]` | Pháp đàn hướng về thân quyến... | Le pháp đàn était dédié aux proches... | `untranslated_term` | Sót danh từ tiếng Việt "pháp đàn" chưa dịch trong câu tiếng Pháp. | L'autel de prière était dédié aux proches... |
-| `ko` | 🔵 LOW | `title` | Chùa Kim Liên - Hà Tĩnh \| Deep Culture | 김련사 - 하띤 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/chua-linh-son | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-linh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-linh-son | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/chua-linh-son | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/chua-linh-son | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -24,5 +24,3 @@
 | `en` | 🟡 MEDIUM | `blocks[2]` | Chùa Linh Sơn | Linh Sơn Pagoda | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Sơn' \| Thực tế='Linh Sơn Pagoda' \| Chuẩn H1='Linh Son Pagoda' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `es` | 🟡 MEDIUM | `blocks[2]` | Chùa Linh Sơn | Pagoda Linh Sơn | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Sơn' \| Thực tế='Pagoda Linh Sơn' \| Chuẩn H1='Pagoda Linh Son' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `fr` | 🟡 MEDIUM | `blocks[5]` | cộng đồng cư dân từ miền Trung | la communauté de habitants venus du Centre | `grammar_error` | Thiếu tỉnh lược nguyên âm "d'" hoặc mạo từ "des" trước "habitants" (âm h câm): "de habitants" sai ngữ pháp tiếng Pháp. | la communauté d'habitants venus du Centre |
-| `ja` | 🔵 LOW | `title` | Chùa Linh Sơn - Gia Lai \| Deep Culture | リンソン寺 - ザライ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Linh Sơn - Gia Lai \| Deep Culture | 린선 사원 - 자라이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

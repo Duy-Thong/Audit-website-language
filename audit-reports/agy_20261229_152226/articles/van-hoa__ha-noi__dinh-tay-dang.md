@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi/dinh-tay-dang | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi/dinh-tay-dang | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/dinh-tay-dang | 🟡 MEDIUM | 4 | 0 | 2 | 2 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi/dinh-tay-dang | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi/dinh-tay-dang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi/dinh-tay-dang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi/dinh-tay-dang | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
@@ -29,4 +29,3 @@
 | `zh` | 🟡 MEDIUM | `blocks[7]` | bản sắc văn hóa xứ Đoài | 守护西部地区的文化特色 | `wrong_name` | Dịch địa danh riêng 'xứ Đoài' thành danh từ chung '西部地区' (khu vực phía tây), làm mất tên vùng văn hóa. | 守护兑地（Xứ Đoài）的文化特色 |
 | `de` | 🔵 LOW | `blocks[8]` | Di tích quốc gia đặc biệt | nationales Sondendenkmal | `typo` | Lỗi chính tả tiếng Đức: viết nhầm 'Sonderdenkmal' thành 'Sondendenkmal'. | nationales Sonderdenkmal |
 | `ko` | 🔵 LOW | `blocks[8]` | xếp hạng Di tích quốc gia đặc biệt | 국가 특별 유적로 지정되었습니다 | `grammar` | Sai tiểu từ tiếng Hàn: danh từ '유적' có patchim ㄱ phải đi với '으로', không phải '로'. | 국가 특별 유적으로 지정되었습니다 |
-| `ko` | 🔵 LOW | `title` | Đình Tây Đằng - Hà Nội \| Deep Culture | 떠이당 사당 - 하노이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

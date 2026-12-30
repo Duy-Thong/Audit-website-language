@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🔵 LOW | 1 | 0 | 0 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🟡 MEDIUM | 8 | 0 | 7 | 1 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/gia-lai/mo-thi-si-han-mac-tu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,6 +29,4 @@
 | `zh` | 🟡 MEDIUM | `blocks[7]` | Hàn Mặc Tử, tên thật Nguyễn Trọng Trí (1912–1940), trải qua những năm cuối đời trong bệnh tật. Năm 1940, ông mất tại trạ | 韩墨子，本名阮仲智（1912–1940），晚年饱受疾病折磨。1940年，他在归仁地区现今的归和麻风病院去世。此前，Gềnh Ráng已成为这位诗人生平记忆中重要的一部分，伴随着大海、岩石、月亮和风的空间。在谈及他患病期间生活和创作的日子时， | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (韩墨子，本名阮仲智（1912–1940），晚年饱受疾病折磨。1940年，他在归仁地区现今的归和麻风病院去世。此前，Gềnh, Ráng已成为这位诗人生平记忆中重要的一部分，伴随着大海、岩石、月亮和风的空间。在谈及他患病期间生活和创作的日子时，这里常被提及。正是这种紧密联系，使Gềnh) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[8]` | Sau khi thi sĩ qua đời, phần mộ ban đầu của ông nằm tại khu vực Quy Hòa. Năm 1959, gia đình cùng nhà thơ Quách Tấn cải t | 诗人去世后，他的最初墓地位于归和地区。1959年，家人与诗人郭晋将韩墨子迁葬至现今诗人山上的位置。这是形成热爱诗歌的人们到Gềnh Ráng时熟悉的纪念地点的重要里程碑。平定报也记载，正是这次迁葬将诗人的墓地移至山海之间，后来成为归仁著名的 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (诗人去世后，他的最初墓地位于归和地区。1959年，家人与诗人郭晋将韩墨子迁葬至现今诗人山上的位置。这是形成热爱诗歌的人们到Gềnh) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `en` | 🔵 LOW | `blocks[8]` | Báo Bình Định cũng ghi nhận chính việc cải táng này | Báo Bình Định also noted that this reburial | `untranslated_word` | Từ 'Báo' bị để nguyên tiếng Việt giữa câu tiếng Anh thay vì dịch là Newspaper. | Bình Định Newspaper also noted that this reburial |
-| `ja` | 🔵 LOW | `title` | Mộ thi sĩ Hàn Mặc Tử - Gia Lai \| Deep Culture | 詩人ハン・マク・トゥの墓 - ザライ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Mộ thi sĩ Hàn Mặc Tử - Gia Lai \| Deep Culture | 한막뜨 시인 묘 - 자라이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `zh` | 🔵 LOW | `description, headings[3..4], blocks[5,7..10,12]` | Ghềnh Ráng | Gềnh Ráng | `wrong_place_name` | Tên địa danh Ghềnh Ráng bị viết sai chính tả thành Gềnh Ráng (thiếu chữ h) xuyên suốt bài tiếng Trung. | Sửa thành Ghềnh Ráng (hoặc phiên âm tiếng Trung thống nhất). |

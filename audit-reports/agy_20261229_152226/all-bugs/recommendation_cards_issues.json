@@ -1,40 +1,15 @@
 {
   "summary": {
-    "unique_issues": 2249,
-    "structural_mismatches_separated": 31,
+    "unique_issues": 2100,
+    "structural_mismatches_separated": 34,
+    "excluded_en_es_diacritic_only": 142,
     "by_severity": {
-      "HIGH": 342,
-      "MEDIUM": 1762,
-      "LOW": 145
+      "HIGH": 246,
+      "MEDIUM": 1713,
+      "LOW": 141
     }
   },
   "issues": [
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Thanh Lương",
-      "target_text": "Thanh Lương Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thanh Luong Pagoda'",
-      "suggestion": "Thanh Luong Pagoda",
-      "routes": [
-        "/van-hoa/dak-lak/chua-huong-tich"
-      ],
-      "repeat_count": 25
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Từ Quang",
-      "target_text": "Từ Quang Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tu Quang Pagoda'",
-      "suggestion": "Tu Quang Pagoda",
-      "routes": [
-        "/van-hoa/dak-lak/chua-canh-phuoc"
-      ],
-      "repeat_count": 11
-    },
     {
       "locale": "ko",
       "severity": "HIGH",
@@ -57,32 +32,6 @@
         "/van-hoa/tay-ninh/tinh-xa-truc-lam"
       ],
       "repeat_count": 11
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bình An",
-      "target_text": "Bình An Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Binh An Pagoda'",
-      "suggestion": "Binh An Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/bao-tang-an-giang"
-      ],
-      "repeat_count": 8
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Phổ Quang",
-      "target_text": "Phổ Quang Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Pho Quang Pagoda'",
-      "suggestion": "Pho Quang Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/chua-nam-hai"
-      ],
-      "repeat_count": 8
     },
     {
       "locale": "en",
@@ -177,45 +126,6 @@
       "repeat_count": 8
     },
     {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bát Nhã",
-      "target_text": "Bát Nhã Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bat Nha Pagoda'",
-      "suggestion": "Bat Nha Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/bao-tang-ho-chi-minh"
-      ],
-      "repeat_count": 7
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bảo Pháp",
-      "target_text": "Bảo Pháp Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bao Phap Pagoda'",
-      "suggestion": "Bao Phap Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-cam-phong"
-      ],
-      "repeat_count": 7
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chợ Đà Lạt",
-      "target_text": "Đà Lạt Market",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Da Lat Market'",
-      "suggestion": "Da Lat Market",
-      "routes": [
-        "/van-hoa/lam-dong/chua-linh-son"
-      ],
-      "repeat_count": 7
-    },
-    {
       "locale": "zh",
       "severity": "HIGH",
       "vi_text": "Chùa Thanh Hà",
@@ -233,58 +143,6 @@
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
       "repeat_count": 7
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Bảo tàng Nghệ An",
-      "target_text": "Nghệ An Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Nghe An Museum'",
-      "suggestion": "Nghe An Museum",
-      "routes": [
-        "/van-hoa/nghe-an/chua-can-linh"
-      ],
-      "repeat_count": 6
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Bảo tàng Thanh Hóa",
-      "target_text": "Thanh Hóa Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thanh Hoa Museum'",
-      "suggestion": "Thanh Hoa Museum",
-      "routes": [
-        "/van-hoa/thanh-hoa/chua-dai-bi"
-      ],
-      "repeat_count": 6
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Phổ Đà",
-      "target_text": "Phổ Đà Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Pho Da Pagoda'",
-      "suggestion": "Pho Da Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/bao-tang-ho-chi-minh"
-      ],
-      "repeat_count": 6
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Quỳnh Lâm",
-      "target_text": "Quỳnh Lâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Quynh Lam Pagoda'",
-      "suggestion": "Quynh Lam Pagoda",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-bac-ma"
-      ],
-      "repeat_count": 6
     },
     {
       "locale": "en",
@@ -314,19 +172,6 @@
         "/van-hoa/dong-nai/chua-thanh-luong",
         "/van-hoa/dong-nai/hoang-an-co-tu",
         "/van-hoa/dong-nai/to-dinh-long-thien"
-      ],
-      "repeat_count": 6
-    },
-    {
-      "locale": "es",
-      "severity": "HIGH",
-      "vi_text": "Chùa Linh Sơn",
-      "target_text": "Pagoda Linh Sơn",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Pagoda Linh Son'",
-      "suggestion": "Pagoda Linh Son",
-      "routes": [
-        "/van-hoa/lam-dong/diem-tham-quan-hong-treo-gio-gia-thinh-farm"
       ],
       "repeat_count": 6
     },
@@ -454,84 +299,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Bảo tàng Sơn La",
-      "target_text": "Sơn La Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Son La Museum'",
-      "suggestion": "Son La Museum",
-      "routes": [
-        "/van-hoa/son-la/den-tho-vua-le-thai-tong"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Hiệp Long",
-      "target_text": "Hiệp Long Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Hiep Long Pagoda'",
-      "suggestion": "Hiep Long Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-bao-phap"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Pháp Lâm",
-      "target_text": "Pháp Lâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Phap Lam Pagoda'",
-      "suggestion": "Phap Lam Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/bao-tang-ho-chi-minh"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Quan Âm",
-      "target_text": "Quan Âm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Quan Am Pagoda'",
-      "suggestion": "Quan Am Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-hang"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Thái Sơn",
-      "target_text": "Thái Sơn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thai Son Pagoda'",
-      "suggestion": "Thai Son Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Vĩnh Ân",
-      "target_text": "Vĩnh Ân Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Vinh An Pagoda'",
-      "suggestion": "Vinh An Pagoda",
-      "routes": [
-        "/van-hoa/quang-ngai/chua-hai-lam"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Nhà thờ Quảng Ngãi",
       "target_text": "Quảng Ngãi Cathedral",
       "error_type": "glossary_mismatch",
@@ -539,58 +306,6 @@
       "suggestion": "Quang Ngai Church",
       "routes": [
         "/van-hoa/quang-ngai/chua-hoa-nghiem"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
-      "target_text": "Trúc Lâm Hàm Rồng Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Truc Lam Ham Rong Zen Monastery'",
-      "suggestion": "Truc Lam Ham Rong Zen Monastery",
-      "routes": [
-        "/van-hoa/thanh-hoa/chua-tang-phuc"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Hàng Phố",
-      "target_text": "Hàng Phố Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Hang Pho Temple'",
-      "suggestion": "Hang Pho Temple",
-      "routes": [
-        "/van-hoa/lao-cai/ban-cat-cat"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Hồng Sơn",
-      "target_text": "Hồng Sơn Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Hong Son Temple'",
-      "suggestion": "Hong Son Temple",
-      "routes": [
-        "/van-hoa/nghe-an/bao-tang-nghe-an"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Thiên Hậu",
-      "target_text": "Thiên Hậu Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thien Hau Temple'",
-      "suggestion": "Thien Hau Temple",
-      "routes": [
-        "/van-hoa/hung-yen/chua-chuong"
       ],
       "repeat_count": 5
     },
@@ -811,19 +526,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Bảo Tàng Quảng Ninh",
-      "target_text": "Quảng Ninh Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Quang Ninh Museum'",
-      "suggestion": "Quang Ninh Museum",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-bao-hai-linh-thong"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Bảo tàng Phụ nữ Nam Bộ",
       "target_text": "Phụ nữ Nam Bộ Museum",
       "error_type": "glossary_mismatch",
@@ -831,58 +533,6 @@
       "suggestion": "Southern Women's Museum",
       "routes": [
         "/van-hoa/ho-chi-minh/chua-chantarangsay"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bửu Châu",
-      "target_text": "Bửu Châu Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Buu Chau Pagoda'",
-      "suggestion": "Buu Chau Pagoda",
-      "routes": [
-        "/van-hoa/quang-ngai/chua-buu-hoa"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Chuông",
-      "target_text": "Chuông Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Chuong Pagoda'",
-      "suggestion": "Chuong Pagoda",
-      "routes": [
-        "/van-hoa/hung-yen/den-an-xa-den-dau-an"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Tích Sơn",
-      "target_text": "Tích Sơn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tich Son Pagoda'",
-      "suggestion": "Tich Son Pagoda",
-      "routes": [
-        "/van-hoa/phu-tho/chua-ha-tien"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Tăng Phúc",
-      "target_text": "Tăng Phúc Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tang Phuc Pagoda'",
-      "suggestion": "Tang Phuc Pagoda",
-      "routes": [
-        "/van-hoa/thanh-hoa/chua-lai-thanh"
       ],
       "repeat_count": 4
     },
@@ -925,45 +575,6 @@
         "/van-hoa/gia-lai/chua-pho-minh",
         "/van-hoa/gia-lai/chua-tam-an",
         "/van-hoa/gia-lai/to-dinh-son-long"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Phương Độ",
-      "target_text": "Phương Độ Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Phuong Do Communal House'",
-      "suggestion": "Phuong Do Communal House",
-      "routes": [
-        "/van-hoa/thai-nguyen/chua-ho-lenh"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Xuân La",
-      "target_text": "Xuân La Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Xuan La Communal House'",
-      "suggestion": "Xuan La Communal House",
-      "routes": [
-        "/van-hoa/thai-nguyen/chua-ho-lenh"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Bắc Cung",
-      "target_text": "Bắc Cung Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bac Cung Temple'",
-      "suggestion": "Bac Cung Temple",
-      "routes": [
-        "/van-hoa/phu-tho/chua-ha-tien"
       ],
       "repeat_count": 4
     },
@@ -1529,32 +1140,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Bảo tàng Lâm Đồng",
-      "target_text": "Lâm Đồng Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Lam Dong Museum'",
-      "suggestion": "Lam Dong Museum",
-      "routes": [
-        "/van-hoa/lam-dong/chua-tu-quang"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Bảo tàng Phú Yên",
-      "target_text": "Phú Yên Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Phu Yen Museum'",
-      "suggestion": "Phu Yen Museum",
-      "routes": [
-        "/van-hoa/dak-lak/chua-bao-tinh"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Bảo tàng Thành phố Hồ Chí Minh",
       "target_text": "Thành phố Hồ Chí Minh Museum",
       "error_type": "glossary_mismatch",
@@ -1562,71 +1147,6 @@
       "suggestion": "Ho Chi Minh City Museum",
       "routes": [
         "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bầu",
-      "target_text": "Bầu Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bau Pagoda'",
-      "suggestion": "Bau Pagoda",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-ba-danh"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bửu Hoà",
-      "target_text": "Bửu Hoà Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Buu Hoa Pagoda'",
-      "suggestion": "Buu Hoa Pagoda",
-      "routes": [
-        "/van-hoa/quang-ngai/chua-buu-chau"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Giác Lâm",
-      "target_text": "Giác Lâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Giac Lam Pagoda'",
-      "suggestion": "Giac Lam Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/chua-hue-nghiem"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Keo Hành Thiện",
-      "target_text": "Keo Hành Thiện Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Keo Hanh Thien Pagoda'",
-      "suggestion": "Keo Hanh Thien Pagoda",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-co-le"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Lam Sơn",
-      "target_text": "Lam Sơn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Lam Son Pagoda'",
-      "suggestion": "Lam Son Pagoda",
-      "routes": [
-        "/van-hoa/nghe-an/chua-trang-an"
       ],
       "repeat_count": 3
     },
@@ -1646,19 +1166,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Chùa Phả Thiên",
-      "target_text": "Phả Thiên Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Pha Thien Pagoda'",
-      "suggestion": "Pha Thien Pagoda",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-cai-bau"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Chùa Thiền Lâm (Chùa Gò Kén)",
       "target_text": "Thiền Lâm (Chua Go Ken) Pagoda",
       "error_type": "glossary_mismatch",
@@ -1666,19 +1173,6 @@
       "suggestion": "Thien Lam Pagoda (Go Ken Pagoda)",
       "routes": [
         "/van-hoa/tay-ninh/chua-hoa-dong"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Đống Phúc",
-      "target_text": "Đống Phúc Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Dong Phuc Pagoda'",
-      "suggestion": "Dong Phuc Pagoda",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-chanh"
       ],
       "repeat_count": 3
     },
@@ -1741,71 +1235,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Thiền viện Trúc Lâm Chánh Giác",
-      "target_text": "Trúc Lâm Chánh Giác Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Truc Lam Chánh Giác Zen Monastery'",
-      "suggestion": "Truc Lam Chánh Giác Zen Monastery",
-      "routes": [
-        "/van-hoa/dong-thap/chua-sac-tu-linh-thuu"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Yên Giang",
-      "target_text": "Yên Giang Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Yen Giang Communal House'",
-      "suggestion": "Yen Giang Communal House",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-chanh"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Bà Triệu",
-      "target_text": "Bà Triệu Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Ba Trieu Temple'",
-      "suggestion": "Ba Trieu Temple",
-      "routes": [
-        "/van-hoa/thanh-hoa/chua-sung-nghiem"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Bảo Hà",
-      "target_text": "Bảo Hà Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bao Ha Temple'",
-      "suggestion": "Bao Ha Temple",
-      "routes": [
-        "/van-hoa/lao-cai/den-co-tan-an"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Chung Sơn",
-      "target_text": "Chung Sơn Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Chung Son Temple'",
-      "suggestion": "Chung Son Temple",
-      "routes": [
-        "/van-hoa/nghe-an/chua-ha"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Đền Cô Tiên",
       "target_text": "Cô Tiên Temple",
       "error_type": "glossary_mismatch",
@@ -1813,110 +1242,6 @@
       "suggestion": "Lady Fairy Temple",
       "routes": [
         "/van-hoa/thanh-hoa/chua-khai-minh"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Cô Tân An Cổ",
-      "target_text": "Cô Tân An Cổ Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Co Tan An Co Temple'",
-      "suggestion": "Co Tan An Co Temple",
-      "routes": [
-        "/van-hoa/lao-cai/den-bao-ha"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Cờn",
-      "target_text": "Cờn Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Con Temple'",
-      "suggestion": "Con Temple",
-      "routes": [
-        "/van-hoa/nghe-an/chua-lam-son"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Cửa Ông",
-      "target_text": "Cửa Ông Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Cua Ong Temple'",
-      "suggestion": "Cua Ong Temple",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-cai-bau"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Hạ",
-      "target_text": "Hạ Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Ha Temple'",
-      "suggestion": "Ha Temple",
-      "routes": [
-        "/van-hoa/son-la/den-nang-han"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Nàng Han",
-      "target_text": "Nàng Han Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Nang Han Temple'",
-      "suggestion": "Nang Han Temple",
-      "routes": [
-        "/van-hoa/son-la/den-ha"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Phúc Khánh",
-      "target_text": "Phúc Khánh Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Phuc Khanh Temple'",
-      "suggestion": "Phuc Khanh Temple",
-      "routes": [
-        "/van-hoa/lao-cai/den-bao-ha"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Trần Thương",
-      "target_text": "Trần Thương Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tran Thuong Temple'",
-      "suggestion": "Tran Thuong Temple",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-long-doi-son"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Đồng Bằng",
-      "target_text": "Đồng Bằng Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Dong Bang Temple'",
-      "suggestion": "Dong Bang Temple",
-      "routes": [
-        "/van-hoa/hung-yen/den-tien-la"
       ],
       "repeat_count": 3
     },
@@ -2465,32 +1790,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Bảo tàng ATK Định Hóa",
-      "target_text": "ATK Định Hóa Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='ATK Dinh Hoa Museum'",
-      "suggestion": "ATK Dinh Hoa Museum",
-      "routes": [
-        "/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Bảo tàng Hồ Chí Minh",
-      "target_text": "Hồ Chí Minh Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Ho Chi Minh Museum'",
-      "suggestion": "Ho Chi Minh Museum",
-      "routes": [
-        "/van-hoa/da-nang/chua-pho-da"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
       "target_text": "Vietnam Museum of Ethnology",
       "error_type": "wrong_entity_name",
@@ -2519,71 +1818,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Chùa Bích Động",
-      "target_text": "Bích Động Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bich Dong Pagoda'",
-      "suggestion": "Bich Dong Pagoda",
-      "routes": [
-        "/van-hoa/ninh-binh/den-thai-vi"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bắc Mã",
-      "target_text": "Bắc Mã Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Bac Ma Pagoda'",
-      "suggestion": "Bac Ma Pagoda",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-quan-ngoc-thanh"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Cẩm Phong",
-      "target_text": "Cẩm Phong Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Cam Phong Pagoda'",
-      "suggestion": "Cam Phong Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-bao-phap"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Diệu Pháp",
-      "target_text": "Diệu Pháp Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Dieu Phap Pagoda'",
-      "suggestion": "Dieu Phap Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/nam-thien-nhat-tru"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Hòa Đồng",
-      "target_text": "Hòa Đồng Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Hoa Dong Pagoda'",
-      "suggestion": "Hoa Dong Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-thien-lam-chua-go-ken"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Chùa Hương Ấp - Vạn Xuân Tự",
       "target_text": "Hương Ấp - Vạn Xuân Tự Pagoda",
       "error_type": "glossary_mismatch",
@@ -2597,71 +1831,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Chùa Minh Đức",
-      "target_text": "Minh Đức Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Minh Duc Pagoda'",
-      "suggestion": "Minh Duc Pagoda",
-      "routes": [
-        "/van-hoa/quang-ngai/chua-buu-chau"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Nghĩa Phú",
-      "target_text": "Nghĩa Phú Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Nghia Phu Pagoda'",
-      "suggestion": "Nghia Phu Pagoda",
-      "routes": [
-        "/van-hoa/dak-lak/chua-hoa-son"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Phước Lâm",
-      "target_text": "Phước Lâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Phuoc Lam Pagoda'",
-      "suggestion": "Phuoc Lam Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/tinh-xa-ngoc-cam"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Tam Chúc",
-      "target_text": "Tam Chuc Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tam Chúc Pagoda'",
-      "suggestion": "Tam Chúc Pagoda",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-ba-danh"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Thiên Châu",
-      "target_text": "Thiên Châu Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thien Chau Pagoda'",
-      "suggestion": "Thien Chau Pagoda",
-      "routes": [
-        "/van-hoa/tay-ninh/chua-binh-an"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Chùa Thiên Hưng (Chùa Cát)",
       "target_text": "Thiên Hưng (Chua Cat) Pagoda",
       "error_type": "glossary_mismatch",
@@ -2669,32 +1838,6 @@
       "suggestion": "Thien Hung Pagoda (Cat Pagoda)",
       "routes": [
         "/van-hoa/dak-lak/chua-canh-phuoc"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Thiên Ấn",
-      "target_text": "Thiên Ấn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thien An Pagoda'",
-      "suggestion": "Thien An Pagoda",
-      "routes": [
-        "/van-hoa/quang-ngai/chua-buu-chau"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Tân Bảo",
-      "target_text": "Tân Bảo Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tan Bao Pagoda'",
-      "suggestion": "Tan Bao Pagoda",
-      "routes": [
-        "/van-hoa/lao-cai/den-mau"
       ],
       "repeat_count": 2
     },
@@ -2754,45 +1897,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Núi Bà Đen",
-      "target_text": "Bà Đen Mountain",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Ba Den Mountain'",
-      "suggestion": "Ba Den Mountain",
-      "routes": [
-        "/van-hoa/tay-ninh/khu-di-tich-lich-su-can-cu-trung-uong-cuc-mien-nam"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Thiền viện Trúc Lâm Phú Yên",
-      "target_text": "Trúc Lâm Phú Yên Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Truc Lam Phu Yen Zen Monastery'",
-      "suggestion": "Truc Lam Phu Yen Zen Monastery",
-      "routes": [
-        "/van-hoa/dak-lak/chua-long-thanh"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Tháp Bình Sơn",
-      "target_text": "Bình Sơn Tower",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Binh Son Tower'",
-      "suggestion": "Binh Son Tower",
-      "routes": [
-        "/van-hoa/phu-tho/khu-di-tich-quoc-gia-dac-biet-tay-thien"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Đình Chùa Lương Trung",
       "target_text": "Luong Trung Pagoda & Communal House",
       "error_type": "glossary_mismatch",
@@ -2800,84 +1904,6 @@
       "suggestion": "Luong Trung Communal House and Pagoda",
       "routes": [
         "/van-hoa/thanh-hoa/den-tho-tong-duy-tan"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Hương Canh",
-      "target_text": "Hương Canh Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Huong Canh Communal House'",
-      "suggestion": "Huong Canh Communal House",
-      "routes": [
-        "/van-hoa/phu-tho/chua-ha-tien"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Nôm",
-      "target_text": "Nôm Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Nom Communal House'",
-      "suggestion": "Nom Communal House",
-      "routes": [
-        "/van-hoa/hung-yen/chua-huong-lang"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đình Thổ Tang",
-      "target_text": "Thổ Tang Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tho Tang Communal House'",
-      "suggestion": "Tho Tang Communal House",
-      "routes": [
-        "/van-hoa/phu-tho/den-bac-cung"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền An Biên",
-      "target_text": "An Biên Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='An Bien Temple'",
-      "suggestion": "An Bien Temple",
-      "routes": [
-        "/van-hoa/quang-ninh/chua-bac-ma"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Diên Cờ",
-      "target_text": "Diên Cờ Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Dien Co Temple'",
-      "suggestion": "Dien Co Temple",
-      "routes": [
-        "/van-hoa/nghe-an/chua-lo-son"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Lảnh Giang",
-      "target_text": "Lảnh Giang Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Lanh Giang Temple'",
-      "suggestion": "Lanh Giang Temple",
-      "routes": [
-        "/van-hoa/ninh-binh/den-tran-thuong"
       ],
       "repeat_count": 2
     },
@@ -2897,32 +1923,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Đền Quan Hoàng Bảy",
-      "target_text": "Quan Hoàng Bảy Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Quan Hoang Bay Temple'",
-      "suggestion": "Quan Hoang Bay Temple",
-      "routes": [
-        "/van-hoa/lai-chau/o-quy-ho-tu"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Vạn Hòa",
-      "target_text": "Vạn Hòa Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Van Hoa Temple'",
-      "suggestion": "Van Hoa Temple",
-      "routes": [
-        "/van-hoa/lao-cai/bao-tang-tinh-lao-cai"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Đền thờ Tống Duy Tân",
       "target_text": "thờ Tống Duy Tân Temple",
       "error_type": "leftover_vietnamese",
@@ -2931,19 +1931,6 @@
       "routes": [
         "/van-hoa/thanh-hoa/di-tich-lam-kinh",
         "/van-hoa/thanh-hoa/dinh-chua-luong-trung"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Động Tiên Phi",
-      "target_text": "Tiên Phi Cave",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tien Phi Cave'",
-      "suggestion": "Tien Phi Cave",
-      "routes": [
-        "/van-hoa/phu-tho/chua-khanh"
       ],
       "repeat_count": 2
     },
@@ -3481,32 +2468,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Bảo tàng Yên Bái",
-      "target_text": "Yên Bái Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Yen Bai Museum'",
-      "suggestion": "Yen Bai Museum",
-      "routes": [
-        "/van-hoa/lao-cai/chua-tung-lam"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Bửu Long",
-      "target_text": "Bửu Long Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Buu Long Pagoda'",
-      "suggestion": "Buu Long Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/to-dinh-buu-thanh"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Chùa Hang",
       "target_text": "Bà Đen Mountain",
       "error_type": "glossary_mismatch",
@@ -3546,45 +2507,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Chùa Huyền Không Sơn Thượng",
-      "target_text": "Huyền Không Sơn Thượng Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Huyen Khong Son Thuong Pagoda'",
-      "suggestion": "Huyen Khong Son Thuong Pagoda",
-      "routes": [
-        "/van-hoa/hue/chua-giac-luong"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Non Nước",
-      "target_text": "Non Nước Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Non Nuoc Pagoda'",
-      "suggestion": "Non Nuoc Pagoda",
-      "routes": [
-        "/van-hoa/ninh-binh/den-thai-vi"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Nôm",
-      "target_text": "Nôm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Nom Pagoda'",
-      "suggestion": "Nom Pagoda",
-      "routes": [
-        "/van-hoa/hung-yen/dinh-nom"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Chùa Quan Âm",
       "target_text": "Hang Pagoda",
       "error_type": "glossary_mismatch",
@@ -3605,19 +2527,6 @@
       "suggestion": "Thien Lam Pagoda (Go Ken Pagoda)",
       "routes": [
         "/van-hoa/tay-ninh/chua-quan-am"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Chùa Tùng Lâm",
-      "target_text": "Tùng Lâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tung Lam Pagoda'",
-      "suggestion": "Tung Lam Pagoda",
-      "routes": [
-        "/van-hoa/lao-cai/bao-tang-yen-bai"
       ],
       "repeat_count": 1
     },
@@ -3715,19 +2624,6 @@
     {
       "locale": "en",
       "severity": "HIGH",
-      "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
-      "target_text": "Trúc Lâm Tây Thiên Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Truc Lam Tay Thien Zen Monastery'",
-      "suggestion": "Truc Lam Tay Thien Zen Monastery",
-      "routes": [
-        "/van-hoa/phu-tho/khu-di-tich-quoc-gia-dac-biet-tay-thien"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
       "vi_text": "Tòa Thánh Tây Ninh",
       "target_text": "Thien Lam Pagoda (Go Ken Pagoda)",
       "error_type": "glossary_mismatch",
@@ -3748,84 +2644,6 @@
       "suggestion": "An Xa Temple (Dau An Temple)",
       "routes": [
         "/van-hoa/hung-yen/den-tien-la"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Cuông",
-      "target_text": "Cuông Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Cuong Temple'",
-      "suggestion": "Cuong Temple",
-      "routes": [
-        "/van-hoa/nghe-an/chua-linh-son-nghe-an"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Lưu Nhân Chú",
-      "target_text": "Lưu Nhân Chú Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Luu Nhan Chu Temple'",
-      "suggestion": "Luu Nhan Chu Temple",
-      "routes": [
-        "/van-hoa/thai-nguyen/khu-di-tich-27-7"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Tam Giang Bạch Hạc",
-      "target_text": "Tam Giang Bạch Hạc Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tam Giang Bach Hac Temple'",
-      "suggestion": "Tam Giang Bach Hac Temple",
-      "routes": [
-        "/van-hoa/phu-tho/dinh-tho-tang"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Thái Vi",
-      "target_text": "Thái Vi Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thai Vi Temple'",
-      "suggestion": "Thai Vi Temple",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-bich-dong"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Tiên La",
-      "target_text": "Tiên La Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tien La Temple'",
-      "suggestion": "Tien La Temple",
-      "routes": [
-        "/van-hoa/hung-yen/den-dong-bang"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Yên Duệ",
-      "target_text": "Yên Duệ Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Yen Due Temple'",
-      "suggestion": "Yen Due Temple",
-      "routes": [
-        "/van-hoa/nghe-an/den-dien-co"
       ],
       "repeat_count": 1
     },
@@ -3865,71 +2683,6 @@
       "suggestion": "King Quang Trung Temple",
       "routes": [
         "/van-hoa/nghe-an/den-ong-hoang-muoi"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Đền Ông Hoàng Mười",
-      "target_text": "Ông Hoàng Mười Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Ong Hoang Muoi Temple'",
-      "suggestion": "Ong Hoang Muoi Temple",
-      "routes": [
-        "/van-hoa/nghe-an/den-tho-vua-quang-trung"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Động Thiên Môn",
-      "target_text": "Thiên Môn Cave",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thien Mon Cave'",
-      "suggestion": "Thien Mon Cave",
-      "routes": [
-        "/van-hoa/lai-chau/dong-thien-duong"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Động Thiên Đường",
-      "target_text": "Thiên Đường Cave",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Thien Duong Cave'",
-      "suggestion": "Thien Duong Cave",
-      "routes": [
-        "/van-hoa/lai-chau/dong-thien-mon"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "HIGH",
-      "vi_text": "Động Tiên Sơn",
-      "target_text": "Tiên Sơn Cave",
-      "error_type": "glossary_mismatch",
-      "reason": "Lệch chuẩn H1 bài đích: chuẩn='Tien Son Cave'",
-      "suggestion": "Tien Son Cave",
-      "routes": [
-        "/van-hoa/lai-chau/ban-lao-chai-1"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "es",
-      "severity": "HIGH",
-      "vi_text": "Đền Trần Thương, Làng lụa Nha Xá, Đền Lảnh Giang, Hồ Bán Nguyệt, Đền Mẫu",
-      "target_text": "(Missing headings[7..11] and blocks[17..21]; ends after 'Chùa Long Đọi Sơn')",
-      "error_type": "omission_array_mismatch",
-      "reason": "headings has 7 items instead of 12 and blocks has 17 items instead of 22: the last 5 nearby places are missing.",
-      "suggestion": "Add the translated 5 nearby places to headings[7..11] and blocks[17..21].",
-      "routes": [
-        "/van-hoa/ninh-binh/chua-ba-danh"
       ],
       "repeat_count": 1
     },
@@ -4636,32 +3389,6 @@
       "repeat_count": 1
     },
     {
-      "locale": "es",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Thanh Lương",
-      "target_text": "Pagoda Thanh Lương",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' | Thực tế='Pagoda Thanh Lương' | Chuẩn H1='Pagoda Thanh Luong'",
-      "suggestion": "Pagoda Thanh Lương",
-      "routes": [
-        "/van-hoa/dak-lak/chua-bao-lam",
-        "/van-hoa/dak-lak/chua-hoa-son",
-        "/van-hoa/dong-nai/chua-dai-giac",
-        "/van-hoa/dong-nai/chua-dai-phuoc",
-        "/van-hoa/dong-nai/chua-tinh-nghiem",
-        "/van-hoa/dong-nai/chua-vien-giac",
-        "/van-hoa/dong-nai/hoang-an-co-tu",
-        "/van-hoa/dong-nai/khu-di-tich-lich-su-dinh-tan-lan",
-        "/van-hoa/dong-nai/tinh-xa-ngoc-dang",
-        "/van-hoa/dong-thap/buu-lam-co-tu",
-        "/van-hoa/dong-thap/chua-huong-sa-dec",
-        "/van-hoa/dong-thap/kien-an-cung",
-        "/van-hoa/dong-thap/to-dinh-phuoc-lam",
-        "/van-hoa/ho-chi-minh/chua-buu-long"
-      ],
-      "repeat_count": 14
-    },
-    {
       "locale": "ja",
       "severity": "MEDIUM",
       "vi_text": "Chùa Hang",
@@ -4876,7 +3603,7 @@
       "target_text": "Ấp Bắc胜利遗址区",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Ấp, Bắc胜利遗址区) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Ấp Bắc胜利遗址区",
+      "suggestion": "邑北胜利遗址区",
       "routes": [
         "/van-hoa/dong-thap/chua-linh-quang",
         "/van-hoa/dong-thap/chua-phat-an",
@@ -4924,25 +3651,6 @@
         "/van-hoa/lai-chau/den-tho-vua-le-loi",
         "/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac",
         "/van-hoa/lai-chau/tuong-dai-bac-ho-voi-cac-dan-toc-tinh-lai-chau"
-      ],
-      "repeat_count": 7
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đình Hàng Kênh",
-      "target_text": "Hàng Kênh Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Hàng Kênh' | Thực tế='Hàng Kênh Communal House' | Chuẩn H1='Hang Kenh Communal House'",
-      "suggestion": "Hang Kenh Communal House",
-      "routes": [
-        "/van-hoa/hai-phong/chua-do",
-        "/van-hoa/hai-phong/chua-du-hang",
-        "/van-hoa/hai-phong/chua-hai-ninh",
-        "/van-hoa/hai-phong/chua-hung-khanh",
-        "/van-hoa/hai-phong/chua-nam-hai",
-        "/van-hoa/hai-phong/chua-pho-chieu",
-        "/van-hoa/hai-phong/tu-luong-xam"
       ],
       "repeat_count": 7
     },
@@ -5176,42 +3884,6 @@
         "/van-hoa/lam-dong/cho-da-lat"
       ],
       "repeat_count": 7
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Hưng Thiền",
-      "target_text": "Hưng Thiền Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Thiền' | Thực tế='Hưng Thiền Pagoda' | Chuẩn H1='Hung Thien Pagoda'",
-      "suggestion": "Hung Thien Pagoda",
-      "routes": [
-        "/van-hoa/dong-thap/buu-lam-co-tu",
-        "/van-hoa/dong-thap/chua-buu-lam-chua-to",
-        "/van-hoa/dong-thap/chua-lien-hoa",
-        "/van-hoa/dong-thap/chua-thanh-luong",
-        "/van-hoa/dong-thap/khu-tuong-niem-nguyen-sinh-sac",
-        "/van-hoa/dong-thap/linh-son-co-tu"
-      ],
-      "repeat_count": 6
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Nguyễn Huệ",
-      "target_text": "Nguyễn Huệ Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nguyễn Huệ' | Thực tế='Nguyễn Huệ Pagoda' | Chuẩn H1='Nguyen Hue Pagoda'",
-      "suggestion": "Nguyen Hue Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/chua-long-khanh",
-        "/van-hoa/gia-lai/chua-minh-tinh",
-        "/van-hoa/gia-lai/chua-ong-nhieu",
-        "/van-hoa/gia-lai/chua-pho-minh",
-        "/van-hoa/gia-lai/chua-tam-an",
-        "/van-hoa/gia-lai/thap-doi"
-      ],
-      "repeat_count": 6
     },
     {
       "locale": "en",
@@ -6059,74 +4731,6 @@
         "/van-hoa/hue/lang-hoa-giay-thanh-tien",
         "/van-hoa/hue/lang-sinh",
         "/van-hoa/hue/nha-luu-niem-thoi-nien-thieu-cua-chu-tich-ho-chi-minh-tai-duong-mai-thuc-loan"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Nam Hải",
-      "target_text": "Nam Hải Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nam Hải' | Thực tế='Nam Hải Pagoda' | Chuẩn H1='Nam Hai Pagoda'",
-      "suggestion": "Nam Hai Pagoda",
-      "routes": [
-        "/van-hoa/hai-phong/bao-tang-hai-phong",
-        "/van-hoa/hai-phong/chua-du-hang",
-        "/van-hoa/hai-phong/chua-pho-chieu",
-        "/van-hoa/hai-phong/dinh-hang-kenh",
-        "/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Ngọc Hoàng",
-      "target_text": "Ngọc Hoàng Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Ngọc Hoàng' | Thực tế='Ngọc Hoàng Pagoda' | Chuẩn H1='Ngoc Hoang Pagoda'",
-      "suggestion": "Ngoc Hoang Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/bao-tang-chung-tich-chien-tranh",
-        "/van-hoa/ho-chi-minh/chua-vinh-nghiem",
-        "/van-hoa/ho-chi-minh/chua-xa-loi",
-        "/van-hoa/ho-chi-minh/dinh-doc-lap",
-        "/van-hoa/ho-chi-minh/lang-ong-ba-chieu"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Thiên Hưng",
-      "target_text": "Thiên Hưng Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thiên Hưng' | Thực tế='Thiên Hưng Pagoda' | Chuẩn H1='Thien Hung Pagoda'",
-      "suggestion": "Thien Hung Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/chua-bich-nam",
-        "/van-hoa/gia-lai/chua-giac-hai",
-        "/van-hoa/gia-lai/chua-thap-thap",
-        "/van-hoa/gia-lai/chua-tinh-quang",
-        "/van-hoa/gia-lai/chua-van-son"
-      ],
-      "repeat_count": 5
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Vạn Đức",
-      "target_text": "Vạn Đức Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vạn Đức' | Thực tế='Vạn Đức Pagoda' | Chuẩn H1='Van Duc Pagoda'",
-      "suggestion": "Van Duc Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/bao-tang-an-giang",
-        "/van-hoa/an-giang/chua-quang-te",
-        "/van-hoa/an-giang/chua-van-phuoc",
-        "/van-hoa/an-giang/nha-tho-can-xay",
-        "/van-hoa/an-giang/tinh-xa-ngoc-giang"
       ],
       "repeat_count": 5
     },
@@ -7437,70 +6041,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Chùa Nhân Trai",
-      "target_text": "Nhân Trai Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Nhân Trai' | Thực tế='Nhân Trai Pagoda' | Chuẩn H1='Nhan Trai Pagoda'",
-      "suggestion": "Nhan Trai Pagoda",
-      "routes": [
-        "/van-hoa/hai-phong/chua-vinh-dinh",
-        "/van-hoa/hai-phong/den-chua-mo",
-        "/van-hoa/hai-phong/khu-tuong-niem-cac-vua-nha-mac",
-        "/van-hoa/hai-phong/tu-duong-ho-mac"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Pháp Hoa",
-      "target_text": "Pháp Hoa Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa' | Thực tế='Pháp Hoa Pagoda' | Chuẩn H1='Phap Hoa Pagoda'",
-      "suggestion": "Phap Hoa Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/chua-phat-quang",
-        "/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the",
-        "/van-hoa/ho-chi-minh/chua-chantarangsay",
-        "/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Phật Ân",
-      "target_text": "Phật Ân Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phật Ân' | Thực tế='Phật Ân Pagoda' | Chuẩn H1='Phat An Pagoda'",
-      "suggestion": "Phat An Pagoda",
-      "routes": [
-        "/van-hoa/dong-thap/chua-linh-quang",
-        "/van-hoa/dong-thap/chua-vinh-trang",
-        "/van-hoa/dong-thap/nha-tho-duc-me-vo-nhiem-nguyen-toi",
-        "/van-hoa/dong-thap/phap-bao-tu-theravada"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Từ Tâm",
-      "target_text": "Từ Tâm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Từ Tâm' | Thực tế='Từ Tâm Pagoda' | Chuẩn H1='Tu Tam Pagoda'",
-      "suggestion": "Tu Tam Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son",
-        "/van-hoa/da-nang/chua-quan-the-am",
-        "/van-hoa/da-nang/chua-tam-thai",
-        "/van-hoa/da-nang/dong-quan-am"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Chùa Ông Bắc (Bắc Đế Miếu)",
       "target_text": "Ông Bắc (Bac De Mieu) Pagoda",
       "error_type": "glossary_mismatch",
@@ -7527,22 +6067,6 @@
         "/van-hoa/dong-thap/chua-vinh-trang",
         "/van-hoa/dong-thap/khu-di-tich-chien-thang-ap-bac",
         "/van-hoa/dong-thap/phap-bao-tu-theravada"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đình Tây Đằng",
-      "target_text": "Tây Đằng Communal House",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đình Tây Đằng' | Thực tế='Tây Đằng Communal House' | Chuẩn H1='Tay Dang Communal House'",
-      "suggestion": "Tay Dang Communal House",
-      "routes": [
-        "/van-hoa/ha-noi/chua-chu-quyen",
-        "/van-hoa/ha-noi/chua-tay-phuong",
-        "/van-hoa/ha-noi/lang-co-duong-lam",
-        "/van-hoa/ha-noi/thanh-co-son-tay"
       ],
       "repeat_count": 4
     },
@@ -8591,22 +7115,6 @@
         "/van-hoa/dong-thap/chua-sac-tu-linh-thuu",
         "/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut",
         "/van-hoa/dong-thap/khu-di-tich-chien-thang-ap-bac"
-      ],
-      "repeat_count": 4
-    },
-    {
-      "locale": "ko",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Linh Quang",
-      "target_text": "린꽝 사원",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Quang' | Thực tế='린꽝 사원' | Chuẩn H1='린광 사원'",
-      "suggestion": "린꽝 사원",
-      "routes": [
-        "/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi",
-        "/van-hoa/dien-bien/doi-him-lam",
-        "/van-hoa/dien-bien/tran-dia-phao-105mm",
-        "/van-hoa/dien-bien/tuong-dai-keo-phao"
       ],
       "repeat_count": 4
     },
@@ -10294,111 +8802,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Chùa Bích Nam",
-      "target_text": "Bích Nam Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bích Nam' | Thực tế='Bích Nam Pagoda' | Chuẩn H1='Bich Nam Pagoda'",
-      "suggestion": "Bich Nam Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/chua-thap-thap",
-        "/van-hoa/gia-lai/chua-thien-hung",
-        "/van-hoa/gia-lai/chua-tinh-quang"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Chu Quyến",
-      "target_text": "Chu Quyến Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Chu Quyến' | Thực tế='Chu Quyến Pagoda' | Chuẩn H1='Chu Quyen Pagoda'",
-      "suggestion": "Chu Quyen Pagoda",
-      "routes": [
-        "/van-hoa/ha-noi/dinh-tay-dang",
-        "/van-hoa/ha-noi/lang-co-duong-lam",
-        "/van-hoa/ha-noi/thanh-co-son-tay"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Linh Sơn",
-      "target_text": "Linh Sơn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Linh Sơn' | Thực tế='Linh Sơn Pagoda' | Chuẩn H1='Linh Son Pagoda'",
-      "suggestion": "Linh Son Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/chua-ong-nui-linh-phong-thien-tu",
-        "/van-hoa/gia-lai/chua-phuoc-sa",
-        "/van-hoa/gia-lai/tinh-xa-ngoc-hoa"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Liên Hoa",
-      "target_text": "Liên Hoa Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Liên Hoa' | Thực tế='Liên Hoa Pagoda' | Chuẩn H1='Lien Hoa Pagoda'",
-      "suggestion": "Lien Hoa Pagoda",
-      "routes": [
-        "/van-hoa/dong-thap/buu-lam-co-tu",
-        "/van-hoa/dong-thap/chua-hung-thien",
-        "/van-hoa/dong-thap/chua-thanh-luong"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Pháp Hoa Long Thành",
-      "target_text": "Pháp Hoa Long Thành Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Hoa Long Thành' | Thực tế='Pháp Hoa Long Thành Pagoda' | Chuẩn H1='Phap Hoa Long Thanh Pagoda'",
-      "suggestion": "Phap Hoa Long Thanh Pagoda",
-      "routes": [
-        "/van-hoa/dong-nai/chua-co-dam",
-        "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
-        "/van-hoa/dong-nai/thien-vien-truc-lam-tri-duc"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Thập Tháp",
-      "target_text": "Thập Tháp Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thập Tháp' | Thực tế='Thập Tháp Pagoda' | Chuẩn H1='Thap Thap Pagoda'",
-      "suggestion": "Thap Thap Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/bao-tang-quang-trung",
-        "/van-hoa/gia-lai/chua-giac-hai",
-        "/van-hoa/gia-lai/chua-huong-mai"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Vân Sơn",
-      "target_text": "Vân Sơn Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vân Sơn' | Thực tế='Vân Sơn Pagoda' | Chuẩn H1='Van Son Pagoda'",
-      "suggestion": "Van Son Pagoda",
-      "routes": [
-        "/van-hoa/gia-lai/bao-tang-gia-lai",
-        "/van-hoa/gia-lai/bao-tang-quang-trung",
-        "/van-hoa/gia-lai/chua-huong-mai"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Chùa Ông Núi (Linh Phong Thiền Tự)",
       "target_text": "Ông Núi (Linh Phong Thien Tu) Pagoda",
       "error_type": "glossary_mismatch",
@@ -10549,66 +8952,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Thiền Viện Trúc Lâm An Giang",
-      "target_text": "Trúc Lâm An Giang Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền Viện Trúc Lâm An Giang' | Thực tế='Trúc Lâm An Giang Zen Monastery' | Chuẩn H1='Truc Lam An Giang Zen Monastery'",
-      "suggestion": "Truc Lam An Giang Zen Monastery",
-      "routes": [
-        "/van-hoa/an-giang/chua-huynh-dao",
-        "/van-hoa/an-giang/chua-phat-quang",
-        "/van-hoa/an-giang/dien-preah-vihear"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Thiền viện Trúc Lâm Trí Đức",
-      "target_text": "Trúc Lâm Trí Đức Zen Monastery",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Thiền viện Trúc Lâm Trí Đức' | Thực tế='Trúc Lâm Trí Đức Zen Monastery' | Chuẩn H1='Truc Lam Tri Duc Zen Monastery'",
-      "suggestion": "Truc Lam Tri Duc Zen Monastery",
-      "routes": [
-        "/van-hoa/dong-nai/chua-co-dam",
-        "/van-hoa/dong-nai/chua-phap-hoa-long-thanh",
-        "/van-hoa/dong-nai/chua-quoc-an-khai-tuong"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Tháp Tường Long",
-      "target_text": "Tường Long Tower",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Tháp Tường Long' | Thực tế='Tường Long Tower' | Chuẩn H1='Tuong Long Tower'",
-      "suggestion": "Tuong Long Tower",
-      "routes": [
-        "/van-hoa/hai-phong/chua-hang",
-        "/van-hoa/hai-phong/den-ba-de",
-        "/van-hoa/hai-phong/dinh-thu-vua-bao-dai"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Tây An Cổ Tự",
-      "target_text": "Tay An Ancient Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Tây An Cổ Tự' | Thực tế='Tay An Ancient Pagoda' | Chuẩn H1='Tây An Ancient Pagoda'",
-      "suggestion": "Tây An Ancient Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/chua-ong-bac-bac-de-mieu",
-        "/van-hoa/an-giang/dien-preah-vihear",
-        "/van-hoa/an-giang/mieu-ba-chua-xu-nui-sam"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
       "target_text": "Đài tưởng niệm Mẹ Việt Nam",
       "error_type": "untranslated_nearby_place",
@@ -10618,36 +8961,6 @@
         "/van-hoa/thanh-hoa/bao-tang-thanh-hoa",
         "/van-hoa/thanh-hoa/chua-thanh-ha",
         "/van-hoa/thanh-hoa/dong-son-co-tu"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đền Chợ Củi",
-      "target_text": "Chợ Củi Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Chợ Củi' | Thực tế='Chợ Củi Temple' | Chuẩn H1='Cho Cui Temple'",
-      "suggestion": "Cho Cui Temple",
-      "routes": [
-        "/van-hoa/ha-tinh/chua-am-dien-quang-tu",
-        "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
-        "/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi"
-      ],
-      "repeat_count": 3
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đền Kim Liên",
-      "target_text": "Kim Liên Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kim Liên' | Thực tế='Kim Liên Temple' | Chuẩn H1='Kim Lien Temple'",
-      "suggestion": "Kim Lien Temple",
-      "routes": [
-        "/van-hoa/ha-noi/ho-guom-den-ngoc-son",
-        "/van-hoa/ha-noi/lang-lua-van-phuc",
-        "/van-hoa/ha-noi/nha-tu-hoa-lo"
       ],
       "repeat_count": 3
     },
@@ -11612,7 +9925,7 @@
       "target_text": "Cả祠 - Quan Hoàng Mười邸",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Cả祠, Mười邸) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Cả祠 - Quan Hoàng Mười邸",
+      "suggestion": "カー祠・クアンホアンムオイ邸",
       "routes": [
         "/van-hoa/ha-tinh/chua-kim-lien",
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
@@ -11952,7 +10265,7 @@
       "target_text": "쭈아 항",
       "error_type": "glossary_mismatch",
       "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hang' | Thực tế='쭈아 항' | Chuẩn H1='축항 사원'",
-      "suggestion": "쭈아 항",
+      "suggestion": "항 사찰",
       "routes": [
         "/van-hoa/hai-phong/chua-nhan-trai",
         "/van-hoa/hai-phong/chua-vinh-dinh",
@@ -12111,7 +10424,7 @@
       "target_text": "뚜이응이엠 사찰",
       "error_type": "mistranslation",
       "reason": "Phiên âm sai 'Tịnh' thành '뚜이' (Tuy) (cũng lặp lại ở blocks[21]).",
-      "suggestion": "뚜이응이엠 사찰",
+      "suggestion": "띤응이엠 사찰",
       "routes": [
         "/van-hoa/dong-nai/chua-phap-hoa-long-thanh",
         "/van-hoa/dong-nai/chua-quoc-an-khai-tuong",
@@ -12689,7 +11002,7 @@
       "target_text": "Cả 사당 - Quan Hoàng Mười 저택",
       "error_type": "vi_diacritic_in_cjk",
       "reason": "Từ/cụm tiếng Việt có dấu (Cả, Mười) bị giữ nguyên trong bản CJK.",
-      "suggestion": "Cả 사당 - Quan Hoàng Mười 저택",
+      "suggestion": "까 사당 - 꽌호앙므어이 저택",
       "routes": [
         "/van-hoa/ha-tinh/chua-kim-lien",
         "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
@@ -13859,20 +12172,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Bảo tàng Hải Phòng",
-      "target_text": "Hải Phòng Museum",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Bảo tàng Hải Phòng' | Thực tế='Hải Phòng Museum' | Chuẩn H1='Hai Phong Museum'",
-      "suggestion": "Hai Phong Museum",
-      "routes": [
-        "/van-hoa/hai-phong/chua-do",
-        "/van-hoa/hai-phong/nha-tho-chinh-toa-hai-phong"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
       "target_text": "Lịch sử Thành phố Hồ Chí Minh Museum",
       "error_type": "glossary_mismatch",
@@ -13915,48 +12214,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Chùa Bửu Đức",
-      "target_text": "Bửu Đức Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Bửu Đức' | Thực tế='Bửu Đức Pagoda' | Chuẩn H1='Buu Duc Pagoda'",
-      "suggestion": "Buu Duc Pagoda",
-      "routes": [
-        "/van-hoa/dong-nai/chua-phuc-lam",
-        "/van-hoa/dong-nai/van-mieu-tran-bien"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Huỳnh Đạo",
-      "target_text": "Huỳnh Đạo Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Huỳnh Đạo' | Thực tế='Huỳnh Đạo Pagoda' | Chuẩn H1='Huynh Dao Pagoda'",
-      "suggestion": "Huynh Dao Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/dien-preah-vihear",
-        "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Hương Sa Đéc",
-      "target_text": "Hương Sa Đéc Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hương Sa Đéc' | Thực tế='Hương Sa Đéc Pagoda' | Chuẩn H1='Huong Sa Dec Pagoda'",
-      "suggestion": "Huong Sa Dec Pagoda",
-      "routes": [
-        "/van-hoa/dong-thap/kien-an-cung",
-        "/van-hoa/dong-thap/to-dinh-phuoc-lam"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Chùa Linh Ứng - Ngũ Hành Sơn",
       "target_text": "Linh Ứng - Ngũ Hành Sơn Pagoda",
       "error_type": "glossary_mismatch",
@@ -13965,48 +12222,6 @@
       "routes": [
         "/van-hoa/da-nang/chua-tam-thai",
         "/van-hoa/da-nang/chua-tu-tam"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Phật Quang",
-      "target_text": "Phật Quang Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Phật Quang' | Thực tế='Phật Quang Pagoda' | Chuẩn H1='Phat Quang Pagoda'",
-      "suggestion": "Phat Quang Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/chua-huynh-dao",
-        "/van-hoa/an-giang/thien-vien-truc-lam-an-giang"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Vĩnh Nghiêm",
-      "target_text": "Vĩnh Nghiêm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vĩnh Nghiêm' | Thực tế='Vĩnh Nghiêm Pagoda' | Chuẩn H1='Vinh Nghiem Pagoda'",
-      "suggestion": "Vinh Nghiem Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/chua-phap-hoa",
-        "/van-hoa/ho-chi-minh/lang-ong-ba-chieu"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Xá Lợi",
-      "target_text": "Xá Lợi Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Xá Lợi' | Thực tế='Xá Lợi Pagoda' | Chuẩn H1='Xa Loi Pagoda'",
-      "suggestion": "Xa Loi Pagoda",
-      "routes": [
-        "/van-hoa/ho-chi-minh/chua-chantarangsay",
-        "/van-hoa/ho-chi-minh/chua-ngoc-hoang"
       ],
       "repeat_count": 2
     },
@@ -14111,34 +12326,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Làng Đông Ngạc",
-      "target_text": "Đông Ngạc Village",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Đông Ngạc' | Thực tế='Đông Ngạc Village' | Chuẩn H1='Dong Ngac Village'",
-      "suggestion": "Dong Ngac Village",
-      "routes": [
-        "/van-hoa/ha-noi/chua-thay",
-        "/van-hoa/ha-noi/khu-di-tich-quoc-gia-dac-biet-den-soc"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Làng Ước Lễ",
-      "target_text": "Ước Lễ Village",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Làng Ước Lễ' | Thực tế='Ước Lễ Village' | Chuẩn H1='Uoc Le Village'",
-      "suggestion": "Uoc Le Village",
-      "routes": [
-        "/van-hoa/ha-noi/lang-cuu",
-        "/van-hoa/ha-noi/lang-kham-trai-chuyen-my"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Nhà thờ Chính tòa Hải Phòng",
       "target_text": "Chính tòa Hải Phòng Cathedral",
       "error_type": "glossary_mismatch",
@@ -14161,34 +12348,6 @@
       "routes": [
         "/van-hoa/ha-noi/chua-quan-su",
         "/van-hoa/ha-noi/den-bach-ma"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đền Kỳ Sầm",
-      "target_text": "Kỳ Sầm Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Kỳ Sầm' | Thực tế='Kỳ Sầm Temple' | Chuẩn H1='Ky Sam Temple'",
-      "suggestion": "Ky Sam Temple",
-      "routes": [
-        "/van-hoa/cao-bang/bao-tang-tinh-cao-bang",
-        "/van-hoa/cao-bang/di-tich-tham-sat-tong-chup"
-      ],
-      "repeat_count": 2
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Đền Voi Phục",
-      "target_text": "Voi Phục Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Voi Phục' | Thực tế='Voi Phục Temple' | Chuẩn H1='Voi Phuc Temple'",
-      "suggestion": "Voi Phuc Temple",
-      "routes": [
-        "/van-hoa/ha-noi/lang-dong-ngac",
-        "/van-hoa/ha-noi/lang-lua-van-phuc"
       ],
       "repeat_count": 2
     },
@@ -17260,7 +15419,7 @@
       "target_text": "호흥주옌 사당",
       "error_type": "proper_noun",
       "reason": "Phiên âm sai tên nhân vật lịch sử Hồ Hưng Dật ('Dật' thành '주옌' giống Duyên).",
-      "suggestion": "호흥주옌 사당",
+      "suggestion": "홍흥주엇 사당",
       "routes": [
         "/van-hoa/nghe-an/chua-lam-son",
         "/van-hoa/nghe-an/dong-yen-co-tu"
@@ -19160,110 +17319,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Chùa Hưng Khánh",
-      "target_text": "Hưng Khánh Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Hưng Khánh' | Thực tế='Hưng Khánh Pagoda' | Chuẩn H1='Hung Khanh Pagoda'",
-      "suggestion": "Hung Khanh Pagoda",
-      "routes": [
-        "/van-hoa/hai-phong/tu-luong-xam"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Mỹ Khê",
-      "target_text": "Mỹ Khê Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Mỹ Khê' | Thực tế='Mỹ Khê Pagoda' | Chuẩn H1='My Khe Pagoda'",
-      "suggestion": "My Khe Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/chua-linh-ung-bai-but"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Pháp Bảo",
-      "target_text": "Pháp Bảo Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Pháp Bảo' | Thực tế='Pháp Bảo Pagoda' | Chuẩn H1='Phap Bao Pagoda'",
-      "suggestion": "Phap Bao Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/hoi-quan-phuoc-kien"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Quán Thế Âm",
-      "target_text": "Quán Thế Âm Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quán Thế Âm' | Thực tế='Quán Thế Âm Pagoda' | Chuẩn H1='Quan The Am Pagoda'",
-      "suggestion": "Quan The Am Pagoda",
-      "routes": [
-        "/van-hoa/da-nang/dong-quan-am"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Quảng Tế",
-      "target_text": "Quảng Tế Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quảng Tế' | Thực tế='Quảng Tế Pagoda' | Chuẩn H1='Quang Te Pagoda'",
-      "suggestion": "Quang Te Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/tinh-xa-ngoc-giang"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Quốc Ân Khải Tường",
-      "target_text": "Quốc Ân Khải Tường Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Quốc Ân Khải Tường' | Thực tế='Quốc Ân Khải Tường Pagoda' | Chuẩn H1='Quoc An Khai Tuong Pagoda'",
-      "suggestion": "Quoc An Khai Tuong Pagoda",
-      "routes": [
-        "/van-hoa/dong-nai/thien-vien-truc-lam-tri-duc"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Tây Phương",
-      "target_text": "Tây Phương Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Tây Phương' | Thực tế='Tây Phương Pagoda' | Chuẩn H1='Tay Phuong Pagoda'",
-      "suggestion": "Tay Phuong Pagoda",
-      "routes": [
-        "/van-hoa/ha-noi/chua-thay"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Chùa Vạn Phước",
-      "target_text": "Vạn Phước Pagoda",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Vạn Phước' | Thực tế='Vạn Phước Pagoda' | Chuẩn H1='Van Phuoc Pagoda'",
-      "suggestion": "Van Phuoc Pagoda",
-      "routes": [
-        "/van-hoa/an-giang/chua-serey-meang-kolsakor"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Di tích Lam Kinh",
       "target_text": "Di tích Lam Kinh",
       "error_type": "untranslated",
@@ -19602,19 +17657,6 @@
     {
       "locale": "en",
       "severity": "MEDIUM",
-      "vi_text": "Đền Hoàng Công Chất",
-      "target_text": "Hoàng Công Chất Temple",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Đền Hoàng Công Chất' | Thực tế='Hoàng Công Chất Temple' | Chuẩn H1='Hoang Cong Chat Temple'",
-      "suggestion": "Hoang Cong Chat Temple",
-      "routes": [
-        "/van-hoa/dien-bien/thanh-ban-phu"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
       "vi_text": "Đền Mẫu Ngọc Thanh",
       "target_text": "Mẫu Ngọc Thanh Temple",
       "error_type": "glossary_mismatch",
@@ -19674,19 +17716,6 @@
       "suggestion": "An Dương Vương Temple",
       "routes": [
         "/van-hoa/thanh-hoa/chua-lai-thanh"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "en",
-      "severity": "MEDIUM",
-      "vi_text": "Động Quan Âm",
-      "target_text": "Quan Âm Cave",
-      "error_type": "glossary_mismatch",
-      "reason": "Tên địa danh/di tích không khớp chuẩn H1: VI='Động Quan Âm' | Thực tế='Quan Âm Cave' | Chuẩn H1='Quan Am Cave'",
-      "suggestion": "Quan Am Cave",
-      "routes": [
-        "/van-hoa/da-nang/chua-quan-the-am"
       ],
       "repeat_count": 1
     },
@@ -20490,7 +18519,7 @@
       "target_text": "Bầu寺, Long Đọi Sơn寺",
       "error_type": "mixed_script",
       "reason": "Mixed Vietnamese Latin script with diacritics and Japanese kanji ('Bầu寺', 'Long Đọi Sơn寺') instead of katakana transliteration.",
-      "suggestion": "Transliterate consistently into katakana: 'バウ寺', 'ロンドイソン寺'.",
+      "suggestion": "バウ寺, ロンドイソン寺",
       "routes": [
         "/van-hoa/ninh-binh/chua-ba-danh"
       ],
@@ -20763,7 +18792,7 @@
       "target_text": "Hòa Đồng寺 / Thiền Lâm寺 / Bảo Pháp寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với chữ Hán Nhật '寺'.",
-      "suggestion": "Phiên âm katakana đồng nhất: ホアドン寺, ティエンラム寺, バオファップ寺.",
+      "suggestion": "ホアドン寺 / ティエンラム寺 / バオファップ寺",
       "routes": [
         "/van-hoa/tay-ninh/linh-son-tien-thach-tu"
       ],
@@ -20919,7 +18948,7 @@
       "target_text": "Long An寺 / Hiệp Long寺 / Bảo Pháp寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với chữ Hán Nhật '寺'.",
-      "suggestion": "Phiên âm katakana đồng nhất: ロンアン寺, ヒエップロン寺, バオファップ寺.",
+      "suggestion": "ロンアン寺 / ヒエップロン寺 / バオファップ寺",
       "routes": [
         "/van-hoa/tay-ninh/dia-dao-an-thoi"
       ],
@@ -21231,7 +19260,7 @@
       "target_text": "タインヴァン寺",
       "error_type": "wrong_name",
       "reason": "Phiên âm sai 'Thanh Quang' thành 'タインヴァン' (Thanh Vân).",
-      "suggestion": "タインヴァン寺",
+      "suggestion": "タインクアン寺",
       "routes": [
         "/van-hoa/ha-tinh/chua-pho-do"
       ],
@@ -21309,7 +19338,7 @@
       "target_text": "Thiên Phúc寺 / Đại Bi寺 / Thanh Hà寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
-      "suggestion": "Dịch/phiên âm đồng nhất: 'ティエンフック寺', 'ダイビー寺', 'タインハー寺'.",
+      "suggestion": "ティエンフック寺 / ダイビー寺 / タインハー寺",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -21452,7 +19481,7 @@
       "target_text": "Tăng Phúc寺 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
-      "suggestion": "Dịch/phiên âm đồng nhất: 'タンフック寺', 'スンギエム寺', 'チュック・ラム・ハムロン禅寺'.",
+      "suggestion": "タンフック寺 / スンギエム寺 / チュック・ラム・ハムロン禅寺",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -21465,7 +19494,7 @@
       "target_text": "Tăng Phúc寺 / Bà Triệu祠 / Lại Thành寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Các địa danh lân cận giữ nguyên tiếng Việt có dấu ghép với hậu tố chữ Hán (寺, 祠) trong bản tiếng Nhật.",
-      "suggestion": "Phiên âm sang katakana: タイン・フック寺 (タン・フック寺), バー・チュウ祠, ライ・タイン寺.",
+      "suggestion": "タンフック寺 / バー・チュウ祠 / ライ・タイン寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-sung-nghiem"
       ],
@@ -22323,7 +20352,7 @@
       "target_text": "Trúc Lâm Hàm Rồng禅寺 / Đông Sơn Cổ Tự / Thanh Hóa博物館",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với CJK.",
-      "suggestion": "Dịch/phiên âm đồng nhất: 'チュック・ラム・ハムロン禅寺', '東山古寺', 'タインホア博物館'.",
+      "suggestion": "チュック・ラム・ハムロン禅寺 / 東山古寺 / タインホア博物館",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -22648,7 +20677,7 @@
       "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng禅寺 / Voi寺",
       "error_type": "untranslated_or_mixed_cjk",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với CJK.",
-      "suggestion": "Dịch/phiên âm đồng nhất: '東山古寺', 'チュック・ラム・ハムロン禅寺', 'ヴォイ寺'.",
+      "suggestion": "東山古寺 / チュック・ラム・ハムロン禅寺 / ヴォイ寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -22765,7 +20794,7 @@
       "target_text": "Bà Triệu祠 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với hậu tố chữ Hán (祠, 寺, 禅寺).",
-      "suggestion": "Phiên âm sang katakana: バー・チュウ祠 / スンギエム寺 / チュック・ラム・ハムロン禅院.",
+      "suggestion": "バー・チュウ祠 / スンギエム寺 / チュック・ラム・ハムロン禅院",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tang-phuc"
       ],
@@ -22791,7 +20820,7 @@
       "target_text": "Cô Tiên祠 / Đại Bi寺 / Thanh Hà寺",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với hậu tố chữ Hán (祠, 寺).",
-      "suggestion": "Phiên âm sang katakana: コーティエン祠 / ダイビー寺 / タインハー寺.",
+      "suggestion": "コーティエン祠 / ダイビー寺 / タインハー寺",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thien-phuc"
       ],
@@ -23015,19 +21044,6 @@
       "suggestion": "ベンドゥオック烈士記念祠",
       "routes": [
         "/van-hoa/ho-chi-minh/khu-di-tich-lich-su-dia-dao-cu-chi"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "ja",
-      "severity": "MEDIUM",
-      "vi_text": "Đền Yên Duệ",
-      "target_text": "イエンズエ寺",
-      "error_type": "mistranslation",
-      "reason": "'Đền' (miếu/đền thờ) bị dịch nhầm thành '寺' (chùa Phật giáo), không nhất quán với '祠'/'廟' ở các đền khác (lặp lại ở blocks[22]).",
-      "suggestion": "イエンズエ寺",
-      "routes": [
-        "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
       "repeat_count": 1
     },
@@ -23441,7 +21457,7 @@
       "target_text": "Bầu 사찰, Long Đọi Sơn 사찰",
       "error_type": "mixed_script",
       "reason": "Mixed Vietnamese Latin script with diacritics and Hangul ('Bầu 사찰', 'Long Đọi Sơn 사찰') in headings and blocks[15..16].",
-      "suggestion": "Transliterate into Hangul: '버우 사찰', '롱도이선 사찰'.",
+      "suggestion": "버우 사찰, 롱도이선 사찰",
       "routes": [
         "/van-hoa/ninh-binh/chua-ba-danh"
       ],
@@ -23597,7 +21613,7 @@
       "target_text": "자각해 사원",
       "error_type": "wrong_place_name",
       "reason": "\"Giác Hải\" (覺海) bị dư âm tiết \"자\" thành \"자각해\".",
-      "suggestion": "자각해 사원",
+      "suggestion": "작하이 사원",
       "routes": [
         "/van-hoa/gia-lai/chua-huong-mai"
       ],
@@ -23688,7 +21704,7 @@
       "target_text": "Hà Tiên 사찰 / Hương Canh 정자 / Bắc Cung 사당",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
-      "suggestion": "Phiên âm sang Hangul nhất quán (하띠엔 사찰 / 흐엉까인 사당 / 박궁 사당).",
+      "suggestion": "하띠엔 사찰 / 흐엉까인 정자 / 박궁 사당",
       "routes": [
         "/van-hoa/phu-tho/chua-tich-son"
       ],
@@ -23727,7 +21743,7 @@
       "target_text": "Hòa Đồng 사찰",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên địa điểm trộn chữ Latin có dấu tiếng Việt 'Hòa Đồng' với tiếng Hàn '사찰'.",
-      "suggestion": "Phiên âm tiếng Hàn đồng nhất: 호아동 사찰.",
+      "suggestion": "호아동 사찰",
       "routes": [
         "/van-hoa/tay-ninh/chua-thien-lam-chua-go-ken"
       ],
@@ -23740,7 +21756,7 @@
       "target_text": "Hòa Đồng 사찰 / Thiền Lâm 사찰 / Bảo Pháp 사찰",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên 3 chùa trộn chữ Latin có dấu tiếng Việt với tiếng Hàn '사찰'.",
-      "suggestion": "Phiên âm tiếng Hàn đồng nhất: 호아동 사찰, 티엔럼 사찰, 바오팝 사찰.",
+      "suggestion": "호아동 사찰 / 티엔럼 사찰 / 바오팝 사찰",
       "routes": [
         "/van-hoa/tay-ninh/linh-son-tien-thach-tu"
       ],
@@ -23896,7 +21912,7 @@
       "target_text": "Long An 사찰 / Hiệp Long 사찰 / Bảo Pháp 사찰",
       "error_type": "mixed_script_untranslated",
       "reason": "Tên các chùa trộn chữ Latin tiếng Việt (có dấu ở Hiệp Long, Bảo Pháp) với tiếng Hàn '사찰'.",
-      "suggestion": "Phiên âm tiếng Hàn đồng nhất: 롱안 사찰, 히엡롱 사찰, 바오팝 사찰.",
+      "suggestion": "롱안 사찰 / 히엡롱 사찰 / 바오팝 사찰",
       "routes": [
         "/van-hoa/tay-ninh/dia-dao-an-thoi"
       ],
@@ -24286,7 +22302,7 @@
       "target_text": "Thiên Phúc 사찰 / Đại Bi 사찰 / Thanh Hà 사찰",
       "error_type": "untranslated_or_mixed_hangul",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với tiếng Hàn.",
-      "suggestion": "Phiên âm Hangul đồng nhất: '티엔푹 사찰', '다이비 사찰', '타인하 사찰'.",
+      "suggestion": "티엔푹 사찰 / 다이비 사찰 / 타인하 사찰",
       "routes": [
         "/van-hoa/thanh-hoa/den-co-tien"
       ],
@@ -24403,7 +22419,7 @@
       "target_text": "Tích Sơn 사찰 / Hương Canh 정자 / Bắc Cung 사당",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu (Tích Sơn, Hương Canh, Bắc Cung) với Hangul trong mục địa điểm gần đây.",
-      "suggestion": "Phiên âm sang Hangul nhất quán (ví dụ: 틱선 사원 / 흐엉까인 사당 / 박궁 사당).",
+      "suggestion": "틱선 사원 / 흐엉까인 정자 / 박궁 사당",
       "routes": [
         "/van-hoa/phu-tho/chua-ha-tien"
       ],
@@ -24416,7 +22432,7 @@
       "target_text": "Tăng Phúc 사찰 / Sùng Nghiêm 사찰 / Trúc Lâm Hàm Rồng 선사",
       "error_type": "untranslated_or_mixed_hangul",
       "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với tiếng Hàn.",
-      "suggestion": "Phiên âm Hangul đồng nhất: '땅푹 사찰', '숭응이엠 사찰', '쭉럼 함롱 선사'.",
+      "suggestion": "땅푹 사찰 / 숭응이엠 사찰 / 쭉럼 함롱 선사",
       "routes": [
         "/van-hoa/thanh-hoa/den-ba-trieu"
       ],
@@ -24429,7 +22445,7 @@
       "target_text": "Tăng Phúc 사찰 / Bà Triệu 사당 / Lại Thành 사찰",
       "error_type": "leftover_vietnamese",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với danh từ tiếng Hàn (사찰, 사당).",
-      "suggestion": "Phiên âm sang Hangul: 땅푹 사찰, 바찌에우 사당, 라이타인 사찰.",
+      "suggestion": "땅푹 사찰 / 바찌에우 사당 / 라이타인 사찰",
       "routes": [
         "/van-hoa/thanh-hoa/chua-sung-nghiem"
       ],
@@ -24728,7 +22744,7 @@
       "target_text": "Xóm Trại 동굴 / Thượng Bồng Lai 사당 / Tiên Phi 동굴",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
-      "suggestion": "Phiên âm sang Hangul nhất quán (솜짜이 동굴, 트엉봉라이 사당, 띠엔피 동굴).",
+      "suggestion": "솜짜이 동굴 / 트엉봉라이 사당 / 띠엔피 동굴",
       "routes": [
         "/van-hoa/phu-tho/chua-khanh"
       ],
@@ -25248,7 +23264,7 @@
       "target_text": "Trúc Lâm Hàm Rồng 선사 / Đông Sơn Cổ Tự / Thanh Hóa 박물관",
       "error_type": "untranslated_or_mixed_hangul",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với tiếng Hàn.",
-      "suggestion": "Phiên âm Hangul đồng nhất: '쭉럼 함롱 선사', '동선고사', '타인호아 박물관'.",
+      "suggestion": "쭉럼 함롱 선사 / 동선고사 / 타인호아 박물관",
       "routes": [
         "/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam"
       ],
@@ -25521,7 +23537,7 @@
       "target_text": "Thổ Tang 정자 / Tích Sơn 사찰 / Ngự Dội 사당",
       "error_type": "mixed_script",
       "reason": "Trộn tên tiếng Việt có dấu với Hangul trong mục địa điểm gần đây.",
-      "suggestion": "Phiên âm sang Hangul nhất quán (토땅 사당 / 틱선 사찰 / 응으조이 사당).",
+      "suggestion": "토땅 정자 / 틱선 사찰 / 응으조이 사당",
       "routes": [
         "/van-hoa/phu-tho/den-bac-cung"
       ],
@@ -25586,7 +23602,7 @@
       "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng 선사 / Voi 사찰",
       "error_type": "untranslated_or_mixed_hangul",
       "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với tiếng Hàn.",
-      "suggestion": "Phiên âm Hangul đồng nhất: '동선고사', '쭉럼 함롱 선사', '쭈아보이'.",
+      "suggestion": "동선고사 / 쭉럼 함롱 선사 / 쭈아보이",
       "routes": [
         "/van-hoa/thanh-hoa/chua-vom"
       ],
@@ -25599,7 +23615,7 @@
       "target_text": "Đông Sơn Cổ Tự / Đài tưởng niệm Mẹ Việt Nam / Thanh Hóa 박물관",
       "error_type": "mixed_script_untranslated",
       "reason": "Sót tiếng Việt có dấu ở phần Địa điểm gần đây và trộn Latin có dấu với Hangul ('Thanh Hóa 박물관').",
-      "suggestion": "Dịch/phiên âm sang tiếng Hàn (vd: '동선 고사', '베트남 어머니 기념비', '타인호아 박물관').",
+      "suggestion": "동선 고사 / 베트남 어머니 기념비 / 타인호아 박물관",
       "routes": [
         "/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong"
       ],
@@ -25677,7 +23693,7 @@
       "target_text": "Bà Triệu 사당 / Sùng Nghiêm 사찰 / Trúc Lâm Hàm Rồng 선사",
       "error_type": "leftover_vietnamese",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với danh từ tiếng Hàn (사당, 사찰, 선사).",
-      "suggestion": "Phiên âm sang Hangul: 바찌에우 사당 / 숭응이엠 사찰 / 쭉럼 함롱 선원.",
+      "suggestion": "바찌에우 사당 / 숭응이엠 사찰 / 쭉럼 함롱 선원",
       "routes": [
         "/van-hoa/thanh-hoa/chua-tang-phuc"
       ],
@@ -25703,7 +23719,7 @@
       "target_text": "Cô Tiên 사당 / Đại Bi 사찰 / Thanh Hà 사찰",
       "error_type": "leftover_vietnamese",
       "reason": "Tên địa danh lân cận còn sót tiếng Việt có dấu ghép với danh từ tiếng Hàn (사당, 사찰).",
-      "suggestion": "Phiên âm sang Hangul: 꼬띠엔 사당 / 다이비 사찰 / 타인하 사찰.",
+      "suggestion": "꼬띠엔 사당 / 다이비 사찰 / 타인하 사찰",
       "routes": [
         "/van-hoa/thanh-hoa/chua-thien-phuc"
       ],
@@ -26314,7 +24330,7 @@
       "target_text": "Bầu寺, Long Đọi Sơn寺",
       "error_type": "mixed_script",
       "reason": "Mixed Vietnamese Latin script with diacritics and Chinese characters ('Bầu寺', 'Long Đọi Sơn寺') in headings and blocks[15..16].",
-      "suggestion": "Use Sino-Vietnamese/Chinese characters: '宝寺' (or '泡寺'), '龙队山寺'.",
+      "suggestion": "宝寺, 龙队山寺",
       "routes": [
         "/van-hoa/ninh-binh/chua-ba-danh"
       ],
@@ -29102,21 +27118,6 @@
       "repeat_count": 3
     },
     {
-      "locale": "ja",
-      "severity": "LOW",
-      "vi_text": "Đền Hồng Sơn",
-      "target_text": "ホンソン寺",
-      "error_type": "wrong_cultural_term",
-      "reason": "Dùng '寺' (chùa Phật giáo) cho 'Đền' thay vì '廟' hoặc '祠'.",
-      "suggestion": "ホンソン寺",
-      "routes": [
-        "/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu",
-        "/van-hoa/ha-tinh/chua-thanh-luong",
-        "/van-hoa/ha-tinh/khu-di-tich-dai-thi-hao-nguyen-du"
-      ],
-      "repeat_count": 3
-    },
-    {
       "locale": "de",
       "severity": "LOW",
       "vi_text": "Đền Cô Tiên",
@@ -29179,7 +27180,7 @@
       "target_text": "老挝-越南纪念碑",
       "error_type": "omission",
       "reason": "Bỏ sót địa danh trong ngoặc '(Lao Kho)'.",
-      "suggestion": "老挝-越南纪念碑",
+      "suggestion": "老挝-越南（老枯）纪念碑",
       "routes": [
         "/van-hoa/son-la/ban-vat",
         "/van-hoa/son-la/truc-lam-hung-quoc"
@@ -29948,7 +27949,7 @@
       "target_text": "Pagode Bửu Lâm - Pagode Tổ",
       "error_type": "untranslated_term",
       "reason": "'Tổ' in 'Chùa Tổ' (Ancestral Pagoda) is left untranslated in French.",
-      "suggestion": "Translate as 'Pagode Bửu Lâm - Pagode des Patriarches' or 'Pagode ancestrale'.",
+      "suggestion": "Pagode Bửu Lâm - Pagode des Patriarches",
       "routes": [
         "/van-hoa/dong-thap/khu-tuong-niem-nguyen-sinh-sac"
       ],
@@ -30334,19 +28335,6 @@
     {
       "locale": "ja",
       "severity": "LOW",
-      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
-      "target_text": "観音寺 (1 mục)",
-      "error_type": "ARRAY_MISMATCH",
-      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây do 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '観音寺'.",
-      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc.",
-      "routes": [
-        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "ja",
-      "severity": "LOW",
       "vi_text": "Chùa Tân Bảo",
       "target_text": "Tân Bảo寺",
       "error_type": "MIXED_SCRIPT",
@@ -30477,19 +28465,6 @@
     {
       "locale": "ja",
       "severity": "LOW",
-      "vi_text": "Đền Chợ Củi",
-      "target_text": "チョークイ寺",
-      "error_type": "wrong_cultural_term",
-      "reason": "Dùng '寺' (chùa) cho 'Đền' thay vì '廟' hoặc '祠'.",
-      "suggestion": "チョークイ寺",
-      "routes": [
-        "/van-hoa/ha-tinh/chua-thanh-luong"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "ja",
-      "severity": "LOW",
       "vi_text": "Đền Mẫu Sơn",
       "target_text": "Mẫu Sơn祠",
       "error_type": "MIXED_SCRIPT",
@@ -30546,7 +28521,7 @@
       "target_text": "삭뜨린흐우 사찰",
       "error_type": "wrong_name",
       "reason": "'Thứu' in 'Chùa Sắc Tứ Linh Thứu' is mistransliterated as '흐우' (Hữu) instead of '트우' (also in blocks[20]).",
-      "suggestion": "Change '삭뜨린흐우 사찰' to '삭뜨린트우 사찰'.",
+      "suggestion": "삭뜨린트우 사찰",
       "routes": [
         "/van-hoa/dong-thap/nha-tho-duc-me-vo-nhiem-nguyen-toi"
       ],
@@ -30650,7 +28625,7 @@
       "target_text": "오황무이 사당",
       "error_type": "transliteration_error",
       "reason": "'Ông' bị phiên âm thiếu phụ âm cuối thành '오' (lặp lại ở blocks[24]).",
-      "suggestion": "오황무이 사당",
+      "suggestion": "옹호앙므어이 사당",
       "routes": [
         "/van-hoa/nghe-an/bao-tang-nghe-an"
       ],
@@ -30757,19 +28732,6 @@
       "suggestion": "莱州灵应寺",
       "routes": [
         "/van-hoa/lai-chau/ban-lao-ty-phung"
-      ],
-      "repeat_count": 1
-    },
-    {
-      "locale": "zh",
-      "severity": "LOW",
-      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
-      "target_text": "观音寺 (1 mục)",
-      "error_type": "ARRAY_MISMATCH",
-      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây do 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '观音寺'.",
-      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc.",
-      "routes": [
-        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
       ],
       "repeat_count": 1
     },
@@ -30897,7 +28859,7 @@
       "target_text": "集市柴祠",
       "error_type": "mistranslation",
       "reason": "Dịch nghĩa đen từng từ tên riêng 'Chợ Củi' thành '集市柴' (chợ củi).",
-      "suggestion": "集市柴祠",
+      "suggestion": "柴市祠",
       "routes": [
         "/van-hoa/ha-tinh/chua-thanh-luong"
       ],
@@ -31307,6 +29269,45 @@
       "error_type": "ARRAY_MISMATCH",
       "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây vì 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục 'Quan Am Pagoda'.",
       "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc (ví dụ thêm 'Quan Am Tu' hoặc tách 'Quan Am Pagoda' và 'Quan Am Temple').",
+      "routes": [
+        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "es",
+      "severity": "HIGH",
+      "vi_text": "Đền Trần Thương, Làng lụa Nha Xá, Đền Lảnh Giang, Hồ Bán Nguyệt, Đền Mẫu",
+      "target_text": "(Missing headings[7..11] and blocks[17..21]; ends after 'Chùa Long Đọi Sơn')",
+      "error_type": "omission_array_mismatch",
+      "reason": "headings has 7 items instead of 12 and blocks has 17 items instead of 22: the last 5 nearby places are missing.",
+      "suggestion": "Add the translated 5 nearby places to headings[7..11] and blocks[17..21].",
+      "routes": [
+        "/van-hoa/ninh-binh/chua-ba-danh"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "ja",
+      "severity": "LOW",
+      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
+      "target_text": "観音寺 (1 mục)",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây do 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '観音寺'.",
+      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc.",
+      "routes": [
+        "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "locale": "zh",
+      "severity": "LOW",
+      "vi_text": "Chùa Quan Âm / Quan Âm Tự (2 mục ở ĐỊA ĐIỂM GẦN ĐÂY)",
+      "target_text": "观音寺 (1 mục)",
+      "error_type": "ARRAY_MISMATCH",
+      "reason": "Mảng headings (14 vs 15) và blocks (21 vs 22) thiếu 1 phần tử ở mục Địa điểm gần đây do 'Chùa Quan Âm' và 'Quan Âm Tự' bị gộp thành 1 mục '观音寺'.",
+      "suggestion": "Giữ đủ 2 mục tương ứng như bản gốc.",
       "routes": [
         "/van-hoa/tay-ninh/toa-thanh-tay-ninh"
       ],

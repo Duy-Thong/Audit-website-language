@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-lien-hoa | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-lien-hoa | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-lien-hoa | 🟡 MEDIUM | 3 | 0 | 2 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-lien-hoa | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-lien-hoa | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-lien-hoa | 🟠 HIGH | 3 | 2 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-lien-hoa | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-lien-hoa | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
@@ -30,5 +30,3 @@
 | `ko` | 🟡 MEDIUM | `blocks[4]` | Chùa Liên Hoa, nổi bật với tượng Quán Thế Âm cao 33m bên Vàm Kỳ Hôn | 전장강을 향해 높이 33m의 관세음보살상을 세운 리엔호아 사원 | `dịch sai nghĩa` | Bỏ mất địa danh 'bên Vàm Kỳ Hôn' và đổi thành 'hướng về sông Tiền' (전장강을 향해); lặp lại ở headings[2]. | Sửa thành '끼혼 어귀 옆에 높이 33m의 관세음보살상이 돋보이는 리엔호아 사원'. |
 | `ko` | 🟡 MEDIUM | `headings` | Chùa Liên Hoa \| Thông tin \| Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo | 리엔호아 사원 \| 정보 \| 전장강을 향해 높이 33m의 관세음보살상을 세운 리엔호아 사원 \| 전장강을 향해 서 있는 높이 33m의 관세음보살 대불 | `lệch mảng` | Mảng headings tiếng Hàn có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]). | Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Hàn. |
 | `zh` | 🟡 MEDIUM | `headings` | Chùa Liên Hoa \| Thông tin \| Chánh điện dưới tượng Phật Thích Ca và Phật Đa Bảo | 莲华寺 \| 详细介绍 \| 莲华寺，以位于丐屯河口旁33米高的观世音像而闻名 \| 33米高观世音大像面向前江 | `lệch mảng` | Mảng headings tiếng Trung có 15 phần tử so với 13 của tiếng Việt do thừa 2 tiêu đề phụ ở headings[2] và headings[3] (tương ứng blocks[4] và blocks[6]). | Đồng bộ mảng headings giữa bản tiếng Việt và bản tiếng Trung. |
-| `ja` | 🔵 LOW | `title` | Chùa Liên Hoa - Đồng Tháp \| Deep Culture | 蓮華寺 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Liên Hoa - Đồng Tháp \| Deep Culture | 리엔호아 사원 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

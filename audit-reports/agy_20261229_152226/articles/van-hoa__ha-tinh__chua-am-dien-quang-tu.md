@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟠 HIGH | 1 | 1 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-tinh/chua-am-dien-quang-tu | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -23,4 +23,3 @@
 |---|---|---|---|---|---|---|---|
 | `ja` | 🟠 HIGH | `headings[3], blocks[5], blocks[6], blocks[7], blocks[8], blocks[11]` | Hoàng hậu Bạch Ngọc | 白玉石皇后 | `wrong_person_name` | Dịch sai danh xưng 'Hoàng hậu Bạch Ngọc' thành '白玉石皇后' (thêm chữ '石' - đá). | Đổi thành '白玉皇后'. |
 | `ko` | 🟡 MEDIUM | `blocks[10]` | với khoảng 60 cột gỗ mít | 약 60개의 미티 나무 기둥 | `mistranslation` | Chuyển âm từ tiếng Việt 'mít' thành '미티' không có nghĩa trong tiếng Hàn. | Dịch thành '잭프루트 나무 기둥' hoặc '바라밀 나무 기둥'. |
-| `ko` | 🔵 LOW | `title` | Chùa Am - Diên Quang Tự - Hà Tĩnh \| Deep Culture | 암 사원 - 지엔꽝 사 - 하띤 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-thanh-luong | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-thanh-luong | 🟡 MEDIUM | 4 | 0 | 3 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-nai/chua-thanh-luong | 🟡 MEDIUM | 2 | 0 | 2 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-nai/chua-thanh-luong | 🟠 HIGH | 2 | 2 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-nai/chua-thanh-luong | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -26,6 +26,3 @@
 | `es` | 🟡 MEDIUM | `blocks[2]` | Chùa Thanh Lương | Pagoda Thanh Lương | `glossary_mismatch` | Tên địa danh/di tích không khớp chuẩn H1: VI='Chùa Thanh Lương' \| Thực tế='Pagoda Thanh Lương' \| Chuẩn H1='Pagoda Thanh Luong' | Đồng bộ tên gọi theo đúng chuẩn H1 của bài đích. |
 | `ko` | 🟡 MEDIUM | `blocks[12]` | Trải qua nhiều lần tu sửa, diện mạo hiện nay của chùa được bổ sung thêm một số hạng mục mới. Đợt tu sửa mặt tiền năm 199 | 여러 차례 수리를 거치면서 사원의 현재 모습에는 새로운 항목이 추가되었습니다. 1990년 정면 수리로 도자기 장식 세부가 있는 3칸 건축이 만들어졌으며, 여기에는 린, 연꽃 봉오리, 비엔호아 도자기로 만든 일월(日– | `hanzi_in_ko` | Lẫn chữ Hán (日月) trong văn bản tiếng Hàn. | Chuyển chữ Hán (日月) sang Hangul tương ứng. |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Thanh Lương Cổ Tự tọa lạc tại phường Biên Hoà, tỉnh Đồng Nai... | 타인르엉 고사는 동나이성 비엔호아坊에 위치하며... | `mixed_script` | Trộn chữ Hán (坊) trực tiếp vào câu tiếng Hàn. | Sửa '비엔호아坊' thành '비엔호아 동' hoặc '비엔호아 방'. |
-| `ko` | 🟡 MEDIUM | `blocks[8]` | Trong lịch sử vùng đất này, danh tướng Trần Thượng Xuyên là nhân vật có vai trò quan trọng trong việc dẫn nhóm lưu dân n | 이 지역의 역사에서 명장 쩐트엉쑤옌은 17세기 말부터 화교 유민 집단을 이끌고 동나이 지역을 개간하고 발전시키는 데 중요한 역할을 한 인물입니다. 타인르엉 고사는 한때 명장 쩐트엉쑤옌의 위패를 보관했습니다. 쩐(Tr | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (쩐(Trần) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang ko cho đồng bộ. |
-| `ja` | 🔵 LOW | `title` | Chùa Thanh Lương - Đồng Nai \| Deep Culture | タインレオン寺 - ドンナイ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Thanh Lương - Đồng Nai \| Deep Culture | 타인르엉 사원 - 동나이 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/hai-phong/den-ba-de | 🟢 OK | 0 | 0 | 0 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/hai-phong/den-ba-de | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/den-ba-de | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/hai-phong/den-ba-de | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/hai-phong/den-ba-de | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/hai-phong/den-ba-de | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/hai-phong/den-ba-de | 🟠 HIGH | 2 | 1 | 1 | 0 |
@@ -26,4 +26,3 @@
 | `de` | 🟡 MEDIUM | `blocks[7]` | Hàng Tổng biết chuyện và bắt gia đình nộp phạt. | erfuhr der Hàng Tổng davon und zwang ihre Familie, eine Strafe zu zahlen. | `untranslated_term` | Để sót danh từ chung tiếng Việt "Hàng Tổng" không dịch nghĩa. | erfuhren die Dorfältesten davon |
 | `fr` | 🟡 MEDIUM | `blocks[7]` | Hàng Tổng biết chuyện và bắt gia đình nộp phạt. | le Hàng Tổng apprit l'affaire et obligea sa famille à payer une amende. | `untranslated_term` | Để sót danh từ chung tiếng Việt "Hàng Tổng" (chức dịch/làng tổng) không dịch nghĩa. | les notables du village apprirent l'affaire |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Đồ Sơn, thành phố Hải Phòng. | 하이퐁시 도선坊에 속한 독산 기슭에 자리하고 있습니다. | `mixed_script` | Trộn chữ Hán (坊) vào giữa câu tiếng Hàn. | 하이퐁시 도선동에 속한 독산 기슭에 자리하고 있습니다. |
-| `ko` | 🔵 LOW | `title` | Đền Bà Đế - Hải Phòng \| Deep Culture | 바데 사원 - 하이퐁 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

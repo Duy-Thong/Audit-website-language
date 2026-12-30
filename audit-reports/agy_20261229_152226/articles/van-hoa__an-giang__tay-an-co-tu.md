@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/an-giang/tay-an-co-tu | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/tay-an-co-tu | 🟠 HIGH | 3 | 2 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/tay-an-co-tu | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/tay-an-co-tu | 🟠 HIGH | 2 | 2 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/tay-an-co-tu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/an-giang/tay-an-co-tu | 🟠 HIGH | 2 | 2 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/an-giang/tay-an-co-tu | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/an-giang/tay-an-co-tu | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
@@ -28,5 +28,3 @@
 | `zh` | 🟠 HIGH | `blocks[7]` | chùa do Tổng đốc An Hà Doãn Uẩn cho xây dựng | 该寺由安河总督阮文知在出差后主持修建 | `mistranslated` | Sai nghiêm trọng nhân vật lịch sử: biến Tổng đốc Doãn Uẩn thành 阮文知 (Nguyễn Văn Tri). | 该寺由安河总督尹蕴（Doãn Uẩn）主持修建 |
 | `de` | 🟡 MEDIUM | `blocks[10]` | còn phía Tây là nhà khói và khu thờ Quan Âm | während sich im Westen das Rauchhaus und der Quan-Am-Verehrungsbereich befinden | `cultural_term_error` | Dịch nghĩa đen 'nhà khói' (nhà bếp) thành 'Rauchhaus' (nhà hun khói). | die traditionelle Klosterküche (Nhà khói) |
 | `ko` | 🟡 MEDIUM | `blocks[5]` | Tây An Cổ tự tọa lạc tại phường Vĩnh Tế, tỉnh An Giang, dưới chân Núi Sam, là một trong những ngôi chùa cổ nổi tiếng của | 떠이안 고사는 안장성 빈테坊, 사우산 기슭에 위치해 있으며, 쩌우독 지역의 유명한 고대 사찰 중 하나입니다. 불교 활동의 장소일 뿐만 아니라, 베트남 전통과 인도 건축의 영향을 결합한 건축 양식으로 인상을 주며, 사 | `hanzi_in_ko` | Lẫn chữ Hán (坊) trong văn bản tiếng Hàn. | Chuyển chữ Hán (坊) sang Hangul tương ứng. |
-| `ja` | 🔵 LOW | `title` | Tây An Cổ Tự - An Giang \| Deep Culture | 西山古寺 - アンザン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Tây An Cổ Tự - An Giang \| Deep Culture | 떠이안 고사 - 안장 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-buu-lam-chua-to | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟢 OK | 0 | 0 | 0 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟡 MEDIUM | 3 | 0 | 3 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/chua-buu-lam-chua-to | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -21,9 +21,6 @@
 
 | Locale | Mức độ | Trường (`field`) | Tiếng Việt (`vi`) | Bản dịch hiện tại | Loại lỗi | Lý do | Gợi ý sửa |
 |---|---|---|---|---|---|---|---|
-| `ko` | 🟡 MEDIUM | `blocks[10]` | Kiến trúc Chùa Bửu Lâm từng chịu nhiều tổn thất do chiến tranh, đặc biệt vào năm 1966. Trước thời điểm bị tàn phá, chùa | 부우럼 사찰의 건축은 전쟁, 특히 1966년에 많은 손실을 입었습니다. 파괴되기 전 사찰은 본당, 강당, 조사당, 동랑, 서랑, 양승당 등 7개의 지붕을 갖추고 있었습니다. 여러 차례 중건을 거쳐 현재 건물은 남부 | `hanzi_in_ko` | Lẫn chữ Hán (三) trong văn bản tiếng Hàn. | Chuyển chữ Hán (三) sang Hangul tương ứng. |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ. | 一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。 | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Hải Huệ' và 'Thiện Châu' vào giữa câu tiếng Trung. | Chuyển sang chữ Hán là '海慧禅师' và '善珠祖师'. |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | Một hiện vật đáng chú ý là đại hồng chung được đúc năm 1902 dưới sự chứng minh của Thiền sư Hải Huệ. Trong khuôn viên hi | 一件值得注意的文物是1902年在禅师Hải Huệ的见证下铸造的大洪钟。院内目前仍有11座前任住持的墓塔以及许多古老的雕像、横匾和对联。每年农历二月十五，寺庙举行开山祖师Thiện Châu的忌日法会，继续维护对这位祖师以及丐贝河畔祖寺传承 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (Huệ的见证下铸造的大洪钟。院内目前仍有11座前任住持的墓塔以及许多古老的雕像、横匾和对联。每年农历二月十五，寺庙举行开山祖师Thiện) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
 | `zh` | 🟡 MEDIUM | `blocks[5]` | Tổ khai sơn được các tư liệu địa phương xác định là Tánh Nhẫn Thiện Châu | 地方文献确定开山祖师为Tánh Nhẫn Thiện Châu | `mixed_script` | Trộn chữ Latin tiếng Việt có dấu 'Tánh Nhẫn Thiện Châu' vào giữa câu tiếng Trung; lặp lại ở blocks[7]. | Chuyển sang chữ Hán-Việt là '性忍善珠'. |
-| `ja` | 🔵 LOW | `title` | Chùa Bửu Lâm - Chùa Tổ - Đồng Tháp \| Deep Culture | ブウ林寺 - 祖寺 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Bửu Lâm - Chùa Tổ - Đồng Tháp \| Deep Culture | 부우럼 사찰 - 조사 사찰 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

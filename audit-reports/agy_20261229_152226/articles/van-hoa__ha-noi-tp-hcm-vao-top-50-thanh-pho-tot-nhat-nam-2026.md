@@ -11,7 +11,7 @@
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 10 | 0 | 10 | 0 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026 | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -34,4 +34,3 @@
 | `ja` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Nhật. | Dịch thành '参考文献' hoặc '出典'. |
 | `ko` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Hàn. | Dịch thành '참고 자료' hoặc '출처'. |
 | `zh` | 🟡 MEDIUM | `headings[4]` | Nguồn tham khảo | Nguồn tham khảo | `untranslated_term` | Mục 'Nguồn tham khảo' ở headings[4] và blocks[19] chưa được dịch sang tiếng Trung. | Dịch thành '参考资料' hoặc '参考来源'. |
-| `ko` | 🔵 LOW | `title` | Hà Nội, TP.HCM vào top 50 thành phố tốt nhất năm 2026 - Toàn quốc \| Deep Culture | Hà Nội, TP.HCM vào top 50 thành phố tốt nhất năm 2026 - 전국 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

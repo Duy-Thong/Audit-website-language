@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dien-bien/tran-dia-phao-105mm | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/tran-dia-phao-105mm | 🟠 HIGH | 3 | 1 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/tran-dia-phao-105mm | 🟠 HIGH | 5 | 1 | 2 | 2 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dien-bien/tran-dia-phao-105mm | 🟠 HIGH | 2 | 1 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dien-bien/tran-dia-phao-105mm | 🟠 HIGH | 4 | 1 | 2 | 1 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dien-bien/tran-dia-phao-105mm | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dien-bien/tran-dia-phao-105mm | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dien-bien/tran-dia-phao-105mm | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -29,6 +29,4 @@
 | `ko` | 🟡 MEDIUM | `blocks[9]` | trong đó có sân bay Mường Thanh... gồm 9 hầm pháo | 중요한 목표물, including 므엉타인 비행장... 9개의 포 bunker와 | `untranslated_word` | Sót từ tiếng Anh 'including' và 'bunker' chưa dịch giữa câu tiếng Hàn. | Dùng '포함한' thay cho 'including' và '포 진지/포 엄폐호' thay cho 'bunker'. |
 | `ko` | 🟡 MEDIUM | `headings` | headings có 14 phần tử (không gồm câu mở đầu blocks[4]) | headings có 15 phần tử, thừa headings[2]: 105mm 포병 진지와 디엔비엔푸 전장에서의... | `array_mismatch` | Lệch số phần tử mảng headings (15 vs 14) do tiêu đề đoạn mở đầu ở blocks[4] bị đưa thêm vào headings[2]. | Xóa phần tử thừa ở headings[2] để khớp cấu trúc 14 headings của bản tiếng Việt. |
 | `zh` | 🟡 MEDIUM | `blocks[11]` | Khám phá thêm về Điện Biên | Văn hóa Du lịch Phiêng Lơi村 | `vi_diacritic_in_cjk` | Từ/cụm tiếng Việt có dấu (lịch, Lơi村) bị giữ nguyên trong bản CJK. | Dịch hoặc phiên âm sang zh cho đồng bộ. |
-| `ja` | 🔵 LOW | `title` | Trận địa Pháo 105mm - Điện Biên \| Deep Culture | 105mm砲陣地 - ディエンビエン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
 | `ko` | 🔵 LOW | `blocks[5]` | nay thuộc phường Điện Biên Phủ | 현재는 디엔비엔푸엔 방에 속하며 | `typo` | Lỗi chính tả tên địa danh '디엔비엔푸엔' (thừa âm '엔' ở cuối). | 현재는 디엔비엔푸 방에 속하며 |
-| `ko` | 🔵 LOW | `title` | Trận địa Pháo 105mm - Điện Biên \| Deep Culture | 105mm 포병 진지 - 디엔비엔 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

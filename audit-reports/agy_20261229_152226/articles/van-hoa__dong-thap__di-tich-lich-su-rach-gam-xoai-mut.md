@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟡 MEDIUM | 2 | 0 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟢 OK | 0 | 0 | 0 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟢 OK | 0 | 0 | 0 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut | 🟢 OK | 0 | 0 | 0 | 0 |
@@ -24,5 +24,3 @@
 | `ja` | 🟡 MEDIUM | `blocks[11]` | 48 cột gỗ căm xe | 48本のカム xe 木材の柱 | `mixed_script` | Trộn Katakana (カム), chữ Latin (xe) và Kanji (木材), để sót chữ `xe` chưa phiên âm. | Sửa thành `48本のカムセ材の柱`. |
 | `ko` | 🟡 MEDIUM | `blocks[11]` | 48 cột gỗ căm xe | 48개의 검은 목재 기둥 | `mistranslation` | Dịch sai `gỗ căm xe` thành `검은 목재` (gỗ đen/gỗ mun), sai tên loại gỗ. | Sửa thành `48개의 깜쎄 목재 기둥`. |
 | `es` | 🔵 LOW | `blocks[11]` | mái lợp ngói âm dương | techo de tejas âm dương | `untranslated_term` | Để sót từ tiếng Việt `âm dương` chưa dịch trong tiếng Tây Ban Nha. | Sửa thành `techo de tejas yin-yang`. |
-| `ja` | 🔵 LOW | `title` | Di tích lịch sử Rạch Gầm - Xoài Mút - Đồng Tháp \| Deep Culture | ラックガム・ソアイムット歴史遺跡 - ドンタップ省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Di tích lịch sử Rạch Gầm - Xoài Mút - Đồng Tháp \| Deep Culture | 라익감-쏘아이묵 역사 유적지 - 동탑 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |

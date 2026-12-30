@@ -10,8 +10,8 @@
 | Ngôn ngữ | URL | Mức độ cao nhất | Tổng lỗi | HIGH | MEDIUM | LOW |
 |---|---|---|---:|---:|---:|---:|
 | `en` (English) | https://v3-deepculture.vercel.app/en/van-hoa/an-giang/chua-hang | 🟢 OK | 0 | 0 | 0 | 0 |
-| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/chua-hang | 🔵 LOW | 1 | 0 | 0 | 1 |
-| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/chua-hang | 🟠 HIGH | 3 | 1 | 1 | 1 |
+| `ja` (Japanese (日本語)) | https://v3-deepculture.vercel.app/ja/van-hoa/an-giang/chua-hang | 🟢 OK | 0 | 0 | 0 | 0 |
+| `ko` (Korean (한국어)) | https://v3-deepculture.vercel.app/ko/van-hoa/an-giang/chua-hang | 🟠 HIGH | 2 | 1 | 1 | 0 |
 | `zh` (Chinese Simplified (中文)) | https://v3-deepculture.vercel.app/zh/van-hoa/an-giang/chua-hang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `fr` (French (Français)) | https://v3-deepculture.vercel.app/fr/van-hoa/an-giang/chua-hang | 🟡 MEDIUM | 1 | 0 | 1 | 0 |
 | `de` (German (Deutsch)) | https://v3-deepculture.vercel.app/de/van-hoa/an-giang/chua-hang | 🔵 LOW | 1 | 0 | 0 | 1 |
@@ -27,5 +27,3 @@
 | `ko` | 🟡 MEDIUM | `blocks[5]` | thuộc phường Vĩnh Tế, tỉnh An Giang. | 안장성 빈테坊에 속한 삼산 서쪽 기슭에 자리하고 있습니다. | `unnatural_phrasing` | Lẫn chữ Hán '坊' vào văn bản tiếng Hàn. | 안장성 빈테 방에 속한 |
 | `zh` | 🟡 MEDIUM | `blocks[5]` | câu chuyện về Ni sư Diệu Thiện, hay Bà Thợ | 这座古寺因妙善尼师（又称“工匠婆”）的故事 | `mistranslated` | Dịch nghĩa đen danh xưng riêng 'Bà Thợ' thành '工匠婆' (bà thợ thủ công). | 又称“婆诗”或“Bà Thợ” |
 | `de` | 🔵 LOW | `blocks[11]` | Cùng với Miếu Bà Chúa Xứ Núi Sam | Zusammen mit dem Schrein der Heiligen Mutter des Sam-Berges | `cultural_term_error` | 'Heilige Mutter' mang sắc thái Thánh Mẫu Công giáo. | Schrein der Bà Chúa Xứ des Sam-Berges |
-| `ja` | 🔵 LOW | `title` | Chùa Hang - An Giang \| Deep Culture | ハン寺 - アンザン省 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
-| `ko` | 🔵 LOW | `title` | Chùa Hang - An Giang \| Deep Culture | 축항 사원 - 안장 \| Deep Culture | `nfd_unicode` | Chuỗi sử dụng Unicode tổ hợp NFD (chưa chuẩn hóa NFC). | Chuẩn hóa chuỗi sang Unicode NFC. |
