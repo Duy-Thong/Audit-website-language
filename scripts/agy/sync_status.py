@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Show which routes/pages are downloaded, extracted, and reviewed vs still pending."""
+"""Show download, extraction, and locale-aware review status (what is done vs pending)."""
 
 import argparse
 import json
@@ -10,14 +10,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from config import (
     ALL_LOCALES,
     ARTICLES_BY_SLUG_DIR,
-    BUGS_DIR,
     DATA_DIR,
     FUNCTIONAL_BY_SLUG_DIR,
-    MANIFEST_PATH,
     PAGES_DIR,
+    REVIEW_STATE_FILE,
     ROUTES_PATH,
     TARGET_LOCALES,
-    WAVE_FILE,
 )
 
 
@@ -28,8 +26,8 @@ def route_to_html(locale: str, route: str) -> Path:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Check download, extraction, and review status.")
-    parser.add_argument("--save", action="store_true", help="Write status report to data/crawl_and_review_status.json")
+    parser = argparse.ArgumentParser(description="Check download, extraction, and locale-aware review status.")
+    parser.add_argument("--save", action="store_true", help="Save status report to data/crawl_and_review_status.json")
     args = parser.parse_args()
 
     routes_data = json.loads(ROUTES_PATH.read_text(encoding="utf-8")) if ROUTES_PATH.exists() else {}
@@ -46,86 +44,73 @@ def main() -> None:
             "missing_routes": missing[:20],
         }
 
-    # 2. Manifest redirects / errors
-    redirects = []
-    errors = []
-    if MANIFEST_PATH.exists():
-        manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-        entries = manifest.get("pages", manifest) if isinstance(manifest, dict) else manifest
-        if isinstance(entries, dict):
-            for k, v in entries.items():
-                if isinstance(v, dict):
-                    if v.get("redirected_to") or v.get("final_url") and v.get("url") and v.get("final_url") != v.get("url"):
-                        redirects.append(k)
-                    if v.get("status", 200) >= 400:
-                        errors.append(k)
+    # 2. Load locale-aware review_state.json
+    state = json.loads(REVIEW_STATE_FILE.read_text(encoding="utf-8")) if REVIEW_STATE_FILE.exists() else {}
+    i18n_done = set(state.get("i18n", {}).get("reviewed_locales", []))
+    i18n_pending = [loc for loc in TARGET_LOCALES if loc not in i18n_done]
 
-    # 3. Articles extraction vs Phase 3a (articles_hard_check.json) & Phase 3b (wave_results.json)
+    func_state = state.get("functional", {})
+    func_pending = {}
+    func_files = sorted(FUNCTIONAL_BY_SLUG_DIR.glob("*.json"))
+    for p in func_files:
+        done_locs = set(func_state.get(p.stem, {}).get("reviewed_locales", []))
+        pend = [loc for loc in TARGET_LOCALES if loc not in done_locs]
+        if pend:
+            func_pending[p.stem] = pend
+
+    art_state = state.get("articles", {})
     article_files = sorted(ARTICLES_BY_SLUG_DIR.glob("*.json"))
-    wave = json.loads(WAVE_FILE.read_text(encoding="utf-8")) if WAVE_FILE.exists() else {}
-    reviewed_slugs = {k[:-5] if k.endswith(".json") else k for k in wave.keys()}
+    articles_pending = []
+    articles_fully_done = 0
+    articles_redirect_only = 0
 
-    hard_check_routes = set()
-    hc_path = BUGS_DIR / "articles_hard_check.json"
-    if hc_path.exists():
-        hc = json.loads(hc_path.read_text(encoding="utf-8"))
-        for grp in ("redirect_missing", "untranslated_body"):
-            for row in hc.get(grp, []):
-                if row.get("route"):
-                    hard_check_routes.add(row["route"])
-
-    redirect_only_articles = []
-    untranslated_hard_articles = []
-    reviewed_articles = []
-    pending_articles = []
     for p in article_files:
         slug = p.stem
         d = json.loads(p.read_text(encoding="utf-8"))
-        route = d.get("route", "/" + slug.replace("__", "/"))
-        has_trans = any(
-            len(d.get("locales", {}).get(loc, {}).get("blocks", [])) > 0
-            for loc in TARGET_LOCALES
-        )
-        if not has_trans:
-            redirect_only_articles.append(slug)
-        elif slug in reviewed_slugs:
-            reviewed_articles.append(slug)
-        elif route in hard_check_routes:
-            untranslated_hard_articles.append(slug)
+        trans_locs = [
+            loc for loc in TARGET_LOCALES
+            if len(d.get("locales", {}).get(loc, {}).get("blocks", [])) > 0
+        ]
+        if not trans_locs:
+            articles_redirect_only += 1
+            continue
+        done_locs = set(art_state.get(slug, {}).get("reviewed_locales", []))
+        pend_locs = [loc for loc in trans_locs if loc not in done_locs]
+        if pend_locs:
+            articles_pending.append({"file": p.name, "slug": slug, "locales": pend_locs})
         else:
-            pending_articles.append(slug)
-
-    # 4. Functional pages
-    func_files = [p.stem for p in sorted(FUNCTIONAL_BY_SLUG_DIR.glob("*.json"))]
+            articles_fully_done += 1
 
     report = {
         "routes_total": len(all_routes),
         "html_by_locale": html_status,
-        "manifest_redirects_count": len(redirects),
-        "manifest_errors_count": len(errors),
+        "i18n_pending_locales": i18n_pending,
+        "functional_pending": func_pending,
         "articles": {
             "total_extracted": len(article_files),
-            "redirect_or_empty": len(redirect_only_articles),
-            "untranslated_in_hard_check": len(untranslated_hard_articles),
-            "reviewed_in_wave_results": len(reviewed_articles),
-            "pending_review_count": len(pending_articles),
-            "pending_review_slugs": pending_articles,
+            "redirect_or_empty": articles_redirect_only,
+            "fully_reviewed": articles_fully_done,
+            "pending_count": len(articles_pending),
+            "pending_items": articles_pending,
         },
-        "functional_pages_extracted": len(func_files),
     }
 
-    print(f"=== DOWNLOAD & REVIEW STATUS ===")
+    print("=== DOWNLOAD & REVIEW STATUS ===")
     print(f"Routes in routes.json: {len(all_routes)}")
     for loc, st in html_status.items():
         print(f"  [{loc}] HTML downloaded: {st['downloaded']}/{st['total_routes']} (missing: {st['missing_count']})")
+    print(f"i18n pending locales: {i18n_pending if i18n_pending else 'None (all done)'}")
+    print(f"Functional pages ({len(func_files)}): pending={len(func_pending)}")
+    if func_pending:
+        for k, v in list(func_pending.items())[:10]:
+            print(f"  {k}: {v}")
     print(
-        f"Articles extracted: {len(article_files)} | Redirect/0-blocks: {len(redirect_only_articles)} | "
-        f"Untranslated (3a): {len(untranslated_hard_articles)} | Reviewed (3b): {len(reviewed_articles)} | "
-        f"Pending/New: {len(pending_articles)}"
+        f"Articles ({len(article_files)}): fully_reviewed={articles_fully_done} | "
+        f"redirect/0-blocks={articles_redirect_only} | pending={len(articles_pending)}"
     )
-    if pending_articles:
-        print("  Pending article slugs (first 20):", pending_articles[:20])
-    print(f"Functional pages extracted: {len(func_files)}")
+    if articles_pending:
+        for item in articles_pending[:10]:
+            print(f"  {item['file']} -> pending locales: {item['locales']}")
 
     if args.save:
         out_path = DATA_DIR / "crawl_and_review_status.json"
