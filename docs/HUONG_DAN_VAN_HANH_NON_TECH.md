@@ -33,7 +33,7 @@ Hãy chạy `python scripts/agy/sync_status.py` và tóm tắt ngắn gọn cho 
 ---
 
 ### Tình huống 2 — Web vừa thêm bài viết mới hoặc thêm ngôn ngữ mới
-*(Hệ thống tự phát hiện ngôn ngữ mới, tự bỏ qua trang cũ đã tải và bài/ngôn ngữ cũ đã review — không cần sửa code.)*
+*(Hệ thống tự phát hiện ngôn ngữ mới, tự bỏ qua trang cũ đã tải và bài/ngôn ngữ cũ đã review — không cần sửa code. **Làm đúng tuần tự 4 bước 2A → 2B.1 → 2B.2 → 2C rồi mới sang Tình huống 3 để Merge.**)*
 
 **Bước 2A — Kéo dữ liệu mới & tạo danh sách cần làm:**
 ```text
@@ -41,15 +41,26 @@ Hãy chạy `python scripts/run_crawl_and_prepare.py` để tự phát hiện ng
 Sau đó báo cho tôi biết: có bao nhiêu ngôn ngữ mới, bao nhiêu bài mới, và Phase 1 / Phase 2 / Phase 3b còn bao nhiêu việc.
 ```
 
-**Bước 2B — Bảo AGY review phần mới (lưu riêng ra thư mục mới để bạn kiểm tra trước):**
+**Bước 2B.1 — Chạy Phase 1 (`i18n`), Phase 2 (`functional`) và Phase 3a (`articles_hard_check`):**
 ```text
-Hãy đọc `scripts/agy/HANDOFF.md` và skill `normalize-suggestions`:
-1. Tạo thư mục đợt mới `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/`.
-2. Chạy Phase 1 (`i18n` các ngôn ngữ mới) và Phase 2 (`functional` các ngôn ngữ mới), lưu vào thư mục đợt mới đó.
-3. Chạy Phase 3a (quét bài chưa dịch/redirect) và Phase 3b (dùng `self` subagent đọc `scripts/agy/batches.json`, CHỈ review đúng các `locales` được liệt kê cho từng bài, bỏ qua phần đã review).
-4. Đảm bảo 100% file JSON theo chuẩn: `1` item = `1` `locale` đơn, `suggestion` CHỈ chứa bản dịch thay thế trực tiếp (không câu hướng dẫn, không NO-OP, không cắt `...`).
-5. Sau khi xong, đẩy kết quả đợt mới lên GitHub (`git add`, `commit`, `push`) để bước phản biện độc lập clone về kiểm tra được.
+Hãy tạo thư mục đợt mới `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` (hoặc dùng tiếp thư mục đợt mới đang làm dở nếu có) và thực hiện:
+1. Phase 1 (`i18n`): đọc `data/crawl_and_review_status.json`, review `vi` với các ngôn ngữ mới trong `data/i18n/*.json`, lưu vào `i18n_issues.json` trong thư mục đợt mới.
+2. Phase 2 (`functional`): review `vi` với các ngôn ngữ mới trên 9 trang `data/functional/by-slug/*.json`, lưu vào `functional_issues.json` trong thư mục đợt mới.
+3. Phase 3a (`articles_hard_check`): quét các bài/ngôn ngữ mới để tách các bài redirect (`0` blocks) hoặc chưa dịch (`>=5` đoạn tiếng Việt) ra `articles_hard_check.json`.
+4. Mọi item trong `i18n_issues.json` và `functional_issues.json` phải đúng chuẩn `1` item = `1` `locale` đơn, `suggestion` CHỈ chứa bản dịch thay thế trực tiếp.
 ```
+
+**Bước 2B.2 — Chạy Phase 3b (Review ngữ nghĩa bài viết theo `batches.json` — BẮT BUỘC làm xong trước khi qua 2C/Merge):**
+```text
+Hãy đọc `scripts/agy/HANDOFF.md` và skill `normalize-suggestions`, sau đó chạy Phase 3b cho TOÀN BỘ các batch trong `scripts/agy/batches.json`:
+1. Chia theo từng wave (~8–10 `self` subagent song song/wave), mỗi subagent đọc trực tiếp `data/articles/by-slug/<file>` và CHỈ đối chiếu `vi` với đúng các ngôn ngữ liệt kê trong `item["locales"]` (bỏ qua ngôn ngữ cũ đã review).
+2. Bỏ qua/tách riêng phần thẻ đề xuất cuối trang ("ĐỊA ĐIỂM GẦN ĐÂY", "CÁC ĐỊA ĐIỂM KHÁC", "BÀI VIẾT LIÊN QUAN") và bỏ qua `description` nếu bản `vi` bị cắt `...`.
+3. Ghi kết quả từng batch ra đĩa sau mỗi wave để không mất dữ liệu.
+4. Khi chạy xong 100% các batch: xuất `articles_semantic_issues.json` và `recommendation_cards_issues.json` (đã gộp trùng) vào đúng thư mục `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` của đợt này.
+5. Chạy `python scripts/agy/validate_all_bugs.py --dir audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs` xác nhận `[PASS]` cả 4 file, rồi commit và push lên `main` để chuẩn bị cho Bước 2C.
+```
+
+> **Lưu ý quan trọng:** Chỉ chuyển sang **Bước 2C** khi **Bước 2B.2 đã chạy xong 100% các batch** và trong `audit-reports/agy_<YYYYMMDD_HHMMSS>/all-bugs/` đã có đủ các file `i18n_issues.json`, `functional_issues.json`, `articles_hard_check.json`, `articles_semantic_issues.json`, `recommendation_cards_issues.json` (nếu có lỗi thẻ đề xuất).
 
 **Bước 2C — Phản biện chéo độc lập (Chống sót lỗi & báo nhầm, lặp 2–3 vòng trước khi gộp):**
 *(Mở **Gemini Neon** hoặc **1 cuộc trò chuyện AGY mới hoàn toàn** để đảm bảo góc nhìn độc lập, không bị "tự chấm bài mình".)*
