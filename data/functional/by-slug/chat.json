@@ -160,6 +160,166 @@
         "¡Hola! Soy el Asistente de IA Deep Culture . Puedo ayudarte a consultar monumentos históricos, el origen de festivales, pueblos artesanales, gastronomía tradicional o responder preguntas sobre cronologías y artefactos restaurados en 3D en todo Vietnam.",
         "Deep Culture AI puede generar respuestas imprecisas. Verifica los datos históricos importantes."
       ]
+    },
+    "it": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/it/chat",
+      "status": "ok",
+      "title": "Assistente IA Deep Culture | Deep Culture",
+      "description": "Assistente IA per esplorare siti storici, festività e conoscenze culturali vietnamite su Deep Culture.",
+      "h1": "Assistente IA Patrimonio Deep Culture",
+      "headings": [
+        "Assistente IA Patrimonio Deep Culture"
+      ],
+      "blocks": [
+        "Assistente IA Deep Culture",
+        "PTIT",
+        "Assistente IA Patrimonio Deep Culture",
+        "Chiedi informazioni sui siti storici e sul patrimonio culturale del Vietnam.",
+        "Deep Culture AI",
+        "Ciao! Sono l' Assistente IA Deep Culture . Posso aiutarti a scoprire monumenti storici, origini delle feste, villaggi artigianali, cucina tradizionale o rispondere a domande su cronologie e reperti restaurati in 3D in tutto il Vietnam.",
+        "Deep Culture AI può produrre risposte imprecise. Verifica sempre i dettagli storici importanti."
+      ]
+    },
+    "ru": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/ru/chat",
+      "status": "ok",
+      "title": "ИИ-ассистент Deep Culture | Deep Culture",
+      "description": "ИИ-ассистент для изучения исторических памятников, праздников и знаний о культуре Вьетнама на Deep Culture.",
+      "h1": "ИИ-ассистент по наследию Deep Culture",
+      "headings": [
+        "ИИ-ассистент по наследию Deep Culture"
+      ],
+      "blocks": [
+        "ИИ-ассистент Deep Culture",
+        "PTIT",
+        "ИИ-ассистент по наследию Deep Culture",
+        "Спрашивайте об исторических памятниках и культурном наследии Вьетнама.",
+        "Deep Culture AI",
+        "Здравствуйте! Я ИИ-ассистент Deep Culture . Я помогу найти исторические памятники, происхождение праздников, ремесленные деревни и традиционную кухню, а также отвечу на вопросы о хронологии и 3D-реставрированных артефактах Вьетнама.",
+        "Deep Culture AI может допускать неточности. Пожалуйста, проверяйте важные исторические сведения."
+      ]
+    },
+    "th": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/th/chat",
+      "status": "ok",
+      "title": "ผู้ช่วย AI Deep Culture | Deep Culture",
+      "description": "ผู้ช่วย AI สำหรับการสำรวจโบราณสถาน เทศกาล และองค์ความรู้ทางวัฒนธรรมเวียดนามบน Deep Culture",
+      "h1": "ผู้ช่วย AI มรดกวัฒนธรรม Deep Culture",
+      "headings": [
+        "ผู้ช่วย AI มรดกวัฒนธรรม Deep Culture"
+      ],
+      "blocks": [
+        "ผู้ช่วย AI Deep Culture",
+        "PTIT",
+        "ผู้ช่วย AI มรดกวัฒนธรรม Deep Culture",
+        "สอบถามเกี่ยวกับโบราณสถานและมรดกทางวัฒนธรรมของเวียดนาม",
+        "Deep Culture AI",
+        "สวัสดี! ฉันคือ ผู้ช่วย AI Deep Culture ฉันสามารถช่วยคุณค้นหาข้อมูลโบราณสถาน ที่มาของเทศกาล หมู่บ้านหัตถกรรม อาหารพื้นเมือง หรือตอบคำถามเกี่ยวกับลำดับเหตุการณ์และโบราณวัตถุบูรณะแบบ 3D ทั่วเวียดนาม",
+        "Deep Culture AI อาจให้ข้อมูลที่คลาดเคลื่อนได้ กรุณาตรวจสอบรายละเอียดทางประวัติศาสตร์ที่สำคัญอีกครั้ง"
+      ]
+    },
+    "id": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/id/chat",
+      "status": "ok",
+      "title": "Asisten AI Deep Culture | Deep Culture",
+      "description": "Asisten AI untuk menjelajahi situs bersejarah, festival, dan pengetahuan budaya Vietnam di Deep Culture.",
+      "h1": "Asisten AI Warisan Deep Culture",
+      "headings": [
+        "Asisten AI Warisan Deep Culture"
+      ],
+      "blocks": [
+        "Asisten AI Deep Culture",
+        "PTIT",
+        "Asisten AI Warisan Deep Culture",
+        "Tanyakan seputar situs bersejarah dan warisan budaya Vietnam.",
+        "Deep Culture AI",
+        "Halo! Saya adalah Asisten AI Deep Culture . Saya dapat membantu Anda mencari informasi situs bersejarah, asal-usul festival, desa kerajinan, kuliner tradisional, atau menjawab pertanyaan tentang linimasa dan artefak restorasi 3D di seluruh Vietnam.",
+        "Deep Culture AI dapat menghasilkan jawaban yang kurang akurat. Harap verifikasi detail sejarah yang penting."
+      ]
+    },
+    "lo": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/lo/chat",
+      "status": "ok",
+      "title": "ຜູ້ຊ່ວຍ AI Deep Culture | Deep Culture",
+      "description": "ຜູ້ຊ່ວຍ AI ສຳລັບການສຳຫຼວດບູຮານສະຖານ, ບຸນປະເພນີ ແລະ ຄວາມຮູ້ວັດທະນະທຳຫວຽດນາມເທິງ Deep Culture.",
+      "h1": "ຜູ້ຊ່ວຍ AI ມໍລະດົກ Deep Culture",
+      "headings": [
+        "ຜູ້ຊ່ວຍ AI ມໍລະດົກ Deep Culture"
+      ],
+      "blocks": [
+        "ຜູ້ຊ່ວຍ AI Deep Culture",
+        "PTIT",
+        "ຜູ້ຊ່ວຍ AI ມໍລະດົກ Deep Culture",
+        "ຖາມກ່ຽວກັບບູຮານສະຖານ ແລະ ມໍລະດົກວັດທະນະທຳຫວຽດນາມ.",
+        "Deep Culture AI",
+        "ສະບາຍດີ! ຂ້ອຍແມ່ນ ຜູ້ຊ່ວຍ AI Deep Culture . ຂ້ອຍສາມາດຊ່ວຍທ່ານຄົ້ນຫາບູຮານສະຖານ, ຕົ້ນກຳເນີດບຸນປະເພນີ, ໝູ່ບ້ານຫັດຖະກຳ, ອາຫານພື້ນເມືອງ ຫຼື ຕອບຄຳຖາມກ່ຽວກັບລຳດັບເວລາ ແລະ ວັດຖຸບູຮານທີ່ຟື້ນຟູແບບ 3D ທົ່ວປະເທດຫວຽດນາມ.",
+        "Deep Culture AI ອາດໃຫ້ຄຳຕອບທີ່ບໍ່ຊັດເຈນ. ກະລຸນາກວດສອບລາຍລະອຽດທາງປະຫວັດສາດທີ່ສຳຄັນ."
+      ]
+    },
+    "ar": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/ar/chat",
+      "status": "ok",
+      "title": "مساعد Deep Culture الذكي | Deep Culture",
+      "description": "مساعد ذكاء اصطناعي لاستكشاف الآثار التاريخية والمهرجانات والمعرفة الثقافية الفيتنامية على Deep Culture.",
+      "h1": "مساعد Deep Culture الذكي للتراث",
+      "headings": [
+        "مساعد Deep Culture الذكي للتراث"
+      ],
+      "blocks": [
+        "مساعد Deep Culture الذكي",
+        "PTIT",
+        "مساعد Deep Culture الذكي للتراث",
+        "اسأل عن الآثار التاريخية والتراث الثقافي الفيتنامي.",
+        "Deep Culture AI",
+        "مرحباً! أنا مساعد Deep Culture الذكي . يمكنني مساعدتك في البحث عن المعالم التاريخية، وأصول المهرجانات، وقرى الحرف، والمطبخ التقليدي، أو الإجابة عن أسئلتك حول الجداول الزمنية والقطع الأثرية المرممة بتقنية 3D في أنحاء فيتنام.",
+        "قد يقدم Deep Culture AI إجابات غير دقيقة أحياناً. يرجى التحقق من التفاصيل التاريخية المهمة."
+      ]
+    },
+    "cs": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/cs/chat",
+      "status": "ok",
+      "title": "AI asistent Deep Culture | Deep Culture",
+      "description": "AI asistent pro objevování historických památek, slavností a znalostí o vietnamské kultuře na Deep Culture.",
+      "h1": "AI asistent pro dědictví Deep Culture",
+      "headings": [
+        "AI asistent pro dědictví Deep Culture"
+      ],
+      "blocks": [
+        "AI asistent Deep Culture",
+        "PTIT",
+        "AI asistent pro dědictví Deep Culture",
+        "Ptejte se na vietnamské historické památky a kulturní dědictví.",
+        "Deep Culture AI",
+        "Dobrý den! Jsem AI asistent Deep Culture . Pomohu vám vyhledat historické památky, původ slavností, řemeslné vesnice, tradiční kuchyni nebo odpovědět na dotazy k časovým osám a 3D rekonstruovaným artefaktům po celém Vietnamu.",
+        "Deep Culture AI může poskytovat nepřesné odpovědi. Důležité historické údaje si prosím ověřte."
+      ]
+    },
+    "pl": {
+      "route": "/chat",
+      "url": "https://v3-deepculture.vercel.app/pl/chat",
+      "status": "ok",
+      "title": "Asystent AI Deep Culture | Deep Culture",
+      "description": "Asystent AI do odkrywania zabytków historycznych, festiwali i wiedzy o kulturze Wietnamu na platformie Deep Culture.",
+      "h1": "Asystent AI Dziedzictwa Deep Culture",
+      "headings": [
+        "Asystent AI Dziedzictwa Deep Culture"
+      ],
+      "blocks": [
+        "Asystent AI Deep Culture",
+        "PTIT",
+        "Asystent AI Dziedzictwa Deep Culture",
+        "Pytaj o wietnamskie zabytki historyczne i dziedzictwo kulturowe.",
+        "Deep Culture AI",
+        "Cześć! Jestem Asystentem AI Deep Culture . Pomogę Ci odnaleźć zabytki historyczne, genezę festiwali, wioski rzemieślnicze i tradycyjną kuchnię, a także odpowiem na pytania o osie czasu oraz zrekonstruowane w 3D artefakty w całym Wietnamie.",
+        "Deep Culture AI może generować nieprecyzyjne odpowiedzi. Zweryfikuj ważne informacje historyczne."
+      ]
     }
   }
 }

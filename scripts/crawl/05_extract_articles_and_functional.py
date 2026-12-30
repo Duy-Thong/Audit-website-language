@@ -41,10 +41,14 @@ def extract_article(fpath: str, locale: str, route: str) -> dict:
     title_m = re.search(r"<title[^>]*>(.*?)</title>", raw, re.I | re.S)
     title = html_lib.unescape(title_m.group(1).strip()) if title_m else ""
 
-    desc_m = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']*)["\']', raw, re.I)
-    if not desc_m:
-        desc_m = re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+name=["\']description["\']', raw, re.I)
-    desc = html_lib.unescape(desc_m.group(1).strip()) if desc_m else ""
+    desc = ""
+    for meta_m in re.finditer(r"<meta\b[^>]*>", raw[:32768], re.I):
+        tag = meta_m.group(0)
+        if re.search(r'name=["\']description["\']', tag, re.I):
+            cm = re.search(r'content=["\']([^"\']*)["\']', tag, re.I)
+            if cm:
+                desc = html_lib.unescape(cm.group(1).strip())
+                break
 
     main_m = re.search(r"<main\b[^>]*>(.*?)</main>", raw, re.S | re.I)
     body_html = main_m.group(1) if main_m else raw

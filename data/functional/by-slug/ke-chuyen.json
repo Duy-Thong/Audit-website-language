@@ -215,6 +215,222 @@
         "OTROS ARTÍCULOS",
         "VIDEOS"
       ]
+    },
+    "it": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/it/ke-chuyen",
+      "status": "ok",
+      "title": "Racconti culturali | Deep Culture",
+      "description": "Scopri articoli, video e infografiche dedicati alla cultura digitale e al patrimonio vietnamita.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ULTIMI ARTICOLI",
+        "ALTRI ARTICOLI",
+        "VIDEO"
+      ],
+      "blocks": [
+        "Gli articoli editoriali, i video e le infografiche di Racconti culturali sono attualmente pubblicati in vietnamita.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ULTIMI ARTICOLI",
+        "VITA CULTURALE Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04/12/2026",
+        "VITA CULTURALE Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04/12/2026",
+        "VITA CULTURALE Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04/12/2026",
+        "VITA CULTURALE Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04/12/2026",
+        "VITA CULTURALE Thờ cúng tổ tiên trong văn hóa Việt Nam 04/12/2026",
+        "VITA CULTURALE Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04/12/2026",
+        "ALTRI ARTICOLI",
+        "VIDEO"
+      ]
+    },
+    "ru": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/ru/ke-chuyen",
+      "status": "ok",
+      "title": "Культурные истории | Deep Culture",
+      "description": "Читайте статьи, смотрите видео и инфографику о цифровой культуре и наследии Вьетнама.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ПОСЛЕДНИЕ СТАТЬИ",
+        "ДРУГИЕ СТАТЬИ",
+        "ВИДЕО"
+      ],
+      "blocks": [
+        "Редакционные статьи, видео и инфографика в разделе «Культурные истории» в настоящее время публикуются на вьетнамском языке.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ПОСЛЕДНИЕ СТАТЬИ",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04.12.2026",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04.12.2026",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04.12.2026",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04.12.2026",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Thờ cúng tổ tiên trong văn hóa Việt Nam 04.12.2026",
+        "КУЛЬТУРНАЯ ЖИЗНЬ Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04.12.2026",
+        "ДРУГИЕ СТАТЬИ",
+        "ВИДЕО"
+      ]
+    },
+    "th": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/th/ke-chuyen",
+      "status": "ok",
+      "title": "เรื่องเล่าทางวัฒนธรรม | Deep Culture",
+      "description": "ค้นพบบทความ วิดีโอ และอินโฟกราฟิกที่ถ่ายทอดวัฒนธรรมดิจิทัลและมรดกเวียดนาม",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "บทความล่าสุด",
+        "บทความอื่นๆ",
+        "วิดีโอ"
+      ],
+      "blocks": [
+        "บทความ วิดีโอ และอินโฟกราฟิกในหมวดเรื่องเล่าทางวัฒนธรรมเผยแพร่เป็นภาษาเวียดนามในขณะนี้",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "บทความล่าสุด",
+        "วิถีชีวิตวัฒนธรรม Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04/12/2569",
+        "วิถีชีวิตวัฒนธรรม Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04/12/2569",
+        "วิถีชีวิตวัฒนธรรม Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04/12/2569",
+        "วิถีชีวิตวัฒนธรรม Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04/12/2569",
+        "วิถีชีวิตวัฒนธรรม Thờ cúng tổ tiên trong văn hóa Việt Nam 04/12/2569",
+        "วิถีชีวิตวัฒนธรรม Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04/12/2569",
+        "บทความอื่นๆ",
+        "วิดีโอ"
+      ]
+    },
+    "id": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/id/ke-chuyen",
+      "status": "ok",
+      "title": "Kisah Budaya | Deep Culture",
+      "description": "Temukan artikel, video, dan infografis yang mengulas budaya digital serta warisan Vietnam.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ARTIKEL TERBARU",
+        "ARTIKEL LAINNYA",
+        "VIDEO"
+      ],
+      "blocks": [
+        "Artikel editorial, video, dan infografis di Kisah Budaya saat ini diterbitkan dalam bahasa Vietnam.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ARTIKEL TERBARU",
+        "KEHIDUPAN BUDAYA Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04/12/2026",
+        "KEHIDUPAN BUDAYA Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04/12/2026",
+        "KEHIDUPAN BUDAYA Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04/12/2026",
+        "KEHIDUPAN BUDAYA Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04/12/2026",
+        "KEHIDUPAN BUDAYA Thờ cúng tổ tiên trong văn hóa Việt Nam 04/12/2026",
+        "KEHIDUPAN BUDAYA Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04/12/2026",
+        "ARTIKEL LAINNYA",
+        "VIDEO"
+      ]
+    },
+    "lo": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/lo/ke-chuyen",
+      "status": "ok",
+      "title": "ເລື່ອງເລົ່າວັດທະນະທຳ | Deep Culture",
+      "description": "ຄົ້ນພົບບົດຄວາມ, ວິດີໂອ ແລະ ອິນໂຟກຣາຟິກທີ່ສຳຫຼວດວັດທະນະທຳດິຈິຕອນ ແລະ ມໍລະດົກຫວຽດນາມ.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ບົດຄວາມລ່າສຸດ",
+        "ບົດຄວາມອື່ນໆ",
+        "ວິດີໂອ"
+      ],
+      "blocks": [
+        "ບົດຄວາມ, ວິດີໂອ ແລະ ອິນໂຟກຣາຟິກໃນໝວດເລື່ອງເລົ່າວັດທະນະທຳແມ່ນເຜີຍແຜ່ເປັນພາສາຫວຽດນາມໃນປັດຈຸບັນ.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "ບົດຄວາມລ່າສຸດ",
+        "ວິຖີຊີວິດວັດທະນະທຳ Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04/12/2026",
+        "ວິຖີຊີວິດວັດທະນະທຳ Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04/12/2026",
+        "ວິຖີຊີວິດວັດທະນະທຳ Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04/12/2026",
+        "ວິຖີຊີວິດວັດທະນະທຳ Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04/12/2026",
+        "ວິຖີຊີວິດວັດທະນະທຳ Thờ cúng tổ tiên trong văn hóa Việt Nam 04/12/2026",
+        "ວິຖີຊີວິດວັດທະນະທຳ Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04/12/2026",
+        "ບົດຄວາມອື່ນໆ",
+        "ວິດີໂອ"
+      ]
+    },
+    "ar": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/ar/ke-chuyen",
+      "status": "ok",
+      "title": "حكايات ثقافية | Deep Culture",
+      "description": "اكتشف مقالات ومقاطع فيديو ورسوماً بيانية تستعرض الثقافة الرقمية والتراث الفيتنامي.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "أحدث المقالات",
+        "مقالات أخرى",
+        "فيديوهات"
+      ],
+      "blocks": [
+        "تُنشر المقالات التحريرية ومقاطع الفيديو والرسوم البيانية في قسم حكايات ثقافية حالياً باللغة الفيتنامية.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "أحدث المقالات",
+        "الحياة الثقافية Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt ٠٤‏/١٢‏/٢٠٢٦",
+        "الحياة الثقافية Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” ٠٤‏/١٢‏/٢٠٢٦",
+        "الحياة الثقافية Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam ٠٤‏/١٢‏/٢٠٢٦",
+        "الحياة الثقافية Mâm cơm là nơi nếp nhà hiện diện mỗi ngày ٠٤‏/١٢‏/٢٠٢٦",
+        "الحياة الثقافية Thờ cúng tổ tiên trong văn hóa Việt Nam ٠٤‏/١٢‏/٢٠٢٦",
+        "الحياة الثقافية Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời ٠٤‏/١٢‏/٢٠٢٦",
+        "مقالات أخرى",
+        "فيديوهات"
+      ]
+    },
+    "cs": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/cs/ke-chuyen",
+      "status": "ok",
+      "title": "Kulturní příběhy | Deep Culture",
+      "description": "Objevte články, videa a infografiky zaměřené na digitální kulturu a vietnamské dědictví.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NEJNOVĚJŠÍ ČLÁNKY",
+        "DALŠÍ ČLÁNKY",
+        "VIDEA"
+      ],
+      "blocks": [
+        "Redakční články, videa a infografiky v sekci Kulturní příběhy jsou v současnosti publikovány ve vietnamštině.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NEJNOVĚJŠÍ ČLÁNKY",
+        "KULTURNÍ ŽIVOT Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04. 12. 2026",
+        "KULTURNÍ ŽIVOT Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04. 12. 2026",
+        "KULTURNÍ ŽIVOT Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04. 12. 2026",
+        "KULTURNÍ ŽIVOT Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04. 12. 2026",
+        "KULTURNÍ ŽIVOT Thờ cúng tổ tiên trong văn hóa Việt Nam 04. 12. 2026",
+        "KULTURNÍ ŽIVOT Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04. 12. 2026",
+        "DALŠÍ ČLÁNKY",
+        "VIDEA"
+      ]
+    },
+    "pl": {
+      "route": "/ke-chuyen",
+      "url": "https://v3-deepculture.vercel.app/pl/ke-chuyen",
+      "status": "ok",
+      "title": "Opowieści o kulturze | Deep Culture",
+      "description": "Odkrywaj artykuły, filmy i infografiki poświęcone kulturze cyfrowej oraz dziedzictwu Wietnamu.",
+      "h1": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+      "headings": [
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NAJNOWSZE ARTYKUŁY",
+        "INNE ARTYKUŁY",
+        "FILMY"
+      ],
+      "blocks": [
+        "Artykuły redakcyjne, filmy i infografiki w dziale Opowieści o kulturze są obecnie publikowane w języku wietnamskim.",
+        "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời",
+        "NAJNOWSZE ARTYKUŁY",
+        "ŻYCIE KULTURALNE Quan niệm “Kính trên nhường dưới” trong nếp sống gia đình Việt 04.12.2026",
+        "ŻYCIE KULTURALNE Văn hóa chào hỏi của người Việt - “Lời chào cao hơn mâm cỗ” 04.12.2026",
+        "ŻYCIE KULTURALNE Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt Nam 04.12.2026",
+        "ŻYCIE KULTURALNE Mâm cơm là nơi nếp nhà hiện diện mỗi ngày 04.12.2026",
+        "ŻYCIE KULTURALNE Thờ cúng tổ tiên trong văn hóa Việt Nam 04.12.2026",
+        "ŻYCIE KULTURALNE Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời 04.12.2026",
+        "INNE ARTYKUŁY",
+        "FILMY"
+      ]
     }
   }
 }

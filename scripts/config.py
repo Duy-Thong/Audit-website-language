@@ -7,7 +7,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 BASE_SITE_URL = "https://v3-deepculture.vercel.app"
 SOURCE_LOCALE = "vi"
-TARGET_LOCALES = ["en", "ja", "ko", "zh", "fr", "de", "es"]
+TARGET_LOCALES = [
+    "en", "ja", "ko", "zh", "fr", "de", "es",
+    "it", "ru", "th", "id", "lo", "ar", "cs", "pl",
+]
 ALL_LOCALES = [SOURCE_LOCALE, *TARGET_LOCALES]
 
 LOCALE_NAMES = {
@@ -19,6 +22,14 @@ LOCALE_NAMES = {
     "fr": "French (Français)",
     "de": "German (Deutsch)",
     "es": "Spanish (Español)",
+    "it": "Italian (Italiano)",
+    "ru": "Russian (Русский)",
+    "th": "Thai (ไทย)",
+    "id": "Indonesian (Bahasa Indonesia)",
+    "lo": "Lao (ລາວ)",
+    "ar": "Arabic (العربية)",
+    "cs": "Czech (Čeština)",
+    "pl": "Polish (Polski)",
 }
 
 DATA_DIR = REPO_ROOT / "data"
