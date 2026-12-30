@@ -1,0 +1,486 @@
+{
+  "batch": 32,
+  "part": "b",
+  "articles": {
+    "van-hoa__thai-nguyen__doi-che-tan-cuong": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[17]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông(Hong Long Tu) Pagoda",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Mixed Vietnamese diacritic 'Ông' with unaccented 'Hong Long Tu' and missing space before parenthesis.",
+        "suggestion": "Ong Pagoda (Hong Long Tu)"
+      },
+      {
+        "locale": "en",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Common noun phrase 'Văn hóa các Dân tộc Việt Nam' is left untranslated in English.",
+        "suggestion": "Museum of Cultures of Vietnam's Ethnic Groups"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[17]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' is mixed directly with Japanese kanji '寺'.",
+        "suggestion": "オン寺（ホンロン寺）"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Japanese '博物館'.",
+        "suggestion": "ベトナム各民族文化博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[17]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' is mixed with Korean '사찰'.",
+        "suggestion": "옹 사찰(홍롱사)"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Korean '박물관'.",
+        "suggestion": "베트남 소수민족 문화 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[17]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' is mixed with Chinese character '寺'.",
+        "suggestion": "翁寺（红龙寺）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[18]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Chinese '博物馆'.",
+        "suggestion": "越南各民族文化博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8], blocks[20]",
+        "vi_text": "Chùa Hang",
+        "target_text": "hang寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Lowercase Latin word 'hang' is mixed with Chinese character '寺'.",
+        "suggestion": "洞寺"
+      }
+    ],
+    "van-hoa__thai-nguyen__khu-di-tich-27-7": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[18]",
+        "vi_text": "Làng nghề truyền thống bánh chưng Bờ Đậu",
+        "target_text": "truyền thống bánh chưng Bờ Đậu Craft Village",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "The common Vietnamese phrase 'truyền thống' (traditional) is left untranslated in English.",
+        "suggestion": "Bờ Đậu Traditional Bánh Chưng Craft Village"
+      },
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "lầu chuông, lầu khánh",
+        "target_text": "bell tower, drum tower",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "'lầu khánh' (stone/bronze chime tower) is mistranslated as 'drum tower' (lầu trống).",
+        "suggestion": "bell tower, chime tower"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[17]",
+        "vi_text": "Đền Lưu Nhân Chú",
+        "target_text": "Lưu Nhân Chú祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics mixed with Japanese kanji '祠'.",
+        "suggestion": "劉仁珠祠（ルウ・ニャン・チュー祠）"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[18]",
+        "vi_text": "Làng nghề truyền thống bánh chưng Bờ Đậu",
+        "target_text": "truyền thống bánh chưng Bờ Đậu伝統工芸村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese 'truyền thống bánh chưng Bờ Đậu' mixed with Japanese '伝統工芸村'.",
+        "suggestion": "ボー・ダウのバイン・チュン伝統工芸村"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[19]",
+        "vi_text": "Đền Đuổm",
+        "target_text": "Đuổm祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics 'Đuổm' mixed with Japanese kanji '祠'.",
+        "suggestion": "ドゥオム祠"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[17]",
+        "vi_text": "Đền Lưu Nhân Chú",
+        "target_text": "Lưu Nhân Chú 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics mixed with Korean '사당'.",
+        "suggestion": "류년쭈 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[18]",
+        "vi_text": "Làng nghề truyền thống bánh chưng Bờ Đậu",
+        "target_text": "truyền thống bánh chưng Bờ Đậu 공예 마을",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese 'truyền thống bánh chưng Bờ Đậu' mixed with Korean '공예 마을'.",
+        "suggestion": "보더우 전통 반쯩 공예 마을"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[19]",
+        "vi_text": "Đền Đuổm",
+        "target_text": "Đuổm 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics 'Đuổm' mixed with Korean '사당'.",
+        "suggestion": "두옴 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[21]",
+        "vi_text": "Thiền viện Trúc Lâm Tây Thiên",
+        "target_text": "죽림 대이전 선원",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "Place name 'Tây Thiên' is mistranslated as '대이전' instead of '떠이티엔' (unlike headings[9]).",
+        "suggestion": "죽림 떠이티엔 선원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[17]",
+        "vi_text": "Đền Lưu Nhân Chú",
+        "target_text": "Lưu Nhân Chú庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics mixed with Chinese character '庙'.",
+        "suggestion": "刘仁柱祠"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[18]",
+        "vi_text": "Làng nghề truyền thống bánh chưng Bờ Đậu",
+        "target_text": "truyền thống bánh chưng Bờ Đậu工艺村",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese 'truyền thống bánh chưng Bờ Đậu' mixed with Chinese '工艺村'.",
+        "suggestion": "婆豆粽传统手工艺村"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[19]",
+        "vi_text": "Đền Đuổm",
+        "target_text": "Đuổm庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese name with diacritics 'Đuổm' mixed with Chinese character '庙'.",
+        "suggestion": "杜奥姆祠"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[10]",
+        "vi_text": "lầu chuông, lầu khánh",
+        "target_text": "钟楼、鼓楼",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "'lầu khánh' (chime/lithophone tower) is mistranslated as '鼓楼' (drum tower).",
+        "suggestion": "钟楼、磬楼"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "lầu chuông, lầu khánh",
+        "target_text": "el campanario, la torre del tambor",
+        "severity": "LOW",
+        "error_type": "cultural_term",
+        "reason": "'lầu khánh' (chime tower) is mistranslated as 'la torre del tambor' (drum tower).",
+        "suggestion": "el campanario, la torre del khánh"
+      }
+    ],
+    "van-hoa__thai-nguyen__khu-di-tich-lich-su-pham-van-dong": [
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Bảo tàng ATK Định Hóa",
+        "target_text": "ATK Định Hóa博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese place name with diacritics 'Định Hóa' mixed with Japanese '博物館'.",
+        "suggestion": "ディンホアATK博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[11]",
+        "vi_text": "lễ phong quân hàm Đại tướng cho Võ Nguyên Giáp; cùng Khuôn Tát",
+        "target_text": "ヴォー・グエン・ザップに大将軍衔を授与する儀式を主宰したプードン丘、およびクオントン",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Uses Simplified Chinese character '衔' instead of Japanese '階級'; 'Khuôn Tát' is misspelled as 'クオントン'.",
+        "suggestion": "大将の階級を授与する儀式...およびクオンタット"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Bảo tàng ATK Định Hóa",
+        "target_text": "ATK Định Hóa 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese place name with diacritics 'Định Hóa' mixed with Korean '박물관'.",
+        "suggestion": "ATK 딘호아 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Bảo tàng ATK Định Hóa",
+        "target_text": "ATK Định Hóa博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese place name with diacritics 'Định Hóa' mixed with Chinese '博物馆'.",
+        "suggestion": "定化安全区博物馆"
+      }
+    ],
+    "van-hoa__thai-nguyen__khu-di-tich-lich-su-quoc-gia-60-liet-si-tnxp-dai-doi-915-doi-91-bac-thai": [
+      {
+        "locale": "en",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông(Hong Long Tu) Pagoda",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Mixed Vietnamese diacritic 'Ông' with unaccented 'Hong Long Tu' and missing space before parenthesis.",
+        "suggestion": "Ong Pagoda (Hong Long Tu)"
+      },
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[20]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Common noun phrase 'Văn hóa các Dân tộc Việt Nam' is left untranslated in English.",
+        "suggestion": "Museum of Cultures of Vietnam's Ethnic Groups"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Japanese kanji '寺'.",
+        "suggestion": "オン寺（ホンロン寺）"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[20]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Japanese '博物館'.",
+        "suggestion": "ベトナム各民族文化博物館"
+      },
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2,4]",
+        "vi_text": "Đội 91 Bắc Thái",
+        "target_text": "박북(北太) 91부대",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "'Bắc Thái' (Bắc Kạn + Thái Nguyên) is mistranslated as '박북(北太)'; '北太' reads as '북태', not '박북'.",
+        "suggestion": "박타이(北太) 91부대"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Korean '사찰'.",
+        "suggestion": "옹 사찰(홍롱사)"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[20]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Korean '박물관'.",
+        "suggestion": "베트남 소수민족 문화 박물관"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[4], blocks[19]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Chinese character '寺'.",
+        "suggestion": "翁寺（红龙寺）"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[20]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Chinese '博物馆'.",
+        "suggestion": "越南各民族文化博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[12]",
+        "vi_text": "tạo nên một không gian tưởng niệm quy mô và trang nghiêm hơn",
+        "target_text": "形成了更规模、更庄严的纪念空间",
+        "severity": "LOW",
+        "error_type": "grammar",
+        "reason": "Ungrammatical '更规模' (noun '规模' cannot be modified directly by '更' without '具' or '有').",
+        "suggestion": "形成了更具规模、更庄严的纪念空间"
+      },
+      {
+        "locale": "es",
+        "field": "blocks[12]",
+        "vi_text": "cổng tam quan, nghi môn – tứ trụ",
+        "target_text": "el portal de tres entradas, el nghi môn – tứ trụ",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Vietnamese architectural term 'nghi môn – tứ trụ' is left untranslated in Spanish.",
+        "suggestion": "el portal de tres entradas, el pórtico ceremonial de cuatro pilares"
+      }
+    ],
+    "van-hoa__thai-nguyen__lang-nghe-truyen-thong-banh-chung-bo-dau": [
+      {
+        "locale": "en",
+        "field": "headings[5], blocks[19]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam Museum",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "Common noun phrase 'Văn hóa các Dân tộc Việt Nam' is left untranslated in English.",
+        "suggestion": "Museum of Cultures of Vietnam's Ethnic Groups"
+      },
+      {
+        "locale": "en",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông(Hong Long Tu) Pagoda",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Mixed Vietnamese diacritic 'Ông' with unaccented 'Hong Long Tu' and missing space before parenthesis.",
+        "suggestion": "Ong Pagoda (Hong Long Tu)"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[5], blocks[19]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Japanese '博物館'.",
+        "suggestion": "ベトナム各民族文化博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Japanese kanji '寺'.",
+        "suggestion": "オン寺（ホンロン寺）"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[5], blocks[19]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Korean '박물관'.",
+        "suggestion": "베트남 소수민족 문화 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Korean '사찰'.",
+        "suggestion": "옹 사찰(홍롱사)"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8], blocks[22]",
+        "vi_text": "Khu di tích lịch sử quốc gia 60 liệt sĩ TNXP Đại đội 915, Đội 91 Bắc Thái.",
+        "target_text": "제915대대 박북(北太) 91부대 청년돌격대 60명 열사 국가역사유적지",
+        "severity": "HIGH",
+        "error_type": "wrong_name",
+        "reason": "'Bắc Thái' is mistranslated as '박북(北太)'; '北太' reads as '북태', not '박북'.",
+        "suggestion": "제915대대 박타이(北太) 91부대 청년돌격대 60명 열사 국가역사유적지"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[5], blocks[19]",
+        "vi_text": "Bảo tàng Văn hóa các Dân tộc Việt Nam",
+        "target_text": "Văn hóa các Dân tộc Việt Nam博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Untranslated Vietnamese phrase with diacritics mixed with Chinese '博物馆'.",
+        "suggestion": "越南各民族文化博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[6], blocks[20]",
+        "vi_text": "Chùa Ông(Hồng Long Tự)",
+        "target_text": "Ông寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Vietnamese word with diacritics 'Ông' mixed with Chinese character '寺'.",
+        "suggestion": "翁寺（红龙寺）"
+      }
+    ]
+  }
+}

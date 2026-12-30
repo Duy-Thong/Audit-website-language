@@ -1,0 +1,456 @@
+{
+  "batch": 33,
+  "part": "a",
+  "articles": {
+    "van-hoa__thanh-hoa__chua-voi": [
+      {
+        "locale": "ja",
+        "field": "headings[3], blocks[5], blocks[7]",
+        "vi_text": "thời Lê Trung Hưng",
+        "target_text": "黎中兴期",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Dùng chữ Hán giản thể '兴' của tiếng Trung thay vì Kanji Nhật '興'.",
+        "suggestion": "Sửa thành '黎中興期'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa / Chùa Đại Bi",
+        "target_text": "Đông Sơn Cổ Tự / Thanh Hóa博物館 / Đại Bi寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với CJK.",
+        "suggestion": "Dịch hoặc phiên âm katakana đồng nhất: '東山古寺' (ドンソン古寺), 'タインホア博物館', 'ダイビー寺' (大悲寺)."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa / Chùa Đại Bi",
+        "target_text": "Đông Sơn Cổ Tự / Thanh Hóa 박물관 / Đại Bi 사찰",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_hangul",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với tiếng Hàn.",
+        "suggestion": "Phiên âm Hangul đồng nhất: '동선고사', '타인호아 박물관', '다이비 사찰' (hoặc '대비사')."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa / Chùa Đại Bi",
+        "target_text": "Đông Sơn Cổ Tự / Thanh Hóa博物馆 / Đại Bi寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với chữ Hán.",
+        "suggestion": "Dịch sang chữ Hán: '东山古寺', '清化博物馆', '大悲寺'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "清化寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên địa danh: 'Thanh Hà' bị dịch nhầm thành '清化' (Thanh Hóa).",
+        "suggestion": "Sửa thành '清河寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9..10,12], blocks[18..19,21]",
+        "vi_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Bảo tàng', 'Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Dịch thành 'Musée de Thanh Hóa', 'Pagode Đại Bi', 'Monastère zen Trúc Lâm Hàm Rồng'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[11]",
+        "vi_text": "Bia đá còn lưu giữ tại chùa là một trong những dấu tích...",
+        "target_text": "Der in der Pagode erhaltene Steinstele ist eine der Spuren...",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Sai giống ngữ pháp tiếng Đức: 'Steinstele' là giống cái (die), không dùng mạo từ 'Der'.",
+        "suggestion": "Sửa thành 'Die in der Pagode erhaltene Steinstele...'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[9..10,12], blocks[18..19,21]",
+        "vi_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi / Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Bảo tàng', 'Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch sang tiếng Đức.",
+        "suggestion": "Dịch thành 'Thanh-Hóa-Museum', 'Pagode Đại Bi', 'Zen-Kloster Trúc Lâm Hàm Rồng'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[9..10], blocks[18..19]",
+        "vi_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi",
+        "target_text": "Bảo tàng Thanh Hóa / Chùa Đại Bi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
+        "suggestion": "Dịch thành 'Museo de Thanh Hóa', 'Pagoda Đại Bi'."
+      }
+    ],
+    "van-hoa__thanh-hoa__chua-vom": [
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Đông Sơn Cổ Tự / Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng禅寺 / Voi寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với CJK.",
+        "suggestion": "Dịch/phiên âm đồng nhất: '東山古寺', 'チュック・ラム・ハムロン禅寺', 'ヴォイ寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Đông Sơn Cổ Tự / Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng 선사 / Voi 사찰",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_hangul",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với tiếng Hàn.",
+        "suggestion": "Phiên âm Hangul đồng nhất: '동선고사', '쭉럼 함롱 선사', '쭈아보이'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Đông Sơn Cổ Tự / Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Đông Sơn Cổ Tự / Trúc Lâm Hàm Rồng禅院 / Voi寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin với chữ Hán.",
+        "suggestion": "Dịch sang chữ Hán: '东山古寺', '含龙竹林禅院', '象寺'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[13], blocks[20]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "清化寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên địa danh: 'Thanh Hà' bị dịch nhầm thành '清化' (Thanh Hóa).",
+        "suggestion": "Sửa thành '清河寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9..10], blocks[16..17]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Monastère zen Trúc Lâm Hàm Rồng', 'Pagode de l'Éléphant'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[9..10], blocks[16..17]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Zen-Kloster Trúc Lâm Hàm Rồng', 'Elefantenpagode'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[9..10], blocks[16..17]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Thiền viện', 'Chùa') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Monasterio Zen Trúc Lâm Hàm Rồng', 'Pagoda del Elefante'."
+      }
+    ],
+    "van-hoa__thanh-hoa__dai-tuong-niem-me-viet-nam": [
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa",
+        "target_text": "Trúc Lâm Hàm Rồng禅寺 / Đông Sơn Cổ Tự / Thanh Hóa博物館",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với CJK.",
+        "suggestion": "Dịch/phiên âm đồng nhất: 'チュック・ラム・ハムロン禅寺', '東山古寺', 'タインホア博物館'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "thuộc phường Hàm Rồng, tỉnh Thanh Hóa",
+        "target_text": "타인호아성 함롱坊에 속한",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script",
+        "reason": "Trộn chữ Hán '坊' trực tiếp vào câu tiếng Hàn thay vì phiên âm Hangul.",
+        "suggestion": "Sửa thành '함롱방'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa",
+        "target_text": "Trúc Lâm Hàm Rồng 선사 / Đông Sơn Cổ Tự / Thanh Hóa 박물관",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_hangul",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với tiếng Hàn.",
+        "suggestion": "Phiên âm Hangul đồng nhất: '쭉럼 함롱 선사', '동선고사', '타인호아 박물관'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[17..19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Đông Sơn Cổ Tự / Bảo tàng Thanh Hóa",
+        "target_text": "Trúc Lâm Hàm Rồng禅院 / Đông Sơn Cổ Tự / Thanh Hóa博物馆",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây còn sót tiếng Việt có dấu hoặc trộn Latin có dấu với chữ Hán.",
+        "suggestion": "Dịch sang chữ Hán: '含龙竹林禅院', '东山古寺', '清化博物馆'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[11], blocks[20]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "清化寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên địa danh: 'Thanh Hà' bị dịch nhầm thành '清化' (Thanh Hóa).",
+        "suggestion": "Sửa thành '清河寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8,10], blocks[17,19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
+        "suggestion": "Dịch thành 'Monastère zen Trúc Lâm Hàm Rồng', 'Musée de Thanh Hóa'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[8,10], blocks[17,19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
+        "suggestion": "Dịch thành 'Zen-Kloster Trúc Lâm Hàm Rồng', 'Thanh-Hóa-Museum'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[8,10], blocks[17,19]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng / Bảo tàng Thanh Hóa",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm trong Địa điểm gần đây vẫn để nguyên tiếng Việt chưa dịch.",
+        "suggestion": "Dịch thành 'Monasterio Zen Trúc Lâm Hàm Rồng', 'Museo de Thanh Hóa'."
+      }
+    ],
+    "van-hoa__thanh-hoa__den-ba-trieu": [
+      {
+        "locale": "en",
+        "field": "blocks[10]",
+        "vi_text": "bố cục kiến trúc “nội công ngoại quốc”",
+        "target_text": "an architectural layout of \"inner public, outer private\"",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch sai nghĩa thuật ngữ kiến trúc 'nội công ngoại quốc' (hình chữ Công 工 bên trong, chữ Quốc 國 bên ngoài).",
+        "suggestion": "Sửa thành '\"nội công ngoại quốc\" (inner 工-shaped, outer 國-shaped) architectural layout'."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[2], blocks[4], blocks[12]",
+        "vi_text": "xứ Thanh",
+        "target_text": "チュオン地方",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai địa danh: 'xứ Thanh' (Thanh Hóa) bị dịch nhầm thành 'チュオン地方'.",
+        "suggestion": "Sửa thành 'タインホア地方' (hoặc 'タイン地方')."
+      },
+      {
+        "locale": "ja",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Tăng Phúc寺 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
+        "suggestion": "Dịch/phiên âm đồng nhất: 'タンフック寺', 'スンギエム寺', 'チュック・ラム・ハムロン禅寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Tăng Phúc 사찰 / Sùng Nghiêm 사찰 / Trúc Lâm Hàm Rồng 선사",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_hangul",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với tiếng Hàn.",
+        "suggestion": "Phiên âm Hangul đồng nhất: '땅푹 사찰', '숭응이엠 사찰', '쭉럼 함롱 선사'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Tăng Phúc寺 / Sùng Nghiêm寺 / Trúc Lâm Hàm Rồng禅院",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
+        "suggestion": "Dịch sang chữ Hán: '增福寺', '崇严寺', '含龙竹林禅院'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[14], blocks[21]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "清化寺",
+        "severity": "HIGH",
+        "error_type": "wrong_proper_name",
+        "reason": "Dịch sai tên địa danh: 'Thanh Hà' bị dịch nhầm thành '清化' (Thanh Hóa).",
+        "suggestion": "Sửa thành '清河寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[10]",
+        "vi_text": "bố cục kiến trúc “nội công ngoại quốc”",
+        "target_text": "une composition architecturale « intérieur fermé, extérieur ouvert »",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc 'nội công ngoại quốc' thành 'trong đóng, ngoài mở'.",
+        "suggestion": "Sửa thành '« nội công ngoại quốc » (plan en forme de 工 à l'intérieur et de 國 à l'extérieur)'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagode Tăng Phúc', 'Pagode Sùng Nghiêm', 'Monastère zen Trúc Lâm Hàm Rồng'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[10]",
+        "vi_text": "bố cục kiến trúc “nội công ngoại quốc”",
+        "target_text": "Anordnung „innen geschlossen, außen offen“",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc 'nội công ngoại quốc' thành 'trong đóng, ngoài mở'.",
+        "suggestion": "Sửa thành 'Anordnung „nội công ngoại quốc“ (innen 工-förmig, außen 國-förmig)'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagode Tăng Phúc', 'Pagode Sùng Nghiêm', 'Zen-Kloster Trúc Lâm Hàm Rồng'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[10]",
+        "vi_text": "bố cục kiến trúc “nội công ngoại quốc”",
+        "target_text": "disposición arquitectónica de \"interior cerrado, exterior abierto\"",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch sai thuật ngữ kiến trúc 'nội công ngoại quốc' thành 'trong đóng, ngoài mở'.",
+        "suggestion": "Sửa thành 'disposición arquitectónica \"nội công ngoại quốc\" (interior en forma de 工, exterior en forma de 國)'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks[11]",
+        "vi_text": "trong đó Hậu cung là nơi thờ Bà Triệu và song thân",
+        "target_text": "y el Harén Posterior es el lugar donde se venera a Bà Triệu y a sus padres",
+        "severity": "HIGH",
+        "error_type": "cultural_term_mistranslation",
+        "reason": "Dịch sai thuật ngữ tôn giáo 'Hậu cung' thành 'Harén Posterior' (hậu cung/phòng phi tần).",
+        "suggestion": "Sửa thành 'el Santuario Posterior'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[7..9], blocks[14..16]",
+        "vi_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Chùa Tăng Phúc / Chùa Sùng Nghiêm / Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Các danh từ chung tiếng Việt ('Chùa', 'Thiền viện') trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagoda Tăng Phúc', 'Pagoda Sùng Nghiêm', 'Monasterio Zen Trúc Lâm Hàm Rồng'."
+      }
+    ],
+    "van-hoa__thanh-hoa__den-co-tien": [
+      {
+        "locale": "ja",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Thiên Phúc寺 / Đại Bi寺 / Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
+        "suggestion": "Dịch/phiên âm đồng nhất: 'ティエンフック寺', 'ダイビー寺', 'タインハー寺'."
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Thiên Phúc 사찰 / Đại Bi 사찰 / Thanh Hà 사찰",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_hangul",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với tiếng Hàn.",
+        "suggestion": "Phiên âm Hangul đồng nhất: '티엔푹 사찰', '다이비 사찰', '타인하 사찰'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Thiên Phúc寺 / Đại Bi寺 / Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_or_mixed_cjk",
+        "reason": "Phần Địa điểm gần đây trộn tiếng Việt có dấu với chữ Hán.",
+        "suggestion": "Dịch sang chữ Hán: '天福寺', '大悲寺', '清河寺'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[7]",
+        "vi_text": "Cảm phục tấm lòng cứu người, nhân dân địa phương đã lập đền phụng thờ",
+        "target_text": "Admiration pour leur dévouement à sauver des vies, les habitants locaux ont construit un temple",
+        "severity": "MEDIUM",
+        "error_type": "grammar_error",
+        "reason": "Thiếu giới từ hoặc phân từ đầu câu ('Admiration pour...' đứng trơ trọi, sai ngữ pháp tiếng Pháp).",
+        "suggestion": "Sửa thành 'Par admiration pour leur dévouement...' hoặc 'Admirant leur dévouement...'."
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagode Thiên Phúc', 'Pagode Đại Bi', 'Pagode Thanh Hà'."
+      },
+      {
+        "locale": "de",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagode Thiên Phúc', 'Pagode Đại Bi', 'Pagode Thanh Hà'."
+      },
+      {
+        "locale": "es",
+        "field": "headings[8..10], blocks[15..17]",
+        "vi_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "target_text": "Chùa Thiên Phúc / Chùa Đại Bi / Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung tiếng Việt 'Chùa' trong Địa điểm gần đây chưa được dịch.",
+        "suggestion": "Dịch thành 'Pagoda Thiên Phúc', 'Pagoda Đại Bi', 'Pagoda Thanh Hà'."
+      }
+    ]
+  }
+}

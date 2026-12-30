@@ -1,0 +1,213 @@
+{
+  "batch": 34,
+  "part": "a",
+  "articles": {
+    "van-hoa__truyen-thong-va-hien-dai-trong-doi-song-van-hoa-viet-nam": [],
+    "van-hoa__tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; en has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in en, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; ja has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in ja, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; ko has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in ko, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[12]",
+        "vi_text": "Màu trắng dùng cho vai nữ, thư sinh và một số vai nịnh thần, còn mặt mốc dành cho gian thần.",
+        "target_text": "흰색은 여성 배역, 서생, 일부 간신 배역에 쓰이고, 잿빛 얼굴은 간신에게 쓰인다.",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Both 'nịnh thần' (flattering courtier) and 'gian thần' (treacherous minister) are translated as '간신', losing the distinction.",
+        "suggestion": "Translate 'nịnh thần' as '아첨하는 신하' or '아첨꾼 신하' to distinguish it from 'gian thần' (간신)."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[15]",
+        "vi_text": "Rồi tiếng trống chầu nổi lên, báo buổi diễn bắt đầu.",
+        "target_text": "그러면 쭈 껫 북소리가 울리며 공연의 시작을 알린다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_error",
+        "reason": "'trống chầu' is garbled as '쭈 껫' instead of an accurate transliteration or description.",
+        "suggestion": "Use '쩡 쩌우 북소리' or '쩌우 북(trống chầu) 소리'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; zh has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in zh, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; fr has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in fr, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "de",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; de has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in de, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[22]",
+        "vi_text": "Học sinh tham quan phòng truyền thống, tìm hiểu hiện vật và mẫu hóa trang tuồng...",
+        "target_text": "Schüler besuchen den Traditionstraum, betrachten Exponate und Schminkmuster des Tuồng...",
+        "severity": "MEDIUM",
+        "error_type": "typo",
+        "reason": "'Traditionstraum' means 'dream of tradition' instead of 'Traditionsraum' (traditional room for 'phòng truyền thống').",
+        "suggestion": "Change 'Traditionstraum' to 'Traditionsraum'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[22]",
+        "vi_text": "...tại Nhà hát Nghệ thuật truyền thống tỉnh.",
+        "target_text": "...im Nhà hát Nghệ thuật truyền thống tỉnh.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_fragment",
+        "reason": "The institution name 'Nhà hát Nghệ thuật truyền thống tỉnh' is left untranslated in Vietnamese inside the German sentence.",
+        "suggestion": "Translate as 'im Provinztheater für Traditionelle Künste'."
+      },
+      {
+        "locale": "es",
+        "field": "blocks",
+        "vi_text": "Tuồng, còn gọi là hát bội hay hát bộ, là loại hình sân khấu truyền thống của người Việt...",
+        "target_text": "[Missing blocks[4]; es has 23 blocks vs vi 24, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in es, causing a 24 vs 23 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      }
+    ],
+    "van-hoa__van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan": [
+      {
+        "locale": "en",
+        "field": "blocks",
+        "vi_text": "Sinh sống chủ yếu tại các vùng núi cao, cộng đồng người Mông ở Việt Nam đã hình thành kho tàng văn hóa...",
+        "target_text": "[Missing blocks[4]; en has 40 blocks vs vi 41, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in en, causing a 41 vs 40 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks",
+        "vi_text": "Sinh sống chủ yếu tại các vùng núi cao, cộng đồng người Mông ở Việt Nam đã hình thành kho tàng văn hóa...",
+        "target_text": "[Missing blocks[4]; ja has 40 blocks vs vi 41, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in ja, causing a 41 vs 40 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks",
+        "vi_text": "Sinh sống chủ yếu tại các vùng núi cao, cộng đồng người Mông ở Việt Nam đã hình thành kho tàng văn hóa...",
+        "target_text": "[Missing blocks[4]; ko has 40 blocks vs vi 41, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in ko, causing a 41 vs 40 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks",
+        "vi_text": "Sinh sống chủ yếu tại các vùng núi cao, cộng đồng người Mông ở Việt Nam đã hình thành kho tàng văn hóa...",
+        "target_text": "[Missing blocks[4]; zh has 40 blocks vs vi 41, jumping straight to heading]",
+        "severity": "HIGH",
+        "error_type": "missing_content",
+        "reason": "The introductory paragraph (vi blocks[4]) is completely omitted in zh, causing a 41 vs 40 block mismatch.",
+        "suggestion": "Translate and insert the introductory paragraph before the first section heading."
+      }
+    ],
+    "van-hoa__van-hoa-dan-toc-tay-mach-nguon-ben-bi-vung-dong-bac": [
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "...hội Lồng tồng và di sản nhân loại hát Then - đàn tính.",
+        "target_text": "...롱똥 축제, 그리고 인류 유산인 뗀 노래와 뗀 띤을 통해 선명하게 드러난다.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_error",
+        "reason": "'đàn tính' is mistranscribed as '뗀 띤' (and '딘 단' in blocks[37]) instead of '단 띤' or '뗀띤 악기'.",
+        "suggestion": "Replace '뗀 띤' with '단 띤(đàn tính)'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[19]",
+        "vi_text": "...xào thơm cùng mỡ, muối, kiệu hoặc hành lá.",
+        "target_text": "...기름, 소금, 교자 또는 파와 함께 볶아 향을 냅니다.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'kiệu' (shallot/scallion) is mistranslated as '교자' (gyoza/dumpling).",
+        "suggestion": "Replace '교자' with '염교' (or '쪽파')."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[37]",
+        "vi_text": "Nghệ nhân lớn tuổi cầm tay chỉ dạy các em nhỏ người Tày đánh đàn tính, hát Then...",
+        "target_text": "고상 가옥 공간에서 어린 따이족 아이들에게 딘 단을 연주하고 Then을 부르는 법을 손수 가르치는 원로 장인.",
+        "severity": "MEDIUM",
+        "error_type": "cultural_term_error",
+        "reason": "'đàn tính' is mistranscribed as '딘 단' instead of '단 띤'.",
+        "suggestion": "Replace '딘 단' with '단 띤(đàn tính)'."
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8]",
+        "vi_text": "Hát Then - đàn tính và di sản nhân loại vang vọng ngàn năm",
+        "target_text": "天曲——天琴与回响千年的入类遗产",
+        "severity": "MEDIUM",
+        "error_type": "typo",
+        "reason": "Character typo '入类遗产' (enter-class heritage) instead of '人类遗产' (human heritage) in both headings[8] and blocks[28].",
+        "suggestion": "Change '入类遗产' to '人类遗产'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[28]",
+        "vi_text": "Hát Then - đàn tính và di sản nhân loại vang vọng ngàn năm",
+        "target_text": "天曲——天琴与回响千年的入类遗产",
+        "severity": "MEDIUM",
+        "error_type": "typo",
+        "reason": "Character typo '入类遗产' instead of '人类遗产'.",
+        "suggestion": "Change '入类遗产' to '人类遗产'."
+      }
+    ]
+  }
+}

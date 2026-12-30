@@ -1,0 +1,236 @@
+{
+  "batch": 33,
+  "part": "d",
+  "articles": {
+    "van-hoa__thom-lung-vit-quay-xu-lang-mon-ngon-gay-thuong-nho": [
+      {
+        "locale": "ko",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Thơm lừng vịt quay xứ Lạng - món ngon gây thương nhớ",
+        "target_text": "랍 지방의 향긋한 오리구이 - 그리움을 자아내는 별미",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "'xứ Lạng' bị dịch sai thành '랍 지방' (Rab/Lap) thay vì '랑 지방' hoặc '랑선 지방' (trong thân bài vẫn dùng '랑(Lạng) 지방').",
+        "suggestion": "Sửa '랍 지방' thành '랑 지방' hoặc '랑선'."
+      }
+    ],
+    "van-hoa__tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo": [
+      {
+        "locale": "en, ja, ko, zh, fr, de, es",
+        "field": "blocks",
+        "vi_text": "Giữa những dãy núi đá trùng điệp nơi địa đầu cực Bắc Tổ quốc, cộng đồng người Lô Lô đã bền bỉ gây dựng cuộc sống...",
+        "target_text": "(Thiếu blocks[4] — đoạn mở đầu của bài)",
+        "severity": "HIGH",
+        "error_type": "array_mismatch",
+        "reason": "Tất cả 7 bản dịch đều có 56 phần tử trong blocks thay vì 57 như bản vi do bỏ sót hoàn toàn đoạn văn mở đầu (vi.blocks[4]).",
+        "suggestion": "Bổ sung bản dịch của vi.blocks[4] vào vị trí blocks[4] cho cả 7 ngôn ngữ."
+      },
+      {
+        "locale": "en, ja, ko, zh, fr, de, es",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Tiếng trống đồng giữa đại ngàn: Hành trình khám phá dân tộc Lô Lô",
+        "target_text": "Tiếng trống đồng giữa đại ngàn: Hành trình khám phá dân tộc Lô Lô",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_title",
+        "reason": "Toàn bộ thân bài đã được dịch nhưng tiêu đề (title, h1, headings[0], blocks[2]) vẫn giữ nguyên tiếng Việt ở cả 7 ngôn ngữ.",
+        "suggestion": "Dịch tiêu đề bài viết sang 7 ngôn ngữ tương ứng."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "Cộng đồng này có mối quan hệ lịch sử và văn hóa gần gũi với người Di ở Trung Quốc",
+        "target_text": "这个群体与中国境内的 Di 人，尤其是居住在云南地区的居民群体，有着密切的历史和文化联系。",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Tên dân tộc Di (người Di ở Trung Quốc) không được dịch sang tiếng Trung là '彝族' mà để chữ Latin 'Di 人'.",
+        "suggestion": "Sửa 'Di 人' thành '彝族'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[5]",
+        "vi_text": "đặc biệt là các nhóm cư dân sinh sống tại khu vực Vân Nam.",
+        "target_text": "insbesondere zu den Bevölkerungsgruppen in der Region Vân Nam.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_place_name",
+        "reason": "Địa danh 'Vân Nam' (Trung Quốc) bị giữ nguyên dạng tiếng Việt trong câu tiếng Đức thay vì 'Yunnan'.",
+        "suggestion": "Sửa 'Vân Nam' thành 'Yunnan'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[16]",
+        "vi_text": "nhà ở truyền thống có thể là nhà nền đất, nhà sàn hoặc nhà nửa sàn nửa đất.",
+        "target_text": "kann die traditionelle Behausung ein Erdhäusern, ein Pfahlhaus oder ein halbes Pfahl- und halbes Erdhäusern sein.",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Sai ngữ pháp tiếng Đức: dùng mạo từ số ít 'ein' với danh từ số nhiều 'Erdhäusern' (đúng phải là 'Erdhaus').",
+        "suggestion": "Sửa 'Erdhäusern' thành 'Erdhaus' ở cả hai chỗ."
+      }
+    ],
+    "van-hoa__tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen": [
+      {
+        "locale": "en, ja, ko, zh, fr, de, es",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Tìm hiểu sắc màu văn hóa dân tộc Ba Na – Thanh âm đại ngàn và hồn làng Tây Nguyên",
+        "target_text": "Tìm hiểu sắc màu văn hóa dân tộc Ba Na – Thanh âm đại ngàn và hồn làng Tây Nguyên",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_title",
+        "reason": "Toàn bộ thân bài đã dịch nhưng tiêu đề (title, h1, headings[0], blocks[2]) vẫn giữ nguyên tiếng Việt ở cả 7 ngôn ngữ.",
+        "suggestion": "Dịch tiêu đề bài viết sang 7 ngôn ngữ tương ứng."
+      },
+      {
+        "locale": "en",
+        "field": "blocks[5]",
+        "vi_text": "Tiếng nói của đồng bào thuộc nhóm ngôn ngữ Môn – Khơ Me, ngữ hệ Nam Á.",
+        "target_text": "Their language belongs to the Môn – Khơ Me language group, Nam Á language family.",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_term",
+        "reason": "Thuật ngữ ngôn ngữ học 'Môn – Khơ Me' và 'Nam Á' bị giữ nguyên tiếng Việt thay vì tiếng Anh chuẩn.",
+        "suggestion": "Sửa thành 'Mon-Khmer language group, Austroasiatic language family'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[42]",
+        "vi_text": "thường ăn kèm muối lá é. Bên cạnh đó, cá suối nướng, lá mì nấu cà đắng",
+        "target_text": "通常はエゴマの葉の塩を添えて食べる。そのほか、焼き川魚やキャッサバの葉と苦瓜の煮物も",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cà đắng' (bitter eggplant) bị dịch nhầm thành '苦瓜' (mướp đắng/khổ qua); 'lá é' bị dịch thành 'エゴマの葉' (lá tía tô/vừng).",
+        "suggestion": "Dịch 'cà đắng' là '苦ナス' (hoặc giữ phiên âm kèm giải thích) và 'lá é' là 'レモンバジル（ラ・エ）'."
+      },
+      {
+        "locale": "ja",
+        "field": "blocks[48]",
+        "vi_text": "Nghề đan lát tre, nứa, mây.",
+        "target_text": "竹、タケノコ、藤の編み細工。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'nứa' (một loài tre thân nhỏ dùng đan lát) bị dịch nhầm thành 'タケノコ' (măng tre).",
+        "suggestion": "Sửa 'タケノコ' thành 'ヌア（竹の一種）' hoặc '細い竹'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[26], blocks[48]",
+        "vi_text": "làm từ tre, nứa và các vật liệu tự nhiên / Nghề đan lát tre, nứa, mây.",
+        "target_text": "대나무와 죽순, 천연 재료로 만든 / 대나무, 죽순, 등나무 세공.",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'nứa' (loài tre thân mỏng dùng làm nhạc cụ và đan lát) bị dịch nhầm thành '죽순' (măng tre) ở cả hai vị trí.",
+        "suggestion": "Sửa '죽순' thành '느아(대나무의 일종)' hoặc '가는 대나무'."
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[42]",
+        "vi_text": "lá mì nấu cà đắng",
+        "target_text": "여주와 함께 끓인 잎나물",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cà đắng' (quả cà đắng) bị dịch nhầm thành '여주' (mướp đắng/khổ qua), còn 'lá mì' (lá sắn) dịch chung thành '잎나물'.",
+        "suggestion": "Sửa thành '쓴 가지(cà đắng)와 함께 끓인 카사바 잎'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[48]",
+        "vi_text": "Nghề đan lát tre, nứa, mây.",
+        "target_text": "竹、竹笋、藤编织业。",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'nứa' bị dịch nhầm thành '竹笋' (măng tre).",
+        "suggestion": "Sửa '竹笋' thành '细竹' hoặc '薄竹'."
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[54]",
+        "vi_text": "Từ mái nhà rông vươn cao giữa làng đến tiếng cồng chiêng vang vọng trong lễ hội",
+        "target_text": "从村中高耸的 communal house 到节庆中回荡的锣钲声",
+        "severity": "HIGH",
+        "error_type": "mixed_language",
+        "reason": "Sót cụm từ tiếng Anh 'communal house' chưa dịch trong câu tiếng Trung (các đoạn trên đều dịch là '公房').",
+        "suggestion": "Sửa 'communal house' thành '公房'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[28]",
+        "vi_text": "được Bộ Văn hóa, Thể thao và Du lịch đưa vào Danh mục di sản văn hóa phi vật thể quốc gia.",
+        "target_text": "a été inscrite par le ministère de la Culture, des Sports et du Tourisme au Inventaire du patrimoine culturel immatériel",
+        "severity": "LOW",
+        "error_type": "grammar_error",
+        "reason": "Sai ngữ pháp tiếng Pháp: 'au Inventaire' (không viết rút gọn trước nguyên âm 'I').",
+        "suggestion": "Sửa 'au Inventaire' thành 'à l'Inventaire'."
+      },
+      {
+        "locale": "fr",
+        "field": "blocks[42]",
+        "vi_text": "Gà được tẩm ướp gia vị, kẹp bằng tre và nướng trên lửa",
+        "target_text": "Le poulet est mariné avec des épices, maintenu par des pinceaux en bambou et grillé sur le feu",
+        "severity": "HIGH",
+        "error_type": "mistranslation",
+        "reason": "'kẹp bằng tre' bị dịch nhầm thành 'pinceaux en bambou' (cọ vẽ bằng tre) thay vì 'pinces en bambou' hoặc 'brochettes en bambou'.",
+        "suggestion": "Sửa 'pinceaux en bambou' thành 'pinces en bambou' hoặc 'baguettes en bambou'."
+      },
+      {
+        "locale": "de",
+        "field": "blocks[42]",
+        "vi_text": "lá mì nấu cà đắng",
+        "target_text": "Maniokblätter, gekocht mit Bitterkürbis",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'cà đắng' (bitter eggplant) bị dịch nhầm thành 'Bitterkürbis' (mướp đắng/khổ qua).",
+        "suggestion": "Sửa 'Bitterkürbis' thành 'Bitterauberginen' (hoặc 'Cà đắng')."
+      }
+    ],
+    "van-hoa__trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs": [
+      {
+        "locale": "en, ja, ko, zh",
+        "field": "title, h1, headings[0], blocks[2]",
+        "vi_text": "Tràng An trong danh sách 100 di sản địa chất của IUGS",
+        "target_text": "Tràng An trong danh sách 100 di sản địa chất của IUGS",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_title",
+        "reason": "Thân bài đã dịch sang en, ja, ko, zh nhưng tiêu đề bài viết vẫn giữ nguyên tiếng Việt.",
+        "suggestion": "Dịch tiêu đề bài viết sang các ngôn ngữ en, ja, ko, zh."
+      },
+      {
+        "locale": "en, ja, ko, zh",
+        "field": "headings[6..8], blocks[19..21]",
+        "vi_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+        "target_text": "Từ mái đình đến tình làng ở miền quê Bắc Bộ / Quan niệm về “An cư lạc nghiệp” / Mùa nào thức nấy...",
+        "severity": "LOW",
+        "error_type": "untranslated_related_articles",
+        "reason": "Tiêu đề 'Bài viết liên quan' đã được dịch nhưng 3 tiêu đề bài viết liên quan bên dưới vẫn để nguyên tiếng Việt.",
+        "suggestion": "Dịch 3 tiêu đề bài viết liên quan sang ngôn ngữ đích tương ứng."
+      }
+    ],
+    "van-hoa__tranh-dong-ho-sac-mau-dan-gian-tu-lang-que-kinh-bac": [
+      {
+        "locale": "en, ja, ko",
+        "field": "headings, blocks",
+        "vi_text": "headings: 4 phần tử; blocks: 25 phần tử",
+        "target_text": "headings: 5 phần tử (thừa headings[1]); blocks: 26 phần tử (thừa blocks[4])",
+        "severity": "MEDIUM",
+        "error_type": "array_mismatch",
+        "reason": "Bản en, ja, ko chèn thêm 1 tiêu đề phụ lặp lại dòng đầu của description vào headings[1] và blocks[4], làm lệch độ dài mảng so với vi.",
+        "suggestion": "Xóa headings[1] và blocks[4] dư thừa ở en, ja, ko để khớp cấu trúc 4 headings và 25 blocks của bản vi."
+      },
+      {
+        "locale": "ja",
+        "field": "description, blocks[5], blocks[15], blocks[16], blocks[17]",
+        "vi_text": "giấy điệp / giấy dó phủ một lớp hồ điệp / bột điệp",
+        "target_text": "điệp 紙 / dó 紙に điệp の糊 / dó 紙 / điệp の粉",
+        "severity": "MEDIUM",
+        "error_type": "mixed_language",
+        "reason": "Để nguyên từ tiếng Việt có dấu ('điệp', 'dó') xen giữa câu tiếng Nhật thay vì phiên âm katakana hoặc giải nghĩa.",
+        "suggestion": "Chuyển sang katakana kèm giải thích nếu cần (vd: ゾー紙 / ドー紙, ディエップの貝殻粉)."
+      },
+      {
+        "locale": "ja, ko, zh",
+        "field": "blocks[17]",
+        "vi_text": "Màu đỏ thường lấy từ sỏi son",
+        "target_text": "ja: 辰砂の石から / ko: 주사(朱砂) 돌에서 / zh: 取自朱砂矿石",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "'sỏi son' trong tranh Đông Hồ là đá/sỏi son tự nhiên (quặng sắt/oxit sắt màu đỏ), không phải 'chu sa' (辰砂 / 朱砂 - thủy ngân sunfua).",
+        "suggestion": "Sửa thành đất/đá son tự nhiên (ja: 赤土・ベンガラ石, ko: 붉은 황토석/소이선, zh: 红土石/赭石)."
+      }
+    ]
+  }
+}

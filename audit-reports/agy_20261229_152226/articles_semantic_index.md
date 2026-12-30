@@ -1,7 +1,7 @@
-# Báo cáo Review Ngữ Nghĩa Bài Viết (Giai đoạn 3b — Đợt 7a (620/667 bài))
+# Báo cáo Review Ngữ Nghĩa Bài Viết (Giai đoạn 3b — Hoàn tất (667/667 bài))
 
-- **Tiến độ đã rà soát:** `620/667` bài viết có bản dịch (7 ngôn ngữ/bài)
-- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `553` bài
+- **Tiến độ đã rà soát:** `667/667` bài viết có bản dịch (7 ngôn ngữ/bài)
+- **Số bài có lỗi ngữ nghĩa/thuật ngữ:** `599` bài
 
 | Bài viết (`route`) | Tổng lỗi | HIGH | MEDIUM | LOW | Chi tiết |
 |---|---:|---:|---:|---:|---|
@@ -28,8 +28,10 @@
 | `/van-hoa/mua-roi-viet-nam-nghe-thuat-ke-chuyen-bang-nhung-con-roi` | 24 | 7 | 17 | 0 | [articles/van-hoa__mua-roi-viet-nam-nghe-thuat-ke-chuyen-bang-nhung-con-roi.md](articles/van-hoa__mua-roi-viet-nam-nghe-thuat-ke-chuyen-bang-nhung-con-roi.md) |
 | `/van-hoa/dong-nai/chua-thanh-luong` | 21 | 7 | 12 | 2 | [articles/van-hoa__dong-nai__chua-thanh-luong.md](articles/van-hoa__dong-nai__chua-thanh-luong.md) |
 | `/van-hoa/dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac` | 19 | 7 | 11 | 1 | [articles/van-hoa__dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac.md](articles/van-hoa__dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac.md) |
+| `/van-hoa/thanh-hoa/den-ba-trieu` | 13 | 7 | 3 | 3 | [articles/van-hoa__thanh-hoa__den-ba-trieu.md](articles/van-hoa__thanh-hoa__den-ba-trieu.md) |
 | `/van-hoa/du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo` | 12 | 7 | 4 | 1 | [articles/van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo.md](articles/van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo.md) |
 | `/van-hoa/nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen` | 12 | 7 | 5 | 0 | [articles/van-hoa__nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen.md](articles/van-hoa__nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen.md) |
+| `/van-hoa/tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang` | 11 | 7 | 4 | 0 | [articles/van-hoa__tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang.md](articles/van-hoa__tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang.md) |
 | `/van-hoa/ro-bam-nghe-thuat-kich-mua-co-dien-cua-nguoi-khmer-nam-bo` | 10 | 7 | 3 | 0 | [articles/van-hoa__ro-bam-nghe-thuat-kich-mua-co-dien-cua-nguoi-khmer-nam-bo.md](articles/van-hoa__ro-bam-nghe-thuat-kich-mua-co-dien-cua-nguoi-khmer-nam-bo.md) |
 | `/van-hoa/nghe-thuat-bai-choi-chuyen-ke-tu-nhung-quan-bai-dan-gian` | 8 | 7 | 0 | 1 | [articles/van-hoa__nghe-thuat-bai-choi-chuyen-ke-tu-nhung-quan-bai-dan-gian.md](articles/van-hoa__nghe-thuat-bai-choi-chuyen-ke-tu-nhung-quan-bai-dan-gian.md) |
 | `/van-hoa/nghe-thuat-ke-chuyen-dan-gian-cua-cu-dan-bac-bo` | 8 | 7 | 0 | 1 | [articles/van-hoa__nghe-thuat-ke-chuyen-dan-gian-cua-cu-dan-bac-bo.md](articles/van-hoa__nghe-thuat-ke-chuyen-dan-gian-cua-cu-dan-bac-bo.md) |
@@ -49,6 +51,8 @@
 | `/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung` | 13 | 5 | 6 | 2 | [articles/van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung.md](articles/van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung.md) |
 | `/van-hoa/phu-tho/chua-tich-son` | 11 | 5 | 6 | 0 | [articles/van-hoa__phu-tho__chua-tich-son.md](articles/van-hoa__phu-tho__chua-tich-son.md) |
 | `/van-hoa/thai-nguyen/den-luu-nhan-chu` | 11 | 5 | 5 | 1 | [articles/van-hoa__thai-nguyen__den-luu-nhan-chu.md](articles/van-hoa__thai-nguyen__den-luu-nhan-chu.md) |
+| `/van-hoa/tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen` | 11 | 5 | 5 | 1 | [articles/van-hoa__tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen.md](articles/van-hoa__tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen.md) |
+| `/van-hoa/thanh-hoa/di-tich-lam-kinh` | 10 | 5 | 5 | 0 | [articles/van-hoa__thanh-hoa__di-tich-lam-kinh.md](articles/van-hoa__thanh-hoa__di-tich-lam-kinh.md) |
 | `/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-vung-kinh-bac` | 7 | 5 | 1 | 1 | [articles/van-hoa__hoi-lim-am-vang-cau-hat-quan-ho-giua-vung-kinh-bac.md](articles/van-hoa__hoi-lim-am-vang-cau-hat-quan-ho-giua-vung-kinh-bac.md) |
 | `/van-hoa/nghe-an/den-ong-hoang-muoi` | 7 | 5 | 0 | 2 | [articles/van-hoa__nghe-an__den-ong-hoang-muoi.md](articles/van-hoa__nghe-an__den-ong-hoang-muoi.md) |
 | `/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc` | 46 | 4 | 39 | 3 | [articles/van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc.md](articles/van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc.md) |
@@ -64,6 +68,8 @@
 | `/van-hoa/dien-bien/doi-him-lam` | 13 | 4 | 5 | 4 | [articles/van-hoa__dien-bien__doi-him-lam.md](articles/van-hoa__dien-bien__doi-him-lam.md) |
 | `/van-hoa/thai-nguyen/chua-onghong-long-tu` | 13 | 4 | 9 | 0 | [articles/van-hoa__thai-nguyen__chua-onghong-long-tu.md](articles/van-hoa__thai-nguyen__chua-onghong-long-tu.md) |
 | `/van-hoa/dien-bien/doi-d1` | 12 | 4 | 6 | 2 | [articles/van-hoa__dien-bien__doi-d1.md](articles/van-hoa__dien-bien__doi-d1.md) |
+| `/van-hoa/thanh-hoa/dinh-chua-luong-trung` | 12 | 4 | 7 | 1 | [articles/van-hoa__thanh-hoa__dinh-chua-luong-trung.md](articles/van-hoa__thanh-hoa__dinh-chua-luong-trung.md) |
+| `/van-hoa/thit-chua-thanh-son-phu-tho-dau-an-am-thuc-cua-nguoi-muong` | 12 | 4 | 3 | 5 | [articles/van-hoa__thit-chua-thanh-son-phu-tho-dau-an-am-thuc-cua-nguoi-muong.md](articles/van-hoa__thit-chua-thanh-son-phu-tho-dau-an-am-thuc-cua-nguoi-muong.md) |
 | `/van-hoa/phu-tho/chua-ha-tien` | 10 | 4 | 5 | 1 | [articles/van-hoa__phu-tho__chua-ha-tien.md](articles/van-hoa__phu-tho__chua-ha-tien.md) |
 | `/van-hoa/hung-yen/quan-the-dinh-den-chua-binh-cach` | 9 | 4 | 4 | 1 | [articles/van-hoa__hung-yen__quan-the-dinh-den-chua-binh-cach.md](articles/van-hoa__hung-yen__quan-the-dinh-den-chua-binh-cach.md) |
 | `/van-hoa/quang-ninh/den-cua-ong` | 9 | 4 | 5 | 0 | [articles/van-hoa__quang-ninh__den-cua-ong.md](articles/van-hoa__quang-ninh__den-cua-ong.md) |
@@ -74,6 +80,7 @@
 | `/van-hoa/phu-tho/khu-di-tich-lich-su-den-hung` | 6 | 4 | 0 | 2 | [articles/van-hoa__phu-tho__khu-di-tich-lich-su-den-hung.md](articles/van-hoa__phu-tho__khu-di-tich-lich-su-den-hung.md) |
 | `/van-hoa/com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do` | 5 | 4 | 1 | 0 | [articles/van-hoa__com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do.md](articles/van-hoa__com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do.md) |
 | `/van-hoa/lam-dong/nha-tho-giao-xu-da-loc` | 4 | 4 | 0 | 0 | [articles/van-hoa__lam-dong__nha-tho-giao-xu-da-loc.md](articles/van-hoa__lam-dong__nha-tho-giao-xu-da-loc.md) |
+| `/van-hoa/van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan` | 4 | 4 | 0 | 0 | [articles/van-hoa__van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan.md](articles/van-hoa__van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan.md) |
 | `/van-hoa/dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac` | 35 | 3 | 32 | 0 | [articles/van-hoa__dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac.md](articles/van-hoa__dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac.md) |
 | `/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi` | 32 | 3 | 28 | 1 | [articles/van-hoa__ha-tinh__den-ca-dinh-do-quan-hoang-muoi.md](articles/van-hoa__ha-tinh__den-ca-dinh-do-quan-hoang-muoi.md) |
 | `/van-hoa/ha-noi/lang-co-duong-lam` | 26 | 3 | 20 | 3 | [articles/van-hoa__ha-noi__lang-co-duong-lam.md](articles/van-hoa__ha-noi__lang-co-duong-lam.md) |
@@ -87,6 +94,7 @@
 | `/van-hoa/hai-phong/dinh-hang-kenh` | 16 | 3 | 10 | 3 | [articles/van-hoa__hai-phong__dinh-hang-kenh.md](articles/van-hoa__hai-phong__dinh-hang-kenh.md) |
 | `/van-hoa/lam-dong/co-ho-sac-mau-van-hoa-ban-dia-giua-dai-ngan-tay-nguyen` | 16 | 3 | 8 | 5 | [articles/van-hoa__lam-dong__co-ho-sac-mau-van-hoa-ban-dia-giua-dai-ngan-tay-nguyen.md](articles/van-hoa__lam-dong__co-ho-sac-mau-van-hoa-ban-dia-giua-dai-ngan-tay-nguyen.md) |
 | `/van-hoa/quang-ngai/chua-minh-duc` | 15 | 3 | 12 | 0 | [articles/van-hoa__quang-ngai__chua-minh-duc.md](articles/van-hoa__quang-ngai__chua-minh-duc.md) |
+| `/van-hoa/thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong` | 15 | 3 | 3 | 9 | [articles/van-hoa__thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong.md](articles/van-hoa__thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong.md) |
 | `/van-hoa/ha-tinh/chua-cam-son` | 14 | 3 | 10 | 1 | [articles/van-hoa__ha-tinh__chua-cam-son.md](articles/van-hoa__ha-tinh__chua-cam-son.md) |
 | `/van-hoa/hai-phong/chua-pho-chieu` | 13 | 3 | 9 | 1 | [articles/van-hoa__hai-phong__chua-pho-chieu.md](articles/van-hoa__hai-phong__chua-pho-chieu.md) |
 | `/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai` | 13 | 3 | 9 | 1 | [articles/van-hoa__le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai.md](articles/van-hoa__le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai.md) |
@@ -127,8 +135,10 @@
 | `/van-hoa/hai-phong/chua-hung-khanh` | 16 | 2 | 13 | 1 | [articles/van-hoa__hai-phong__chua-hung-khanh.md](articles/van-hoa__hai-phong__chua-hung-khanh.md) |
 | `/van-hoa/hai-phong/den-ba-de` | 16 | 2 | 13 | 1 | [articles/van-hoa__hai-phong__den-ba-de.md](articles/van-hoa__hai-phong__den-ba-de.md) |
 | `/van-hoa/le-hoi-hoa-ban-dien-bien-sac-trang-nui-rung-va-ban-sac-van-hoa-tay-bac` | 16 | 2 | 14 | 0 | [articles/van-hoa__le-hoi-hoa-ban-dien-bien-sac-trang-nui-rung-va-ban-sac-van-hoa-tay-bac.md](articles/van-hoa__le-hoi-hoa-ban-dien-bien-sac-trang-nui-rung-va-ban-sac-van-hoa-tay-bac.md) |
+| `/van-hoa/thai-nguyen/di-tich-nha-tu-cho-chu` | 16 | 2 | 14 | 0 | [articles/van-hoa__thai-nguyen__di-tich-nha-tu-cho-chu.md](articles/van-hoa__thai-nguyen__di-tich-nha-tu-cho-chu.md) |
 | `/van-hoa/an-giang/chua-ong-bac-bac-de-mieu` | 15 | 2 | 11 | 2 | [articles/van-hoa__an-giang__chua-ong-bac-bac-de-mieu.md](articles/van-hoa__an-giang__chua-ong-bac-bac-de-mieu.md) |
 | `/van-hoa/ha-tinh/chua-hang` | 14 | 2 | 9 | 3 | [articles/van-hoa__ha-tinh__chua-hang.md](articles/van-hoa__ha-tinh__chua-hang.md) |
+| `/van-hoa/xoi-nep-nuong-dien-bien-huong-lua-moi-trong-nep-nha-san` | 14 | 2 | 3 | 9 | [articles/van-hoa__xoi-nep-nuong-dien-bien-huong-lua-moi-trong-nep-nha-san.md](articles/van-hoa__xoi-nep-nuong-dien-bien-huong-lua-moi-trong-nep-nha-san.md) |
 | `/van-hoa/ha-noi/qt-ba-dinh-phu-chu-tich-lang-bac` | 13 | 2 | 10 | 1 | [articles/van-hoa__ha-noi__qt-ba-dinh-phu-chu-tich-lang-bac.md](articles/van-hoa__ha-noi__qt-ba-dinh-phu-chu-tich-lang-bac.md) |
 | `/van-hoa/quang-ngai/thanh-co-quang-ngai` | 13 | 2 | 7 | 4 | [articles/van-hoa__quang-ngai__thanh-co-quang-ngai.md](articles/van-hoa__quang-ngai__thanh-co-quang-ngai.md) |
 | `/van-hoa/cao-bang/lang-lam-giay-ban-dia-tren` | 12 | 2 | 8 | 2 | [articles/van-hoa__cao-bang__lang-lam-giay-ban-dia-tren.md](articles/van-hoa__cao-bang__lang-lam-giay-ban-dia-tren.md) |
@@ -144,12 +154,15 @@
 | `/van-hoa/phu-tho/den-di-nau` | 10 | 2 | 7 | 1 | [articles/van-hoa__phu-tho__den-di-nau.md](articles/van-hoa__phu-tho__den-di-nau.md) |
 | `/van-hoa/phu-tho/dinh-huong-canh` | 10 | 2 | 6 | 2 | [articles/van-hoa__phu-tho__dinh-huong-canh.md](articles/van-hoa__phu-tho__dinh-huong-canh.md) |
 | `/van-hoa/phu-tho/thap-binh-son` | 10 | 2 | 8 | 0 | [articles/van-hoa__phu-tho__thap-binh-son.md](articles/van-hoa__phu-tho__thap-binh-son.md) |
+| `/van-hoa/thai-nguyen/di-tich-lich-su-quoc-gia-ban-ca` | 10 | 2 | 8 | 0 | [articles/van-hoa__thai-nguyen__di-tich-lich-su-quoc-gia-ban-ca.md](articles/van-hoa__thai-nguyen__di-tich-lich-su-quoc-gia-ban-ca.md) |
+| `/van-hoa/thanh-hoa/thien-vien-truc-lam-ham-rong` | 10 | 2 | 8 | 0 | [articles/van-hoa__thanh-hoa__thien-vien-truc-lam-ham-rong.md](articles/van-hoa__thanh-hoa__thien-vien-truc-lam-ham-rong.md) |
 | `/van-hoa/lam-dong/nha-tho-mai-anh` | 9 | 2 | 5 | 2 | [articles/van-hoa__lam-dong__nha-tho-mai-anh.md](articles/van-hoa__lam-dong__nha-tho-mai-anh.md) |
 | `/van-hoa/phu-tho/bao-tang-hung-vuong` | 9 | 2 | 7 | 0 | [articles/van-hoa__phu-tho__bao-tang-hung-vuong.md](articles/van-hoa__phu-tho__bao-tang-hung-vuong.md) |
 | `/van-hoa/quang-ninh/chua-pha-thien` | 9 | 2 | 7 | 0 | [articles/van-hoa__quang-ninh__chua-pha-thien.md](articles/van-hoa__quang-ninh__chua-pha-thien.md) |
 | `/van-hoa/bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den` | 8 | 2 | 6 | 0 | [articles/van-hoa__bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den.md](articles/van-hoa__bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den.md) |
 | `/van-hoa/lai-chau/den-tho-vua-le-loi` | 8 | 2 | 5 | 1 | [articles/van-hoa__lai-chau__den-tho-vua-le-loi.md](articles/van-hoa__lai-chau__den-tho-vua-le-loi.md) |
 | `/van-hoa/tay-ninh/chua-thien-lam-chua-go-ken` | 8 | 2 | 6 | 0 | [articles/van-hoa__tay-ninh__chua-thien-lam-chua-go-ken.md](articles/van-hoa__tay-ninh__chua-thien-lam-chua-go-ken.md) |
+| `/van-hoa/thanh-hoa/chua-thanh-ha` | 8 | 2 | 5 | 1 | [articles/van-hoa__thanh-hoa__chua-thanh-ha.md](articles/van-hoa__thanh-hoa__chua-thanh-ha.md) |
 | `/van-hoa/hue/lang-co-phuoc-tich` | 7 | 2 | 5 | 0 | [articles/van-hoa__hue__lang-co-phuoc-tich.md](articles/van-hoa__hue__lang-co-phuoc-tich.md) |
 | `/van-hoa/hung-yen/chua-thai-lac-chua-phap-van` | 7 | 2 | 4 | 1 | [articles/van-hoa__hung-yen__chua-thai-lac-chua-phap-van.md](articles/van-hoa__hung-yen__chua-thai-lac-chua-phap-van.md) |
 | `/van-hoa/lai-chau/suoi-vang-thac-tinh-yeu` | 7 | 2 | 5 | 0 | [articles/van-hoa__lai-chau__suoi-vang-thac-tinh-yeu.md](articles/van-hoa__lai-chau__suoi-vang-thac-tinh-yeu.md) |
@@ -158,6 +171,8 @@
 | `/van-hoa/nghe-an/chua-ha` | 7 | 2 | 5 | 0 | [articles/van-hoa__nghe-an__chua-ha.md](articles/van-hoa__nghe-an__chua-ha.md) |
 | `/van-hoa/phu-tho/den-ngu-doi` | 7 | 2 | 5 | 0 | [articles/van-hoa__phu-tho__den-ngu-doi.md](articles/van-hoa__phu-tho__den-ngu-doi.md) |
 | `/van-hoa/quang-ngai/nha-trung-bay-doi-hoang-sa-bac-hai` | 7 | 2 | 4 | 1 | [articles/van-hoa__quang-ngai__nha-trung-bay-doi-hoang-sa-bac-hai.md](articles/van-hoa__quang-ngai__nha-trung-bay-doi-hoang-sa-bac-hai.md) |
+| `/van-hoa/thanh-hoa/chua-tranh` | 7 | 2 | 5 | 0 | [articles/van-hoa__thanh-hoa__chua-tranh.md](articles/van-hoa__thanh-hoa__chua-tranh.md) |
+| `/van-hoa/tho-cam-hoa-tien-sac-mau-dai-ngan-trong-tung-soi-chi-cua-dong-bao-dan-toc-thai-xu-nghe` | 7 | 2 | 2 | 3 | [articles/van-hoa__tho-cam-hoa-tien-sac-mau-dai-ngan-trong-tung-soi-chi-cua-dong-bao-dan-toc-thai-xu-nghe.md](articles/van-hoa__tho-cam-hoa-tien-sac-mau-dai-ngan-trong-tung-soi-chi-cua-dong-bao-dan-toc-thai-xu-nghe.md) |
 | `/van-hoa/hue/chua-thien-mu` | 6 | 2 | 4 | 0 | [articles/van-hoa__hue__chua-thien-mu.md](articles/van-hoa__hue__chua-thien-mu.md) |
 | `/van-hoa/hung-yen/dinh-nom` | 6 | 2 | 3 | 1 | [articles/van-hoa__hung-yen__dinh-nom.md](articles/van-hoa__hung-yen__dinh-nom.md) |
 | `/van-hoa/lai-chau/dong-thien-duong` | 6 | 2 | 4 | 0 | [articles/van-hoa__lai-chau__dong-thien-duong.md](articles/van-hoa__lai-chau__dong-thien-duong.md) |
@@ -189,6 +204,7 @@
 | `/van-hoa/ha-tinh/chua-qua-ho-nam-quoc-thai-tu` | 23 | 1 | 20 | 2 | [articles/van-hoa__ha-tinh__chua-qua-ho-nam-quoc-thai-tu.md](articles/van-hoa__ha-tinh__chua-qua-ho-nam-quoc-thai-tu.md) |
 | `/van-hoa/hai-phong/den-chua-mo` | 23 | 1 | 21 | 1 | [articles/van-hoa__hai-phong__den-chua-mo.md](articles/van-hoa__hai-phong__den-chua-mo.md) |
 | `/van-hoa/hai-phong/tu-luong-xam` | 23 | 1 | 20 | 2 | [articles/van-hoa__hai-phong__tu-luong-xam.md](articles/van-hoa__hai-phong__tu-luong-xam.md) |
+| `/van-hoa/thanh-hoa/chua-khai-nam` | 23 | 1 | 11 | 11 | [articles/van-hoa__thanh-hoa__chua-khai-nam.md](articles/van-hoa__thanh-hoa__chua-khai-nam.md) |
 | `/van-hoa/hai-phong/bao-tang-hai-phong` | 22 | 1 | 20 | 1 | [articles/van-hoa__hai-phong__bao-tang-hai-phong.md](articles/van-hoa__hai-phong__bao-tang-hai-phong.md) |
 | `/van-hoa/an-giang/thien-vien-truc-lam-an-giang` | 21 | 1 | 18 | 2 | [articles/van-hoa__an-giang__thien-vien-truc-lam-an-giang.md](articles/van-hoa__an-giang__thien-vien-truc-lam-an-giang.md) |
 | `/van-hoa/dong-nai/thien-vien-truc-lam-tri-duc` | 21 | 1 | 17 | 3 | [articles/van-hoa__dong-nai__thien-vien-truc-lam-tri-duc.md](articles/van-hoa__dong-nai__thien-vien-truc-lam-tri-duc.md) |
@@ -226,15 +242,18 @@
 | `/van-hoa/dien-bien/den-hoang-cong-chat` | 15 | 1 | 12 | 2 | [articles/van-hoa__dien-bien__den-hoang-cong-chat.md](articles/van-hoa__dien-bien__den-hoang-cong-chat.md) |
 | `/van-hoa/dong-thap/chua-sac-tu-linh-thuu` | 15 | 1 | 11 | 3 | [articles/van-hoa__dong-thap__chua-sac-tu-linh-thuu.md](articles/van-hoa__dong-thap__chua-sac-tu-linh-thuu.md) |
 | `/van-hoa/tay-ninh/tinh-xa-truc-lam` | 15 | 1 | 14 | 0 | [articles/van-hoa__tay-ninh__tinh-xa-truc-lam.md](articles/van-hoa__tay-ninh__tinh-xa-truc-lam.md) |
+| `/van-hoa/thai-nguyen/dinh-phuong-do` | 15 | 1 | 14 | 0 | [articles/van-hoa__thai-nguyen__dinh-phuong-do.md](articles/van-hoa__thai-nguyen__dinh-phuong-do.md) |
 | `/van-hoa/an-giang/nha-tho-can-xay` | 14 | 1 | 11 | 2 | [articles/van-hoa__an-giang__nha-tho-can-xay.md](articles/van-hoa__an-giang__nha-tho-can-xay.md) |
 | `/van-hoa/an-giang/wat-kal-bo-pruk-chua-ba-the` | 14 | 1 | 11 | 2 | [articles/van-hoa__an-giang__wat-kal-bo-pruk-chua-ba-the.md](articles/van-hoa__an-giang__wat-kal-bo-pruk-chua-ba-the.md) |
 | `/van-hoa/gom-bau-truc-net-doc-dao-trong-nghe-thuat-thu-cong-cua-nguoi-cham` | 14 | 1 | 10 | 3 | [articles/van-hoa__gom-bau-truc-net-doc-dao-trong-nghe-thuat-thu-cong-cua-nguoi-cham.md](articles/van-hoa__gom-bau-truc-net-doc-dao-trong-nghe-thuat-thu-cong-cua-nguoi-cham.md) |
 | `/van-hoa/thai-nguyen/bao-tang-van-hoa-cac-dan-toc-viet-nam` | 14 | 1 | 10 | 3 | [articles/van-hoa__thai-nguyen__bao-tang-van-hoa-cac-dan-toc-viet-nam.md](articles/van-hoa__thai-nguyen__bao-tang-van-hoa-cac-dan-toc-viet-nam.md) |
+| `/van-hoa/thai-nguyen/khu-di-tich-27-7` | 14 | 1 | 10 | 3 | [articles/van-hoa__thai-nguyen__khu-di-tich-27-7.md](articles/van-hoa__thai-nguyen__khu-di-tich-27-7.md) |
 | `/van-hoa/cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co` | 13 | 1 | 11 | 1 | [articles/van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co.md](articles/van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co.md) |
 | `/van-hoa/dien-bien/chua-linh-son` | 13 | 1 | 10 | 2 | [articles/van-hoa__dien-bien__chua-linh-son.md](articles/van-hoa__dien-bien__chua-linh-son.md) |
 | `/van-hoa/dong-nai/chua-buu-duc` | 13 | 1 | 10 | 2 | [articles/van-hoa__dong-nai__chua-buu-duc.md](articles/van-hoa__dong-nai__chua-buu-duc.md) |
 | `/van-hoa/hai-phong/dinh-thu-vua-bao-dai` | 13 | 1 | 11 | 1 | [articles/van-hoa__hai-phong__dinh-thu-vua-bao-dai.md](articles/van-hoa__hai-phong__dinh-thu-vua-bao-dai.md) |
 | `/van-hoa/ho-chi-minh/mieu-ba-thien-hau-hoi-quan-tue-thanh` | 13 | 1 | 10 | 2 | [articles/van-hoa__ho-chi-minh__mieu-ba-thien-hau-hoi-quan-tue-thanh.md](articles/van-hoa__ho-chi-minh__mieu-ba-thien-hau-hoi-quan-tue-thanh.md) |
+| `/van-hoa/thai-nguyen/dinh-xuan-la` | 13 | 1 | 11 | 1 | [articles/van-hoa__thai-nguyen__dinh-xuan-la.md](articles/van-hoa__thai-nguyen__dinh-xuan-la.md) |
 | `/van-hoa/dien-bien/bao-tang-chien-thang` | 12 | 1 | 9 | 2 | [articles/van-hoa__dien-bien__bao-tang-chien-thang.md](articles/van-hoa__dien-bien__bao-tang-chien-thang.md) |
 | `/van-hoa/ha-noi/van-mieu-quoc-tu-giam` | 12 | 1 | 9 | 2 | [articles/van-hoa__ha-noi__van-mieu-quoc-tu-giam.md](articles/van-hoa__ha-noi__van-mieu-quoc-tu-giam.md) |
 | `/van-hoa/ha-tinh/chua-giai-lam` | 12 | 1 | 8 | 3 | [articles/van-hoa__ha-tinh__chua-giai-lam.md](articles/van-hoa__ha-tinh__chua-giai-lam.md) |
@@ -245,6 +264,8 @@
 | `/van-hoa/ho-chi-minh/chua-phap-hoa` | 11 | 1 | 7 | 3 | [articles/van-hoa__ho-chi-minh__chua-phap-hoa.md](articles/van-hoa__ho-chi-minh__chua-phap-hoa.md) |
 | `/van-hoa/son-la/den-tho-vua-le-thai-tong` | 11 | 1 | 6 | 4 | [articles/van-hoa__son-la__den-tho-vua-le-thai-tong.md](articles/van-hoa__son-la__den-tho-vua-le-thai-tong.md) |
 | `/van-hoa/tay-ninh/toa-thanh-tay-ninh` | 11 | 1 | 6 | 4 | [articles/van-hoa__tay-ninh__toa-thanh-tay-ninh.md](articles/van-hoa__tay-ninh__toa-thanh-tay-ninh.md) |
+| `/van-hoa/thai-nguyen/khu-di-tich-lich-su-quoc-gia-60-liet-si-tnxp-dai-doi-915-doi-91-bac-thai` | 11 | 1 | 9 | 1 | [articles/van-hoa__thai-nguyen__khu-di-tich-lich-su-quoc-gia-60-liet-si-tnxp-dai-doi-915-doi-91-bac-thai.md](articles/van-hoa__thai-nguyen__khu-di-tich-lich-su-quoc-gia-60-liet-si-tnxp-dai-doi-915-doi-91-bac-thai.md) |
+| `/van-hoa/thanh-hoa/den-tho-an-duong-vuong` | 11 | 1 | 10 | 0 | [articles/van-hoa__thanh-hoa__den-tho-an-duong-vuong.md](articles/van-hoa__thanh-hoa__den-tho-an-duong-vuong.md) |
 | `/van-hoa/banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang` | 10 | 1 | 9 | 0 | [articles/van-hoa__banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang.md](articles/van-hoa__banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang.md) |
 | `/van-hoa/dong-nai/chua-tinh-nghiem` | 10 | 1 | 4 | 5 | [articles/van-hoa__dong-nai__chua-tinh-nghiem.md](articles/van-hoa__dong-nai__chua-tinh-nghiem.md) |
 | `/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-mien-kinh-bac` | 10 | 1 | 9 | 0 | [articles/van-hoa__hoi-lim-am-vang-cau-hat-quan-ho-giua-mien-kinh-bac.md](articles/van-hoa__hoi-lim-am-vang-cau-hat-quan-ho-giua-mien-kinh-bac.md) |
@@ -260,6 +281,9 @@
 | `/van-hoa/son-la/hang-doi` | 9 | 1 | 7 | 1 | [articles/van-hoa__son-la__hang-doi.md](articles/van-hoa__son-la__hang-doi.md) |
 | `/van-hoa/son-la/khu-du-lich-doi-thong-ban-ang` | 9 | 1 | 8 | 0 | [articles/van-hoa__son-la__khu-du-lich-doi-thong-ban-ang.md](articles/van-hoa__son-la__khu-du-lich-doi-thong-ban-ang.md) |
 | `/van-hoa/thai-nguyen/chua-ho-lenh` | 9 | 1 | 8 | 0 | [articles/van-hoa__thai-nguyen__chua-ho-lenh.md](articles/van-hoa__thai-nguyen__chua-ho-lenh.md) |
+| `/van-hoa/thai-nguyen/lang-nghe-truyen-thong-banh-chung-bo-dau` | 9 | 1 | 8 | 0 | [articles/van-hoa__thai-nguyen__lang-nghe-truyen-thong-banh-chung-bo-dau.md](articles/van-hoa__thai-nguyen__lang-nghe-truyen-thong-banh-chung-bo-dau.md) |
+| `/van-hoa/thanh-hoa/chua-tang-phuc` | 9 | 1 | 7 | 1 | [articles/van-hoa__thanh-hoa__chua-tang-phuc.md](articles/van-hoa__thanh-hoa__chua-tang-phuc.md) |
+| `/van-hoa/thanh-hoa/chua-voi` | 9 | 1 | 5 | 3 | [articles/van-hoa__thanh-hoa__chua-voi.md](articles/van-hoa__thanh-hoa__chua-voi.md) |
 | `/van-hoa/hue/nha-luu-niem-thoi-nien-thieu-cua-chu-tich-ho-chi-minh-tai-duong-mai-thuc-loan` | 8 | 1 | 7 | 0 | [articles/van-hoa__hue__nha-luu-niem-thoi-nien-thieu-cua-chu-tich-ho-chi-minh-tai-duong-mai-thuc-loan.md](articles/van-hoa__hue__nha-luu-niem-thoi-nien-thieu-cua-chu-tich-ho-chi-minh-tai-duong-mai-thuc-loan.md) |
 | `/van-hoa/le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe` | 8 | 1 | 7 | 0 | [articles/van-hoa__le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe.md](articles/van-hoa__le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe.md) |
 | `/van-hoa/ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep` | 8 | 1 | 0 | 7 | [articles/van-hoa__ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep.md](articles/van-hoa__ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep.md) |
@@ -268,6 +292,7 @@
 | `/van-hoa/phu-tho/dinh-tho-tang` | 8 | 1 | 6 | 1 | [articles/van-hoa__phu-tho__dinh-tho-tang.md](articles/van-hoa__phu-tho__dinh-tho-tang.md) |
 | `/van-hoa/quang-ninh/thai-mieu-nha-tran` | 8 | 1 | 4 | 3 | [articles/van-hoa__quang-ninh__thai-mieu-nha-tran.md](articles/van-hoa__quang-ninh__thai-mieu-nha-tran.md) |
 | `/van-hoa/tay-ninh/chua-phap-bao` | 8 | 1 | 3 | 4 | [articles/van-hoa__tay-ninh__chua-phap-bao.md](articles/van-hoa__tay-ninh__chua-phap-bao.md) |
+| `/van-hoa/thanh-hoa/dai-tuong-niem-me-viet-nam` | 8 | 1 | 4 | 3 | [articles/van-hoa__thanh-hoa__dai-tuong-niem-me-viet-nam.md](articles/van-hoa__thanh-hoa__dai-tuong-niem-me-viet-nam.md) |
 | `/van-hoa/hoi-khan-hoa-mau-don-chua-phat-tich-nep-xuan-thanh-nha-vung-kinh-bac` | 7 | 1 | 5 | 1 | [articles/van-hoa__hoi-khan-hoa-mau-don-chua-phat-tich-nep-xuan-thanh-nha-vung-kinh-bac.md](articles/van-hoa__hoi-khan-hoa-mau-don-chua-phat-tich-nep-xuan-thanh-nha-vung-kinh-bac.md) |
 | `/van-hoa/hue/chua-huyen-khong-son-thuong` | 7 | 1 | 4 | 2 | [articles/van-hoa__hue__chua-huyen-khong-son-thuong.md](articles/van-hoa__hue__chua-huyen-khong-son-thuong.md) |
 | `/van-hoa/hue/cung-an-dinh` | 7 | 1 | 6 | 0 | [articles/van-hoa__hue__cung-an-dinh.md](articles/van-hoa__hue__cung-an-dinh.md) |
@@ -281,6 +306,7 @@
 | `/van-hoa/quang-ninh/dinh-den-cong` | 7 | 1 | 5 | 1 | [articles/van-hoa__quang-ninh__dinh-den-cong.md](articles/van-hoa__quang-ninh__dinh-den-cong.md) |
 | `/van-hoa/son-la/cho-dem-moc-chau` | 7 | 1 | 6 | 0 | [articles/van-hoa__son-la__cho-dem-moc-chau.md](articles/van-hoa__son-la__cho-dem-moc-chau.md) |
 | `/van-hoa/son-la/tuong-quan-am` | 7 | 1 | 6 | 0 | [articles/van-hoa__son-la__tuong-quan-am.md](articles/van-hoa__son-la__tuong-quan-am.md) |
+| `/van-hoa/thanh-hoa/chua-vom` | 7 | 1 | 3 | 3 | [articles/van-hoa__thanh-hoa__chua-vom.md](articles/van-hoa__thanh-hoa__chua-vom.md) |
 | `/van-hoa/ho-chi-minh/tu-vien-khanh-an` | 6 | 1 | 1 | 4 | [articles/van-hoa__ho-chi-minh__tu-vien-khanh-an.md](articles/van-hoa__ho-chi-minh__tu-vien-khanh-an.md) |
 | `/van-hoa/hue/truong-quoc-hoc-hue` | 6 | 1 | 4 | 1 | [articles/van-hoa__hue__truong-quoc-hoc-hue.md](articles/van-hoa__hue__truong-quoc-hoc-hue.md) |
 | `/van-hoa/hung-yen/den-tien-la` | 6 | 1 | 3 | 2 | [articles/van-hoa__hung-yen__den-tien-la.md](articles/van-hoa__hung-yen__den-tien-la.md) |
@@ -301,6 +327,8 @@
 | `/van-hoa/quang-ngai/thanh-that-ly-son` | 5 | 1 | 3 | 1 | [articles/van-hoa__quang-ngai__thanh-that-ly-son.md](articles/van-hoa__quang-ngai__thanh-that-ly-son.md) |
 | `/van-hoa/son-la/truc-lam-hung-quoc` | 5 | 1 | 3 | 1 | [articles/van-hoa__son-la__truc-lam-hung-quoc.md](articles/van-hoa__son-la__truc-lam-hung-quoc.md) |
 | `/van-hoa/tay-ninh/chua-hang` | 5 | 1 | 4 | 0 | [articles/van-hoa__tay-ninh__chua-hang.md](articles/van-hoa__tay-ninh__chua-hang.md) |
+| `/van-hoa/tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo` | 5 | 1 | 3 | 1 | [articles/van-hoa__tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo.md](articles/van-hoa__tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo.md) |
+| `/van-hoa/van-hoa-dan-toc-tay-mach-nguon-ben-bi-vung-dong-bac` | 5 | 1 | 4 | 0 | [articles/van-hoa__van-hoa-dan-toc-tay-mach-nguon-ben-bi-vung-dong-bac.md](articles/van-hoa__van-hoa-dan-toc-tay-mach-nguon-ben-bi-vung-dong-bac.md) |
 | `/van-hoa/lai-chau/ban-hon` | 4 | 1 | 0 | 3 | [articles/van-hoa__lai-chau__ban-hon.md](articles/van-hoa__lai-chau__ban-hon.md) |
 | `/van-hoa/lam-dong/cho-da-lat` | 4 | 1 | 2 | 1 | [articles/van-hoa__lam-dong__cho-da-lat.md](articles/van-hoa__lam-dong__cho-da-lat.md) |
 | `/van-hoa/lam-dong/ga-da-lat` | 4 | 1 | 2 | 1 | [articles/van-hoa__lam-dong__ga-da-lat.md](articles/van-hoa__lam-dong__ga-da-lat.md) |
@@ -333,6 +361,7 @@
 | `/van-hoa/lam-dong/truong-cao-dang-da-lat` | 1 | 1 | 0 | 0 | [articles/van-hoa__lam-dong__truong-cao-dang-da-lat.md](articles/van-hoa__lam-dong__truong-cao-dang-da-lat.md) |
 | `/van-hoa/nghe-an/nha-tuong-niem-le-hong-phong` | 1 | 1 | 0 | 0 | [articles/van-hoa__nghe-an__nha-tuong-niem-le-hong-phong.md](articles/van-hoa__nghe-an__nha-tuong-niem-le-hong-phong.md) |
 | `/van-hoa/ninh-binh/den-thai-vi` | 1 | 1 | 0 | 0 | [articles/van-hoa__ninh-binh__den-thai-vi.md](articles/van-hoa__ninh-binh__den-thai-vi.md) |
+| `/van-hoa/thom-lung-vit-quay-xu-lang-mon-ngon-gay-thuong-nho` | 1 | 1 | 0 | 0 | [articles/van-hoa__thom-lung-vit-quay-xu-lang-mon-ngon-gay-thuong-nho.md](articles/van-hoa__thom-lung-vit-quay-xu-lang-mon-ngon-gay-thuong-nho.md) |
 | `/van-hoa/dong-thap/phap-bao-tu-theravada` | 27 | 0 | 24 | 3 | [articles/van-hoa__dong-thap__phap-bao-tu-theravada.md](articles/van-hoa__dong-thap__phap-bao-tu-theravada.md) |
 | `/van-hoa/da-nang/chua-tam-thai` | 25 | 0 | 23 | 2 | [articles/van-hoa__da-nang__chua-tam-thai.md](articles/van-hoa__da-nang__chua-tam-thai.md) |
 | `/van-hoa/gia-lai/chua-pho-minh` | 24 | 0 | 22 | 2 | [articles/van-hoa__gia-lai__chua-pho-minh.md](articles/van-hoa__gia-lai__chua-pho-minh.md) |
@@ -350,6 +379,7 @@
 | `/van-hoa/hai-phong/chua-do` | 22 | 0 | 20 | 2 | [articles/van-hoa__hai-phong__chua-do.md](articles/van-hoa__hai-phong__chua-do.md) |
 | `/van-hoa/dien-bien/tuong-dai-keo-phao` | 21 | 0 | 19 | 2 | [articles/van-hoa__dien-bien__tuong-dai-keo-phao.md](articles/van-hoa__dien-bien__tuong-dai-keo-phao.md) |
 | `/van-hoa/dong-thap/chua-hung-thien` | 21 | 0 | 19 | 2 | [articles/van-hoa__dong-thap__chua-hung-thien.md](articles/van-hoa__dong-thap__chua-hung-thien.md) |
+| `/van-hoa/thanh-hoa/bao-tang-thanh-hoa` | 21 | 0 | 13 | 8 | [articles/van-hoa__thanh-hoa__bao-tang-thanh-hoa.md](articles/van-hoa__thanh-hoa__bao-tang-thanh-hoa.md) |
 | `/van-hoa/cao-bang/di-tich-tham-sat-tong-chup` | 20 | 0 | 18 | 2 | [articles/van-hoa__cao-bang__di-tich-tham-sat-tong-chup.md](articles/van-hoa__cao-bang__di-tich-tham-sat-tong-chup.md) |
 | `/van-hoa/da-nang/chua-linh-ung-bai-but` | 20 | 0 | 18 | 2 | [articles/van-hoa__da-nang__chua-linh-ung-bai-but.md](articles/van-hoa__da-nang__chua-linh-ung-bai-but.md) |
 | `/van-hoa/dong-nai/chua-dai-giac` | 20 | 0 | 18 | 2 | [articles/van-hoa__dong-nai__chua-dai-giac.md](articles/van-hoa__dong-nai__chua-dai-giac.md) |
@@ -360,6 +390,9 @@
 | `/van-hoa/gia-lai/tinh-xa-ngoc-hoa` | 20 | 0 | 17 | 3 | [articles/van-hoa__gia-lai__tinh-xa-ngoc-hoa.md](articles/van-hoa__gia-lai__tinh-xa-ngoc-hoa.md) |
 | `/van-hoa/ha-noi/ho-guom-den-ngoc-son` | 20 | 0 | 18 | 2 | [articles/van-hoa__ha-noi__ho-guom-den-ngoc-son.md](articles/van-hoa__ha-noi__ho-guom-den-ngoc-son.md) |
 | `/van-hoa/ha-noi/lang-kham-trai-chuyen-my` | 20 | 0 | 19 | 1 | [articles/van-hoa__ha-noi__lang-kham-trai-chuyen-my.md](articles/van-hoa__ha-noi__lang-kham-trai-chuyen-my.md) |
+| `/van-hoa/thanh-hoa/chua-dai-bi` | 20 | 0 | 12 | 8 | [articles/van-hoa__thanh-hoa__chua-dai-bi.md](articles/van-hoa__thanh-hoa__chua-dai-bi.md) |
+| `/van-hoa/thanh-hoa/chua-khai-minh` | 20 | 0 | 9 | 11 | [articles/van-hoa__thanh-hoa__chua-khai-minh.md](articles/van-hoa__thanh-hoa__chua-khai-minh.md) |
+| `/van-hoa/thanh-hoa/chua-lai-thanh` | 20 | 0 | 14 | 6 | [articles/van-hoa__thanh-hoa__chua-lai-thanh.md](articles/van-hoa__thanh-hoa__chua-lai-thanh.md) |
 | `/van-hoa/da-nang/chua-quan-the-am` | 19 | 0 | 17 | 2 | [articles/van-hoa__da-nang__chua-quan-the-am.md](articles/van-hoa__da-nang__chua-quan-the-am.md) |
 | `/van-hoa/dong-thap/chua-thanh-luong` | 19 | 0 | 16 | 3 | [articles/van-hoa__dong-thap__chua-thanh-luong.md](articles/van-hoa__dong-thap__chua-thanh-luong.md) |
 | `/van-hoa/dong-thap/to-dinh-phuoc-lam` | 19 | 0 | 17 | 2 | [articles/van-hoa__dong-thap__to-dinh-phuoc-lam.md](articles/van-hoa__dong-thap__to-dinh-phuoc-lam.md) |
@@ -387,6 +420,7 @@
 | `/van-hoa/ha-noi/chua-chu-quyen` | 17 | 0 | 16 | 1 | [articles/van-hoa__ha-noi__chua-chu-quyen.md](articles/van-hoa__ha-noi__chua-chu-quyen.md) |
 | `/van-hoa/ha-noi/lang-uoc-le` | 17 | 0 | 14 | 3 | [articles/van-hoa__ha-noi__lang-uoc-le.md](articles/van-hoa__ha-noi__lang-uoc-le.md) |
 | `/van-hoa/quang-ninh/chua-chanh` | 17 | 0 | 16 | 1 | [articles/van-hoa__quang-ninh__chua-chanh.md](articles/van-hoa__quang-ninh__chua-chanh.md) |
+| `/van-hoa/thanh-hoa/dong-son-co-tu` | 17 | 0 | 17 | 0 | [articles/van-hoa__thanh-hoa__dong-son-co-tu.md](articles/van-hoa__thanh-hoa__dong-son-co-tu.md) |
 | `/van-hoa/da-nang/chua-linh-ung-ngu-hanh-son` | 16 | 0 | 14 | 2 | [articles/van-hoa__da-nang__chua-linh-ung-ngu-hanh-son.md](articles/van-hoa__da-nang__chua-linh-ung-ngu-hanh-son.md) |
 | `/van-hoa/dong-nai/van-mieu-tran-bien` | 16 | 0 | 13 | 3 | [articles/van-hoa__dong-nai__van-mieu-tran-bien.md](articles/van-hoa__dong-nai__van-mieu-tran-bien.md) |
 | `/van-hoa/dong-thap/di-tich-lich-su-rach-gam-xoai-mut` | 16 | 0 | 13 | 3 | [articles/van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut.md](articles/van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut.md) |
@@ -435,6 +469,7 @@
 | `/van-hoa/quang-ngai/chua-buu-chau` | 11 | 0 | 11 | 0 | [articles/van-hoa__quang-ngai__chua-buu-chau.md](articles/van-hoa__quang-ngai__chua-buu-chau.md) |
 | `/van-hoa/quang-ninh/chua-dong-phuc` | 11 | 0 | 9 | 2 | [articles/van-hoa__quang-ninh__chua-dong-phuc.md](articles/van-hoa__quang-ninh__chua-dong-phuc.md) |
 | `/van-hoa/son-la/di-tich-tay-tien` | 11 | 0 | 10 | 1 | [articles/van-hoa__son-la__di-tich-tay-tien.md](articles/van-hoa__son-la__di-tich-tay-tien.md) |
+| `/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi` | 11 | 0 | 11 | 0 | [articles/van-hoa__theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi.md](articles/van-hoa__theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi.md) |
 | `/van-hoa/ha-noi/chua-mot-cot` | 10 | 0 | 9 | 1 | [articles/van-hoa__ha-noi__chua-mot-cot.md](articles/van-hoa__ha-noi__chua-mot-cot.md) |
 | `/van-hoa/ha-noi/den-voi-phuc` | 10 | 0 | 9 | 1 | [articles/van-hoa__ha-noi__den-voi-phuc.md](articles/van-hoa__ha-noi__den-voi-phuc.md) |
 | `/van-hoa/ho-chi-minh/chua-vinh-nghiem` | 10 | 0 | 7 | 3 | [articles/van-hoa__ho-chi-minh__chua-vinh-nghiem.md](articles/van-hoa__ho-chi-minh__chua-vinh-nghiem.md) |
@@ -459,6 +494,8 @@
 | `/van-hoa/tay-ninh/chua-hoa-dong` | 9 | 0 | 7 | 2 | [articles/van-hoa__tay-ninh__chua-hoa-dong.md](articles/van-hoa__tay-ninh__chua-hoa-dong.md) |
 | `/van-hoa/tay-ninh/quan-am-tu` | 9 | 0 | 8 | 1 | [articles/van-hoa__tay-ninh__quan-am-tu.md](articles/van-hoa__tay-ninh__quan-am-tu.md) |
 | `/van-hoa/thai-nguyen/chua-huong-ap-van-xuan-tu` | 9 | 0 | 8 | 1 | [articles/van-hoa__thai-nguyen__chua-huong-ap-van-xuan-tu.md](articles/van-hoa__thai-nguyen__chua-huong-ap-van-xuan-tu.md) |
+| `/van-hoa/thai-nguyen/doi-che-tan-cuong` | 9 | 0 | 9 | 0 | [articles/van-hoa__thai-nguyen__doi-che-tan-cuong.md](articles/van-hoa__thai-nguyen__doi-che-tan-cuong.md) |
+| `/van-hoa/thanh-hoa/den-tho-tong-duy-tan` | 9 | 0 | 9 | 0 | [articles/van-hoa__thanh-hoa__den-tho-tong-duy-tan.md](articles/van-hoa__thanh-hoa__den-tho-tong-duy-tan.md) |
 | `/van-hoa/hue/lang-dan-lat-bao-la` | 8 | 0 | 6 | 2 | [articles/van-hoa__hue__lang-dan-lat-bao-la.md](articles/van-hoa__hue__lang-dan-lat-bao-la.md) |
 | `/van-hoa/lai-chau/ban-lao-ty-phung` | 8 | 0 | 6 | 2 | [articles/van-hoa__lai-chau__ban-lao-ty-phung.md](articles/van-hoa__lai-chau__ban-lao-ty-phung.md) |
 | `/van-hoa/lai-chau/chua-linh-son` | 8 | 0 | 8 | 0 | [articles/van-hoa__lai-chau__chua-linh-son.md](articles/van-hoa__lai-chau__chua-linh-son.md) |
@@ -489,6 +526,8 @@
 | `/van-hoa/tay-ninh/chua-binh-an` | 7 | 0 | 7 | 0 | [articles/van-hoa__tay-ninh__chua-binh-an.md](articles/van-hoa__tay-ninh__chua-binh-an.md) |
 | `/van-hoa/tay-ninh/chua-thien-chau` | 7 | 0 | 4 | 3 | [articles/van-hoa__tay-ninh__chua-thien-chau.md](articles/van-hoa__tay-ninh__chua-thien-chau.md) |
 | `/van-hoa/tay-ninh/nui-ba-den` | 7 | 0 | 7 | 0 | [articles/van-hoa__tay-ninh__nui-ba-den.md](articles/van-hoa__tay-ninh__nui-ba-den.md) |
+| `/van-hoa/thai-nguyen/di-tich-lich-su-dinh-lang-quang` | 7 | 0 | 7 | 0 | [articles/van-hoa__thai-nguyen__di-tich-lich-su-dinh-lang-quang.md](articles/van-hoa__thai-nguyen__di-tich-lich-su-dinh-lang-quang.md) |
+| `/van-hoa/thanh-hoa/den-co-tien` | 7 | 0 | 4 | 3 | [articles/van-hoa__thanh-hoa__den-co-tien.md](articles/van-hoa__thanh-hoa__den-co-tien.md) |
 | `/van-hoa/ho-chi-minh/phap-vien-minh-dang-quang` | 6 | 0 | 1 | 5 | [articles/van-hoa__ho-chi-minh__phap-vien-minh-dang-quang.md](articles/van-hoa__ho-chi-minh__phap-vien-minh-dang-quang.md) |
 | `/van-hoa/hue/lang-khai-dinh` | 6 | 0 | 2 | 4 | [articles/van-hoa__hue__lang-khai-dinh.md](articles/van-hoa__hue__lang-khai-dinh.md) |
 | `/van-hoa/lam-dong/chua-linh-phuoc` | 6 | 0 | 5 | 1 | [articles/van-hoa__lam-dong__chua-linh-phuoc.md](articles/van-hoa__lam-dong__chua-linh-phuoc.md) |
@@ -500,6 +539,7 @@
 | `/van-hoa/quang-ngai/tinh-xa-ngoc-nghia` | 6 | 0 | 6 | 0 | [articles/van-hoa__quang-ngai__tinh-xa-ngoc-nghia.md](articles/van-hoa__quang-ngai__tinh-xa-ngoc-nghia.md) |
 | `/van-hoa/quang-ninh/chua-trung-tiet` | 6 | 0 | 6 | 0 | [articles/van-hoa__quang-ninh__chua-trung-tiet.md](articles/van-hoa__quang-ninh__chua-trung-tiet.md) |
 | `/van-hoa/son-la/quang-truong-tay-bac` | 6 | 0 | 6 | 0 | [articles/van-hoa__son-la__quang-truong-tay-bac.md](articles/van-hoa__son-la__quang-truong-tay-bac.md) |
+| `/van-hoa/vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem` | 6 | 0 | 2 | 4 | [articles/van-hoa__vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem.md](articles/van-hoa__vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem.md) |
 | `/van-hoa/dien-bien/khu-tuong-niem-chu-tich-ho-chi-minh-doi-e1-e2` | 5 | 0 | 3 | 2 | [articles/van-hoa__dien-bien__khu-tuong-niem-chu-tich-ho-chi-minh-doi-e1-e2.md](articles/van-hoa__dien-bien__khu-tuong-niem-chu-tich-ho-chi-minh-doi-e1-e2.md) |
 | `/van-hoa/ho-chi-minh/nha-tho-vinh-hoi` | 5 | 0 | 1 | 4 | [articles/van-hoa__ho-chi-minh__nha-tho-vinh-hoi.md](articles/van-hoa__ho-chi-minh__nha-tho-vinh-hoi.md) |
 | `/van-hoa/hung-yen/lang-nghe-cham-bac-dong-xam-va-den-dong-xam` | 5 | 0 | 4 | 1 | [articles/van-hoa__hung-yen__lang-nghe-cham-bac-dong-xam-va-den-dong-xam.md](articles/van-hoa__hung-yen__lang-nghe-cham-bac-dong-xam-va-den-dong-xam.md) |
@@ -527,6 +567,10 @@
 | `/van-hoa/quang-ninh/chua-quan-ngoc-thanh` | 4 | 0 | 4 | 0 | [articles/van-hoa__quang-ninh__chua-quan-ngoc-thanh.md](articles/van-hoa__quang-ninh__chua-quan-ngoc-thanh.md) |
 | `/van-hoa/son-la/chua-phuong-hoang` | 4 | 0 | 4 | 0 | [articles/van-hoa__son-la__chua-phuong-hoang.md](articles/van-hoa__son-la__chua-phuong-hoang.md) |
 | `/van-hoa/son-la/nha-tu-son-la` | 4 | 0 | 4 | 0 | [articles/van-hoa__son-la__nha-tu-son-la.md](articles/van-hoa__son-la__nha-tu-son-la.md) |
+| `/van-hoa/thai-nguyen/khu-di-tich-lich-su-pham-van-dong` | 4 | 0 | 4 | 0 | [articles/van-hoa__thai-nguyen__khu-di-tich-lich-su-pham-van-dong.md](articles/van-hoa__thai-nguyen__khu-di-tich-lich-su-pham-van-dong.md) |
+| `/van-hoa/thanh-hoa/chua-sung-nghiem` | 4 | 0 | 4 | 0 | [articles/van-hoa__thanh-hoa__chua-sung-nghiem.md](articles/van-hoa__thanh-hoa__chua-sung-nghiem.md) |
+| `/van-hoa/thanh-hoa/chua-thien-phuc` | 4 | 0 | 4 | 0 | [articles/van-hoa__thanh-hoa__chua-thien-phuc.md](articles/van-hoa__thanh-hoa__chua-thien-phuc.md) |
+| `/van-hoa/viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030` | 4 | 0 | 0 | 4 | [articles/van-hoa__viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030.md](articles/van-hoa__viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030.md) |
 | `/van-hoa/72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi` | 3 | 0 | 0 | 3 | [articles/van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi.md](articles/van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi.md) |
 | `/van-hoa/ho-chi-minh/chua-buu-long` | 3 | 0 | 2 | 1 | [articles/van-hoa__ho-chi-minh__chua-buu-long.md](articles/van-hoa__ho-chi-minh__chua-buu-long.md) |
 | `/van-hoa/ho-chi-minh/to-dinh-buu-thanh` | 3 | 0 | 3 | 0 | [articles/van-hoa__ho-chi-minh__to-dinh-buu-thanh.md](articles/van-hoa__ho-chi-minh__to-dinh-buu-thanh.md) |
@@ -538,6 +582,7 @@
 | `/van-hoa/lao-cai/den-mau-son` | 3 | 0 | 1 | 2 | [articles/van-hoa__lao-cai__den-mau-son.md](articles/van-hoa__lao-cai__den-mau-son.md) |
 | `/van-hoa/le-hoi-den-suoi-mo-khuc-tri-an-vi-thanh-mau-mo-mach-nguon-song` | 3 | 0 | 3 | 0 | [articles/van-hoa__le-hoi-den-suoi-mo-khuc-tri-an-vi-thanh-mau-mo-mach-nguon-song.md](articles/van-hoa__le-hoi-den-suoi-mo-khuc-tri-an-vi-thanh-mau-mo-mach-nguon-song.md) |
 | `/van-hoa/phu-tho/khu-di-tich-quoc-gia-dac-biet-tay-thien` | 3 | 0 | 3 | 0 | [articles/van-hoa__phu-tho__khu-di-tich-quoc-gia-dac-biet-tay-thien.md](articles/van-hoa__phu-tho__khu-di-tich-quoc-gia-dac-biet-tay-thien.md) |
+| `/van-hoa/tranh-dong-ho-sac-mau-dan-gian-tu-lang-que-kinh-bac` | 3 | 0 | 3 | 0 | [articles/van-hoa__tranh-dong-ho-sac-mau-dan-gian-tu-lang-que-kinh-bac.md](articles/van-hoa__tranh-dong-ho-sac-mau-dan-gian-tu-lang-que-kinh-bac.md) |
 | `/van-hoa/hue/lang-gia-long` | 2 | 0 | 1 | 1 | [articles/van-hoa__hue__lang-gia-long.md](articles/van-hoa__hue__lang-gia-long.md) |
 | `/van-hoa/hung-yen/van-mieu-xich-dang` | 2 | 0 | 2 | 0 | [articles/van-hoa__hung-yen__van-mieu-xich-dang.md](articles/van-hoa__hung-yen__van-mieu-xich-dang.md) |
 | `/van-hoa/lai-chau/ban-lao-chai-1` | 2 | 0 | 0 | 2 | [articles/van-hoa__lai-chau__ban-lao-chai-1.md](articles/van-hoa__lai-chau__ban-lao-chai-1.md) |
@@ -546,6 +591,7 @@
 | `/van-hoa/nghe-an/den-yen-due` | 2 | 0 | 1 | 1 | [articles/van-hoa__nghe-an__den-yen-due.md](articles/van-hoa__nghe-an__den-yen-due.md) |
 | `/van-hoa/ninh-binh/chua-bich-dong` | 2 | 0 | 1 | 1 | [articles/van-hoa__ninh-binh__chua-bich-dong.md](articles/van-hoa__ninh-binh__chua-bich-dong.md) |
 | `/van-hoa/son-la/bao-tang-son-la` | 2 | 0 | 1 | 1 | [articles/van-hoa__son-la__bao-tang-son-la.md](articles/van-hoa__son-la__bao-tang-son-la.md) |
+| `/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs` | 2 | 0 | 1 | 1 | [articles/van-hoa__trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs.md](articles/van-hoa__trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs.md) |
 | `/van-hoa/hue/bao-tang-co-vat-cung-dinh` | 1 | 0 | 1 | 0 | [articles/van-hoa__hue__bao-tang-co-vat-cung-dinh.md](articles/van-hoa__hue__bao-tang-co-vat-cung-dinh.md) |
 | `/van-hoa/hung-yen/chua-nom` | 1 | 0 | 1 | 0 | [articles/van-hoa__hung-yen__chua-nom.md](articles/van-hoa__hung-yen__chua-nom.md) |
 | `/van-hoa/hung-yen/ho-ban-nguyet` | 1 | 0 | 1 | 0 | [articles/van-hoa__hung-yen__ho-ban-nguyet.md](articles/van-hoa__hung-yen__ho-ban-nguyet.md) |
@@ -558,4 +604,4 @@
 | `/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo` | 1 | 0 | 0 | 1 | [articles/van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo.md](articles/van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo.md) |
 | `/van-hoa/ninh-binh/chua-tam-chuc` | 1 | 0 | 0 | 1 | [articles/van-hoa__ninh-binh__chua-tam-chuc.md](articles/van-hoa__ninh-binh__chua-tam-chuc.md) |
 | `/van-hoa/ninh-binh/lang-lua-nha-xa` | 1 | 0 | 1 | 0 | [articles/van-hoa__ninh-binh__lang-lua-nha-xa.md](articles/van-hoa__ninh-binh__lang-lua-nha-xa.md) |
-| **Tổng cộng** | **6566** | **814** | **4922** | **830** | |
+| **Tổng cộng** | **7034** | **881** | **5219** | **934** | |

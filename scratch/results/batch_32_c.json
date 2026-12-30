@@ -1,0 +1,1056 @@
+{
+  "batch": 32,
+  "part": "c",
+  "articles": {
+    "van-hoa__thanh-hoa__bao-tang-thanh-hoa": [
+      {
+        "locale": "en",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Anh.",
+        "suggestion": "Vietnamese Mother Memorial"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "タインハー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Đại Bi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "大悲寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Nhật.",
+        "suggestion": "ベトナムの母記念碑"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "타인하 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Đại Bi 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "대비사"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Hàn.",
+        "suggestion": "베트남 어머니 기념비"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "清河寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Đại Bi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "大悲寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Trung.",
+        "suggestion": "越南母亲纪念碑"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Chùa Đại Bi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Đại Bi"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Monument à la Mère Vietnamienne"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[13] / blocks[22]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Monastère Zen Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "de",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Chùa Đại Bi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Đại Bi"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Đức.",
+        "suggestion": "Denkmal für die vietnamesische Mutter"
+      },
+      {
+        "locale": "de",
+        "field": "headings[13] / blocks[22]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "es",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Thanh Hà"
+      },
+      {
+        "locale": "es",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Chùa Đại Bi",
+        "target_text": "Chùa Đại Bi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Đại Bi"
+      },
+      {
+        "locale": "es",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "target_text": "Đài tưởng niệm Mẹ Việt Nam",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Monumento a la Madre Vietnamita"
+      }
+    ],
+    "van-hoa__thanh-hoa__chua-dai-bi": [
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "タインハー寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Thanh Hóa博物館",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '博物館' trong tiếng Nhật.",
+        "suggestion": "タインホア博物館"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Voi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn chữ Latin 'Voi' chưa phiên âm với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "ヴォイ寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "타인하 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Thanh Hóa 박물관",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '박물관'.",
+        "suggestion": "타인호아 박물관"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Voi 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn chữ Latin 'Voi' chưa phiên âm với tiếng Hàn '사찰'.",
+        "suggestion": "쭈아보이"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "清河寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Thanh Hóa博物馆",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '博物馆' trong tiếng Trung.",
+        "suggestion": "清化博物馆"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Voi寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn chữ Latin 'Voi' chưa dịch nghĩa/phiên âm với chữ Hán '寺'.",
+        "suggestion": "象寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Bảo tàng Thanh Hóa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Musée de Thanh Hóa"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode de l'Éléphant"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[13] / blocks[22]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Monastère Zen Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "de",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Bảo tàng Thanh Hóa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Đức.",
+        "suggestion": "Thanh-Hóa-Museum"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Elefantenpagode"
+      },
+      {
+        "locale": "de",
+        "field": "headings[13] / blocks[22]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "es",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Thanh Hà"
+      },
+      {
+        "locale": "es",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Bảo tàng Thanh Hóa",
+        "target_text": "Bảo tàng Thanh Hóa",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Museo de Thanh Hóa"
+      },
+      {
+        "locale": "es",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Voi",
+        "target_text": "Chùa Voi",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda del Elefante"
+      }
+    ],
+    "van-hoa__thanh-hoa__chua-khai-minh": [
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Khải Nam寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "カイナム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '祠' trong tiếng Nhật.",
+        "suggestion": "コーティエン廟"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Thiên Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "ティエンフック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Khải Nam 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "카이남 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사당'.",
+        "suggestion": "꼬띠엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Thiên Phúc 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "티엔 푹 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Khải Nam寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "凯南寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '庙' trong tiếng Trung.",
+        "suggestion": "姑仙庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Thiên Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "天福寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Chùa Khải Nam",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Khải Nam"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Temple de Cô Tiên"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Chùa Thiên Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Thiên Phúc"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[15] / blocks[24]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Monastère Zen Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "de",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Chùa Khải Nam",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Khải Nam"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Tempel der Fee Cô Tiên"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Chùa Thiên Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Thiên Phúc"
+      },
+      {
+        "locale": "de",
+        "field": "headings[15] / blocks[24]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "es",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Nam",
+        "target_text": "Chùa Khải Nam",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Khải Nam"
+      },
+      {
+        "locale": "es",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Templo Cô Tiên"
+      },
+      {
+        "locale": "es",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thiên Phúc",
+        "target_text": "Chùa Thiên Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Thiên Phúc"
+      }
+    ],
+    "van-hoa__thanh-hoa__chua-khai-nam": [
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Khải Minh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "カイミン寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '祠' trong tiếng Nhật.",
+        "suggestion": "コーティエン廟"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "タインハー寺"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Khải Minh 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "카이민 사원"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사당'.",
+        "suggestion": "꼬띠엔 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "타인하 사원"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[5]",
+        "vi_text": "chùa Khải Nam (Khải Nam Tự)",
+        "target_text": "凯南寺（凯南 tự）",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese_word",
+        "reason": "Sót từ tiếng Việt 'tự' chưa dịch trong ngoặc đơn tiếng Trung.",
+        "suggestion": "凯南寺（Khải Nam Tự） hoặc 凯南寺"
+      },
+      {
+        "locale": "zh",
+        "field": "blocks[14]",
+        "vi_text": "của vùng đất xứ Thanh.",
+        "target_text": "为守护乂安之地传统信仰和文化价值贡献力量。",
+        "severity": "HIGH",
+        "error_type": "wrong_place_name",
+        "reason": "Dịch sai địa danh 'xứ Thanh' (Thanh Hóa) thành '乂安之地' (Nghệ An).",
+        "suggestion": "为守护清化之地传统信仰和文化价值贡献力量。"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Khải Minh寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "启明寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Cô Tiên庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '庙' trong tiếng Trung.",
+        "suggestion": "姑仙庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Thanh Hà寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "清河寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Chùa Khải Minh",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Khải Minh"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Temple de Cô Tiên"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[15] / blocks[24]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Monastère Zen Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "de",
+        "field": "blocks[13]",
+        "vi_text": "Khép lại nhịp sống bên ngoài, bước vào không gian chùa là hương trầm cùng những âm thanh quen thuộc...",
+        "target_text": "Hinter dem geschäftigen Leben draußen lässt man beim Betreten der Pagode den Duft von Weihrauch ... hinter sich",
+        "severity": "MEDIUM",
+        "error_type": "mistranslation",
+        "reason": "Dịch sai nghĩa thành 'bỏ lại mùi hương trầm phía sau' khi bước vào chùa.",
+        "suggestion": "Beim Betreten der Pagode empfangen einen der Duft von Weihrauch und die vertrauten Klänge..."
+      },
+      {
+        "locale": "de",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Chùa Khải Minh",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Khải Minh"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Tempel der Fee Cô Tiên"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Thanh Hà"
+      },
+      {
+        "locale": "de",
+        "field": "headings[15] / blocks[24]",
+        "vi_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "target_text": "Thiền viện Trúc Lâm Hàm Rồng",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Thiền viện' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Zen-Kloster Trúc Lâm Hàm Rồng"
+      },
+      {
+        "locale": "es",
+        "field": "headings[8] / blocks[17]",
+        "vi_text": "Chùa Khải Minh",
+        "target_text": "Chùa Khải Minh",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Khải Minh"
+      },
+      {
+        "locale": "es",
+        "field": "headings[9] / blocks[18]",
+        "vi_text": "Đền Cô Tiên",
+        "target_text": "Đền Cô Tiên",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Đền' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Templo Cô Tiên"
+      },
+      {
+        "locale": "es",
+        "field": "headings[10] / blocks[19]",
+        "vi_text": "Chùa Thanh Hà",
+        "target_text": "Chùa Thanh Hà",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Thanh Hà"
+      }
+    ],
+    "van-hoa__thanh-hoa__chua-lai-thanh": [
+      {
+        "locale": "en",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "thờ An Dương Vương Temple",
+        "severity": "MEDIUM",
+        "error_type": "leftover_vietnamese_word",
+        "reason": "Sót động từ tiếng Việt 'thờ' trong tên tiếng Anh.",
+        "suggestion": "An Dương Vương Temple"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "thờ An Dương Vương祠",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Sót chữ 'thờ' và tên tiếng Việt có dấu trộn với chữ Hán '祠'.",
+        "suggestion": "アンズオンヴオン祠"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Sùng Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "スンギエム寺"
+      },
+      {
+        "locale": "ja",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Tăng Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Nhật.",
+        "suggestion": "タンフック寺"
+      },
+      {
+        "locale": "ko",
+        "field": "blocks[5]",
+        "vi_text": "thuộc phường Hạc Thành, tỉnh Thanh Hóa",
+        "target_text": "타인호아성 하억타인坊 라이타인 지역에 자리한",
+        "severity": "MEDIUM",
+        "error_type": "mixed_hanja_in_korean",
+        "reason": "Lẫn chữ Hán '坊' (phường) trực tiếp trong câu tiếng Hàn.",
+        "suggestion": "타인호아성 학타인 프엉(방) 라이타인 지역에 자리한"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "thờ An Dương Vương 사당",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Sót chữ 'thờ' và tên tiếng Việt có dấu trộn với tiếng Hàn '사당'.",
+        "suggestion": "안즈엉브엉 사당"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Sùng Nghiêm 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "숭응이엠 사찰"
+      },
+      {
+        "locale": "ko",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Tăng Phúc 사찰",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với tiếng Hàn '사찰'.",
+        "suggestion": "땅푹 사찰"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "thờ An Dương Vương庙",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Sót chữ 'thờ' và tên tiếng Việt có dấu trộn với chữ Hán '庙'.",
+        "suggestion": "安阳王庙"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Sùng Nghiêm寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "崇严寺"
+      },
+      {
+        "locale": "zh",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Tăng Phúc寺",
+        "severity": "MEDIUM",
+        "error_type": "mixed_script_nearby_place",
+        "reason": "Trộn tên tiếng Việt có dấu với chữ Hán '寺' trong tiếng Trung.",
+        "suggestion": "增福寺"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "Đền thờ An Dương Vương",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Temple d'An Dương Vương"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Chùa Sùng Nghiêm",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Sùng Nghiêm"
+      },
+      {
+        "locale": "fr",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Chùa Tăng Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Pháp.",
+        "suggestion": "Pagode Tăng Phúc"
+      },
+      {
+        "locale": "de",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "Đền thờ An Dương Vương",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Đức.",
+        "suggestion": "An-Dương-Vương-Tempel"
+      },
+      {
+        "locale": "de",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Chùa Sùng Nghiêm",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Sùng Nghiêm"
+      },
+      {
+        "locale": "de",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Chùa Tăng Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Đức.",
+        "suggestion": "Pagode Tăng Phúc"
+      },
+      {
+        "locale": "es",
+        "field": "headings[8] / blocks[15]",
+        "vi_text": "Đền thờ An Dương Vương",
+        "target_text": "Đền thờ An Dương Vương",
+        "severity": "MEDIUM",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Tên địa điểm gần đây chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Templo de An Dương Vương"
+      },
+      {
+        "locale": "es",
+        "field": "headings[9] / blocks[16]",
+        "vi_text": "Chùa Sùng Nghiêm",
+        "target_text": "Chùa Sùng Nghiêm",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Sùng Nghiêm"
+      },
+      {
+        "locale": "es",
+        "field": "headings[10] / blocks[17]",
+        "vi_text": "Chùa Tăng Phúc",
+        "target_text": "Chùa Tăng Phúc",
+        "severity": "LOW",
+        "error_type": "untranslated_nearby_place",
+        "reason": "Danh từ chung 'Chùa' chưa được dịch sang tiếng Tây Ban Nha.",
+        "suggestion": "Pagoda Tăng Phúc"
+      }
+    ]
+  }
+}
