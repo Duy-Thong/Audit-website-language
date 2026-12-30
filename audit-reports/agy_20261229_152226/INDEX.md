@@ -26,6 +26,8 @@
 - **i18n:** [i18n_issues.json](i18n_issues.json) (158 dòng lỗi)
 - **Functional:** [functional_issues.json](functional_issues.json) (210 dòng lỗi)
 - **Articles (3a + 3b + thẻ đề xuất đã gộp trùng):** [articles_issues.json](articles_issues.json)
+- **Hard-check bài viết (3a):** [articles_hard_check.json](articles_hard_check.json) (1 redirect, 72 chưa dịch thân bài, 78 sót metadata, 51 sót 1–4 đoạn)
+- **Hardcode tiếng Việt trong JS chunks:** [hardcoded_js_issues.json](hardcoded_js_issues.json) (20 chunks, 755 chuỗi)
 
 ## Giai đoạn 2: 9 Trang Chức Năng (`functional` × 7 ngôn ngữ)
 

@@ -1,0 +1,1035 @@
+{
+  "summary": {
+    "total_articles_audited": 668,
+    "redirect_missing": 1,
+    "untranslated_body": 72,
+    "missing_metadata_only": 78,
+    "partial_untranslated": 51
+  },
+  "redirect_missing": [
+    {
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "vi_title": "Dân ca Quan họ Bắc Ninh - Tiếng hát giao duyên làm nên hồn cốt Kinh Bắc - Bắc Ninh | Deep Culture",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es"
+      ]
+    }
+  ],
+  "untranslated_body": [
+    {
+      "route": "/ke-chuyen/bai-viet/di-le-dau-nam-net-dep-tam-linh-trong-doi-song-nguoi-viet",
+      "vi_title": "Đi lễ đầu năm: Nét đẹp tâm linh trong đời sống người Việt | Deep Culture",
+      "details": "`en` (15/15 đoạn), `ja` (15/15 đoạn), `ko` (15/15 đoạn), `zh` (15/15 đoạn), `fr` (15/15 đoạn), `de` (15/15 đoạn), `es` (15/15 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi",
+      "vi_title": "Mùa nào thức nấy: Nếp ăn thuận theo nhịp đất trời | Deep Culture",
+      "details": "`en` (23/23 đoạn), `ja` (23/23 đoạn), `ko` (23/23 đoạn), `zh` (23/23 đoạn), `fr` (23/23 đoạn), `de` (23/23 đoạn), `es` (23/23 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/phong-tuc-cuoi-hoi-cua-nguoi-viet",
+      "vi_title": "Phong tục cưới hỏi của người Việt | Deep Culture",
+      "details": "`en` (29/29 đoạn), `ja` (29/29 đoạn), `ko` (29/29 đoạn), `zh` (29/29 đoạn), `fr` (29/29 đoạn), `de` (29/29 đoạn), `es` (29/29 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam",
+      "vi_title": "Phong tục đốt vàng mã trong đời sống văn hóa Việt Nam | Deep Culture",
+      "details": "`en` (21/21 đoạn), `ja` (21/21 đoạn), `ko` (21/21 đoạn), `zh` (21/21 đoạn), `fr` (21/21 đoạn), `de` (21/21 đoạn), `es` (21/21 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/quan-niem-ve-an-cu-lac-nghiep",
+      "vi_title": "Quan niệm về “An cư lạc nghiệp” | Deep Culture",
+      "details": "`en` (22/22 đoạn), `ja` (22/22 đoạn), `ko` (22/22 đoạn), `zh` (22/22 đoạn), `fr` (22/22 đoạn), `de` (22/22 đoạn), `es` (22/22 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/tu-mai-dinh-den-tinh-lang-o-mien-que-bac-bo",
+      "vi_title": "Từ mái đình đến tình làng ở miền quê Bắc Bộ | Deep Culture",
+      "details": "`en` (18/18 đoạn), `ja` (18/18 đoạn), `ko` (18/18 đoạn), `zh` (18/18 đoạn), `fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/ke-chuyen/bai-viet/van-hoa-viet-nam-di-len-tu-nen-nong-nghiep-lua-nuoc-ngan-doi",
+      "vi_title": "Văn hóa Việt Nam - Đi lên từ nền nông nghiệp lúa nước ngàn đời | Deep Culture",
+      "details": "`en` (33/33 đoạn), `ja` (33/33 đoạn), `ko` (33/33 đoạn), `zh` (33/33 đoạn), `fr` (33/33 đoạn), `de` (33/33 đoạn), `es` (33/33 đoạn)"
+    },
+    {
+      "route": "/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam",
+      "vi_title": "5 điểm đến mùa thu để khám phá bản sắc văn hóa Việt Nam - Toàn quốc | Deep Cultu",
+      "details": "`fr` (13/13 đoạn), `de` (13/13 đoạn), `es` (13/13 đoạn)"
+    },
+    {
+      "route": "/van-hoa/72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi",
+      "vi_title": "72 năm ngày Bác Hồ về Phủ Chủ tịch: Gìn giữ di sản của Người - Toàn quốc | Deep",
+      "details": "`fr` (25/25 đoạn), `de` (25/25 đoạn), `es` (25/25 đoạn)"
+    },
+    {
+      "route": "/van-hoa/bac-dien-va-nhung-trang-sach-cu-tren-pho-hoang-hoa-tham",
+      "vi_title": "Bác Điền và những trang sách cũ trên phố Hoàng Hoa Thám - Toàn quốc | Deep Cultu",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang",
+      "vi_title": "Bánh đa cua Hải Phòng – sắc đỏ đậm đà của đất Cảng - Hải Phòng | Deep Culture",
+      "details": "`fr` (14/14 đoạn), `de` (14/14 đoạn), `es` (14/14 đoạn)"
+    },
+    {
+      "route": "/van-hoa/banh-dau-xanh-hai-duong-vi-ngot-xu-dong-ben-chen-tra",
+      "vi_title": "Bánh đậu xanh Hải Dương – vị ngọt xứ Đông bên chén trà - Hải Phòng | Deep Cultur",
+      "details": "`fr` (13/13 đoạn), `de` (13/13 đoạn), `es` (13/13 đoạn)"
+    },
+    {
+      "route": "/van-hoa/bun-bo-hue-tinh-hoa-am-thuc-dat-co-do",
+      "vi_title": "Bún bò Huế - Tinh hoa ẩm thực đất cố đô - Huế | Deep Culture",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den",
+      "vi_title": "Bún Đỏ Buôn Ma Thuột - Sắc Ấm Của Phố Núi Lúc Lên Đèn - Đắk Lắk | Deep Culture",
+      "details": "`fr` (27/27 đoạn), `de` (27/27 đoạn), `es` (27/27 đoạn)"
+    },
+    {
+      "route": "/van-hoa/cao-bang/banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc",
+      "vi_title": "BÁNH CUỐN CANH CAO BẰNG - HƯƠNG VỊ ẤM NỒNG CỦA MIỀN NON NƯỚC - Cao Bằng | Deep C",
+      "details": "`fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh",
+      "vi_title": "Chả mực Hạ Long – tiếng chày giã nên hương vị vùng biển Quảng Ninh - Quảng Ninh",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do",
+      "vi_title": "Cốm Mễ Trì - Sắc xanh thanh tao giữa lòng thủ đô - Hà Nội | Deep Culture",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/com-tu-le-yen-bai-huong-nep-non-duoi-chan-deo-khau-pha",
+      "vi_title": "Cốm Tú Lệ Yên Bái - Hương Nếp Non Dưới Chân Đèo Khau Phạ - Lào Cai | Deep Cultur",
+      "details": "`fr` (23/23 đoạn), `de` (23/23 đoạn), `es` (23/23 đoạn)"
+    },
+    {
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "vi_title": "Người Cơ Tu - Dấu ấn văn hóa giữa đại ngàn Trường Sơn - Đà Nẵng | Deep Culture",
+      "details": "`fr` (30/30 đoạn), `de` (30/30 đoạn), `es` (30/30 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian",
+      "vi_title": "Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - Hà Tĩnh, Nghệ An |",
+      "details": "`fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son",
+      "vi_title": "Dân tộc Chứt - gìn giữ bản sắc văn hóa giữa đại ngàn Trường Sơn - Hà Tĩnh, Quảng",
+      "details": "`fr` (40/41 đoạn), `de` (40/41 đoạn), `es` (40/41 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai",
+      "vi_title": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep",
+      "details": "`ja` (33/33 đoạn), `ko` (33/33 đoạn), `zh` (33/33 đoạn)"
+    },
+    {
+      "route": "/van-hoa/duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam",
+      "vi_title": "Đúc đồng Vạn Điểm - tinh hoa nghề cổ 900 năm đất Thành Nam - Ninh Bình | Deep Cu",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh",
+      "vi_title": "Gặp gỡ ba miền hương vị trong hành trình khám phá văn hoá ẩm thực Ninh Bình - Ni",
+      "details": "`fr` (14/14 đoạn), `de` (14/14 đoạn), `es` (14/14 đoạn)"
+    },
+    {
+      "route": "/van-hoa/gio-to-hung-vuong-huong-ve-coi-nguon-dan-toc-viet-nam",
+      "vi_title": "Giỗ Tổ Hùng Vương - Hướng về cội nguồn dân tộc Việt Nam - Phú Thọ | Deep Culture",
+      "details": "`fr` (21/21 đoạn), `de` (21/21 đoạn), `es` (21/21 đoạn)"
+    },
+    {
+      "route": "/van-hoa/giu-lua-lang-nghe-duc-dong-long-thuong",
+      "vi_title": "Giữ lửa làng nghề đúc đồng Lộng Thượng - Hưng Yên | Deep Culture",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/go-my-nghe-dong-ky-tinh-hoa-cham-khac-tu-vung-que-kinh-bac",
+      "vi_title": "Gỗ mỹ nghệ Đồng Kỵ - tinh hoa chạm khắc từ vùng quê Kinh Bắc - Bắc Ninh | Deep C",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026",
+      "vi_title": "Hà Nội, TP.HCM vào top 50 thành phố tốt nhất năm 2026 - Toàn quốc | Deep Culture",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hat-gheo-phu-tho-loi-giao-duyen-tu-tuc-nuoc-nghia",
+      "vi_title": "Hát ghẹo Phú Thọ: Lối giao duyên từ tục nước nghĩa - Phú Thọ | Deep Culture",
+      "details": "`ko` (20/20 đoạn), `fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hoi-giong-phu-dong-kich-truong-dan-gian-ben-bo-song-duong",
+      "vi_title": "Hội Gióng Phù Đổng - Kịch trường dân gian bên bờ sông Đuống - Hà Nội | Deep Cult",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hoi-khan-hoa-mau-don-chua-phat-tich-nep-xuan-thanh-nha-vung-kinh-bac",
+      "vi_title": "Hội Khán hoa mẫu đơn chùa Phật Tích-nếp xuân thanh nhã vùng Kinh Bắc - Bắc Ninh",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-mien-kinh-bac",
+      "vi_title": "Lễ hội Đền Hai Bà Trưng - Giữ hào khí nữ anh hùng đất Việt - Hà Nội | Deep Cultu",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-vung-kinh-bac",
+      "vi_title": "Hội Lim - Âm vang câu hát Quan họ giữa vùng Kinh Bắc - Bắc Ninh | Deep Culture",
+      "details": "`fr` (22/22 đoạn), `de` (22/22 đoạn), `es` (22/22 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lang-lua-van-phuc-net-dep-nghe-det-truyen-thong-giua-long-ha-noi",
+      "vi_title": "Làng lụa Vạn Phúc - nét đẹp nghề dệt truyền thống giữa lòng Hà Nội - Hà Nội | De",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lang-nghe-bat-trang",
+      "vi_title": "Nghề gốm Bát Tràng - Hà Nội | Deep Culture",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lang-nghe-cham-khac-bac-dong-xam",
+      "vi_title": "Nghề chạm khắc bạc Đồng Xâm - Hưng Yên | Deep Culture",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lang-nghe-det-chieu-coi-nga-son-net-son-van-hoa-xu-thanh",
+      "vi_title": "Nghề dệt chiếu cói Nga Sơn: nét son văn hóa xứ Thanh - Thanh Hóa | Deep Culture",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "vi_title": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng - Lạng Sơn | De",
+      "details": "`fr` (23/23 đoạn), `de` (23/23 đoạn), `es` (23/23 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe",
+      "vi_title": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-choi-trau-do-son-bieu-tuong-tinh-than-thuong-vo-cua-nguoi-dan-hai-phong",
+      "vi_title": "Lễ hội chọi trâu Đồ Sơn - biểu tượng tinh thần thượng võ của người dân Hải Phòng",
+      "details": "`fr` (14/14 đoạn), `de` (14/14 đoạn), `es` (14/14 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-chu-dong-tu-tien-dung-dau-an-van-hoa-doi-bo-song-hong",
+      "vi_title": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng - Hưng Yên | Dee",
+      "details": "`fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-chua-keo-net-van-hoa-nghin-nam-tren-dat-vu-tien",
+      "vi_title": "Lễ hội Chùa Keo-nét văn hóa nghìn năm trên đất Vũ Tiên - Hưng Yên | Deep Culture",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-co-loa-dau-an-lich-su-va-tin-nguong-tren-dat-kinh-do-au-lac",
+      "vi_title": "Lễ hội Cổ Loa-dấu ấn lịch sử và tín ngưỡng trên đất Kinh đô Âu Lạc - Hà Nội | De",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai",
+      "vi_title": "Lễ hội Đả cầu, cướp phết Bàn Giản - Nét đẹp thượng võ xứ Đoài - Phú Thọ | Deep C",
+      "details": "`fr` (15/15 đoạn), `de` (15/15 đoạn), `es` (15/15 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-den-suoi-mo-khuc-tri-an-vi-thanh-mau-mo-mach-nguon-song",
+      "vi_title": "Lễ hội đền Suối Mỡ-khúc tri ân vị thánh mẫu mở mạch nguồn sống - Bắc Ninh | Deep",
+      "details": "`fr` (15/15 đoạn), `de` (15/15 đoạn), `es` (15/15 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-den-tho-le-hoan-dau-an-tien-le-tren-dat-xuan-lap",
+      "vi_title": "Lễ hội đền thờ Lê Hoàn - dấu ấn tiền lê trên đất Xuân Lập - Thanh Hóa | Deep Cul",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-den-tien-la-hon-thieng-nu-tuong-vung-dong-bac-bo",
+      "vi_title": "Lễ hội đền Tiên La-hồn thiêng nữ tướng vùng Đông Bắc Bộ - Hưng Yên | Deep Cultur",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-ok-om-bok-va-duong-dua-ghe-ngo-cua-nguoi-khmer-nam-bo-khi-ca-dong-song-ho-reo",
+      "vi_title": "Lễ hội Ok Om Bok và đường đua ghe Ngo của người Khmer Nam Bộ - Khi cả dòng sông",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-ruong-bac-thang-mien-doi-ban-sac-van-hoa-muong-trong-ngay-hoi-com-moi",
+      "vi_title": "Lễ hội Ruộng bậc thang Miền Đồi - Bản sắc văn hóa Mường trong ngày hội cơm mới -",
+      "details": "`fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-song-son-ba-doi-dau-an-tin-nguong-va-lich-su-xu-thanh",
+      "vi_title": "Lễ hội Sòng Sơn - Ba Dội: dấu ấn tín ngường và lịch sử xứ Thanh - Thanh Hóa | De",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lua-tan-chau-sac-den-ong-muot-tu-trai-mac-nua",
+      "vi_title": "Lụa Tân Châu - sắc đen óng mượt từ trái Mặc Nưa - An Giang | Deep Culture",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lung-ta-le-hoi-goi-dau-tien-nam-cu-cua-nguoi-thai-trang-o-quynh-nhai-son-la",
+      "vi_title": "Lúng Ta - Lễ hội gội đầu tiễn năm cũ của người Thái Trắng ở Quỳnh Nhai, Sơn La -",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/may-tre-dan-phu-vinh-tinh-hoa-ban-tay-lua-vung-xu-doai",
+      "vi_title": "Mây tre đan Phú Vinh - tinh hoa bàn tay lụa vùng xứ Đoài - Hà Nội | Deep Culture",
+      "details": "`fr` (14/14 đoạn), `de` (14/14 đoạn), `es` (14/14 đoạn)"
+    },
+    {
+      "route": "/van-hoa/mi-quang-hon-dat-xu-quang-tren-soi-mi-gao",
+      "vi_title": "Mì Quảng - Hồn đất xứ Quảng trên sợi mì gạo - Đà Nẵng | Deep Culture",
+      "details": "`fr` (16/16 đoạn), `de` (16/16 đoạn), `es` (16/16 đoạn)"
+    },
+    {
+      "route": "/van-hoa/nem-chua-thanh-hoa-vi-chua-cay-goi-trong-la-xanh",
+      "vi_title": "Nem chua Thanh Hóa – vị chua cay gói trong lá xanh - Thanh Hóa | Deep Culture",
+      "details": "`fr` (17/17 đoạn), `de` (17/17 đoạn), `es` (17/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep",
+      "vi_title": "Ngày Văn hóa Việt Nam: Từ ngày hội đến nếp sống đẹp - Toàn quốc | Deep Culture",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/nghe-dan-do-thu-sy-net-tinh-xao-tu-nhung-nan-tre-vung-dong-bang",
+      "vi_title": "Nghề đan đó Thủ Sỹ - Nét tinh xảo từ những nan tre vùng đồng Bằng - Hưng Yên | D",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/non-la-lang-chuong-net-duyen-tu-nghe-thu-cong-truyen-thong",
+      "vi_title": "Nón lá làng Chuông - nét duyên từ nghề thủ công truyền thống - Hà Nội | Deep Cul",
+      "details": "`fr` (20/20 đoạn), `de` (20/20 đoạn), `es` (20/20 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ram-banh-muot-ha-tinh-gion-va-mem-trong-mot-mieng-que",
+      "vi_title": "Ram bánh mướt Hà Tĩnh – giòn và mềm trong một miếng quê - Hà Tĩnh | Deep Culture",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/sac-mau-kho-mu-ban-hoa-ca-noi-bien-cuong-tay-bac",
+      "vi_title": "Sắc màu Khơ Mú - Bản hòa ca nơi biên cương Tây Bắc - Toàn quốc | Deep Culture",
+      "details": "`de` (29/29 đoạn)"
+    },
+    {
+      "route": "/van-hoa/sac-mau-van-hoa-khmer-nhip-trong-chhay-dam-ben-dong-cuu-long",
+      "vi_title": "Sắc màu văn hóa Khmer – Nhịp trống Chhay-dăm bên dòng Cửu Long - Toàn quốc | Dee",
+      "details": "`fr` (34/34 đoạn), `de` (34/34 đoạn), `es` (34/34 đoạn)"
+    },
+    {
+      "route": "/van-hoa/tay-ninh/chua-quan-am",
+      "vi_title": "Chùa Quan Âm - Tây Ninh | Deep Culture",
+      "details": "`fr` (7/7 đoạn), `de` (7/7 đoạn), `es` (7/7 đoạn)"
+    },
+    {
+      "route": "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi",
+      "vi_title": "Theo dấu nghề vẽ tranh truyền thần giữa lòng Hà Nội - Toàn quốc | Deep Culture",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thit-chua-thanh-son-phu-tho-dau-an-am-thuc-cua-nguoi-muong",
+      "vi_title": "THỊT CHUA THANH SƠN PHÚ THỌ - DẤU ẤN ẨM THỰC CỦA NGƯỜI MƯỜNG - Phú Thọ | Deep Cu",
+      "details": "`fr` (29/30 đoạn), `de` (29/30 đoạn), `es` (29/30 đoạn)"
+    },
+    {
+      "route": "/van-hoa/tho-cam-hoa-tien-sac-mau-dai-ngan-trong-tung-soi-chi-cua-dong-bao-dan-toc-thai-xu-nghe",
+      "vi_title": "Thổ cẩm Hoa Tiến - Sắc màu đại ngàn trong từng sợi chỉ của đồng bào dân tộc Thái",
+      "details": "`fr` (18/18 đoạn), `de` (18/18 đoạn), `es` (18/18 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thom-lung-vit-quay-xu-lang-mon-ngon-gay-thuong-nho",
+      "vi_title": "Thơm lừng vịt quay xứ Lạng - món ngon gây thương nhớ - Lạng Sơn | Deep Culture",
+      "details": "`fr` (9/9 đoạn), `de` (9/9 đoạn), `es` (9/9 đoạn)"
+    },
+    {
+      "route": "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs",
+      "vi_title": "Tràng An trong danh sách 100 di sản địa chất của IUGS - Ninh Bình | Deep Culture",
+      "details": "`fr` (16/17 đoạn), `de` (16/17 đoạn), `es` (16/17 đoạn)"
+    },
+    {
+      "route": "/van-hoa/tranh-dong-ho-sac-mau-dan-gian-tu-lang-que-kinh-bac",
+      "vi_title": "Tranh Đông Hồ - sắc màu dân gian từ làng quê Kinh Bắc - Bắc Ninh | Deep Culture",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    },
+    {
+      "route": "/van-hoa/truyen-thong-va-hien-dai-trong-doi-song-van-hoa-viet-nam",
+      "vi_title": "Truyền thống và hiện đại trong đời sống văn hóa Việt Nam - Toàn quốc | Deep Cult",
+      "details": "`fr` (24/24 đoạn), `de` (24/24 đoạn), `es` (24/24 đoạn)"
+    },
+    {
+      "route": "/van-hoa/van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan",
+      "vi_title": "Văn hóa dân tộc Mông: Sắc màu bản sắc giữa đại ngàn - Toàn quốc | Deep Culture",
+      "details": "`fr` (38/38 đoạn), `de` (38/38 đoạn), `es` (38/38 đoạn)"
+    },
+    {
+      "route": "/van-hoa/viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030",
+      "vi_title": "Việt Nam đặt mục tiêu thêm ít nhất 5 di sản thế giới trước năm 2030 - Toàn quốc",
+      "details": "`fr` (15/15 đoạn), `de` (15/15 đoạn), `es` (15/15 đoạn)"
+    },
+    {
+      "route": "/van-hoa/vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem",
+      "vi_title": "Vũ Yến Thăng Long: Khi di sản trở thành trải nghiệm - Toàn quốc | Deep Culture",
+      "details": "`fr` (19/19 đoạn), `de` (19/19 đoạn), `es` (19/19 đoạn)"
+    }
+  ],
+  "missing_metadata_only": [
+    {
+      "route": "/van-hoa/5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam",
+      "vi_title": "5 điểm đến mùa thu để khám phá bản sắc văn hóa Việt Nam - Toàn quốc | Deep Cultu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi",
+      "vi_title": "72 năm ngày Bác Hồ về Phủ Chủ tịch: Gìn giữ di sản của Người - Toàn quốc | Deep",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/bac-dien-va-nhung-trang-sach-cu-tren-pho-hoang-hoa-tham",
+      "vi_title": "Bác Điền và những trang sách cũ trên phố Hoàng Hoa Thám - Toàn quốc | Deep Cultu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay",
+      "vi_title": "Bánh pía Sóc Trăng: Gói duyên Triều Châu trong vị ngọt miền Tây - Toàn quốc | De",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/ca-hue-net-thanh-tao-trong-tieng-dan-giong-ca-dat-co-do",
+      "vi_title": "Ca Huế: Nét thanh tao trong tiếng đàn, giọng ca đất cố đô - Huế | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/ca-tru-nghe-thuat-hat-tho-dac-sac-cua-nguoi-viet",
+      "vi_title": "Ca trù: Nghệ thuật hát thơ đặc sắc của người Việt - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co",
+      "vi_title": "Cải lương: Sân khấu kể chuyện đời bằng câu vọng cổ - Toàn quốc | Deep Culture",
+      "details": "`ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/da-nang/nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
+      "vi_title": "Người Cơ Tu - Dấu ấn văn hóa giữa đại ngàn Trường Sơn - Đà Nẵng | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/da-nang/thien-vien-bo-de",
+      "vi_title": "Thiền Viện Bồ Đề - Đà Nẵng | Deep Culture",
+      "details": "`fr` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-loi-hat-doi-dap-cua-vung-kinh-bac",
+      "vi_title": "Dân ca quan họ Bắc Ninh: Lối hát đối đáp của vùng Kinh Bắc - Bắc Ninh | Deep Cul",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian",
+      "vi_title": "Dân ca ví, giặm Nghệ Tĩnh: Nét duyên trong lời hát dân gian - Hà Tĩnh, Nghệ An |",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son",
+      "vi_title": "Dân tộc Chứt - gìn giữ bản sắc văn hóa giữa đại ngàn Trường Sơn - Hà Tĩnh, Quảng",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-e-de-nhung-con-thuyen-go-dai-neo-giua-dai-ngan-tay-nguyen",
+      "vi_title": "Dân tộc Ê Đê - Những con thuyền gỗ dài neo giữa đại ngàn Tây Nguyên - Toàn quốc",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet",
+      "vi_title": "Dân tộc Kinh – Dấu ấn văn hóa từ làng quê Việt - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-la-ha-ban-sac-van-hoa-giua-dai-ngan-tay-bac",
+      "vi_title": "DÂN TỘC LA HA – BẢN SẮC VĂN HÓA GIỮA ĐẠI NGÀN TÂY BẮC - Sơn La | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-lao-sac-mau-van-hoa-ben-dong-suoi-tay-bac",
+      "vi_title": "Dân tộc Lào – Sắc màu văn hóa bên dòng suối Tây Bắc - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dan-toc-muong-net-van-hoa-dac-sac-giua-vung-trung-du-va-mien-nui-bac-bo",
+      "vi_title": "DÂN TỘC MƯỜNG - NÉT VĂN HÓA ĐẶC SẮC GIỮA VÙNG TRUNG DU VÀ MIỀN NÚI BẮC BỘ - Phú",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai",
+      "vi_title": "Điệu xòe dưới mùa ban trắng - Nét duyên bền bỉ của người Thái - Toàn quốc | Deep",
+      "details": "`en` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/dong-nai/thien-vien-truc-lam-tri-duc",
+      "vi_title": "Thiền viện Trúc Lâm Trí Đức - Đồng Nai | Deep Culture",
+      "details": "`fr` (h1)"
+    },
+    {
+      "route": "/van-hoa/dong-thap/to-dinh-phuoc-lam",
+      "vi_title": "Tổ đình Phước Lâm - Đồng Tháp | Deep Culture",
+      "details": "`fr` (h1)"
+    },
+    {
+      "route": "/van-hoa/du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo",
+      "vi_title": "Dù kê: Nghệ thuật sân khấu kịch hát của người Khmer Nam Bộ - Toàn quốc | Deep Cu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/gio-to-hung-vuong-huong-ve-coi-nguon-dan-toc-viet-nam",
+      "vi_title": "Giỗ Tổ Hùng Vương - Hướng về cội nguồn dân tộc Việt Nam - Phú Thọ | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/ha-noi-tp-hcm-vao-top-50-thanh-pho-tot-nhat-nam-2026",
+      "vi_title": "Hà Nội, TP.HCM vào top 50 thành phố tốt nhất năm 2026 - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/hai-phong/tu-luong-xam",
+      "vi_title": "Từ Lương Xâm - Hải Phòng | Deep Culture",
+      "details": "`fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-chau-van-loi-hat-nghi-le-trong-tin-nguong-tho-mau",
+      "vi_title": "Hát chầu văn: lối hát nghi lễ trong tín ngưỡng thờ Mẫu - Toàn quốc | Deep Cultur",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-do-liep-tuyet-loi-ca-linh-thieng-cua-vung-dat-xu-doai",
+      "vi_title": "Hát dô Liệp Tuyết: Lời ca linh thiêng của vùng đất xứ Đoài - Hà Nội | Deep Cultu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-gheo-phu-tho-loi-giao-duyen-tu-tuc-nuoc-nghia",
+      "vi_title": "Hát ghẹo Phú Thọ: Lối giao duyên từ tục nước nghĩa - Phú Thọ | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-then-va-dan-tinh-nghe-thuat-dien-xuong-truyen-thong-cua-nguoi-tay-nung-thai",
+      "vi_title": "Hát then và đàn tính: Nghệ thuật diễn xướng truyền thống của người Tày, Nùng, Th",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-trong-quan-loi-hat-doi-dap-cua-dong-bang-bac-bo",
+      "vi_title": "Hát trống quân: lối hát đối đáp của đồng bằng Bắc Bộ - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-xam-ninh-binh-loi-hat-ke-chuyen-cua-nguoi-viet-mien-bac",
+      "vi_title": "Hát xẩm Ninh Bình: Lối hát kể chuyện của người Việt miền Bắc - Toàn quốc | Deep",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hat-xoan-phu-tho-nghe-thuat-dien-xuong-gan-voi-tin-nguong-tho-hung-vuong",
+      "vi_title": "Hát xoan Phú Thọ: Nghệ thuật diễn xướng gắn với tín ngưỡng thờ Hùng Vương - Phú",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/ho-chi-minh/nam-thien-nhat-tru",
+      "vi_title": "Nam Thiên Nhất Trụ - Hồ Chí Minh | Deep Culture",
+      "details": "`fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/hoi-giong-phu-dong-kich-truong-dan-gian-ben-bo-song-duong",
+      "vi_title": "Hội Gióng Phù Đổng - Kịch trường dân gian bên bờ sông Đuống - Hà Nội | Deep Cult",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-mien-kinh-bac",
+      "vi_title": "Lễ hội Đền Hai Bà Trưng - Giữ hào khí nữ anh hùng đất Việt - Hà Nội | Deep Cultu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/hoi-lim-am-vang-cau-hat-quan-ho-giua-vung-kinh-bac",
+      "vi_title": "Hội Lim - Âm vang câu hát Quan họ giữa vùng Kinh Bắc - Bắc Ninh | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac",
+      "vi_title": "Người Cống - Những dấu ấn văn hóa nơi biên viễn Tây Bắc - Lai Châu | Deep Cultur",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (description), `de` (description), `es` (description)"
+    },
+    {
+      "route": "/van-hoa/lam-dong/chu-ru-sac-mau-van-hoa-o-giua-dai-ngan-tay-nguyen",
+      "vi_title": "Chu Ru - Sắc màu văn hóa ở giữa đại ngàn Tây Nguyên - Lâm Đồng | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/lam-dong/co-ho-sac-mau-van-hoa-ban-dia-giua-dai-ngan-tay-nguyen",
+      "vi_title": "Cơ Ho - Sắc màu văn hóa bản địa giữa đại ngàn Tây Nguyên - Lâm Đồng | Deep Cultu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
+      "vi_title": "Sắc chàm nơi biên viễn - Ngược dòng khám phá vẻ đẹp dân tộc Nùng - Lạng Sơn | De",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-don-tieng-sam-dau-nam-cua-dan-toc-o-du-tap-quan-dac-trung-noi-thuong-nguon-xu-nghe",
+      "vi_title": "Lễ đón tiếng sấm đầu năm của dân tộc Ơ Đu - Tập quán đặc trưng nơi thượng nguồn",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-chu-dong-tu-tien-dung-dau-an-van-hoa-doi-bo-song-hong",
+      "vi_title": "Lễ hội Chử Đồng Tử - Tiên Dung: Dấu ấn văn hóa đôi bờ sông Hồng - Hưng Yên | Dee",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai",
+      "vi_title": "Lễ hội Đả cầu, cướp phết Bàn Giản - Nét đẹp thượng võ xứ Đoài - Phú Thọ | Deep C",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-hoa-ban-dien-bien-sac-trang-nui-rung-va-ban-sac-van-hoa-tay-bac",
+      "vi_title": "Lễ hội Hoa Ban Điện Biên - Sắc trắng núi rừng và bản sắc văn hóa Tây Bắc - Điện",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-ok-om-bok-va-duong-dua-ghe-ngo-cua-nguoi-khmer-nam-bo-khi-ca-dong-song-ho-reo",
+      "vi_title": "Lễ hội Ok Om Bok và đường đua ghe Ngo của người Khmer Nam Bộ - Khi cả dòng sông",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-ruong-bac-thang-mien-doi-ban-sac-van-hoa-muong-trong-ngay-hoi-com-moi",
+      "vi_title": "Lễ hội Ruộng bậc thang Miền Đồi - Bản sắc văn hóa Mường trong ngày hội cơm mới -",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/le-hoi-vat-cau-nuoc-lang-van-net-dep-thuong-vo-trong-tin-nguong-cau-mua",
+      "vi_title": "Lễ hội vật cầu nước làng Vân - Nét đẹp thượng võ trong tín ngưỡng cầu mùa - Bắc",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/lon-cap-nach-lai-chau-huong-vi-am-thuc-vung-cao",
+      "vi_title": "Lợn Cắp Nách Lai Châu – Hương Vị Ẩm Thực Vùng Cao - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/lung-ta-le-hoi-goi-dau-tien-nam-cu-cua-nguoi-thai-trang-o-quynh-nhai-son-la",
+      "vi_title": "Lúng Ta - Lễ hội gội đầu tiễn năm cũ của người Thái Trắng ở Quỳnh Nhai, Sơn La -",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/mam-com-tet-mien-bac-huong-vi-cua-nep-nha-va-ngay-doan-vien",
+      "vi_title": "Mâm Cơm Tết Miền Bắc: Hương Vị Của Nếp Nhà Và Ngày Đoàn Viên - Bắc Ninh, Cao Bằn",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/mua-roi-viet-nam-nghe-thuat-ke-chuyen-bang-nhung-con-roi",
+      "vi_title": "Múa rối Việt Nam: Nghệ thuật kể chuyện bằng những con rối - Toàn quốc | Deep Cul",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/net-dep-van-hoa-dan-toc-la-hu-sac-mau-khan-len-giua-dai-ngan-tay-bac",
+      "vi_title": "NÉT ĐẸP VĂN HÓA DÂN TỘC LA HỦ – SẮC MÀU KHĂN LEN GIỮA ĐẠI NGÀN TÂY BẮC - Lai Châ",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep",
+      "vi_title": "Ngày Văn hóa Việt Nam: Từ ngày hội đến nếp sống đẹp - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/nghe-thuat-bai-choi-chuyen-ke-tu-nhung-quan-bai-dan-gian",
+      "vi_title": "Nghệ thuật bài chòi: Chuyện kể từ những quân bài dân gian - Toàn quốc | Deep Cul",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/nghe-thuat-ke-chuyen-dan-gian-cua-cu-dan-bac-bo",
+      "vi_title": "Chèo: Nghệ thuật kể chuyện dân gian của cư dân Bắc Bộ - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "vi_title": "NGƯỢC DÒNG KHÁM PHÁ MÀU SẮC DÂN TỘC PU PÉO - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen",
+      "vi_title": "Nhã nhạc cung đình Huế: Âm nhạc trong nghi lễ triều Nguyễn - Huế | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/pa-pinh-top-son-la-dau-an-am-thuc-cua-nguoi-thai-vung-tay-bac",
+      "vi_title": "Pa pỉnh tộp Sơn La – Dấu ấn ẩm thực của người Thái vùng Tây Bắc - Toàn quốc | De",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/quang-ngai/dien-tho-phat-mau-ly-son",
+      "vi_title": "Điện Thờ Phật Mẫu Lý Sơn - Quảng Ngãi | Deep Culture",
+      "details": "`de` (h1)"
+    },
+    {
+      "route": "/van-hoa/quang-ngai/sac-mau-van-hoa-brau-tieng-chieng-tha-noi-nga-ba-bien-gioi",
+      "vi_title": "Sắc màu văn hóa Brâu - Tiếng chiêng Tha nơi ngã ba biên giới - Quảng Ngãi | Deep",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/ro-bam-nghe-thuat-kich-mua-co-dien-cua-nguoi-khmer-nam-bo",
+      "vi_title": "Rô băm: Nghệ thuật kịch múa cổ điển của người Khmer Nam Bộ - Toàn quốc | Deep Cu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/sac-cham-la-chi-di-san-van-hoa-giua-nhung-trien-ruong-bac-thang-dong-bac",
+      "vi_title": "Sắc chàm La Chí – Di sản văn hóa giữa những triền ruộng bậc thang Đông Bắc - Toà",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/sac-mau-kho-mu-ban-hoa-ca-noi-bien-cuong-tay-bac",
+      "vi_title": "Sắc màu Khơ Mú - Bản hòa ca nơi biên cương Tây Bắc - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/sac-mau-van-hoa-khmer-nhip-trong-chhay-dam-ben-dong-cuu-long",
+      "vi_title": "Sắc màu văn hóa Khmer – Nhịp trống Chhay-dăm bên dòng Cửu Long - Toàn quốc | Dee",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/son-la/linh-son-thuy-tu",
+      "vi_title": "Linh Sơn Thủy Từ - Sơn La | Deep Culture",
+      "details": "`fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/tay-ninh/linh-son-phuoc-trung-tu",
+      "vi_title": "Linh Sơn Phước Trung Tự - Tây Ninh | Deep Culture",
+      "details": "`de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/theo-dau-nghe-ve-tranh-truyen-than-giua-long-ha-noi",
+      "vi_title": "Theo dấu nghề vẽ tranh truyền thần giữa lòng Hà Nội - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong",
+      "vi_title": "Thịt Chua Thanh Sơn – Dấu Ấn Ẩm Thực Của Người Mường - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/thit-chua-thanh-son-phu-tho-dau-an-am-thuc-cua-nguoi-muong",
+      "vi_title": "THỊT CHUA THANH SƠN PHÚ THỌ - DẤU ẤN ẨM THỰC CỦA NGƯỜI MƯỜNG - Phú Thọ | Deep Cu",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo",
+      "vi_title": "Tiếng trống đồng giữa đại ngàn: Hành trình khám phá dân tộc Lô Lô - Toàn quốc |",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen",
+      "vi_title": "Tìm hiểu sắc màu văn hóa dân tộc Ba Na – Thanh âm đại ngàn và hồn làng Tây Nguyê",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs",
+      "vi_title": "Tràng An trong danh sách 100 di sản địa chất của IUGS - Ninh Bình | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/truyen-thong-va-hien-dai-trong-doi-song-van-hoa-viet-nam",
+      "vi_title": "Truyền thống và hiện đại trong đời sống văn hóa Việt Nam - Toàn quốc | Deep Cult",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang",
+      "vi_title": "Tuồng: Nghệ thuật sân khấu ước lệ qua lời ca và hóa trang - Gia Lai | Deep Cultu",
+      "details": "`en` (title, h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (title, h1), `de` (title, h1), `es` (title, h1)"
+    },
+    {
+      "route": "/van-hoa/van-hoa-dan-toc-mong-sac-mau-ban-sac-giua-dai-ngan",
+      "vi_title": "Văn hóa dân tộc Mông: Sắc màu bản sắc giữa đại ngàn - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/van-hoa-dan-toc-tay-mach-nguon-ben-bi-vung-dong-bac",
+      "vi_title": "VĂN HÓA DÂN TỘC TÀY: MẠCH NGUỒN BỀN BỈ VÙNG ĐÔNG BẮC - Lạng Sơn | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    },
+    {
+      "route": "/van-hoa/viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030",
+      "vi_title": "Việt Nam đặt mục tiêu thêm ít nhất 5 di sản thế giới trước năm 2030 - Toàn quốc",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem",
+      "vi_title": "Vũ Yến Thăng Long: Khi di sản trở thành trải nghiệm - Toàn quốc | Deep Culture",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1)"
+    },
+    {
+      "route": "/van-hoa/xoi-nep-nuong-dien-bien-huong-lua-moi-trong-nep-nha-san",
+      "vi_title": "Xôi Nếp Nương Điện Biên – Hương Lúa Mới Trong Nếp Nhà Sàn - Điện Biên | Deep Cul",
+      "details": "`en` (h1), `ja` (h1), `ko` (h1), `zh` (h1), `fr` (h1), `de` (h1), `es` (h1)"
+    }
+  ],
+  "partial_untranslated": [
+    {
+      "route": "/van-hoa/bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den",
+      "vi_title": "Bún Đỏ Buôn Ma Thuột - Sắc Ấm Của Phố Núi Lúc Lên Đèn - Đắk Lắk | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/ban-long",
+      "vi_title": "Bản Lồng - Điện Biên | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/ban-men",
+      "vi_title": "Bản Mển - Điện Biên | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/ban-van-hoa-du-lich-phieng-loi",
+      "vi_title": "Bản Văn hóa Du lịch Phiêng Lơi - Điện Biên | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/doi-a1",
+      "vi_title": "Đồi A1 - Điện Biên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/doi-d1",
+      "vi_title": "Đồi D1 - Điện Biên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/doi-him-lam",
+      "vi_title": "Đồi Him Lam - Điện Biên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/nghia-trang-liet-si",
+      "vi_title": "Nghĩa trang Liệt sĩ - Điện Biên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dien-bien/trung-tam-de-khang-him-lam",
+      "vi_title": "Trung tâm Đề kháng Him Lam - Điện Biên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/dong-thap/chua-sac-tu-long-an",
+      "vi_title": "Chùa Sắc Tứ Long An - Đồng Tháp | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ha-tinh/den-ca-dinh-do-quan-hoang-muoi",
+      "vi_title": "Đền Cả - Dinh Đô Quan Hoàng Mười - Hà Tĩnh | Deep Culture",
+      "details": "`ko` (4 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ho-chi-minh/chua-dieu-phap",
+      "vi_title": "Chùa Diệu Pháp - Hồ Chí Minh | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ho-chi-minh/lang-ong-ba-chieu",
+      "vi_title": "Lăng Ông Bà Chiểu - Hồ Chí Minh | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ho-chi-minh/phap-vien-minh-dang-quang",
+      "vi_title": "Pháp viện Minh Đăng Quang - Hồ Chí Minh | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hue/bao-tang-co-vat-cung-dinh",
+      "vi_title": "Bảo tàng Cổ vật Cung đình - Huế | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hue/dai-noi-hue-ngo-mon-ky-dai-dien-thai-hoa-dai-cung-mon-cung-dien-tho-phu-noi-vu-phu-van-lau",
+      "vi_title": "Đại nội Huế (Ngọ môn, Kỳ đài, Điện Thái Hòa, Đại Cung Môn, Cung Diên Thọ, Phủ Nộ",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hue/lang-hoa-giay-thanh-tien",
+      "vi_title": "Làng hoa giấy Thanh Tiên - Huế | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hue/lang-sinh",
+      "vi_title": "Làng Sình - Huế | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hung-yen/chua-keo-thai-binh",
+      "vi_title": "Chùa Keo (Thái Bình) - Hưng Yên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hung-yen/den-het",
+      "vi_title": "Đền Hét - Hưng Yên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/hung-yen/quan-the-dinh-den-chua-binh-cach",
+      "vi_title": "Quần thể Đình – Đền – Chùa Bình Cách - Hưng Yên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-gia-khau-1",
+      "vi_title": "Bản Gia Khâu 1 - Lai Châu | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-hon",
+      "vi_title": "Bản Hon - Lai Châu | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-lao-ty-phung",
+      "vi_title": "Bản Lao Tỷ Phùng - Lai Châu | Deep Culture",
+      "details": "`en` (3 đoạn), `ja` (3 đoạn), `ko` (3 đoạn), `zh` (3 đoạn), `fr` (3 đoạn), `de` (3 đoạn), `es` (3 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-san-thang",
+      "vi_title": "Bản San Thàng - Lai Châu | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-tham",
+      "vi_title": "Bản Thẳm - Lai Châu | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/ban-then",
+      "vi_title": "Bản Thèn - Lai Châu | Deep Culture",
+      "details": "`en` (3 đoạn), `ja` (3 đoạn), `ko` (3 đoạn), `zh` (3 đoạn), `fr` (3 đoạn), `de` (3 đoạn), `es` (3 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/bao-tang-tinh-lai-chau",
+      "vi_title": "Bảo tàng tỉnh Lai Châu - Lai Châu | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/cau-kinh",
+      "vi_title": "Cầu Kính - Lai Châu | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/chua-linh-son",
+      "vi_title": "Chùa Linh Sơn - Lai Châu | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/chua-linh-ung-lai-chau",
+      "vi_title": "Chùa Linh Ứng Lai Châu - Lai Châu | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/den-tho-vua-le-loi",
+      "vi_title": "Đền thờ Vua Lê Lợi - Lai Châu | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/lai-chau/si-thau-chai",
+      "vi_title": "Sì Thâu Chải - Lai Châu | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/mi-quang-hon-dat-xu-quang-tren-soi-mi-gao",
+      "vi_title": "Mì Quảng - Hồn đất xứ Quảng trên sợi mì gạo - Đà Nẵng | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ninh-binh/chua-bai-dinh",
+      "vi_title": "Chùa Bái Đính - Ninh Bình | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ninh-binh/chua-non-nuoc",
+      "vi_title": "Chùa Non Nước - Ninh Bình | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ninh-binh/den-tho-truong-han-sieu",
+      "vi_title": "Đền Thờ Trương Hán Siêu - Ninh Bình | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/ninh-binh/quan-the-danh-thang-trang-an",
+      "vi_title": "Quần thể danh thắng Tràng An - Ninh Bình | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/son-la/ban-hua-tat",
+      "vi_title": "Bản Hua Tạt - Sơn La | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/son-la/ban-vat",
+      "vi_title": "Bản Vặt - Sơn La | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/son-la/cho-dem-moc-chau",
+      "vi_title": "Chợ đêm Mộc Châu - Sơn La | Deep Culture",
+      "details": "`en` (2 đoạn), `ja` (2 đoạn), `ko` (2 đoạn), `zh` (2 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/tay-ninh/tinh-xa-truc-lam",
+      "vi_title": "Tịnh xá Trúc Lâm - Tây Ninh | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/bao-tang-van-hoa-cac-dan-toc-viet-nam",
+      "vi_title": "Bảo tàng Văn hóa các Dân tộc Việt Nam - Thái Nguyên | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/chua-hang",
+      "vi_title": "Chùa Hang - Thái Nguyên | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/chua-onghong-long-tu",
+      "vi_title": "Chùa Ông(Hồng Long Tự) - Thái Nguyên | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/den-duom",
+      "vi_title": "Đền Đuổm - Thái Nguyên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/den-luu-nhan-chu",
+      "vi_title": "Đền Lưu Nhân Chú - Thái Nguyên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/doi-che-tan-cuong",
+      "vi_title": "Đồi chè Tân Cương - Thái Nguyên | Deep Culture",
+      "details": "`en` (1 đoạn), `ja` (1 đoạn), `ko` (1 đoạn), `zh` (1 đoạn), `fr` (2 đoạn), `de` (2 đoạn), `es` (2 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/khu-di-tich-27-7",
+      "vi_title": "Khu Di tích 27-7 - Thái Nguyên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/khu-di-tich-lich-su-quoc-gia-60-liet-si-tnxp-dai-doi-915-doi-91-bac-thai",
+      "vi_title": "Khu di tích lịch sử quốc gia 60 liệt sĩ TNXP Đại đội 915, Đội 91 Bắc Thái. - Thá",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    },
+    {
+      "route": "/van-hoa/thai-nguyen/lang-nghe-truyen-thong-banh-chung-bo-dau",
+      "vi_title": "Làng nghề truyền thống bánh chưng Bờ Đậu - Thái Nguyên | Deep Culture",
+      "details": "`fr` (1 đoạn), `de` (1 đoạn), `es` (1 đoạn)"
+    }
+  ]
+}
