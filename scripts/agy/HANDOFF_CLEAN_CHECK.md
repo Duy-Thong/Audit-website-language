@@ -46,7 +46,7 @@ QUY TẮC BẮT BUỘC:
    - Không để lẫn ký tự sai hệ chữ hay sót từ phổ thông tiếng Việt chưa dịch.
    - Nếu `vi.description` bị cắt cụt kết thúc bằng `...`, dịch đúng phần đang có và giữ `...`, không tự bịa thêm ý.
    - Không chèn lời giải thích, không ngoặc kép thừa, không lỗi `**`.
-4. Định dạng xuất Excel (để nạp thẳng qua `scripts/agy/import_clean_translations.py`):
+4. **Xuất kết quả ra file Excel (`.xlsx`, ví dụ `clean_translations_batch_1_5.xlsx`)** — chỉ xuất file `.xlsx`, không chạy script Python:
    - Sheet 1 `Clean_Translations` gồm đúng các cột:
      `Batch | Slug | Route | Locale | Field | VI Text | Clean Translation`
      - `Field` **bắt buộc** dùng đúng ký hiệu để phân biệt trường đơn và phần tử mảng (đánh số từ `0` khớp với `locales.vi`):
@@ -60,7 +60,7 @@ QUY TẮC BẮT BUỘC:
 
 ---
 
-## 4. Sau khi Gemini dịch xong
+## 4. Dành cho Dev / AGY (sau khi tải file `.xlsx` từ Gemini về)
 1. Chạy thử để kiểm tra trước (dry-run):
    ```bash
    python3 scripts/agy/import_clean_translations.py <path_to_excel>.xlsx --dry-run
