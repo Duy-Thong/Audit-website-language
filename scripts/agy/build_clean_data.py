@@ -354,7 +354,15 @@ def main() -> None:
         )
         art_count += 1
 
-    # 4. Write missing_translations.json, clean_missing_batches.json, and manifest.json
+    # 4. Copy supplementary reference reports requested in clean-data/
+    extra_copied = []
+    for extra_name in ("recommendation_cards_issues.json", "articles_hard_check.json"):
+        src_extra = bugs_dir / extra_name
+        if src_extra.exists():
+            (out_dir / extra_name).write_text(src_extra.read_text(encoding="utf-8"), encoding="utf-8")
+            extra_copied.append(extra_name)
+
+    # 5. Write missing_translations.json, clean_missing_batches.json, and manifest.json
     missing_report = {
         "summary": {
             "i18n_locales_with_missing_keys": len(i18n_missing),
@@ -393,6 +401,7 @@ def main() -> None:
             },
         },
         "missing": missing_report["summary"],
+        "supplementary_files": extra_copied,
         "db_ready": db_ready,
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

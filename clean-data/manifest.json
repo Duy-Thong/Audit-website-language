@@ -47,5 +47,9 @@
       "empty_blocks": 7
     }
   },
+  "supplementary_files": [
+    "recommendation_cards_issues.json",
+    "articles_hard_check.json"
+  ],
   "db_ready": false
 }
