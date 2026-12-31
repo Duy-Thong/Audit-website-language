@@ -1,0 +1,169 @@
+[
+  [
+    {
+      "file": "ke-chuyen__bai-viet__di-le-dau-nam-net-dep-tam-linh-trong-doi-song-nguoi-viet.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__phong-tuc-cuoi-hoi-cua-nguoi-viet.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__quan-niem-ve-an-cu-lac-nghiep.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__an-giang__dien-preah-vihear.json",
+      "locales": [
+        "id"
+      ]
+    },
+    {
+      "file": "van-hoa__an-giang__thien-vien-truc-lam-an-giang.json",
+      "locales": [
+        "fr",
+        "it",
+        "id"
+      ]
+    },
+    {
+      "file": "van-hoa__dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__gia-lai__to-dinh-son-long.json",
+      "locales": [
+        "id",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__lua-tan-chau-sac-den-ong-muot-tu-trai-mac-nua.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong.json",
+      "locales": [
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang.json",
+      "locales": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    }
+  ]
+]

@@ -1,0 +1,495 @@
+{
+  "summary": {
+    "i18n_locales_with_missing_keys": 0,
+    "functional_pages_with_missing": 0,
+    "articles_with_missing": 13,
+    "article_missing_pairs": 100,
+    "article_missing_reasons": {
+      "missing_locale": 64,
+      "identical_to_vi": 29,
+      "empty_blocks": 7
+    }
+  },
+  "i18n_missing": [],
+  "functional_missing": [],
+  "articles_missing": [
+    {
+      "slug": "ke-chuyen__bai-viet__di-le-dau-nam-net-dep-tam-linh-trong-doi-song-nguoi-viet",
+      "route": "/ke-chuyen/bai-viet/di-le-dau-nam-net-dep-tam-linh-trong-doi-song-nguoi-viet",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "ke-chuyen__bai-viet__mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi",
+      "route": "/ke-chuyen/bai-viet/mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "ke-chuyen__bai-viet__phong-tuc-cuoi-hoi-cua-nguoi-viet",
+      "route": "/ke-chuyen/bai-viet/phong-tuc-cuoi-hoi-cua-nguoi-viet",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "ke-chuyen__bai-viet__phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam",
+      "route": "/ke-chuyen/bai-viet/phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "ke-chuyen__bai-viet__quan-niem-ve-an-cu-lac-nghiep",
+      "route": "/ke-chuyen/bai-viet/quan-niem-ve-an-cu-lac-nghiep",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__an-giang__dien-preah-vihear",
+      "route": "/van-hoa/an-giang/dien-preah-vihear",
+      "missing": [
+        {
+          "locale": "id",
+          "reason": "identical_to_vi"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__an-giang__thien-vien-truc-lam-an-giang",
+      "route": "/van-hoa/an-giang/thien-vien-truc-lam-an-giang",
+      "missing": [
+        {
+          "locale": "fr",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "it",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "id",
+          "reason": "identical_to_vi"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "route": "/van-hoa/dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac",
+      "missing": [
+        {
+          "locale": "en",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "ja",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "ko",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "zh",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "fr",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "de",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "es",
+          "reason": "empty_blocks"
+        },
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__gia-lai__to-dinh-son-long",
+      "route": "/van-hoa/gia-lai/to-dinh-son-long",
+      "missing": [
+        {
+          "locale": "id",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "pl",
+          "reason": "identical_to_vi"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__lua-tan-chau-sac-den-ong-muot-tu-trai-mac-nua",
+      "route": "/van-hoa/lua-tan-chau-sac-den-ong-muot-tu-trai-mac-nua",
+      "missing": [
+        {
+          "locale": "fr",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "de",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "es",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "it",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "ru",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "th",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "id",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "lo",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "ar",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "cs",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "pl",
+          "reason": "identical_to_vi"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "route": "/van-hoa/nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong",
+      "route": "/van-hoa/thit-chua-thanh-son-dau-an-am-thuc-cua-nguoi-muong",
+      "missing": [
+        {
+          "locale": "it",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ru",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "th",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "id",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "lo",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "ar",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "cs",
+          "reason": "missing_locale"
+        },
+        {
+          "locale": "pl",
+          "reason": "missing_locale"
+        }
+      ]
+    },
+    {
+      "slug": "van-hoa__tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang",
+      "route": "/van-hoa/tuong-nghe-thuat-san-khau-uoc-le-qua-loi-ca-va-hoa-trang",
+      "missing": [
+        {
+          "locale": "en",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "fr",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "de",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "es",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "it",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "ru",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "th",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "id",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "lo",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "ar",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "cs",
+          "reason": "identical_to_vi"
+        },
+        {
+          "locale": "pl",
+          "reason": "identical_to_vi"
+        }
+      ]
+    }
+  ]
+}

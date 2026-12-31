@@ -1,0 +1,214 @@
+{
+  "slug": "hoc-tieng-viet",
+  "route": "/hoc-tieng-viet",
+  "locales": {
+    "vi": {
+      "title": "Học tiếng Việt | Deep Culture",
+      "description": "Học tiếng Việt cùng Tiếng Việt TV: luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt.",
+      "h1": "Học tiếng Việt cùng Tiếng Việt TV",
+      "headings": [
+        "Học tiếng Việt cùng Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Cộng đồng Deep Culture",
+        "Học tiếng Việt cùng Tiếng Việt TV",
+        "Từ lời chào đến câu chuyện bên mâm cơm, luyện phát âm và trò chuyện cùng AI qua những tình huống quen thuộc trong đời sống người Việt."
+      ]
+    },
+    "en": {
+      "title": "Learn Vietnamese | Deep Culture",
+      "description": "Learn Vietnamese with Tieng Viet TV: practice pronunciation and converse with AI through everyday Vietnamese life scenarios.",
+      "h1": "Learn Vietnamese with Tiếng Việt TV",
+      "headings": [
+        "Learn Vietnamese with Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Deep Culture Community",
+        "Learn Vietnamese with Tiếng Việt TV",
+        "From everyday greetings to conversations around the family dinner table, practice pronunciation and chat with AI through familiar situations in Vietnamese daily life."
+      ]
+    },
+    "ja": {
+      "title": "ベトナム語を学ぶ | Deep Culture",
+      "description": "Tieng Viet TVでベトナム語を学びましょう。ベトナムの日常シーンを通して発音を練習し、AIと会話できます。",
+      "h1": "ティエン・ヴィエトTVでベトナム語を学ぼう",
+      "headings": [
+        "ティエン・ヴィエトTVでベトナム語を学ぼう"
+      ],
+      "blocks": [
+        "Deep Cultureコミュニティ",
+        "ティエン・ヴィエトTVでベトナム語を学ぼう",
+        "挨拶から食卓での会話まで、ベトナムの日常にある身近なシチュエーションを通じて、AIと一緒に発音練習や会話を楽しめます。"
+      ]
+    },
+    "ko": {
+      "title": "베트남어 배우기 | Deep Culture",
+      "description": "Tieng Viet TV와 함께 베트남어를 배우세요. 베트남 일상 속 친숙한 상황으로 발음을 연습하고 AI와 대화할 수 있습니다.",
+      "h1": "띠엥 비엣 TV와 함께 베트남어 배우기",
+      "headings": [
+        "띠엥 비엣 TV와 함께 베트남어 배우기"
+      ],
+      "blocks": [
+        "Deep Culture 커뮤니티",
+        "띠엥 비엣 TV와 함께 베트남어 배우기",
+        "인사말부터 식탁 위의 소소한 이야기까지, 베트남인의 일상 속 친숙한 상황들을 통해 AI와 함께 발음을 연습하고 대화를 나눠보세요."
+      ]
+    },
+    "zh": {
+      "title": "学习越南语 | Deep Culture",
+      "description": "与 Tieng Viet TV 一起学习越南语：通过贴近越南日常生活的场景练习发音并与 AI 对话。",
+      "h1": "与越南语 TV 一起学越南语",
+      "headings": [
+        "与越南语 TV 一起学越南语"
+      ],
+      "blocks": [
+        "Deep Culture 社区",
+        "与越南语 TV 一起学越南语",
+        "从日常问候到餐桌闲谈，通过越南生活中的熟悉场景练习发音并与 AI 对话。"
+      ]
+    },
+    "fr": {
+      "title": "Apprendre le vietnamien | Deep Culture",
+      "description": "Apprenez le vietnamien avec Tieng Viet TV : entraînez votre prononciation et discutez avec l'IA dans des situations quotidiennes de la vie vietnamienne.",
+      "h1": "Apprenez le vietnamien avec Tiếng Việt TV",
+      "headings": [
+        "Apprenez le vietnamien avec Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Communauté Deep Culture",
+        "Apprenez le vietnamien avec Tiếng Việt TV",
+        "Des salutations aux conversations autour du repas familial, entraînez votre prononciation et discutez avec l'IA à travers des situations familières de la vie quotidienne vietnamienne."
+      ]
+    },
+    "de": {
+      "title": "Vietnamesisch lernen | Deep Culture",
+      "description": "Lernen Sie Vietnamesisch mit Tieng Viet TV: Üben Sie die Aussprache und sprechen Sie mit KI in vertrauten Alltagssituationen aus Vietnam.",
+      "h1": "Vietnamesisch lernen mit Tiếng Việt TV",
+      "headings": [
+        "Vietnamesisch lernen mit Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Deep Culture Community",
+        "Vietnamesisch lernen mit Tiếng Việt TV",
+        "Von der Begrüßung bis zum Gespräch am Esstisch: Üben Sie Ihre Aussprache und unterhalten Sie sich mit der KI anhand vertrauter Situationen aus dem vietnamesischen Alltag."
+      ]
+    },
+    "es": {
+      "title": "Aprender vietnamita | Deep Culture",
+      "description": "Aprende vietnamita con Tieng Viet TV: practica la pronunciación y conversa con IA en situaciones cotidianas de la vida vietnamita.",
+      "h1": "Aprende vietnamita con Tiếng Việt TV",
+      "headings": [
+        "Aprende vietnamita con Tiếng Việt TV"
+      ],
+      "blocks": [
+        "Comunidad Deep Culture",
+        "Aprende vietnamita con Tiếng Việt TV",
+        "Desde saludos hasta charlas alrededor de la mesa, practica la pronunciación y conversa con la IA a través de situaciones cotidianas de la vida vietnamita."
+      ]
+    },
+    "it": {
+      "title": "Impara il vietnamita | Deep Culture",
+      "description": "Impara il vietnamita con Tieng Viet TV: esercita la pronuncia e conversa con l'IA attraverso situazioni quotidiane della vita vietnamita.",
+      "h1": "Impara il vietnamita con Tieng Viet TV",
+      "headings": [
+        "Impara il vietnamita con Tieng Viet TV"
+      ],
+      "blocks": [
+        "Community di Deep Culture",
+        "Impara il vietnamita con Tieng Viet TV",
+        "Dai saluti alle chiacchiere intorno alla tavola, esercita la pronuncia e conversa con l'IA attraverso situazioni quotidiane della vita vietnamita."
+      ]
+    },
+    "ru": {
+      "title": "Изучение вьетнамского | Deep Culture",
+      "description": "Изучайте вьетнамский язык с Tieng Viet TV: тренируйте произношение и общайтесь с ИИ в повседневных жизненных ситуациях Вьетнама.",
+      "h1": "Изучайте вьетнамский язык с Tieng Viet TV",
+      "headings": [
+        "Изучайте вьетнамский язык с Tieng Viet TV"
+      ],
+      "blocks": [
+        "Сообщество Deep Culture",
+        "Изучайте вьетнамский язык с Tieng Viet TV",
+        "От приветствий до бесед за семейным столом — тренируйте произношение и общайтесь с ИИ в повседневных жизненных ситуациях Вьетнама."
+      ]
+    },
+    "th": {
+      "title": "เรียนภาษาเวียดนาม | Deep Culture",
+      "description": "เรียนภาษาเวียดนามกับ Tieng Viet TV ฝึกการออกเสียงและสนทนากับ AI ผ่านสถานการณ์ใกล้ตัวในชีวิตประจำวันของชาวเวียดนาม",
+      "h1": "เรียนภาษาเวียดนามกับ Tieng Viet TV",
+      "headings": [
+        "เรียนภาษาเวียดนามกับ Tieng Viet TV"
+      ],
+      "blocks": [
+        "ชุมชน Deep Culture",
+        "เรียนภาษาเวียดนามกับ Tieng Viet TV",
+        "ตั้งแต่คำทักทายไปจนถึงบทสนทนาข้างสำรับอาหาร ฝึกการออกเสียงและสนทนากับ AI ผ่านสถานการณ์ใกล้ตัวในชีวิตประจำวันของชาวเวียดนาม"
+      ]
+    },
+    "id": {
+      "title": "Belajar Bahasa Vietnam | Deep Culture",
+      "description": "Belajar bahasa Vietnam bersama Tieng Viet TV: latih pelafalan dan bercakap dengan AI melalui situasi sehari-hari masyarakat Vietnam.",
+      "h1": "Belajar bahasa Vietnam bersama Tieng Viet TV",
+      "headings": [
+        "Belajar bahasa Vietnam bersama Tieng Viet TV"
+      ],
+      "blocks": [
+        "Komunitas Deep Culture",
+        "Belajar bahasa Vietnam bersama Tieng Viet TV",
+        "Dari sapaan hingga obrolan di meja makan, latih pelafalan dan bercakap dengan AI melalui situasi sehari-hari masyarakat Vietnam."
+      ]
+    },
+    "lo": {
+      "title": "ຮຽນພາສາຫວຽດນາມ | Deep Culture",
+      "description": "ຮຽນພາສາຫວຽດນາມກັບ Tieng Viet TV: ຝຶກອອກສຽງ ແລະ ສົນທະນາກັບ AI ຜ່ານສະຖານະການທີ່ຄຸ້ນເຄີຍໃນຊີວິດປະຈໍາວັນຂອງຊາວຫວຽດນາມ.",
+      "h1": "ຮຽນພາສາຫວຽດນາມກັບ Tieng Viet TV",
+      "headings": [
+        "ຮຽນພາສາຫວຽດນາມກັບ Tieng Viet TV"
+      ],
+      "blocks": [
+        "ຊຸມຊົນ Deep Culture",
+        "ຮຽນພາສາຫວຽດນາມກັບ Tieng Viet TV",
+        "ຕັ້ງແຕ່ຄຳທັກທາຍຈົນເຖິງເລື່ອງລາວຂ້າງພາເຂົ້າ, ຝຶກອອກສຽງ ແລະ ສົນທະນາກັບ AI ຜ່ານສະຖານະການທີ່ຄຸ້ນເຄີຍໃນຊີວິດປະຈຳວັນຂອງຊາວຫວຽດນາມ."
+      ]
+    },
+    "ar": {
+      "title": "تعلم الفيتنامية | Deep Culture",
+      "description": "تعلم اللغة الفيتنامية مع Tieng Viet TV: تدرب على النطق وتحدث مع الذكاء الاصطناعي عبر مواقف مألوفة من الحياة اليومية في فيتنام.",
+      "h1": "تعلم اللغة الفيتنامية مع Tieng Viet TV",
+      "headings": [
+        "تعلم اللغة الفيتنامية مع Tieng Viet TV"
+      ],
+      "blocks": [
+        "مجتمع Deep Culture",
+        "تعلم اللغة الفيتنامية مع Tieng Viet TV",
+        "من عبارات التحية إلى الأحاديث حول مائدة الطعام، تدرّب على النطق وتحدّث مع الذكاء الاصطناعي عبر مواقف مألوفة من الحياة اليومية في فيتنام."
+      ]
+    },
+    "cs": {
+      "title": "Učit se vietnamsky | Deep Culture",
+      "description": "Učte se vietnamsky s Tieng Viet TV: procvičujte výslovnost a konverzujte s AI v běžných situacích vietnamského života.",
+      "h1": "Učte se vietnamsky s Tieng Viet TV",
+      "headings": [
+        "Učte se vietnamsky s Tieng Viet TV"
+      ],
+      "blocks": [
+        "Komunita Deep Culture",
+        "Učte se vietnamsky s Tieng Viet TV",
+        "Od pozdravů po rozhovory u rodinného stolu – procvičujte výslovnost a konverzujte s AI v běžných situacích vietnamského života."
+      ]
+    },
+    "pl": {
+      "title": "Nauka wietnamskiego | Deep Culture",
+      "description": "Ucz się wietnamskiego z Tieng Viet TV: ćwicz wymowę i rozmawiaj z AI w codziennych sytuacjach z życia Wietnamczyków.",
+      "h1": "Ucz się wietnamskiego z Tieng Viet TV",
+      "headings": [
+        "Ucz się wietnamskiego z Tieng Viet TV"
+      ],
+      "blocks": [
+        "Społeczność Deep Culture",
+        "Ucz się wietnamskiego z Tieng Viet TV",
+        "Od powitań po rozmowy przy wspólnym stole – ćwicz wymowę i rozmawiaj z AI w codziennych sytuacjach z życia Wietnamczyków."
+      ]
+    }
+  }
+}

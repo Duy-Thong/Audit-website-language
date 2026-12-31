@@ -1,0 +1,50 @@
+{
+  "source_bugs_dir": "D:\\Learning\\Audit-website-language\\audit-reports\\all-bugs",
+  "locales_count": 16,
+  "locales": [
+    "vi",
+    "en",
+    "ja",
+    "ko",
+    "zh",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "ru",
+    "th",
+    "id",
+    "lo",
+    "ar",
+    "cs",
+    "pl"
+  ],
+  "entities": {
+    "i18n": {
+      "files": 16,
+      "vi_keys": 723,
+      "patched_issues": 399
+    },
+    "functional": {
+      "files": 9,
+      "patched_issues": 1913
+    },
+    "articles": {
+      "files": 727,
+      "patched_issues": 1751,
+      "skipped_array_mismatch": 274
+    }
+  },
+  "missing": {
+    "i18n_locales_with_missing_keys": 0,
+    "functional_pages_with_missing": 0,
+    "articles_with_missing": 13,
+    "article_missing_pairs": 100,
+    "article_missing_reasons": {
+      "missing_locale": 64,
+      "identical_to_vi": 29,
+      "empty_blocks": 7
+    }
+  },
+  "db_ready": false
+}
