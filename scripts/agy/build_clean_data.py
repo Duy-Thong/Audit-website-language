@@ -356,11 +356,21 @@ def main() -> None:
 
     # 4. Copy supplementary reference reports requested in clean-data/
     extra_copied = []
-    for extra_name in ("recommendation_cards_issues.json", "articles_hard_check.json"):
-        src_extra = bugs_dir / extra_name
-        if src_extra.exists():
-            (out_dir / extra_name).write_text(src_extra.read_text(encoding="utf-8"), encoding="utf-8")
-            extra_copied.append(extra_name)
+    rec_src = bugs_dir / "recommendation_cards_issues.json"
+    if rec_src.exists():
+        rec_data = json.loads(rec_src.read_text(encoding="utf-8"))
+        for it in rec_data.get("issues", []):
+            it.pop("routes", None)
+            it.pop("repeat_count", None)
+        (out_dir / "recommendation_cards_issues.json").write_text(
+            json.dumps(rec_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        extra_copied.append("recommendation_cards_issues.json")
+
+    hc_src = bugs_dir / "articles_hard_check.json"
+    if hc_src.exists():
+        (out_dir / "articles_hard_check.json").write_text(hc_src.read_text(encoding="utf-8"), encoding="utf-8")
+        extra_copied.append("articles_hard_check.json")
 
     # 5. Write missing_translations.json, clean_missing_batches.json, and manifest.json
     missing_report = {
