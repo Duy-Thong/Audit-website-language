@@ -1,5 +1,5 @@
 {
-  "source_bugs_dir": "D:\\Learning\\Audit-website-language\\audit-reports\\all-bugs",
+  "source_bugs_dir": "/home/antigravity/Duy-Thong/Audit-website-language/audit-reports/all-bugs",
   "locales_count": 16,
   "locales": [
     "vi",
@@ -31,8 +31,8 @@
     },
     "articles": {
       "files": 727,
-      "patched_issues": 9013,
-      "skipped_array_mismatch": 511
+      "patched_issues": 9956,
+      "skipped_array_mismatch": 571
     }
   },
   "missing": {
