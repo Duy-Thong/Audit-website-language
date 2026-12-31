@@ -6,7 +6,10 @@ Tài liệu này hướng dẫn phiên **Gemini / AGY** đọc trực tiếp ngu
 
 ## 1. Danh sách Batch
 - File batch: `scripts/agy/clean_check_batches.json`
-- Quy mô: **37 batches** (Batch `1..36` gồm 20 bài/batch, Batch `37` gồm 7 bài = **727 bài**, tổng **9,684** cặp bài–ngôn ngữ).
+- Quy mô: **40 batches**:
+  - **Batch 1–7:** 140 bài đã chạy & import xong.
+  - **Batch 8–37:** 587 bài × **đủ 15 ngôn ngữ** (**8,805** cặp bài–ngôn ngữ, dịch toàn bộ cả cũ lẫn phần trước đây chưa có).
+  - **Batch 38–40:** 46 bài (**412** cặp còn thiếu của Batch 1–7 để dịch bù cho đủ 100%).
 - Cấu trúc mỗi item trong batch:
   ```json
   {
@@ -14,7 +17,6 @@ Tài liệu này hướng dẫn phiên **Gemini / AGY** đọc trực tiếp ngu
     "locales": ["en", "ja", "ko", "zh", "fr", "de", "es", "it", "ru", "th", "id", "lo", "ar", "cs", "pl"]
   }
   ```
-- Nếu `"locales": []` thì bỏ qua bài đó.
 
 ---
 

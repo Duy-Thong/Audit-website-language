@@ -2874,6 +2874,9 @@
       "file": "van-hoa__dieu-xoe-duoi-mua-ban-trang-net-duyen-ben-bi-cua-nguoi-thai.json",
       "locales": [
         "en",
+        "ja",
+        "ko",
+        "zh",
         "fr",
         "de",
         "es",
@@ -3757,7 +3760,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -3766,7 +3780,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -4277,7 +4302,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -4286,7 +4322,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -4295,7 +4342,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -4324,7 +4382,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     }
   ],
@@ -5708,8 +5777,10 @@
         "it",
         "ru",
         "th",
+        "id",
         "lo",
         "ar",
+        "cs",
         "pl"
       ]
     },
@@ -5738,7 +5809,11 @@
       "locales": [
         "en",
         "ja",
+        "ko",
         "zh",
+        "fr",
+        "de",
+        "es",
         "it",
         "ru",
         "th",
@@ -6339,7 +6414,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -6348,7 +6434,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -6357,7 +6454,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -6366,7 +6474,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -6379,6 +6498,7 @@
         "fr",
         "de",
         "es",
+        "it",
         "ru",
         "th",
         "id",
@@ -8142,7 +8262,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8151,7 +8282,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8160,7 +8302,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8169,7 +8322,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8178,7 +8342,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8186,21 +8361,59 @@
       "locales": [
         "en",
         "ja",
-        "zh"
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__cho-tan-thanh.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__chua-but-bay.json",
       "locales": [
         "en",
+        "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     }
   ],
@@ -8210,13 +8423,39 @@
       "locales": [
         "en",
         "ja",
-        "zh"
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__chua-tam-thanh.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8224,44 +8463,139 @@
       "locales": [
         "en",
         "ja",
-        "ko"
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__chua-thanh.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__chua-tien.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__den-chau-muoi-dong-mo.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__den-chau-nam.json",
       "locales": [
         "en",
-        "zh"
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__den-cong-dong-bac-le.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__den-cua-dong.json",
       "locales": [
-        "en"
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8269,7 +8603,19 @@
       "locales": [
         "en",
         "ja",
-        "ko"
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8277,13 +8623,27 @@
       "locales": [
         "en",
         "ja",
-        "zh"
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
       "file": "van-hoa__lang-son__khu-di-tich-lich-su-khoi-nghia-bac-son.json",
       "locales": [
         "en",
+        "ja",
+        "ko",
         "zh",
         "fr",
         "de",
@@ -8304,7 +8664,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8313,7 +8684,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8322,7 +8704,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8331,7 +8724,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8340,7 +8744,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8349,7 +8764,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8760,7 +9186,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8769,7 +9206,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     }
   ],
@@ -8780,7 +9228,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8789,7 +9248,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8798,7 +9268,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8807,7 +9288,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8816,7 +9308,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8825,7 +9328,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8834,7 +9348,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8863,7 +9388,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8872,7 +9408,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8881,7 +9428,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8930,7 +9488,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8939,7 +9508,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8968,7 +9548,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -8977,7 +9568,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -9028,7 +9630,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -9057,7 +9670,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -9568,7 +10192,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -9613,7 +10248,23 @@
     },
     {
       "file": "van-hoa__nguoc-dong-kham-pha-mau-sac-dan-toc-pu-peo.json",
-      "locales": []
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
     },
     {
       "file": "van-hoa__nha-nhac-cung-dinh-hue-am-nhac-trong-nghi-le-trieu-nguyen.json",
@@ -10103,7 +10754,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -11441,6 +12103,9 @@
         "ja",
         "ko",
         "zh",
+        "fr",
+        "de",
+        "es",
         "it",
         "ru",
         "th",
@@ -11499,12 +12164,14 @@
         "ko",
         "zh",
         "fr",
+        "de",
         "es",
         "it",
         "ru",
         "th",
         "id",
         "lo",
+        "ar",
         "cs",
         "pl"
       ]
@@ -11515,7 +12182,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -12086,7 +12764,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13161,7 +13850,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13173,7 +13873,15 @@
         "zh",
         "fr",
         "de",
-        "es"
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13182,7 +13890,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13191,7 +13910,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13200,7 +13930,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13249,7 +13990,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13258,7 +14010,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13267,7 +14030,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     }
   ],
@@ -13298,7 +14072,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13327,7 +14112,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13336,7 +14132,18 @@
         "en",
         "ja",
         "ko",
-        "zh"
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
       ]
     },
     {
@@ -13346,6 +14153,9 @@
         "ja",
         "ko",
         "zh",
+        "fr",
+        "de",
+        "es",
         "it",
         "ru",
         "th",
@@ -13363,6 +14173,654 @@
         "ja",
         "ko",
         "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    }
+  ],
+  [
+    {
+      "file": "ke-chuyen__bai-viet__di-le-dau-nam-net-dep-tam-linh-trong-doi-song-nguoi-viet.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__mam-com-la-noi-nep-nha-hien-dien-moi-ngay.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__mua-nao-thuc-nay-nep-an-thuan-theo-nhip-dat-troi.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__phong-tuc-cuoi-hoi-cua-nguoi-viet.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__phong-tuc-dot-vang-ma-trong-doi-song-van-hoa-viet-nam.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__quan-niem-kinh-tren-nhuong-duoi-trong-nep-song-gia-dinh-viet.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__quan-niem-ve-an-cu-lac-nghiep.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__tho-cung-to-tien-trong-van-hoa-viet-nam.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__thuc-hanh-tin-nguong-tho-mau-tam-phu-cua-nguoi-viet-nam.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__tu-mai-dinh-den-tinh-lang-o-mien-que-bac-bo.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__van-hoa-chao-hoi-cua-nguoi-viet-loi-chao-cao-hon-mam-co.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "ke-chuyen__bai-viet__van-hoa-viet-nam-di-len-tu-nen-nong-nghiep-lua-nuoc-ngan-doi.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__5-diem-den-mua-thu-de-kham-pha-ban-sac-van-hoa-viet-nam.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__72-nam-ngay-bac-ho-ve-phu-chu-tich-gin-giu-di-san-cua-nguoi.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-dien-va-nhung-trang-sach-cu-tren-pho-hoang-hoa-tham.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-bach-mon.json",
+      "locales": [
+        "ko",
+        "it"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-bo-da.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-dam.json",
+      "locales": [
+        "ko",
+        "zh"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-dien-quang.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-dong-lai.json",
+      "locales": [
+        "zh"
+      ]
+    }
+  ],
+  [
+    {
+      "file": "van-hoa__bac-ninh__chua-ham-long.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "th"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-hung-phuc.json",
+      "locales": [
+        "th",
+        "lo",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-khanh-quang.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-lim.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-phat-tich.json",
+      "locales": [
+        "ja",
+        "ko"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-quang-do.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "ru",
+        "th",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-tam-son.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-thanh-quang.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__chua-tieu.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "de",
+        "ru",
+        "cs"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__den-ba-chua-kho.json",
+      "locales": [
+        "ja",
+        "ko"
+      ]
+    },
+    {
+      "file": "van-hoa__bac-ninh__den-do.json",
+      "locales": [
+        "ja",
+        "ko",
+        "zh",
+        "ru",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__banh-da-cua-hai-phong-sac-do-dam-da-cua-dat-cang.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__banh-da-vinh-duc-gion-thom-vi-que-ben-dong-song-lam.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__banh-dau-xanh-hai-duong-vi-ngot-xu-dong-ben-chen-tra.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__bun-bo-hue-tinh-hoa-am-thuc-dat-co-do.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__bun-do-buon-ma-thuot-sac-am-cua-pho-nui-luc-len-den.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co.json",
+      "locales": [
+        "it",
+        "id",
+        "cs"
+      ]
+    },
+    {
+      "file": "van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc.json",
+      "locales": [
+        "fr",
+        "de",
+        "es"
+      ]
+    },
+    {
+      "file": "van-hoa__cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "ar"
+      ]
+    },
+    {
+      "file": "van-hoa__cham-vao-sac-mau-dan-toc-pu-peo-noi-dia-dau-to-quoc.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    }
+  ],
+  [
+    {
+      "file": "van-hoa__com-me-tri-sac-xanh-thanh-tao-giua-long-thu-do.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__com-tu-le-yen-bai-huong-nep-non-duoi-chan-deo-khau-pha.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__da-nang__nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son.json",
+      "locales": [
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__dan-ca-quan-ho-bac-ninh-tieng-hat-giao-duyen-lam-nen-hon-cot-kinh-bac.json",
+      "locales": [
+        "en",
+        "ja",
+        "ko",
+        "zh",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "ru",
+        "th",
+        "id",
+        "lo",
+        "ar",
+        "cs",
+        "pl"
+      ]
+    },
+    {
+      "file": "van-hoa__dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian.json",
+      "locales": [
+        "fr",
+        "de",
+        "es"
+      ]
+    },
+    {
+      "file": "van-hoa__dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son.json",
+      "locales": [
         "fr",
         "de",
         "es",
