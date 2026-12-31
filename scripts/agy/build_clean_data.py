@@ -369,7 +369,17 @@ def main() -> None:
 
     hc_src = bugs_dir / "articles_hard_check.json"
     if hc_src.exists():
-        (out_dir / "articles_hard_check.json").write_text(hc_src.read_text(encoding="utf-8"), encoding="utf-8")
+        hc_data = json.loads(hc_src.read_text(encoding="utf-8"))
+        for drop_k in ("redirect_missing", "untranslated_body", "missing_metadata_only"):
+            hc_data.pop(drop_k, None)
+        if isinstance(hc_data.get("summary"), dict):
+            hc_data["summary"] = {
+                "note": "Removed redirect_missing, untranslated_body, missing_metadata_only (covered in missing_translations.json).",
+                "partial_untranslated": len(hc_data.get("partial_untranslated", [])),
+            }
+        (out_dir / "articles_hard_check.json").write_text(
+            json.dumps(hc_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
         extra_copied.append("articles_hard_check.json")
 
     # 5. Write missing_translations.json, clean_missing_batches.json, and manifest.json
