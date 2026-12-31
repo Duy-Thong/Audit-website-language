@@ -2871,23 +2871,27 @@
     "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
         "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -2902,64 +2906,77 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-nai__tinh-xa-ngoc-dang": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-nai__to-dinh-long-thien": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-nai__van-mieu-tran-bien": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
         "it",
         "ja",
         "ko",
@@ -2969,61 +2986,72 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__buu-lam-co-tu": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
         "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-buu-lam-chua-to": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-hoa-long": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-hung-thien": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3038,33 +3066,38 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-huong-sa-dec": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-lien-hoa": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
@@ -3073,16 +3106,18 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-linh-quang": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
@@ -3091,59 +3126,72 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-phat-an": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-sac-tu-linh-thuu": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
+        "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-sac-tu-long-an": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-thanh-luong": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3153,15 +3201,17 @@
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__chua-vinh-trang": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3171,52 +3221,63 @@
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
@@ -3225,11 +3286,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__kien-an-cung": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3244,27 +3306,32 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__linh-son-co-tu": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3279,101 +3346,116 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__phap-bao-tu-theravada": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__dong-thap__to-dinh-phuoc-lam": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
+        "id",
+        "it",
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo": {
       "reviewed_locales": [
         "ar",
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "lo",
+        "pl",
+        "ru",
+        "th",
+        "zh"
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": {
+      "reviewed_locales": [
         "de",
         "en",
         "es",
         "fr",
         "ja",
         "ko",
-        "lo",
-        "ru",
-        "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
-    },
-    "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam": {
-      "reviewed_locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
-      ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gap-go-ba-mien-huong-vi-trong-hanh-trinh-kham-pha-van-hoa-am-thuc-ninh-binh": {
       "reviewed_locales": [
+        "de",
         "en",
+        "es",
+        "fr",
         "ja",
         "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
+        "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__bao-tang-gia-lai": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3383,15 +3465,17 @@
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__bao-tang-quang-trung": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3401,15 +3485,17 @@
         "ja",
         "ko",
         "lo",
+        "pl",
         "ru",
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-bich-nam": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3424,11 +3510,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-giac-hai": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3443,11 +3530,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-hien-nam": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3462,16 +3550,18 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-huong-mai": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
         "fr",
         "id",
+        "it",
         "ja",
         "ko",
         "lo",
@@ -3480,11 +3570,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-linh-son": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3499,11 +3590,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-long-khanh": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3518,11 +3610,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-long-phuoc": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3537,11 +3630,12 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-minh-tinh": {
       "reviewed_locales": [
         "ar",
+        "cs",
         "de",
         "en",
         "es",
@@ -3556,7 +3650,7 @@
         "th",
         "zh"
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     "van-hoa__gia-lai__chua-nguyen-hue": {
       "reviewed_locales": [
