@@ -31,7 +31,7 @@
     },
     "articles": {
       "files": 727,
-      "patched_issues": 9956,
+      "patched_issues": 7400,
       "skipped_array_mismatch": 571
     }
   },
@@ -39,11 +39,11 @@
     "i18n_locales_with_missing_keys": 0,
     "functional_pages_with_missing": 2,
     "articles_with_missing": 202,
-    "article_missing_pairs": 2033,
+    "article_missing_pairs": 2036,
     "article_missing_reasons": {
       "untranslated_body": 1154,
       "missing_locale": 64,
-      "untranslated_meta": 808,
+      "untranslated_meta": 811,
       "empty_blocks": 7
     }
   },

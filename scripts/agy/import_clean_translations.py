@@ -44,9 +44,10 @@ def main() -> None:
         print(f"ERROR: Missing required columns in Clean_Translations: {missing}")
         sys.exit(1)
 
-    # Group updates: by_slug[slug][locale] = {"scalars": {...}, "headings": {i: val}, "blocks": {i: val}}
+    # Group updates: by_slug[slug][locale] = {"scalars": {...}, "headings": {i: (vi, val)}, "blocks": {i: (vi, val)}, "by_vi": {vi: val}}
     by_slug: dict[str, dict[str, dict]] = {}
     skipped_rows = 0
+    has_vi_col = "VI Text" in idx
     for r in rows[1:]:
         if len(r) <= max(idx[c] for c in required):
             continue
@@ -54,11 +55,16 @@ def main() -> None:
         loc = r[idx["Locale"]].strip()
         field = r[idx["Field"]].strip()
         val = r[idx["Clean Translation"]].strip()
+        vi_txt = r[idx["VI Text"]].strip() if has_vi_col and len(r) > idx["VI Text"] else ""
         if not slug or not loc or not field or not val:
             skipped_rows += 1
             continue
 
-        bucket = by_slug.setdefault(slug, {}).setdefault(loc, {"scalars": {}, "headings": {}, "blocks": {}})
+        bucket = by_slug.setdefault(slug, {}).setdefault(
+            loc, {"scalars": {}, "headings": {}, "blocks": {}, "by_vi": {}}
+        )
+        if vi_txt:
+            bucket["by_vi"][vi_txt] = val
         if field in SCALAR_FIELDS:
             bucket["scalars"][field] = val
         else:
@@ -83,12 +89,14 @@ def main() -> None:
 
         data = json.loads(fp.read_text(encoding="utf-8"))
         locales_obj = data.setdefault("locales", {})
+        vi_obj = locales_obj.get("vi", {})
         file_changed = False
 
         for loc, patch in loc_map.items():
             loc_obj = locales_obj.setdefault(
                 loc, {"title": "", "description": "", "h1": "", "headings": [], "blocks": []}
             )
+            by_vi = patch["by_vi"]
             for sf, sval in patch["scalars"].items():
                 if loc_obj.get(sf) != sval:
                     loc_obj[sf] = sval
@@ -97,22 +105,27 @@ def main() -> None:
 
             for arr_name in ("headings", "blocks"):
                 arr_patch: dict[int, str] = patch[arr_name]
-                if not arr_patch:
-                    continue
-                cur_arr = list(loc_obj.get(arr_name) or [])
-                max_idx = max(arr_patch.keys())
-                # If all indices 0..max_idx are provided, rebuild cleanly to exact length
-                if set(arr_patch.keys()) == set(range(max_idx + 1)):
-                    new_arr = [arr_patch[i] for i in range(max_idx + 1)]
+                vi_arr = vi_obj.get(arr_name, [])
+                # Prefer exact VI Text alignment against current locales.vi if all vi_arr items are in by_vi
+                if by_vi and vi_arr and all(v in by_vi for v in vi_arr):
+                    new_arr = [by_vi[v] for v in vi_arr]
+                elif arr_patch:
+                    cur_arr = list(loc_obj.get(arr_name) or [])
+                    max_idx = max(arr_patch.keys())
+                    if set(arr_patch.keys()) == set(range(max_idx + 1)) and (not vi_arr or len(vi_arr) == max_idx + 1):
+                        new_arr = [arr_patch[i] for i in range(max_idx + 1)]
+                    else:
+                        if len(cur_arr) <= max_idx:
+                            cur_arr.extend([""] * (max_idx + 1 - len(cur_arr)))
+                        for i, aval in arr_patch.items():
+                            cur_arr[i] = aval
+                        new_arr = cur_arr
                 else:
-                    if len(cur_arr) <= max_idx:
-                        cur_arr.extend([""] * (max_idx + 1 - len(cur_arr)))
-                    for i, aval in arr_patch.items():
-                        cur_arr[i] = aval
-                    new_arr = cur_arr
+                    continue
+
                 if loc_obj.get(arr_name) != new_arr:
                     loc_obj[arr_name] = new_arr
-                    updated_fields += len(arr_patch)
+                    updated_fields += len(new_arr)
                     file_changed = True
 
             updated_pairs += 1

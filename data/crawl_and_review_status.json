@@ -103,8 +103,8 @@
   "articles": {
     "total_extracted": 727,
     "redirect_or_empty": 1,
-    "fully_reviewed": 45,
-    "pending_count": 681,
+    "fully_reviewed": 170,
+    "pending_count": 556,
     "pending_items": [
       {
         "file": "ke-chuyen__bai-viet__mam-com-la-noi-nep-nha-hien-dien-moi-ngay.json",
@@ -268,121 +268,6 @@
         ]
       },
       {
-        "file": "van-hoa__an-giang__chua-binh-an.json",
-        "slug": "van-hoa__an-giang__chua-binh-an",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__chua-hang.json",
-        "slug": "van-hoa__an-giang__chua-hang",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__chua-ong-bac-bac-de-mieu.json",
-        "slug": "van-hoa__an-giang__chua-ong-bac-bac-de-mieu",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__chua-phat-quang.json",
-        "slug": "van-hoa__an-giang__chua-phat-quang",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__chua-quang-te.json",
-        "slug": "van-hoa__an-giang__chua-quang-te",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__chua-van-duc.json",
-        "slug": "van-hoa__an-giang__chua-van-duc",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__den-phat-ngoc.json",
-        "slug": "van-hoa__an-giang__den-phat-ngoc",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__dien-preah-vihear.json",
-        "slug": "van-hoa__an-giang__dien-preah-vihear",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__mieu-ba-chua-xu-nui-sam.json",
-        "slug": "van-hoa__an-giang__mieu-ba-chua-xu-nui-sam",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__nha-tho-can-xay.json",
-        "slug": "van-hoa__an-giang__nha-tho-can-xay",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__tay-an-co-tu.json",
-        "slug": "van-hoa__an-giang__tay-an-co-tu",
-        "locales": [
-          "id",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__thien-vien-truc-lam-an-giang.json",
-        "slug": "van-hoa__an-giang__thien-vien-truc-lam-an-giang",
-        "locales": [
-          "it"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__tinh-xa-buu-vien.json",
-        "slug": "van-hoa__an-giang__tinh-xa-buu-vien",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__tinh-xa-ngoc-giang.json",
-        "slug": "van-hoa__an-giang__tinh-xa-ngoc-giang",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__an-giang__wat-kal-bo-pruk-chua-ba-the.json",
-        "slug": "van-hoa__an-giang__wat-kal-bo-pruk-chua-ba-the",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
         "file": "van-hoa__bac-dien-va-nhung-trang-sach-cu-tren-pho-hoang-hoa-tham.json",
         "slug": "van-hoa__bac-dien-va-nhung-trang-sach-cu-tren-pho-hoang-hoa-tham",
         "locales": [
@@ -400,21 +285,8 @@
         "file": "van-hoa__bac-ninh__chua-bach-mon.json",
         "slug": "van-hoa__bac-ninh__chua-bach-mon",
         "locales": [
-          "en",
-          "ja",
           "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "it"
         ]
       },
       {
@@ -424,27 +296,7 @@
           "ja",
           "ko",
           "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "id",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bac-ninh__chua-but-thap.json",
-        "slug": "van-hoa__bac-ninh__chua-but-thap",
-        "locales": [
-          "fr",
-          "es",
-          "it",
-          "id",
-          "ar",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
@@ -452,32 +304,7 @@
         "slug": "van-hoa__bac-ninh__chua-dam",
         "locales": [
           "ko",
-          "zh",
-          "fr",
-          "es",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bac-ninh__chua-dau.json",
-        "slug": "van-hoa__bac-ninh__chua-dau",
-        "locales": [
-          "en",
-          "ja",
-          "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "zh"
         ]
       },
       {
@@ -487,8 +314,6 @@
           "ja",
           "ko",
           "zh",
-          "fr",
-          "es",
           "ar",
           "cs",
           "pl"
@@ -498,48 +323,26 @@
         "file": "van-hoa__bac-ninh__chua-dong-lai.json",
         "slug": "van-hoa__bac-ninh__chua-dong-lai",
         "locales": [
-          "zh",
-          "fr",
-          "es",
-          "cs",
-          "pl"
+          "zh"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-ham-long.json",
         "slug": "van-hoa__bac-ninh__chua-ham-long",
         "locales": [
-          "en",
           "ja",
           "ko",
           "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "th"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-hung-phuc.json",
         "slug": "van-hoa__bac-ninh__chua-hung-phuc",
         "locales": [
-          "fr",
-          "de",
-          "es",
-          "it",
           "th",
-          "id",
           "lo",
-          "ar",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
@@ -548,95 +351,45 @@
         "locales": [
           "ja",
           "ko",
-          "zh",
-          "fr",
-          "es",
-          "it",
-          "cs",
-          "pl"
+          "zh"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-lim.json",
         "slug": "van-hoa__bac-ninh__chua-lim",
         "locales": [
-          "en",
           "ja",
           "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "zh"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-phat-tich.json",
         "slug": "van-hoa__bac-ninh__chua-phat-tich",
         "locales": [
-          "en",
           "ja",
-          "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "ko"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-quang-do.json",
         "slug": "van-hoa__bac-ninh__chua-quang-do",
         "locales": [
-          "en",
           "ja",
           "ko",
           "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
           "ru",
           "th",
-          "id",
-          "ar",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-tam-son.json",
         "slug": "van-hoa__bac-ninh__chua-tam-son",
         "locales": [
-          "en",
           "ja",
           "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "zh"
         ]
       },
       {
@@ -646,129 +399,38 @@
           "ja",
           "ko",
           "zh",
-          "fr",
-          "es",
-          "ar",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__chua-tieu.json",
         "slug": "van-hoa__bac-ninh__chua-tieu",
         "locales": [
-          "en",
           "ja",
           "ko",
           "zh",
-          "fr",
           "de",
-          "es",
-          "it",
           "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
+          "cs"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__den-ba-chua-kho.json",
         "slug": "van-hoa__bac-ninh__den-ba-chua-kho",
         "locales": [
-          "en",
           "ja",
-          "ko",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "id",
-          "ar",
-          "cs",
-          "pl"
+          "ko"
         ]
       },
       {
         "file": "van-hoa__bac-ninh__den-do.json",
         "slug": "van-hoa__bac-ninh__den-do",
         "locales": [
-          "en",
           "ja",
           "ko",
           "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
           "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bac-ninh__den-tho-kinh-duong-vuong.json",
-        "slug": "van-hoa__bac-ninh__den-tho-kinh-duong-vuong",
-        "locales": [
-          "en",
-          "ja",
-          "ko",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "th",
-          "id",
-          "lo",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bac-ninh__dinh-dinh-bang.json",
-        "slug": "van-hoa__bac-ninh__dinh-dinh-bang",
-        "locales": [
-          "fr",
-          "es",
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bac-ninh__lang-tranh-dong-ho.json",
-        "slug": "van-hoa__bac-ninh__lang-tranh-dong-ho",
-        "locales": [
-          "fr",
-          "es",
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__banh-canh-trang-bang-chuyen-tram-nam-tu-mot-ganh-hang-rong.json",
-        "slug": "van-hoa__banh-canh-trang-bang-chuyen-tram-nam-tu-mot-ganh-hang-rong",
-        "locales": [
-          "en",
-          "zh",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "id",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
@@ -780,21 +442,6 @@
           "th",
           "id",
           "lo",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__banh-da-ke-vi-gion-thom-niu-giu-hon-que-kinh-bac.json",
-        "slug": "van-hoa__banh-da-ke-vi-gion-thom-niu-giu-hon-que-kinh-bac",
-        "locales": [
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "id",
           "ar",
           "cs",
           "pl"
@@ -832,44 +479,6 @@
         ]
       },
       {
-        "file": "van-hoa__banh-khuc-lang-diem-huong-dong-noi-trong-mien-quan-ho.json",
-        "slug": "van-hoa__banh-khuc-lang-diem-huong-dong-noi-trong-mien-quan-ho",
-        "locales": [
-          "en",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__banh-phu-the-dinh-bang-thuc-qua-gui-gam-nghia-tinh-nguoi-kinh-bac.json",
-        "slug": "van-hoa__banh-phu-the-dinh-bang-thuc-qua-gui-gam-nghia-tinh-nguoi-kinh-bac",
-        "locales": [
-          "en",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "ru",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay.json",
-        "slug": "van-hoa__banh-pia-soc-trang-goi-duyen-trieu-chau-trong-vi-ngot-mien-tay",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
         "file": "van-hoa__bun-bo-hue-tinh-hoa-am-thuc-dat-co-do.json",
         "slug": "van-hoa__bun-bo-hue-tinh-hoa-am-thuc-dat-co-do",
         "locales": [
@@ -879,20 +488,6 @@
           "id",
           "lo",
           "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__bun-ca-chau-doc-sac-vang-nghe-giao-thoa-viet-khmer.json",
-        "slug": "van-hoa__bun-ca-chau-doc-sac-vang-nghe-giao-thoa-viet-khmer",
-        "locales": [
-          "en",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "id",
           "cs",
           "pl"
         ]
@@ -912,138 +507,20 @@
         ]
       },
       {
-        "file": "van-hoa__ca-hue-net-thanh-tao-trong-tieng-dan-giong-ca-dat-co-do.json",
-        "slug": "van-hoa__ca-hue-net-thanh-tao-trong-tieng-dan-giong-ca-dat-co-do",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__ca-tru-nghe-thuat-hat-tho-dac-sac-cua-nguoi-viet.json",
-        "slug": "van-hoa__ca-tru-nghe-thuat-hat-tho-dac-sac-cua-nguoi-viet",
-        "locales": [
-          "it",
-          "id",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
         "file": "van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co.json",
         "slug": "van-hoa__cai-luong-san-khau-ke-chuyen-doi-bang-cau-vong-co",
         "locales": [
           "it",
-          "th",
           "id",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc.json",
-        "slug": "van-hoa__cao-bang__banh-cuon-canh-cao-bang-huong-vi-am-nong-cua-mien-non-nuoc",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__bao-tang-tinh-cao-bang.json",
-        "slug": "van-hoa__cao-bang__bao-tang-tinh-cao-bang",
-        "locales": [
           "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__chua-pho-cu.json",
-        "slug": "van-hoa__cao-bang__chua-pho-cu",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__den-ky-sam.json",
-        "slug": "van-hoa__cao-bang__den-ky-sam",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__den-mau-ngoc-thanh.json",
-        "slug": "van-hoa__cao-bang__den-mau-ngoc-thanh",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__di-tich-tham-sat-tong-chup.json",
-        "slug": "van-hoa__cao-bang__di-tich-tham-sat-tong-chup",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__dia-diem-luu-niem-dong-chi-hoang-dinh-giong.json",
-        "slug": "van-hoa__cao-bang__dia-diem-luu-niem-dong-chi-hoang-dinh-giong",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__khu-di-tich-lich-su-nam-lin.json",
-        "slug": "van-hoa__cao-bang__khu-di-tich-lich-su-nam-lin",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__lang-huong-phia-thap.json",
-        "slug": "van-hoa__cao-bang__lang-huong-phia-thap",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__lang-lam-giay-ban-dia-tren.json",
-        "slug": "van-hoa__cao-bang__lang-lam-giay-ban-dia-tren",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__lang-nghe-lam-ngoi-dat-nung-lung-ri.json",
-        "slug": "van-hoa__cao-bang__lang-nghe-lam-ngoi-dat-nung-lung-ri",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__cao-bang__lang-nghe-ren-phuc-sen.json",
-        "slug": "van-hoa__cao-bang__lang-nghe-ren-phuc-sen",
-        "locales": [
-          "cs",
-          "pl"
         ]
       },
       {
         "file": "van-hoa__cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh.json",
         "slug": "van-hoa__cha-muc-ha-long-tieng-chay-gia-nen-huong-vi-vung-bien-quang-ninh",
         "locales": [
-          "it",
           "ru",
-          "id",
-          "ar",
-          "cs",
-          "pl"
+          "ar"
         ]
       },
       {
@@ -1075,173 +552,6 @@
         ]
       },
       {
-        "file": "van-hoa__da-nang__bao-tang-ho-chi-minh.json",
-        "slug": "van-hoa__da-nang__bao-tang-ho-chi-minh",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__bao-tang-my-thuat-da-nang.json",
-        "slug": "van-hoa__da-nang__bao-tang-my-thuat-da-nang",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-bat-nha.json",
-        "slug": "van-hoa__da-nang__chua-bat-nha",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-linh-ung-bai-but.json",
-        "slug": "van-hoa__da-nang__chua-linh-ung-bai-but",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-linh-ung-ngu-hanh-son.json",
-        "slug": "van-hoa__da-nang__chua-linh-ung-ngu-hanh-son",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-my-khe.json",
-        "slug": "van-hoa__da-nang__chua-my-khe",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-nam-hai.json",
-        "slug": "van-hoa__da-nang__chua-nam-hai",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-nam-son.json",
-        "slug": "van-hoa__da-nang__chua-nam-son",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-phap-bao.json",
-        "slug": "van-hoa__da-nang__chua-phap-bao",
-        "locales": [
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-phap-lam.json",
-        "slug": "van-hoa__da-nang__chua-phap-lam",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-pho-da.json",
-        "slug": "van-hoa__da-nang__chua-pho-da",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-phuoc-lam.json",
-        "slug": "van-hoa__da-nang__chua-phuoc-lam",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-quan-the-am.json",
-        "slug": "van-hoa__da-nang__chua-quan-the-am",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-quang-minh.json",
-        "slug": "van-hoa__da-nang__chua-quang-minh",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-tam-thai.json",
-        "slug": "van-hoa__da-nang__chua-tam-thai",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__chua-tu-tam.json",
-        "slug": "van-hoa__da-nang__chua-tu-tam",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__dong-quan-am.json",
-        "slug": "van-hoa__da-nang__dong-quan-am",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__hoi-quan-hai-nam.json",
-        "slug": "van-hoa__da-nang__hoi-quan-hai-nam",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__hoi-quan-phuoc-kien.json",
-        "slug": "van-hoa__da-nang__hoi-quan-phuoc-kien",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
         "file": "van-hoa__da-nang__nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son.json",
         "slug": "van-hoa__da-nang__nguoiii-co-tu-nhung-dau-an-van-hoa-giua-dai-ngan-truong-son",
         "locales": [
@@ -1256,249 +566,6 @@
         ]
       },
       {
-        "file": "van-hoa__da-nang__pho-co-hoi-an.json",
-        "slug": "van-hoa__da-nang__pho-co-hoi-an",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__thien-vien-bo-de.json",
-        "slug": "van-hoa__da-nang__thien-vien-bo-de",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__tinh-xa-ngoc-cam.json",
-        "slug": "van-hoa__da-nang__tinh-xa-ngoc-cam",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__da-nang__to-dinh-van-duc.json",
-        "slug": "van-hoa__da-nang__to-dinh-van-duc",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__bao-tang-phu-yen.json",
-        "slug": "van-hoa__dak-lak__bao-tang-phu-yen",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-bao-lam.json",
-        "slug": "van-hoa__dak-lak__chua-bao-lam",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-bao-tinh.json",
-        "slug": "van-hoa__dak-lak__chua-bao-tinh",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-canh-phuoc.json",
-        "slug": "van-hoa__dak-lak__chua-canh-phuoc",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-co-lam-hoi-ton.json",
-        "slug": "van-hoa__dak-lak__chua-co-lam-hoi-ton",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-hoa-son.json",
-        "slug": "van-hoa__dak-lak__chua-hoa-son",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-huong-tich.json",
-        "slug": "van-hoa__dak-lak__chua-huong-tich",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-khanh-son.json",
-        "slug": "van-hoa__dak-lak__chua-khanh-son",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-long-thanh.json",
-        "slug": "van-hoa__dak-lak__chua-long-thanh",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-nghia-phu.json",
-        "slug": "van-hoa__dak-lak__chua-nghia-phu",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-phuoc-quang.json",
-        "slug": "van-hoa__dak-lak__chua-phuoc-quang",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-tan-binh.json",
-        "slug": "van-hoa__dak-lak__chua-tan-binh",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-thanh-luong.json",
-        "slug": "van-hoa__dak-lak__chua-thanh-luong",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-thien-hung-chua-cat.json",
-        "slug": "van-hoa__dak-lak__chua-thien-hung-chua-cat",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-trieu-ton.json",
-        "slug": "van-hoa__dak-lak__chua-trieu-ton",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__chua-tu-quang.json",
-        "slug": "van-hoa__dak-lak__chua-tu-quang",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__den-tho-luong-van-chanh.json",
-        "slug": "van-hoa__dak-lak__den-tho-luong-van-chanh",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__ho-son-co-tu.json",
-        "slug": "van-hoa__dak-lak__ho-son-co-tu",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__nha-tho-mang-lang.json",
-        "slug": "van-hoa__dak-lak__nha-tho-mang-lang",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dak-lak__thien-vien-truc-lam-phu-yen.json",
-        "slug": "van-hoa__dak-lak__thien-vien-truc-lam-phu-yen",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dan-ca-quan-ho-bac-ninh-loi-hat-doi-dap-cua-vung-kinh-bac.json",
-        "slug": "van-hoa__dan-ca-quan-ho-bac-ninh-loi-hat-doi-dap-cua-vung-kinh-bac",
-        "locales": [
-          "it",
-          "th",
-          "id",
-          "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian.json",
-        "slug": "van-hoa__dan-ca-vi-giam-nghe-tinh-net-duyen-trong-loi-hat-dan-gian",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
         "file": "van-hoa__dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son.json",
         "slug": "van-hoa__dan-toc-chut-gin-giu-ban-sac-van-hoa-giua-dai-ngan-truong-son",
         "locales": [
@@ -1508,26 +575,6 @@
           "id",
           "lo",
           "ar",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dan-toc-e-de-nhung-con-thuyen-go-dai-neo-giua-dai-ngan-tay-nguyen.json",
-        "slug": "van-hoa__dan-toc-e-de-nhung-con-thuyen-go-dai-neo-giua-dai-ngan-tay-nguyen",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet.json",
-        "slug": "van-hoa__dan-toc-kinh-dau-an-van-hoa-tu-lang-que-viet",
-        "locales": [
-          "it",
-          "id",
           "cs",
           "pl"
         ]
@@ -1873,255 +920,6 @@
         ]
       },
       {
-        "file": "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan.json",
-        "slug": "van-hoa__dong-nai__khu-di-tich-lich-su-dinh-tan-lan",
-        "locales": [
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh.json",
-        "slug": "van-hoa__dong-nai__nha-tho-giao-xu-dong-vinh",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc.json",
-        "slug": "van-hoa__dong-nai__thien-vien-truc-lam-tri-duc",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-nai__tinh-xa-ngoc-dang.json",
-        "slug": "van-hoa__dong-nai__tinh-xa-ngoc-dang",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-nai__to-dinh-long-thien.json",
-        "slug": "van-hoa__dong-nai__to-dinh-long-thien",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-nai__van-mieu-tran-bien.json",
-        "slug": "van-hoa__dong-nai__van-mieu-tran-bien",
-        "locales": [
-          "id",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__buu-lam-co-tu.json",
-        "slug": "van-hoa__dong-thap__buu-lam-co-tu",
-        "locales": [
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-buu-lam-chua-to.json",
-        "slug": "van-hoa__dong-thap__chua-buu-lam-chua-to",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-hoa-long.json",
-        "slug": "van-hoa__dong-thap__chua-hoa-long",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-hung-thien.json",
-        "slug": "van-hoa__dong-thap__chua-hung-thien",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-huong-sa-dec.json",
-        "slug": "van-hoa__dong-thap__chua-huong-sa-dec",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-lien-hoa.json",
-        "slug": "van-hoa__dong-thap__chua-lien-hoa",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-linh-quang.json",
-        "slug": "van-hoa__dong-thap__chua-linh-quang",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-phat-an.json",
-        "slug": "van-hoa__dong-thap__chua-phat-an",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-sac-tu-linh-thuu.json",
-        "slug": "van-hoa__dong-thap__chua-sac-tu-linh-thuu",
-        "locales": [
-          "it",
-          "ru",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-sac-tu-long-an.json",
-        "slug": "van-hoa__dong-thap__chua-sac-tu-long-an",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-thanh-luong.json",
-        "slug": "van-hoa__dong-thap__chua-thanh-luong",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__chua-vinh-trang.json",
-        "slug": "van-hoa__dong-thap__chua-vinh-trang",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut.json",
-        "slug": "van-hoa__dong-thap__di-tich-lich-su-rach-gam-xoai-mut",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac.json",
-        "slug": "van-hoa__dong-thap__khu-di-tich-chien-thang-ap-bac",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac.json",
-        "slug": "van-hoa__dong-thap__khu-tuong-niem-nguyen-sinh-sac",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__kien-an-cung.json",
-        "slug": "van-hoa__dong-thap__kien-an-cung",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__linh-son-co-tu.json",
-        "slug": "van-hoa__dong-thap__linh-son-co-tu",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi.json",
-        "slug": "van-hoa__dong-thap__nha-tho-duc-me-vo-nhiem-nguyen-toi",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__phap-bao-tu-theravada.json",
-        "slug": "van-hoa__dong-thap__phap-bao-tu-theravada",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac.json",
-        "slug": "van-hoa__dong-thap__thien-vien-truc-lam-chanh-giac",
-        "locales": [
-          "it",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__dong-thap__to-dinh-phuoc-lam.json",
-        "slug": "van-hoa__dong-thap__to-dinh-phuoc-lam",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo.json",
-        "slug": "van-hoa__du-ke-nghe-thuat-san-khau-kich-hat-cua-nguoi-khmer-nam-bo",
-        "locales": [
-          "it",
-          "id",
-          "cs",
-          "pl"
-        ]
-      },
-      {
         "file": "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam.json",
         "slug": "van-hoa__duc-dong-van-diem-tinh-hoa-nghe-co-900-nam-dat-thanh-nam",
         "locales": [
@@ -2147,79 +945,6 @@
           "ar",
           "cs",
           "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__bao-tang-gia-lai.json",
-        "slug": "van-hoa__gia-lai__bao-tang-gia-lai",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__bao-tang-quang-trung.json",
-        "slug": "van-hoa__gia-lai__bao-tang-quang-trung",
-        "locales": [
-          "cs",
-          "pl"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-bich-nam.json",
-        "slug": "van-hoa__gia-lai__chua-bich-nam",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-giac-hai.json",
-        "slug": "van-hoa__gia-lai__chua-giac-hai",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-hien-nam.json",
-        "slug": "van-hoa__gia-lai__chua-hien-nam",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-huong-mai.json",
-        "slug": "van-hoa__gia-lai__chua-huong-mai",
-        "locales": [
-          "it",
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-linh-son.json",
-        "slug": "van-hoa__gia-lai__chua-linh-son",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-long-khanh.json",
-        "slug": "van-hoa__gia-lai__chua-long-khanh",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-long-phuoc.json",
-        "slug": "van-hoa__gia-lai__chua-long-phuoc",
-        "locales": [
-          "cs"
-        ]
-      },
-      {
-        "file": "van-hoa__gia-lai__chua-minh-tinh.json",
-        "slug": "van-hoa__gia-lai__chua-minh-tinh",
-        "locales": [
-          "cs"
         ]
       },
       {
