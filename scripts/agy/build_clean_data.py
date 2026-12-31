@@ -105,6 +105,12 @@ def _replace_in_list(arr: list[str], target: str, suggestion: str, idx: int | No
 def _apply_text_issue(loc_obj: dict, field: str, target: str, suggestion: str) -> bool:
     if not suggestion or suggestion == "NO-OP":
         return False
+    if "," in field:
+        any_ok = False
+        for sub_f in (x.strip() for x in field.split(",") if x.strip()):
+            if _apply_text_issue(loc_obj, sub_f, target, suggestion):
+                any_ok = True
+        return any_ok
     if field in ("title", "description", "h1"):
         res = _smart_replace(loc_obj.get(field, ""), target, suggestion)
         if res is not None:
@@ -120,6 +126,54 @@ def _apply_text_issue(loc_obj: dict, field: str, target: str, suggestion: str) -
     if field in ("blocks", "headings"):
         return _replace_in_list(loc_obj.get(field, []), target, suggestion, idx=None)
     return False
+
+
+def _build_tail_markers(i18n_data: dict[str, dict]) -> dict[str, tuple[list[str], list[str], list[str]]]:
+    """Return per-locale (exact_markers, prefix_markers, suffix_markers) for trailing widgets."""
+    out: dict[str, tuple[list[str], list[str], list[str]]] = {}
+    for loc, d in i18n_data.items():
+        vh = d.get("vanHoa", {}).get("detail", {})
+        kc = d.get("keChuyen", {})
+        exacts = [
+            (vh.get("nearbyHeading") or "").strip().lower(),
+            (vh.get("relatedArticles") or "").strip().lower(),
+            (kc.get("relatedArticlesHeading") or "").strip().lower(),
+        ]
+        exacts = [x for x in exacts if x]
+        prefixes, suffixes = [], []
+        emp = (vh.get("exploreMoreProvince") or "").strip()
+        if "{province}" in emp:
+            pre, suf = (x.strip().lower() for x in emp.split("{province}", 1))
+            if len(pre) >= 4:
+                prefixes.append(pre)
+            if len(suf) >= 4:
+                suffixes.append(suf)
+        out[loc] = (exacts, prefixes, suffixes)
+    return out
+
+
+def _strip_recommendation_tail(loc_obj: dict, loc: str, markers: dict[str, tuple[list[str], list[str], list[str]]]) -> None:
+    exacts = set()
+    prefixes, suffixes = [], []
+    for k in (loc, SOURCE_LOCALE):
+        ex, pr, su = markers.get(k, ([], [], []))
+        exacts.update(ex)
+        prefixes.extend(pr)
+        suffixes.extend(su)
+
+    def _cut_index(arr: list[str]) -> int | None:
+        start = max(0, len(arr) - 20)
+        for i in range(start, len(arr)):
+            s = arr[i].strip().lower()
+            if s in exacts or any(s.startswith(p) for p in prefixes) or any(s.endswith(sf) for sf in suffixes):
+                return i
+        return None
+
+    for key in ("headings", "blocks"):
+        arr = loc_obj.get(key, [])
+        idx = _cut_index(arr)
+        if idx is not None:
+            loc_obj[key] = arr[:idx]
 
 
 def _is_untranslated(vi_obj: dict, loc_obj: dict | None, raw_status: int | str | None) -> str | None:
@@ -226,6 +280,8 @@ def main() -> None:
         )
         func_count += 1
 
+    tail_markers = _build_tail_markers(i18n_data)
+
     # 3. Build & patch articles
     art_bugs_by_slug: dict[str, list[dict]] = {}
     art_bugs_file = bugs_dir / "articles_semantic_issues.json"
@@ -271,6 +327,9 @@ def main() -> None:
                 clean_locs[loc], "blocks", it.get("target_text", ""), it.get("suggestion", "")
             ):
                 rec_patched += 1
+
+        for loc, loc_obj in clean_locs.items():
+            _strip_recommendation_tail(loc_obj, loc, tail_markers)
 
         vi_obj = clean_locs.get(SOURCE_LOCALE, {})
         miss_locs = []

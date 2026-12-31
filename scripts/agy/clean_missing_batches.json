@@ -1450,31 +1450,14 @@
     {
       "file": "van-hoa__lai-chau__ban-lao-ty-phung.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
-        "es",
         "it",
         "ru"
       ]
     }
   ],
   [
-    {
-      "file": "van-hoa__lai-chau__ban-then.json",
-      "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
-        "fr",
-        "de",
-        "es"
-      ]
-    },
     {
       "file": "van-hoa__lai-chau__nguoi-cong-nhung-dau-an-van-hoa-noi-bien-vien-tay-bac.json",
       "locales": [
@@ -1644,10 +1627,7 @@
     {
       "file": "van-hoa__lang-son__cho-dong-kinh.json",
       "locales": [
-        "en",
-        "ja",
         "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -1664,7 +1644,6 @@
     {
       "file": "van-hoa__lang-son__cho-tan-thanh.json",
       "locales": [
-        "en",
         "ja",
         "ko",
         "zh",
@@ -1750,9 +1729,7 @@
         "cs",
         "pl"
       ]
-    }
-  ],
-  [
+    },
     {
       "file": "van-hoa__lang-son__chua-thanh.json",
       "locales": [
@@ -1771,7 +1748,9 @@
         "cs",
         "pl"
       ]
-    },
+    }
+  ],
+  [
     {
       "file": "van-hoa__lang-son__chua-tien.json",
       "locales": [
@@ -1920,10 +1899,6 @@
     {
       "file": "van-hoa__lang-son__khu-vuc-cho-chi-lang.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -1940,10 +1915,6 @@
     {
       "file": "van-hoa__lang-son__lang-van-hoa-du-lich-cong-dong-quynh-son.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -2012,10 +1983,6 @@
     {
       "file": "van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -2113,9 +2080,7 @@
         "cs",
         "pl"
       ]
-    }
-  ],
-  [
+    },
     {
       "file": "van-hoa__le-hoi-co-loa-dau-an-lich-su-va-tin-nguong-tren-dat-kinh-do-au-lac.json",
       "locales": [
@@ -2131,7 +2096,9 @@
         "cs",
         "pl"
       ]
-    },
+    }
+  ],
+  [
     {
       "file": "van-hoa__le-hoi-da-cau-cuop-phet-ban-gian-net-dep-thuong-vo-xu-doai.json",
       "locales": [
@@ -2444,9 +2411,7 @@
         "de",
         "es"
       ]
-    }
-  ],
-  [
+    },
     {
       "file": "van-hoa__ngay-van-hoa-viet-nam-tu-ngay-hoi-den-nep-song-dep.json",
       "locales": [
@@ -2466,7 +2431,9 @@
         "cs",
         "pl"
       ]
-    },
+    }
+  ],
+  [
     {
       "file": "van-hoa__nghe-dan-do-thu-sy-net-tinh-xao-tu-nhung-nan-tre-vung-dong-bang.json",
       "locales": [
@@ -2744,9 +2711,7 @@
         "cs",
         "pl"
       ]
-    }
-  ],
-  [
+    },
     {
       "file": "van-hoa__tay-ninh__chua-quan-am.json",
       "locales": [
@@ -2762,7 +2727,9 @@
         "cs",
         "pl"
       ]
-    },
+    }
+  ],
+  [
     {
       "file": "van-hoa__tay-ninh__linh-son-phuoc-trung-tu.json",
       "locales": [
@@ -2908,13 +2875,6 @@
     {
       "file": "van-hoa__tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
-        "fr",
-        "de",
-        "es",
         "it",
         "id",
         "ar",
@@ -2925,13 +2885,6 @@
     {
       "file": "van-hoa__tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
-        "fr",
-        "de",
-        "es",
         "it",
         "id",
         "ar",
@@ -2942,10 +2895,6 @@
     {
       "file": "van-hoa__trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs.json",
       "locales": [
-        "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -3058,16 +3007,11 @@
         "cs",
         "pl"
       ]
-    }
-  ],
-  [
+    },
     {
       "file": "van-hoa__viet-nam-dat-muc-tieu-them-it-nhat-5-di-san-the-gioi-truoc-nam-2030.json",
       "locales": [
         "en",
-        "ja",
-        "ko",
-        "zh",
         "fr",
         "de",
         "es",
@@ -3080,7 +3024,9 @@
         "cs",
         "pl"
       ]
-    },
+    }
+  ],
+  [
     {
       "file": "van-hoa__vu-yen-thang-long-khi-di-san-tro-thanh-trai-nghiem.json",
       "locales": [

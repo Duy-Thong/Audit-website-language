@@ -2,12 +2,12 @@
   "summary": {
     "i18n_locales_with_missing_keys": 0,
     "functional_pages_with_missing": 2,
-    "articles_with_missing": 203,
-    "article_missing_pairs": 2082,
+    "articles_with_missing": 202,
+    "article_missing_pairs": 2033,
     "article_missing_reasons": {
-      "untranslated_body": 1224,
+      "untranslated_body": 1154,
       "missing_locale": 64,
-      "untranslated_meta": 787,
+      "untranslated_meta": 808,
       "empty_blocks": 7
     }
   },
@@ -889,19 +889,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -955,19 +955,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -1049,19 +1049,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -3489,19 +3489,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -4466,32 +4466,12 @@
       "route": "/van-hoa/lai-chau/ban-lao-ty-phung",
       "missing": [
         {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
-        },
-        {
           "locale": "fr",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "de",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "es",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "it",
@@ -4500,40 +4480,6 @@
         {
           "locale": "ru",
           "reason": "untranslated_meta"
-        }
-      ]
-    },
-    {
-      "slug": "van-hoa__lai-chau__ban-then",
-      "route": "/van-hoa/lai-chau/ban-then",
-      "missing": [
-        {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "fr",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "de",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "es",
-          "reason": "untranslated_body"
         }
       ]
     },
@@ -5024,19 +4970,7 @@
       "route": "/van-hoa/lang-son/cho-dong-kinh",
       "missing": [
         {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
           "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
           "reason": "untranslated_body"
         },
         {
@@ -5089,10 +5023,6 @@
       "slug": "van-hoa__lang-son__cho-tan-thanh",
       "route": "/van-hoa/lang-son/cho-tan-thanh",
       "missing": [
-        {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
         {
           "locale": "ja",
           "reason": "untranslated_body"
@@ -5910,22 +5840,6 @@
       "route": "/van-hoa/lang-son/khu-vuc-cho-chi-lang",
       "missing": [
         {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
-        },
-        {
           "locale": "fr",
           "reason": "untranslated_body"
         },
@@ -5975,22 +5889,6 @@
       "slug": "van-hoa__lang-son__lang-van-hoa-du-lich-cong-dong-quynh-son",
       "route": "/van-hoa/lang-son/lang-van-hoa-du-lich-cong-dong-quynh-son",
       "missing": [
-        {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
-        },
         {
           "locale": "fr",
           "reason": "untranslated_body"
@@ -6143,19 +6041,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -6207,22 +6105,6 @@
       "slug": "van-hoa__lang-son__ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
       "route": "/van-hoa/lang-son/ssac-cham-noi-bien-vien-nguoc-dong-kham-pha-dan-toc-nung",
       "missing": [
-        {
-          "locale": "en",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_meta"
-        },
         {
           "locale": "fr",
           "reason": "untranslated_body"
@@ -7581,19 +7463,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -8673,19 +8555,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -8970,34 +8852,6 @@
       "route": "/van-hoa/tieng-trong-dong-giua-dai-ngan-hanh-trinh-kham-pha-dan-toc-lo-lo",
       "missing": [
         {
-          "locale": "en",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "fr",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "de",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "es",
-          "reason": "untranslated_meta"
-        },
-        {
           "locale": "it",
           "reason": "untranslated_meta"
         },
@@ -9024,34 +8878,6 @@
       "route": "/van-hoa/tim-hieu-sac-mau-van-hoa-dan-toc-ba-na-thanh-am-dai-ngan-va-hon-lang-tay-nguyen",
       "missing": [
         {
-          "locale": "en",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "fr",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "de",
-          "reason": "untranslated_meta"
-        },
-        {
-          "locale": "es",
-          "reason": "untranslated_meta"
-        },
-        {
           "locale": "it",
           "reason": "untranslated_meta"
         },
@@ -9077,22 +8903,6 @@
       "slug": "van-hoa__trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs",
       "route": "/van-hoa/trang-an-trong-danh-sach-100-di-san-dia-chat-cua-iugs",
       "missing": [
-        {
-          "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
-        },
         {
           "locale": "fr",
           "reason": "untranslated_body"
@@ -9195,19 +9005,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -9461,19 +9271,7 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ja",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "ko",
-          "reason": "untranslated_body"
-        },
-        {
-          "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
@@ -9527,19 +9325,19 @@
       "missing": [
         {
           "locale": "en",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ja",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "ko",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "zh",
-          "reason": "untranslated_body"
+          "reason": "untranslated_meta"
         },
         {
           "locale": "fr",
