@@ -39,7 +39,10 @@ Nhiệm vụ: Đọc `locales.vi` của từng bài trong `clean-data/articles/<
 
 QUY TẮC BẮT BUỘC:
 1. CHỈ đọc `locales.vi` (`title`, `description`, `h1`, `headings`, `blocks`). KHÔNG đọc các bản dịch cũ trong file và KHÔNG làm bước bắt lỗi để tiết kiệm token.
-2. KHÔNG dùng API dịch hay script tự dịch.
+2. **CẤM DÙNG PYTHON / SCRIPT / API ĐỂ DỊCH:**
+   - **100% bản dịch phải do chính LLM (bạn) tự đọc hiểu ngữ cảnh văn hóa Việt Nam và tự viết trực tiếp.**
+   - **TUYỆT ĐỐI KHÔNG** viết script Python, hàm regex, từ điển ánh xạ, Google Translate/API dịch, hay bất kỳ logic tự động nào để dịch hoặc sinh văn bản.
+   - Python (như `openpyxl` / `pandas`) **CHỈ** được phép dùng ở bước cuối cùng để ghi các chuỗi bạn đã tự dịch xong ra file `.xlsx`.
 3. Dịch đầy đủ, chính xác ngữ nghĩa văn hóa Việt Nam, khớp 1-1 từng field (`title`, `description`, `h1`, `headings[i]`, `blocks[i]`):
    - Không bỏ sót đoạn nào (đặc biệt `blocks[4]`).
    - `ko`: thuần Hangul, tuyệt đối không dùng chữ Hán (Hanzi).
