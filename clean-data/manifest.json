@@ -27,11 +27,11 @@
     },
     "functional": {
       "files": 9,
-      "patched_issues": 1913
+      "patched_issues": 1919
     },
     "articles": {
       "files": 727,
-      "patched_issues": 8799,
+      "patched_issues": 8829,
       "skipped_array_mismatch": 511
     }
   },

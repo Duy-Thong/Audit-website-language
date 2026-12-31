@@ -67,13 +67,27 @@ def _parse_article_meta(slug: str, route: str) -> tuple[str, str | None]:
     return category, province
 
 
+def _smart_replace(cur: str, target: str, suggestion: str) -> str | None:
+    if cur == target or not target:
+        return suggestion
+    t_clean = target[:-3].rstrip() if target.endswith("...") else target
+    # If target is a truncated prefix of cur (e.g. old 120-char cap or '...' suffix), replace full string
+    if len(t_clean) >= 35 and cur.startswith(t_clean):
+        if target.endswith("...") or (len(cur) - len(t_clean) <= 60 and len(suggestion) >= len(t_clean)):
+            return suggestion
+    if target in cur:
+        return cur.replace(target, suggestion, 1)
+    if t_clean != target and len(t_clean) >= 35 and t_clean in cur:
+        idx = cur.find(t_clean)
+        return cur[:idx] + suggestion
+    return None
+
+
 def _replace_in_list(arr: list[str], target: str, suggestion: str, idx: int | None = None) -> bool:
     if idx is not None and 0 <= idx < len(arr):
-        if arr[idx] == target:
-            arr[idx] = suggestion
-            return True
-        if target and target in arr[idx]:
-            arr[idx] = arr[idx].replace(target, suggestion, 1)
+        res = _smart_replace(arr[idx], target, suggestion)
+        if res is not None:
+            arr[idx] = res
             return True
     for i, val in enumerate(arr):
         if val == target:
@@ -81,8 +95,9 @@ def _replace_in_list(arr: list[str], target: str, suggestion: str, idx: int | No
             return True
     if target:
         for i, val in enumerate(arr):
-            if target in val:
-                arr[i] = val.replace(target, suggestion, 1)
+            res = _smart_replace(val, target, suggestion)
+            if res is not None:
+                arr[i] = res
                 return True
     return False
 
@@ -91,12 +106,9 @@ def _apply_text_issue(loc_obj: dict, field: str, target: str, suggestion: str) -
     if not suggestion or suggestion == "NO-OP":
         return False
     if field in ("title", "description", "h1"):
-        cur = loc_obj.get(field, "")
-        if cur == target or not target:
-            loc_obj[field] = suggestion
-            return True
-        if target in cur:
-            loc_obj[field] = cur.replace(target, suggestion, 1)
+        res = _smart_replace(loc_obj.get(field, ""), target, suggestion)
+        if res is not None:
+            loc_obj[field] = res
             return True
         return False
 
