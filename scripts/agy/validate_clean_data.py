@@ -69,13 +69,16 @@ def main() -> None:
                     continue
                 if vi_blocks and not obj.get("blocks"):
                     empty_block_pairs += 1
-                elif (
-                    vi_obj.get("title")
-                    and obj.get("title") == vi_obj.get("title")
-                    and obj.get("h1") == vi_obj.get("h1")
-                    and (not vi_blocks or obj.get("blocks", [None])[0] == vi_blocks[0])
-                ):
-                    identical_vi_pairs += 1
+                else:
+                    vi_long = [b for b in vi_blocks if len(b) > 20]
+                    vi_set = set(vi_long)
+                    common = [b for b in obj.get("blocks", []) if len(b) > 20 and b in vi_set]
+                    if (
+                        (vi_long and (len(common) >= max(1, len(vi_long) * 0.5) or sum(1 for b in common if len(b) > 40) >= 3))
+                        or (len(vi_obj.get("title", "")) > 15 and obj.get("title") == vi_obj.get("title"))
+                        or (len(vi_obj.get("h1", "")) > 15 and obj.get("h1") == vi_obj.get("h1"))
+                    ):
+                        identical_vi_pairs += 1
 
     print(
         f"clean-data check: i18n_missing_keys={i18n_missing_cnt}, "

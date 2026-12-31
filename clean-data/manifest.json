@@ -31,18 +31,19 @@
     },
     "articles": {
       "files": 727,
-      "patched_issues": 1751,
-      "skipped_array_mismatch": 274
+      "patched_issues": 8799,
+      "skipped_array_mismatch": 511
     }
   },
   "missing": {
     "i18n_locales_with_missing_keys": 0,
-    "functional_pages_with_missing": 0,
-    "articles_with_missing": 13,
-    "article_missing_pairs": 100,
+    "functional_pages_with_missing": 2,
+    "articles_with_missing": 203,
+    "article_missing_pairs": 2082,
     "article_missing_reasons": {
+      "untranslated_body": 1224,
       "missing_locale": 64,
-      "identical_to_vi": 29,
+      "untranslated_meta": 787,
       "empty_blocks": 7
     }
   },

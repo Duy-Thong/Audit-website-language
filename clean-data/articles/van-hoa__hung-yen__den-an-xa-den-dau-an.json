@@ -115,7 +115,7 @@
         "フンイエン省をもっと探す",
         "周辺のスポット",
         "Văn miếu Xích Đằng",
-        "Chuông寺",
+        "チュア・チュオン（鐘寺）",
         "Thiên Hậu祠",
         "母殿",
         "半月湖",
@@ -155,7 +155,7 @@
         "흥옌 더 알아보기",
         "주변 장소",
         "Văn miếu Xích Đằng",
-        "Chuông 사찰",
+        "추옹 사원",
         "Thiên Hậu 사당",
         "마우 사원",
         "호 반응우옛",
@@ -195,7 +195,7 @@
         "探索更多兴安文化",
         "附近地点",
         "Văn miếu Xích Đằng",
-        "Chuông寺",
+        "钟寺",
         "Thiên Hậu庙",
         "母庙",
         "半月湖",
@@ -365,13 +365,13 @@
       ]
     },
     "ru": {
-      "title": "Храм Ан Са (Храм Дау Ан) - Hung Yen | Deep Culture",
+      "title": "Храм Ан Са (Храм Дау Ан) - Хынг Йен | Deep Culture",
       "description": "Это редкий во Вьетнаме памятник, посвящённый Нефритовому Императору, выделяющийся грандиозной архитектурой Хау кунг из синего камня и национальным...",
       "h1": "Храм Ан Са (Храм Дау Ан)",
       "headings": [
         "Храм Ан Са (Храм Дау Ан)",
         "Информация",
-        "Узнать больше о регионе Hung Yen",
+        "Узнать больше о регионе Хынг Йен",
         "МЕСТА ПОБЛИЗОСТИ",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -383,7 +383,7 @@
         "Храм Тьен Ла"
       ],
       "blocks": [
-        "Hung Yen",
+        "Хынг Йен",
         "Исторические памятники",
         "Храм Ан Са (Храм Дау Ан)",
         "Информация",
@@ -391,8 +391,8 @@
         "В настоящее время общая планируемая площадь всего комплекса храма Ан Са составляет 20 085 м². С точки зрения архитектуры, храм имеет закрытую общую планировку в форме иероглифа Конг (工), величественную и внушительную, включающую: 05 пролётов Тиен те, 03 пролёта Онг муонг и 03 пролёта Хау кунг.",
         "Уникальность и наиболее отличительная художественная ценность храма Ан Са заключаются в сочетании строительных материалов. Если элементы и архитектурные компоненты Тиен те выполнены из прочной драгоценной древесины (ты тхиет), то оба здания Онг муонг и Хау кунг полностью изготовлены из монолитного синего камня. Вся система колонн, стропильных ферм и каменных балок искусно вырезана с мотивами драконов, единорогов, нге (водных химер) и обладает чрезвычайно высокой эстетической ценностью. На Севере храмы и кумирни из камня крайне редки; существование крупного каменного сооружения, прочно сохранившегося в Хынг Йене на протяжении веков (с переплетающимися отпечатками династий Ле – Нгуен), является редким шедевром.",
         "Помимо архитектурной ценности камня, храм Ан Са также гордится бесценными шедеврами скульптурного искусства. Наиболее примечательна терракотовая башня, состоящая из 12 ярусов, не считая вершины, датируемая XVI–XVII веками и отреставрированная в 1667 году. Терракотовая башня сочетает облик архитектуры Дай Вьета с резными мотивами священной птицы Гаруды и стилизованных лотосов, несущими отпечаток древней культуры Тямпа; в храме Ан Са в настоящее время хранятся два национальных сокровища: терракотовая башня и терракотовое основание алтаря.",
-        "Храм Ан Са является не только пространством сохранения материальной архитектуры, но и хранит праздник храма Дау Ан (проходящий с 1 по 12 число 4-го лунного месяца ежегодно), знаменитый во всей области Шон Нам Ха со поговоркой «Tỉnh Nam vui nhất phủ Giầy / Vui thì vui thật chẳng tày Đậu An». Праздник сохраняет многие самобытные местные верования, в частности обычай процессии Онг Дунг и Ба Да, глубоко проникнутый значением плодородия рисовой цивилизации. За исключительные исторические, архитектурные и культурные ценности памятник храма Ан Са был классифицирован как Особо важный национальный памятник в 2020 году.",
-        "Узнать больше о регионе Hung Yen",
+        "Храм Ан Са является не только пространством сохранения материальной архитектуры, но и хранит праздник храма Дау Ан (проходящий с 1 по 12 число 4-го лунного месяца ежегодно), знаменитый во всей области Шон Нам Ха с поговоркой: «В провинции Нам веселее всего в уезде Зяй / Но как бы ни было весело, с Дау Ан не сравнится». Праздник сохраняет многие самобытные местные верования, в частности обычай процессии Онг Дунг и Ба Да, глубоко проникнутый значением плодородия рисовой цивилизации. За исключительные исторические, архитектурные и культурные ценности памятник храма Ан Са был классифицирован как Особо важный национальный памятник в 2020 году.",
+        "Узнать больше о регионе Хынг Йен",
         "МЕСТА ПОБЛИЗОСТИ",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -405,13 +405,13 @@
       ]
     },
     "th": {
-      "title": "วัดอานซา (วัดเดาแอน) - Hung Yen | Deep Culture",
+      "title": "วัดอานซา (วัดเดาแอน) - ฮึงเอียน | Deep Culture",
       "description": "เป็นโบราณสถานที่หายากในเวียดนามที่บูชาเง็อกฮว่างเทื่องเด้ โดดเด่นด้วยสถาปัตยกรรมหอหลังคาด้านในที่ทำจากหินสีเขียวอันยิ่งใหญ่...",
       "h1": "วัดอานซา (วัดเดาแอน)",
       "headings": [
         "วัดอานซา (วัดเดาแอน)",
         "ข้อมูล",
-        "สำรวจเพิ่มเติมในHung Yen",
+        "สำรวจเพิ่มเติมในฮึงเอียน",
         "สถานที่ใกล้เคียง",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -423,7 +423,7 @@
         "วัดเตียนลา"
       ],
       "blocks": [
-        "Hung Yen",
+        "ฮึงเอียน",
         "โบราณสถาน",
         "วัดอานซา (วัดเดาแอน)",
         "ข้อมูล",
@@ -432,7 +432,7 @@
         "จุดเด่นและนำมาซึ่งคุณค่าทางศิลปะที่แตกต่างที่สุดของวัดอานซาคือการผสมผสานวัสดุก่อสร้าง หากองค์ประกอบและส่วนต่างๆ ทางสถาปัตยกรรมของอาคารส่วนหน้าล้วนทำจากไม้สี่ชนิดที่แข็งแรง ส่วนอาคารส่วนกลางและหอหลังคาด้านในทั้งสองหลังกลับทำจากหินสีเขียวทั้งแท่ง ระบบเสา คาน และโครงสร้างหินทั้งหมดได้รับการแกะสลักอย่างประณีตด้วยลวดลายมังกร กิเลน และสิงห์พันน้ำที่มีคุณค่าทางศิลปะสูงมาก ในดินแดนทางเหนือ จำนวนศาลและวัดที่ทำจากหินมีน้อยมาก การที่สิ่งก่อสร้างหินขนาดใหญ่ยังคงตั้งมั่นอยู่ในจังหวัดฮึงเอียนตลอดหลายศตวรรษ (มีร่องรอยสมัยเล-เหงวียนสลับกัน) ถือเป็นผลงานชิ้นเอกที่หายาก",
         "นอกจากคุณค่าสถาปัตยกรรมหินแล้ว วัดอานซายังภาคภูมิใจที่เป็นเจ้าของผลงานประติมากรรมศิลปะอันล้ำค่า ที่โดดเด่นที่สุดคือเจดีย์ดินเผา 12 ชั้น ไม่รวมยอด มีอายุสมัยศตวรรษที่ 16-17 และได้รับการบูรณะในปี 1667 เจดีย์ดินเผามีการผสมผสานรูปร่างสถาปัตยกรรมไดเวียตกับลวดลายแกะสลักนกการุฑา ดอกบัวประยุกต์ที่มีกลิ่นอายวัฒนธรรมจามปาโบราณ วัดอานซาปัจจุบันเก็บรักษาสมบัติชาติสองชิ้นคือเจดีย์ดินเผาและฐานบูชาดินเผา",
         "ไม่เพียงเป็นพื้นที่อนุรักษ์สถาปัตยกรรมวัตถุ วัดอานซายังรักษาเทศกาลวัดเดาแอน (จัดขึ้นตั้งแต่วันที่ 1 ถึง 12 เดือน 4 ตามปฏิทินจันทรคติทุกปี) ที่มีชื่อเสียงทั่วเขตเซินนามห่า ด้วยบทเพลง \"จังหวัดนามสนุกที่สุดที่พูย้าย / สนุกก็สนุกจริงแต่ไม่เท่าเดาแอน\" เทศกาลยังคงรักษาความเชื่อท้องถิ่นที่เป็นเอกลักษณ์หลายอย่าง โดยเฉพาะประเพณีแห่องดุงบ่าด๋าที่มีความหมายทางความเชื่อเรื่องความอุดมสมบูรณ์ของอารยธรรมข้าวน้ำ ด้วยคุณค่าทางประวัติศาสตร์ สถาปัตยกรรม และวัฒนธรรมที่ยอดเยี่ยมเป็นพิเศษนั้น โบราณสถานวัดอานซาจึงได้รับการจัดอันดับเป็นโบราณสถานแห่งชาติพิเศษในปี 2020",
-        "สำรวจเพิ่มเติมในHung Yen",
+        "สำรวจเพิ่มเติมในฮึงเอียน",
         "สถานที่ใกล้เคียง",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -467,9 +467,9 @@
         "Situs Bersejarah",
         "Kuil An Xa (Kuil Dau An)",
         "Informasi",
-        "Kuil An Xa (sering disebut Kuil Dau An), nama hurufnya adalah Thuy Ung Quan, terletak di Desa An Xa, Kecamatan An Vien, Kabupaten Tien Lu. Dalam sistem situs kuil dan kelenteng masyarakat Vietnam di dataran rendah Vietnam Utara, Kuil An Xa adalah pusat budaya yang khas, unik, dan terbesar yang kaya akan jejak budaya Taoisme awal. Objek pemujaan utama di kuil adalah Ngoc Hoang Thuong De, Ngũ Lão Tiên Ông serta para dewa langit dan dewa bumi – Menurut legenda dan cerita rakyat setempat, para dewa yang dipuja memiliki jasa membuka lahan, membasmi binatang buas, mengajari penduduk bercocok tanam, dan melindungi hasil panen.",
+        "Kuil An Xa (sering disebut Kuil Dau An), nama hurufnya adalah Thuy Ung Quan, terletak di Desa An Xa, Kecamatan An Vien, Kabupaten Tien Lu. Dalam sistem situs kuil dan kelenteng masyarakat Vietnam di dataran rendah Vietnam Utara, Kuil An Xa adalah pusat budaya yang khas, unik, dan terbesar yang kaya akan jejak budaya Taoisme awal. Objek pemujaan utama di kuil adalah Ngoc Hoang Thuong De, Lima Tetua Abadi (Ngu Lao Tien Ong) serta para dewa langit dan dewa bumi – Menurut legenda dan cerita rakyat setempat, para dewa yang dipuja memiliki jasa membuka lahan, membasmi binatang buas, mengajari penduduk bercocok tanam, dan melindungi hasil panen.",
         "Saat ini, seluruh kawasan situs Kuil An Xa memiliki total luas perencanaan yang luas mencapai 20.085m². Dari segi arsitektur, kuil memiliki tata letak denah keseluruhan berbentuk huruf Cong (工) tertutup, megah dan berwibawa, meliputi: 05 ruang Ruang Depan, 03 ruang Ruang Tengah, dan 03 ruang Ruang Belakang.",
-        "Keunikan dan nilai seni yang paling berbeda dari Kuil An Xa adalah kombinasi bahan bangunan. Jika komponen dan elemen arsitektur bangunan Ruang Depan semuanya terbuat dari kayu tứ thiết yang kokoh, maka kedua bangunan Ruang Tengah dan Ruang Belakang seluruhnya dibuat dari batu hijau utuh. Seluruh sistem tiang, rangka, dan balok batu diukir dengan teliti dengan motif naga, kilin, dan singa air yang memiliki nilai estetika sangat tinggi. Di wilayah Utara, jumlah kuil dan kelenteng yang terbuat dari batu sangat sedikit, keberadaan bangunan batu berskala besar yang kokoh di Hung Yen selama berabad-abad (membawa jejak dinasti Le - Nguyen yang saling berselang) adalah mahakarya langka.",
+        "Keunikan dan nilai seni yang paling berbeda dari Kuil An Xa adalah kombinasi bahan bangunan. Jika komponen dan elemen arsitektur bangunan Ruang Depan semuanya terbuat dari empat jenis kayu besi (tu thiet) yang kokoh, maka kedua bangunan Ruang Tengah dan Ruang Belakang seluruhnya dibuat dari batu hijau utuh. Seluruh sistem tiang, rangka, dan balok batu diukir dengan teliti dengan motif naga, kilin, dan singa air yang memiliki nilai estetika sangat tinggi. Di wilayah Utara, jumlah kuil dan kelenteng yang terbuat dari batu sangat sedikit, keberadaan bangunan batu berskala besar yang kokoh di Hung Yen selama berabad-abad (membawa jejak dinasti Le - Nguyen yang saling berselang) adalah mahakarya langka.",
         "Selain nilai arsitektur batu, Kuil An Xa juga bangga memiliki mahakarya seni patung yang tak ternilai. Yang paling menonjol adalah Stupa Tanah Liat yang terdiri dari 12 tingkat, tidak termasuk bagian puncak, berasal dari abad ke-16–17 dan direnovasi pada tahun 1667. Stupa Tanah Liat memiliki kombinasi bentuk arsitektur Dai Viet dengan motif ukiran burung Garuda, bunga teratai yang distilasi yang membawa nuansa budaya Champa kuno, Kuil An Xa saat ini menyimpan dua benda cagar budaya nasional yaitu Stupa Tanah Liat dan Altar Tanah Liat.",
         "Bukan hanya sebagai ruang pelestarian arsitektur fisik, Kuil An Xa juga menyimpan Festival Kuil Dau An (berlangsung dari tanggal 1 hingga 12 bulan 4 Imlek setiap tahun) yang terkenal di seluruh wilayah Son Nam Ha dengan lagu \"Provinsi Nam paling menyenangkan di prefektur Giay / Menyenangkan memang menyenangkan tapi tidak sebanding Dau An\". Festival ini mempertahankan banyak kepercayaan lokal yang khas, terutama tradisi arak-arakan Ong Dung Ba Da yang kaya makna kepercayaan kesuburan dari peradaban padi sawah. Dengan nilai sejarah, arsitektur, dan budaya yang sangat luar biasa tersebut, situs Kuil An Xa telah ditetapkan sebagai Situs Cagar Budaya Nasional Istimewa pada tahun 2020.",
         "Jelajahi lebih banyak di Hung Yen",
@@ -485,13 +485,13 @@
       ]
     },
     "lo": {
-      "title": "ວັດອານຊາ (ວັດເດົາອານ) - Hung Yen | Deep Culture",
+      "title": "ວັດອານຊາ (ວັດເດົາອານ) - ຮຶງອຽນ | Deep Culture",
       "description": "ເປັນສະຖານທີ່ບູຮານທີ່ຫາຍາກໃນຫວຽດນາມທີ່ບູຊາເຫງັອກຮວ່າງເທື່ອງເດ, ໂດດເດັ່ນດ້ວຍສະຖາປັດຕະຍະກຳຫ້ອງຫຼັງຄາໃນທີ່ເຮັດຈາກຫີນສີຂຽວອັນຍິ່ງໃຫຍ່ ແລະ...",
       "h1": "ວັດອານຊາ (ວັດເດົາອານ)",
       "headings": [
         "ວັດອານຊາ (ວັດເດົາອານ)",
         "ຂໍ້ມູນ",
-        "ສຳຫຼວດເພີ່ມເຕີມໃນHung Yen",
+        "ສຳຫຼວດເພີ່ມເຕີມໃນຮຶງອຽນ",
         "ສະຖານທີ່ໃກ້ຄຽງ",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -503,7 +503,7 @@
         "ວັດຕຽນລາ"
       ],
       "blocks": [
-        "Hung Yen",
+        "ຮຶງອຽນ",
         "ບູຮານສະຖານ",
         "ວັດອານຊາ (ວັດເດົາອານ)",
         "ຂໍ້ມູນ",
@@ -512,7 +512,7 @@
         "ຈຸດເດັ່ນແລະນຳມາຊຶ່ງຄຸນຄ່າທາງສິລະປະທີ່ແຕກຕ່າງທີ່ສຸດຂອງວັດອານຊາແມ່ນການປະສົມປະສານວັດສະດຸກໍ່ສ້າງ. ຖ້າອົງປະກອບແລະສ່ວນຕ່າງໆ ທາງສະຖາປັດຕະຍະກຳຂອງອາຄານສ່ວນໜ້າລ້ວນແຕ່ເຮັດຈາກໄມ້ສີ່ຊະນິດທີ່ແຂງແກ່ນ, ສ່ວນອາຄານສ່ວນກາງແລະຫ້ອງຫຼັງຄາໃນທັງສອງຫຼັງກັບເຮັດຈາກຫີນສີຂຽວທັງແທ່ງ. ລະບົບເສົາ, ຄານ ແລະ ໂຄງສ້າງຫີນທັງໝົດໄດ້ຮັບການແກະສະຫຼັກຢ່າງປະນີດດ້ວຍລວດລາຍມັງກອນ, ກິເລນ ແລະ ສິງພັນນ້ຳທີ່ມີຄຸນຄ່າທາງສິລະປະສູງຫຼາຍ. ໃນດິນແດນທາງເໜືອ, ຈຳນວນສານແລະວັດທີ່ເຮັດຈາກຫີນມີໜ້ອຍທີ່ສຸດ, ການທີ່ສິ່ງກໍ່ສ້າງຫີນຂະໜາດໃຫຍ່ຍັງຄົງຕັ້ງໝັ້ນຢູ່ແຂວງຮຶງອຽນຕະຫຼອດຫຼາຍສະຕະວັດ (ມີຮ່ອງຮອຍສະໄໝເລ-ເຫງວຽນສະຫຼັບກັນ) ຖືເປັນຜົນງານຊິ້ນເອກທີ່ຫາຍາກ.",
         "ນອກຈາກຄຸນຄ່າສະຖາປັດຕະຍະກຳຫີນແລ້ວ, ວັດອານຊາຍັງພາກພູມໃຈທີ່ເປັນເຈົ້າຂອງຜົນງານປະຕິມາກຳສິລະປະອັນລ້ຳຄ່າ. ທີ່ໂດດເດັ່ນທີ່ສຸດແມ່ນເຈດີດິນເຜົາ 12 ຊັ້ນ ບໍ່ນັບສ່ວນຍອດ, ມີອາຍຸສະໄໝສະຕະວັດທີ 16-17 ແລະ ໄດ້ຮັບການບູລະນະໃນປີ 1667. ເຈດີດິນເຜົາມີການປະສົມປະສານຮູບຮ່າງສະຖາປັດຕະຍະກຳໄດຫວຽດກັບລວດລາຍແກະສະຫຼັກນົກກາຣຸດາ, ດອກບົວປະຍຸກທີ່ມີກິ່ນອາຍວັດທະນະທຳຈາມປາໂບຮານ, ວັດອານຊາປັດຈຸບັນເກັບຮັກສາສົມບັດແຫ່ງຊາດສອງຢ່າງຄືເຈດີດິນເຜົາແລະຖານບູຊາດິນເຜົາ.",
         "ບໍ່ພຽງແຕ່ເປັນພື້ນທີ່ອະນຸລັກສະຖາປັດຕະຍະກຳວັດຖຸ, ວັດອານຊາຍັງຮັກສາເທດສະການວັດເດົາອານ (ຈັດຂຶ້ນຕັ້ງແຕ່ວັນທີ 1 ຫາ 12 ເດືອນ 4 ຕາມປະຕິທິນຈັນທະຄະຕິທຸກປີ) ທີ່ມີຊື່ສຽງທົ່ວເຂດເຊີນນາມຫ່າ ດ້ວຍບົດເພງ \"ແຂວງນາມມ່ວນທີ່ສຸດຢູ່ພູຍ້າຍ / ມ່ວນກໍ່ມ່ວນຈິງແຕ່ບໍ່ເທົ່າເດົາອານ\". ເທດສະການຍັງຮັກສາຄວາມເຊື່ອທ້ອງຖິ່ນທີ່ເປັນເອກະລັກຫຼາຍຢ່າງ, ໂດຍສະເພາະປະເພນີແຫ່ອົງດຸງບ່າດ່າທີ່ມີຄວາມໝາຍທາງຄວາມເຊື່ອເລື່ອງຄວາມອຸດົມສົມບູນຂອງອາລິຍະທຳເຂົ້ານ້ຳ. ດ້ວຍຄຸນຄ່າທາງປະຫວັດສາດ, ສະຖາປັດຕະຍະກຳ ແລະ ວັດທະນະທຳທີ່ດີເລີດເປັນພິເສດນັ້ນ, ສະຖານທີ່ບູຮານວັດອານຊາໄດ້ຮັບການຈັດອັນດັບເປັນສະຖານທີ່ບູຮານແຫ່ງຊາດພິເສດໃນປີ 2020.",
-        "ສຳຫຼວດເພີ່ມເຕີມໃນHung Yen",
+        "ສຳຫຼວດເພີ່ມເຕີມໃນຮຶງອຽນ",
         "ສະຖານທີ່ໃກ້ຄຽງ",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -525,13 +525,13 @@
       ]
     },
     "ar": {
-      "title": "معبد آن سا (معبد داو آن) - Hung Yen | Deep Culture",
+      "title": "معبد آن سا (معبد داو آن) - هونغ ين | Deep Culture",
       "description": "هو موقع أثري نادر في فيتنام مخصص لعبادة الإمبراطور اليشمي، يتميز بهندسة القصر الخلفي المصنوع من الحجر الأزرق المهيب وبرج الطوب الترابي، وهو كنز وطني يحمل...",
       "h1": "معبد آن سا (معبد داو آن)",
       "headings": [
         "معبد آن سا (معبد داو آن)",
         "معلومات",
-        "استكشف المزيد في Hung Yen",
+        "استكشف المزيد في هونغ ين",
         "مواقع قريبة",
         "Văn miếu Xích Đằng",
         "Chùa Chuông",
@@ -543,12 +543,12 @@
         "معبد تيين لا"
       ],
       "blocks": [
-        "Hung Yen",
+        "هونغ ين",
         "المواقع التاريخية",
         "معبد آن سا (معبد داو آن)",
         "معلومات",
         "يقع معبد آن سا (المعروف عادةً باسم معبد داو آن)، واسمه بالحروف الصينية هو ثوي أونغ كوان، في قرية آن سا، بلدة آن فين، مقاطعة تيان لو. ضمن نظام المعابد والأضرحة للشعب الفيتنامي في منطقة دلتا النهر الأحمر، يُعد معبد آن سا مركزًا ثقافيًا نموذجيًا وفريدًا وأكبر يحمل بصمات واضحة للثقافة الطاوية المبكرة. الكائنات الرئيسية للعبادة في المعبد هي الإمبراطور اليشمي، والخمسة الحكماء الخالدين، بالإضافة إلى الخالدين السماويين والأرضيين – وفقًا للأساطير المحلية، كان هؤلاء المعبودون قد ساهموا في استصلاح الأرض، والقضاء على الوحوش، وتعليم الناس الزراعة وحماية المحاصيل.",
-        "حاليًا، تبلغ المساحة الإجمالية المخطط لها لمنطقة معبد آن سا الأثرية بأكملها 20,085 مترًا مربعًا. من الناحية المعمارية، يمتلك المعبد مخططًا عامًا على شكل حرف",
+        "حاليًا، تبلغ المساحة الإجمالية المخطط لها لمنطقة معبد آن سا الأثرية بأكملها 20,085 مترًا مربعًا. من الناحية المعمارية، يمتلك المعبد مخططًا عامًا مغلقًا ومهيبًا على شكل حرف كونغ (工)، ويضم: 5 أقسام للقاعة الأمامية، و3 أقسام للرواق الأوسط، و3 أقسام للمزار الخلفي.",
         "استكشف المزيد في Hung Yen",
         "مواقع قريبة",
         "Văn miếu Xích Đằng",

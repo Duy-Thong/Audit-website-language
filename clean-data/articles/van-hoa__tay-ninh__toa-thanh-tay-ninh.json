@@ -92,8 +92,8 @@
         "Linh Son Phuoc Trung Pagoda",
         "Hang Pagoda",
         "Quan Am Pagoda",
-        "Ba Den Mountain",
-        "Linh Son Tien Thach Pagoda"
+        "Quan Am Pagoda",
+        "Ba Den Mountain"
       ]
     },
     "ja": {
@@ -132,7 +132,7 @@
         "今日、タイニン聖座は依然としてカオダイ教の重要な儀式が行われる場所です。約一世紀にわたる歴史、特別な建築、そしてカオダイ教の宗教生活における中心的地位により、ここはタイニンの信仰、建築芸術、文化生活について学ぶための代表的な目的地です。",
         "タイニン省をもっと探す",
         "周辺のスポット",
-        "Thiền Lâm寺",
+        "ティエンラム寺（ゴーケン寺）",
         "Long Châu Phước Trung Tự",
         "Linh Sơn Phước Trung Tự",
         "ハン寺",
@@ -178,7 +178,7 @@
         "오늘날 떠이닌 성당은 여전히 까오다이교의 중요한 의례가 열리는 장소입니다. 거의 한 세기에 걸친 역사, 특별한 건축, 그리고 까오다이교 종교 생활에서의 중심적 위치를 지닌 이곳은 떠이닌의 신앙, 건축 예술, 문화 생활을 이해할 수 있는 대표적인 명소입니다.",
         "떠이닌 더 알아보기",
         "주변 장소",
-        "Thiền Lâm 사찰",
+        "티엔럼 사찰 (고껜 사찰)",
         "Long Châu Phước Trung Tự",
         "Linh Sơn Phước Trung Tự",
         "항 사찰",
@@ -224,7 +224,7 @@
         "如今，西宁圣座仍是高台教举行重要仪式的场所。凭借近一个世纪的历史、独特的建筑以及在高台教宗教生活中的中心地位，这里是了解西宁信仰、建筑艺术和文化生活的代表性目的地。",
         "探索更多西宁文化",
         "附近地点",
-        "Thiền Lâm寺",
+        "禅林寺（鹅茧寺）",
         "Long Châu Phước Trung Tự",
         "Linh Sơn Phước Trung Tự",
         "岩洞寺",
@@ -406,7 +406,7 @@
         "La costruzione della Santa Sede iniziò nei primi anni della formazione del Caodaismo. L'opera fu inaugurata con la posa della prima pietra nel 1931 e i lavori di costruzione iniziarono nel 1933. Il processo di costruzione si protrasse in un contesto di scarsità di materiali, fondi e numerosi sconvolgimenti sociali. In particolare, nel 1941, le truppe francesi occuparono la Santa Sede mentre l'opera era ancora incompiuta, e contemporaneamente il Capo Spirituale Pham Cong Tac fu arrestato e deportato. I lavori di costruzione ripresero solo dopo il suo ritorno nel 1946, prima che le parti principali fossero completate nel 1947. La Santa Sede fu inaugurata ufficialmente nel 1955.",
         "La Santa Sede non fu realizzata secondo il modo consueto di una grande opera con architetto e progetti esecutivi completi, ma la maggior parte del lavoro fu svolta dalla manodopera dei fedeli e degli operai edili, con molti dettagli realizzati direttamente in cantiere. Proprio questo processo contribuì a creare l'aspetto del tutto particolare della Santa Sede di Tay Ninh.",
         "Il sistema di simboli caratteristici della Santa Sede di Tay Ninh",
-        "La Santa Sede ha una disposizione che si estende lungo l'asse est-ovest, comprendente tre aree principali: Hiep Thien Dai, Cuu Trung Dai e Bat Quai Dai. All'interno si distingue per l'Occhio Divino, il simbolo sacro del Caodaismo, insieme al globo Càn Khôn collocato nel Bat Quai Dai. Ai due lati della facciata si trovano la torre della campana e la torre del tamburo, mentre le file di colonne decorate con figure di draghi conferiscono maestosità allo spazio interno.",
+        "La Santa Sede ha una disposizione che si estende lungo l'asse est-ovest, comprendente tre aree principali: Hiep Thien Dai, Cuu Trung Dai e Bat Quai Dai. All'interno si distingue per l'Occhio Divino, il simbolo sacro del Caodaismo, insieme al globo Can Khon collocato nel Bat Quai Dai. Ai due lati della facciata si trovano la torre della campana e la torre del tamburo, mentre le file di colonne decorate con figure di draghi conferiscono maestosità allo spazio interno.",
         "L'architettura della Santa Sede colpisce anche per la combinazione di diverse forme decorative e simboli religiosi; i colori, i motivi, le figure di draghi, cavalli-drago, fiori di loto e il sistema di tetti curvi fanno sì che l'opera abbia sia l'aspetto dell'architettura dei templi e delle case comunali orientali, sia caratteristiche proprie del Caodaismo. Questa combinazione riflette la concezione di fusione di molte tradizioni di credenze e religioni nel sistema di pensiero caodaista.",
         "Oggi, la Santa Sede di Tay Ninh rimane il luogo in cui si svolgono le cerimonie importanti del Caodaismo. Con una storia di quasi un secolo, un'architettura particolare e una posizione centrale nella vita religiosa caodaista, questo luogo è una meta rappresentativa per conoscere le credenze, l'arte architettonica e la vita culturale di Tay Ninh.",
         "Scopri di più a Tay Ninh",
@@ -469,9 +469,9 @@
       ]
     },
     "th": {
-      "title": "ตอยทานทายนิญ - Tay Ninh | Deep Culture",
+      "title": "ต่วาทั้ญเตยนิญ - Tay Ninh | Deep Culture",
       "description": "ตั้งอยู่ในเทศบาลเมืองฮหว่าถั่ญ ตอยทานทายนิญเป็นสิ่งก่อสร้างทางศาสนาที่มีขนาดใหญ่และโดดเด่นที่สุดของศาสนากาวด่าย...",
-      "h1": "ตอยทานทายนิญ",
+      "h1": "ต่วาทั้ญเตยนิญ",
       "headings": [
         "ตอยทานทายนิญ",
         "ข้อมูล",
@@ -563,9 +563,9 @@
       ]
     },
     "lo": {
-      "title": "ວັດທະທາດຕາໜິງ - Tay Ninh | Deep Culture",
+      "title": "ໂຕວາທັ້ງໄຕນິງ - Tay Ninh | Deep Culture",
       "description": "ຕັ້ງຢູ່ທີ່ເມືອງຮວາທ່ານ, ວັດທະທາດຕາໜິງແມ່ນສິ່ງກໍ່ສ້າງທາງສາສະໜາທີ່ຍິ່ງໃຫຍ່ແລະເປັນເອກະລັກທີ່ສຸດຂອງສາສະໜາກາວດາຍ...",
-      "h1": "ວັດທະທາດຕາໜິງ",
+      "h1": "ໂຕວາທັ້ງໄຕນິງ",
       "headings": [
         "ວັດທະທາດຕາໜິງ",
         "ຂໍ້ມູນ",

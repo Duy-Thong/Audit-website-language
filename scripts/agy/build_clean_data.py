@@ -122,13 +122,18 @@ def _is_untranslated(vi_obj: dict, loc_obj: dict | None, raw_status: int | str |
         return "empty_blocks"
     if not loc_obj.get("title") and vi_obj.get("title"):
         return "empty_title"
+    vi_long = [b for b in vi_blocks if len(b) > 20]
+    if vi_long:
+        vi_set = set(vi_long)
+        loc_long = [b for b in loc_blocks if len(b) > 20]
+        common = [b for b in loc_long if b in vi_set]
+        if len(common) >= max(1, len(vi_long) * 0.5) or sum(1 for b in common if len(b) > 40) >= 3:
+            return "untranslated_body"
     if (
-        vi_obj.get("title")
-        and loc_obj.get("title") == vi_obj.get("title")
-        and loc_obj.get("h1") == vi_obj.get("h1")
-        and (not vi_blocks or (loc_blocks and loc_blocks[0] == vi_blocks[0]))
+        (len(vi_obj.get("title", "")) > 15 and loc_obj.get("title") == vi_obj.get("title"))
+        or (len(vi_obj.get("h1", "")) > 15 and loc_obj.get("h1") == vi_obj.get("h1"))
     ):
-        return "identical_to_vi"
+        return "untranslated_meta"
     return None
 
 
@@ -216,7 +221,15 @@ def main() -> None:
         for slug, a in json.loads(art_bugs_file.read_text(encoding="utf-8")).get("articles", {}).items():
             art_bugs_by_slug[slug] = a.get("issues", [])
 
+    rec_bugs_by_route: dict[str, list[dict]] = {}
+    rec_bugs_file = bugs_dir / "recommendation_cards_issues.json"
+    if rec_bugs_file.exists():
+        for it in json.loads(rec_bugs_file.read_text(encoding="utf-8")).get("issues", []):
+            for rt in it.get("routes", []):
+                rec_bugs_by_route.setdefault(rt, []).append(it)
+
     art_patched = 0
+    rec_patched = 0
     art_skipped_array = 0
     art_missing: list[dict] = []
     art_count = 0
@@ -239,6 +252,13 @@ def main() -> None:
                 clean_locs[loc], it.get("field", ""), it.get("target_text", ""), it.get("suggestion", "")
             ):
                 art_patched += 1
+
+        for it in rec_bugs_by_route.get(route, []):
+            loc = it.get("locale", "")
+            if loc in clean_locs and _apply_text_issue(
+                clean_locs[loc], "blocks", it.get("target_text", ""), it.get("suggestion", "")
+            ):
+                rec_patched += 1
 
         vi_obj = clean_locs.get(SOURCE_LOCALE, {})
         miss_locs = []
