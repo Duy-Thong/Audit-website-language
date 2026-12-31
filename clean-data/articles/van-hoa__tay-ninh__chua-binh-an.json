@@ -22,256 +22,242 @@
     },
     "en": {
       "title": "Binh An Pagoda - Tay Ninh | Deep Culture",
-      "description": "Located in Chau Thanh, Binh An Pagoda is a serene Buddhist temple rich in the spiritual character of the Southern Delta. The pagoda welcomes visitors with a...",
+      "description": "Located in Chau Thanh, Binh An Pagoda is a serene monastic sanctuary imbued with Southern Vietnamese spirituality. The pagoda welcomes visitors with its tree-shaded grounds...",
       "h1": "Binh An Pagoda",
       "headings": [
-        "Binh An Pagoda, a place of worship for local residents",
-        "A pagoda closely tied to community life",
-        "A place of worship in the residential area of the province's south"
+        "Binh An Pagoda, a local spiritual landmark",
+        "A pagoda connected to community life",
+        "A place of worship in the southern residential area of the province"
       ],
       "blocks": [
         "Tay Ninh",
-        "Binh An Pagoda is located in the Tam Vu area, Tay Ninh Province, and is a Buddhist facility serving the needs of local residents for Buddhist worship and religious practice.",
-        "This is a place of worship serving the residential community in the area. Local residents can come to worship the Buddha, perform rituals, and take part in religious activities held at the pagoda. In local life, the pagoda helps sustain spiritual practice and the religious customs that have been associated with the community over time.",
-        "Binh An Pagoda is situated in an area characterized by the population and agricultural production of the southern plain of Tay Ninh Province. Along with other religious facilities, the pagoda contributes to the local network of cultural and religious life."
+        "Binh An Pagoda is located in the Tam Vu area, Tay Ninh province, serving as a Buddhist establishment meeting the worship and religious needs of local residents.",
+        "This is a place of worship serving the residential community in the area. People can come to pay respects to the Buddha, perform rituals, and participate in religious activities organized at the pagoda. In local life, the pagoda helps sustain spiritual practices and traditional beliefs linked to the community over time.",
+        "Binh An Pagoda lies within an area characterized by residential settlements and agricultural production in the southern plains of Tay Ninh province. Together with other religious establishments, the pagoda contributes to the local network of cultural and spiritual life."
       ]
     },
     "ja": {
-      "title": "ビンアン寺 - タイニン省 | Deep Culture",
-      "description": "チャウタインに位置するビンアン寺は、南部ベトナムの精神性を色濃く宿す清浄な禅門の地です。緑豊かな木々に囲まれた境内、素朴な本堂、そして心に響く鐘の音が訪れる人々を迎えます。ここは心安らぐ精神的な拠り所であり、仏教徒や観光客が悩みを払い、心の平穏を取り戻すことを助けてくれます。",
-      "h1": "ビンアン寺",
+      "title": "平安寺 - タイニン省 | Deep Culture",
+      "description": "チャウタインに位置する平安寺は、ベトナム南部の精神性を色濃く宿す静寂な禅の空間です。緑陰に包まれた境内が訪れる人々を迎え...",
+      "h1": "平安寺",
       "headings": [
-        "詳細情報",
-        "ビンアン寺、地元住民の信仰の拠り所",
-        "地域社会の暮らしと結びついた寺院",
-        "県南部の居住地域における礼拝の場"
+        "地元住民の信仰の拠り所、平安寺",
+        "地域生活と結びついた寺院",
+        "省南部居住区の礼拝の場"
       ],
       "blocks": [
         "タイニン省",
-        "ビンアン寺はタイニン省タムヴー地区に位置し、地元住民の礼拝と信仰生活の需要に応える仏教施設です。",
-        "ここは地域の住民コミュニティに奉仕する礼拝の場です。人々は礼拝に訪れ、儀式を行い、寺で開催される信仰活動に参加することができます。地域の暮らしの中で、この寺院は長い時間をかけてコミュニティと結びついてきた精神生活と信仰の慣習を維持する役割を担っています。",
-        "ビンアン寺は、タイニン省南部の平野部の特徴である住民と農業生産の地域に位置しています。他の信仰施設とともに、この寺院は地域の文化・信仰生活のネットワークを形成する一翼を担っています。"
+        "平安寺はタイニン省タムヴー地区に位置し、地元住民の礼拝や信仰活動のニーズに応える仏教施設です。",
+        "ここは地域の住民コミュニティに奉仕する礼拝の場所です。人々は仏に礼拝し、儀式を執り行い、寺で催される宗教行事に参加することができます。地域社会の中で、同寺は長年にわたりコミュニティと結びついてきた精神活動や信仰習慣の維持に寄与しています。",
+        "平安寺はタイニン省南部平野部の居住地と農業生産を特徴とする地域にあります。他の信仰施設とともに、この地域の文化・信仰生活のネットワークを形作っています。"
       ]
     },
     "ko": {
-      "title": "빈안 사원 - 떠이닌 | Deep Culture",
-      "description": "쩌우타인에 위치한 빈안 사원은 남부 베트남의 깊은 영성을 간직한 청정한 선문입니다. 이 사원은 푸른 나무가 우거진 경내, 소박한 대웅전, 그리고 깊은 울림의 종소리로 방문객을 맞이합니다. 이곳은 불자와 방문객이 근심을 내려놓고 마음의 평안을 되찾도록 돕는 정신적 안식처입니다.",
-      "h1": "빈안 사원",
+      "title": "빈안사 - 떠이닌 | Deep Culture",
+      "description": "쩌우타인에 자리한 빈안사는 남부 베트남의 영성이 깃든 고요한 사찰입니다. 나무 그늘이 드리워진 경내가 방문객을 맞이하며...",
+      "h1": "빈안사",
       "headings": [
-        "정보",
-        "빈안 사원, 지역 주민들의 신앙 명소",
-        "지역 공동체 생활과 함께하는 사원",
-        "성 남부 주민 지역의 예배처"
+        "지역 주민의 신앙 명소, 빈안사",
+        "공동체 생활과 함께하는 사찰",
+        "성 남부 주거 지역의 예불 공간"
       ],
       "blocks": [
-        "떠이닌",
-        "빈안 사원은 떠이닌성 떰부 지역에 자리한 불교 시설로, 지역 주민들의 예불과 신앙 생활의 요구를 충족시키고 있습니다.",
-        "이곳은 해당 지역 주민 공동체를 위한 예배 장소입니다. 주민들은 예불을 올리고, 의례를 수행하며, 사원에서 열리는 신앙 활동에 참여할 수 있습니다. 지역 생활 속에서 이 사원은 시간을 거쳐 공동체와 함께해 온 정신생활과 신앙 관습을 유지하는 데 기여하고 있습니다.",
-        "빈안 사원은 떠이닌성 남부 평야 지대의 인구 및 농업 생산 특성을 지닌 지역에 위치합니다. 다른 신앙 시설들과 함께 이 사원은 지역의 문화 및 신앙 생활 네트워크를 형성하는 데 기여하고 있습니다."
+        "떠이닌",
+        "빈안사는 떠이닌성 떰부 지역에 위치하며, 지역 주민들의 예불과 신앙생활을 돕는 불교 시설입니다.",
+        "이곳은 주변 주거 공동체를 섬기는 예배 장소입니다. 주민들은 이곳에 와서 부처님께 예불을 올리고 의례를 행하며 사찰에서 열리는 신앙 활동에 참여할 수 있습니다. 지역 생활 속에서 이 사찰은 오랜 세월 공동체와 함께 이어져 온 정신문화와 신앙 관습을 유지하는 데 기여하고 있습니다.",
+        "빈안사는 떠이닌성 남부 평야 지대의 주거지와 농업 생산이 특징인 지역에 자리 잡고 있습니다. 다른 신앙 시설들과 함께 지역의 문화 및 신앙생활 네트워크를 형성하고 있습니다."
       ]
     },
     "zh": {
       "title": "平安寺 - 西宁 | Deep Culture",
-      "description": "平安寺位于周城，是一处清静的禅门，富有浓厚的南部精神特色。寺院以绿树成荫的庭院、朴素的正式殿和回荡深沉的钟声迎接游客的脚步。这里是安宁的精神依托，帮助佛子和游客抛开烦恼，找回内心的平衡。",
+      "description": "坐落于周城区的平安寺是一处宁静的禅门圣地，蕴含浓厚的越南南部灵性气息。绿荫如盖的庭院迎接着每一位来访者...",
       "h1": "平安寺",
       "headings": [
-        "详细介绍",
-        "平安寺，当地民众的信仰之地",
-        "一座与社区生活紧密相连的寺院",
-        "位于该省南部居民区的祭祀场所"
+        "平安寺，当地民众的一处信仰地标",
+        "与社区生活紧密相连的寺院",
+        "省南部居住区的礼佛之所"
       ],
       "blocks": [
         "西宁",
-        "平安寺位于西宁省寻武地区，是一处佛教场所，服务于当地民众礼佛和信仰活动的需求。",
-        "这是一处服务于该地区居民社区的祭祀场所。民众可以前来礼佛、践行各种礼仪，并参加在寺内举办的信仰活动。在当地生活中，这座寺院有助于维系精神生活以及长期与社区相伴的信仰习俗。",
-        "平安寺位于西宁省南部平原地区，该区域具有居民和农业生产的特征。与其他信仰场所一起，这座寺院为当地文化、信仰活动网络的形成作出了贡献。"
+        "平安寺位于西宁省寻武地区，是一座服务于当地民众礼佛与信仰生活需求的佛教场所。",
+        "这是一处服务于周边居民社区的宗教场所。民众可以前来礼佛、举行宗教仪式并参加寺院组织的各类信仰活动。在当地生活中，寺院有助于维系与社区长期相伴的精神活动与传统信仰习俗。",
+        "平安寺地处西宁省南部平原具有居住区与农业生产特色的区域。与其他宗教场所一道，它共同构成了当地文化与信仰生活的网络。"
       ]
     },
     "fr": {
-      "title": "Pagode Bình An - Tay Ninh | Deep Culture",
-      "description": "Située à Châu Thành, la pagode Bình An est un lieu de méditation paisible imprégné de spiritualité du Nam Bộ. La pagode accueille les visiteurs avec un...",
-      "h1": "Pagode Bình An",
+      "title": "Pagode Binh An - Tay Ninh | Deep Culture",
+      "description": "Située à Chau Thanh, la pagode Binh An est un havre monastique paisible empreint de la spiritualité du Sud du Vietnam. La pagode accueille les visiteurs dans son enceinte ombragée...",
+      "h1": "Pagode Binh An",
       "headings": [
-        "Informations",
-        "Pagode Bình An, un lieu de culte pour les habitants locaux",
-        "Une pagode liée à la vie communautaire",
-        "Un lieu de culte dans la zone peuplée du sud de la province"
+        "La pagode Binh An, un lieu de croyance de la population locale",
+        "Une pagode liée à la vie de la communauté",
+        "Un lieu de culte dans la zone résidentielle du sud de la province"
       ],
       "blocks": [
         "Tay Ninh",
-        "La pagode Bình An est située dans la zone de Tầm Vu, province de Tây Ninh. C'est un établissement bouddhiste qui répond aux besoins de culte et de pratique religieuse des habitants locaux.",
-        "Il s'agit d'un lieu de culte au service de la communauté résidant dans la région. Les habitants peuvent venir vénérer Bouddha, pratiquer des rituels et participer aux activités religieuses organisées à la pagode. Dans la vie locale, la pagode contribue à maintenir la vie spirituelle et les coutumes religieuses qui sont liées à la communauté au fil du temps.",
-        "La pagode Bình An se trouve dans une zone caractérisée par la population et la production agricole de la plaine du sud de la province de Tây Ninh. Avec d'autres établissements religieux, la pagode contribue à créer le réseau d'activités culturelles et religieuses de la localité."
+        "La pagode Binh An est située dans le secteur de Tam Vu, province de Tay Ninh. C'est un établissement bouddhique qui répond aux besoins de prière et de vie religieuse des habitants locaux.",
+        "C'est un lieu de culte au service de la communauté résidentielle locale. Les habitants peuvent venir y vénérer le Bouddha, pratiquer des rites et participer aux activités religieuses organisées par la pagode. Dans la vie locale, elle contribue à préserver les pratiques spirituelles et les coutumes religieuses liées à la communauté au fil du temps.",
+        "La pagode Binh An se trouve dans une zone résidentielle et agricole des plaines du sud de la province de Tay Ninh. Avec les autres lieux de culte, elle participe au réseau local de vie culturelle et spirituelle."
       ]
     },
     "de": {
-      "title": "Pagode Bình An - Tay Ninh | Deep Culture",
-      "description": "In Châu Thành gelegen, ist die Pagode Bình An ein Ort der stillen Meditation, der die spirituelle Prägung des Nam Bộ in sich trägt. Die Pagode empfängt...",
-      "h1": "Pagode Bình An",
+      "title": "Binh-An-Pagode - Tay Ninh | Deep Culture",
+      "description": "Die in Chau Thanh gelegene Binh-An-Pagode ist ein ruhiges Klosterheiligtum, das von der Spiritualität Südvietnams geprägt ist. Die Pagode empfängt Besucher mit ihrem schattigen Gelände...",
+      "h1": "Binh-An-Pagode",
       "headings": [
-        "Informationen",
-        "Die Pagode Bình An, eine Glaubensstätte der einheimischen Bevölkerung",
-        "Eine Pagode, die mit dem Gemeinschaftsleben verbunden ist",
-        "Ein Ort der Verehrung im südlichen Siedlungsgebiet der Provinz"
+        "Die Binh-An-Pagode, ein Glaubensort der lokalen Bevölkerung",
+        "Eine Pagode, die mit dem Gemeindeleben verbunden ist",
+        "Ein Gebetsort im südlichen Wohngebiet der Provinz"
       ],
       "blocks": [
         "Tay Ninh",
-        "Die Pagode Bình An liegt im Gebiet Tầm Vu in der Provinz Tây Ninh und ist eine buddhistische Einrichtung, die dem Bedürfnis der einheimischen Bevölkerung nach Buddha-Verehrung und religiösem Leben dient.",
-        "Dies ist ein Ort der Verehrung, der der Gemeinschaft der ansässigen Bevölkerung dient. Die Menschen können zur Buddha-Verehrung kommen, Rituale praktizieren und an den in der Pagode organisierten Glaubensaktivitäten teilnehmen. Im lokalen Leben trägt die Pagode zur Pflege des geistigen Lebens und der Glaubensbräuche bei, die seit langem mit der Gemeinschaft verbunden sind.",
-        "Die Pagode Bình An befindet sich in einem Gebiet, das durch die Bevölkerung und die landwirtschaftliche Produktion der südlichen Ebene der Provinz Tây Ninh geprägt ist. Zusammen mit anderen Glaubenseinrichtungen trägt die Pagode zum Netzwerk des kulturellen und religiösen Lebens vor Ort bei."
+        "Die Binh-An-Pagode liegt im Gebiet Tam Vu, Provinz Tay Ninh, und ist eine buddhistische Einrichtung, die den Gebets- und Glaubensbedürfnissen der einheimischen Bevölkerung dient.",
+        "Sie ist ein Ort der Verehrung für die umliegende Wohngemeinschaft. Die Menschen können hier Buddha verehren, Rituale ausüben und an den in der Pagode organisierten religiösen Aktivitäten teilnehmen. Im lokalen Leben trägt sie dazu bei, spirituelle Praktiken und überlieferte Glaubenstraditionen der Gemeinschaft zu bewahren.",
+        "Die Binh-An-Pagode befindet sich in einer von Wohngebieten und Landwirtschaft geprägten Gegend der südlichen Ebene der Provinz Tay Ninh. Zusammen mit anderen Glaubenseinrichtungen bildet sie das lokale Netzwerk des kulturellen und religiösen Lebens."
       ]
     },
     "es": {
-      "title": "Pagoda Bình An - Tay Ninh | Deep Culture",
-      "description": "Ubicada en Châu Thành, la Pagoda Bình An es un recinto zen sereno y puro que lleva marcadas las huellas espirituales del sur de Vietnam. La pagoda recibe...",
-      "h1": "Pagoda Bình An",
+      "title": "Pagoda Binh An - Tay Ninh | Deep Culture",
+      "description": "Ubicada en Chau Thanh, la pagoda Binh An es un sereno santuario monástico impregnado de la espiritualidad del sur de Vietnam. La pagoda recibe a los visitantes con su recinto sombreado...",
+      "h1": "Pagoda Binh An",
       "headings": [
-        "Información",
-        "Pagoda Bình An, un lugar de culto de los habitantes locales",
+        "Pagoda Binh An, un referente de fe para la población local",
         "Una pagoda ligada a la vida comunitaria",
-        "Un punto de culto en la zona poblada del sur de la provincia"
+        "Un lugar de culto en la zona residencial del sur de la provincia"
       ],
       "blocks": [
         "Tay Ninh",
-        "La Pagoda Bình An está ubicada en el área de Tầm Vu, provincia de Tây Ninh, y es un centro budista que sirve a las necesidades de culto a Buda y de actividades religiosas de los habitantes locales.",
-        "Este es un lugar de culto que sirve a la comunidad de residentes de la zona. Las personas pueden venir a rendir culto a Buda, practicar los ritos y participar en las actividades religiosas que se organizan en la pagoda. En la vida local, la pagoda contribuye a mantener la vida espiritual y las costumbres religiosas que se han vinculado con la comunidad a lo largo del tiempo.",
-        "La Pagoda Bình An se encuentra en un área con características de población y producción agrícola de la región de llanura del sur de la provincia de Tây Ninh. Junto con otros centros religiosos, la pagoda contribuye a formar la red de actividades culturales y religiosas de la localidad."
+        "La pagoda Binh An se encuentra en la zona de Tam Vu, provincia de Tay Ninh, y es un centro budista que atiende las necesidades de culto y vida religiosa de la población local.",
+        "Es un lugar de devoción al servicio de la comunidad residencial de la zona. Los habitantes pueden acudir para venerar a Buda, realizar rituales y participar en las actividades religiosas organizadas en la pagoda. En la vida local, contribuye a sostener las prácticas espirituales y costumbres religiosas arraigadas en la comunidad a lo largo del tiempo.",
+        "La pagoda Binh An está situada en una región caracterizada por asentamientos residenciales y producción agrícola en las llanuras del sur de Tay Ninh. Junto con otros centros de culto, conforma la red local de vida cultural y espiritual."
       ]
     },
     "it": {
-      "title": "Pagoda Bình An - Tay Ninh | Deep Culture",
-      "description": "Situata a Châu Thành, la Pagoda Bình An è un luogo di meditazione sereno e profondamente intriso di spiritualità del Nam Bộ. La pagoda accoglie i visitatori...",
-      "h1": "Pagoda Bình An",
+      "title": "Pagoda Binh An - Tay Ninh | Deep Culture",
+      "description": "Situata a Chau Thanh, la pagoda Binh An è un tranquillo santuario monastico intriso della spiritualità del Vietnam meridionale. La pagoda accoglie i visitatori con il suo giardino ombreggiato...",
+      "h1": "Pagoda Binh An",
       "headings": [
-        "Informazioni",
-        "Pagoda Bình An, un luogo di culto per la popolazione locale",
+        "La pagoda Binh An, un punto di riferimento religioso locale",
         "Una pagoda legata alla vita della comunità",
-        "Un punto di culto nella zona meridionale della provincia"
+        "Un luogo di culto nella zona residenziale meridionale della provincia"
       ],
       "blocks": [
         "Tay Ninh",
-        "La Pagoda Bình An si trova nella zona di Tầm Vu, provincia di Tây Ninh, ed è un centro buddista che serve le esigenze di culto e le attività religiose della popolazione locale.",
-        "Questo è un luogo di culto che serve la comunità residente nella zona. La popolazione può venire a pregare il Buddha, praticare i riti e partecipare alle attività religiose organizzate presso la pagoda. Nella vita locale, la pagoda contribuisce a mantenere la vita spirituale e le usanze religiose che sono legate alla comunità nel tempo.",
-        "La Pagoda Bình An si trova in un'area caratterizzata dalla popolazione e dalla produzione agricola della pianura meridionale della provincia di Tây Ninh. Insieme ad altri luoghi di culto, la pagoda contribuisce a creare la rete di attività culturali e religiose del territorio."
+        "La pagoda Binh An si trova nell'area di Tam Vu, provincia di Tay Ninh, ed è un centro buddhista al servizio delle esigenze di preghiera e vita religiosa degli abitanti locali.",
+        "È un luogo di culto dedicato alla comunità residenziale del territorio. I fedeli possono recarvisi per venerare il Buddha, celebrare riti e partecipare alle attività religiose organizzate dalla pagoda. Nella vita locale essa contribuisce a preservare le pratiche spirituali e le tradizioni religiose condivise dalla comunità nel tempo.",
+        "La pagoda Binh An sorge in una zona caratterizzata da insediamenti residenziali e attività agricole nella pianura meridionale di Tay Ninh. Insieme ad altri luoghi di culto, forma la rete locale della vita culturale e spirituale."
       ]
     },
     "ru": {
       "title": "Пагода Биньан - Тэйнинь | Deep Culture",
-      "description": "Расположенная в Тяутхань, пагода Биньан — это тихая обитель, проникнутая духовным колоритом Южного Вьетнама. Пагода встречает посетителей тенистым садом...",
+      "description": "Расположенная в Тьяутхане пагода Биньан — это тихая монашеская обитель, пронизанная духовностью Южного Вьетнама. Пагода встречает посетителей тенистым двором...",
       "h1": "Пагода Биньан",
       "headings": [
-        "Информация",
-        "Пагода Биньан — центр верований местных жителей",
+        "Пагода Биньан — местная святыня жителей",
         "Пагода, связанная с жизнью общины",
-        "Место поклонения в южной части провинции"
+        "Место поклонения в южном жилом районе провинции"
       ],
       "blocks": [
-        "Tay Ninh",
-        "Пагода Биньан расположена в районе Тамву провинции Тэйнинь и является буддийской обителью, служащей потребностям местных жителей в поклонении Будде и религиозной жизни.",
-        "Это место поклонения, служащее сообществу жителей данного района. Люди могут приходить поклониться Будде, совершать обряды и участвовать в религиозных мероприятиях, проводимых в пагоде. В местной жизни пагода способствует поддержанию духовной жизни и религиозных обычаев, связанных с общиной на протяжении времени.",
-        "Пагода Биньан находится в районе, характерном населением и сельскохозяйственным производством равнинной зоны юга провинции Тэйнинь. Вместе с другими религиозными учреждениями пагода способствует формированию сети культурной и религиозной жизни местности."
+        "Тэйнинь",
+        "Пагода Биньан расположена в районе Тамву, провинция Тэйнинь, и является буддийским учреждением, обслуживающим религиозные потребности местных жителей.",
+        "Это место поклонения для жителей окрестной общины. Люди могут приходить сюда, чтобы поклоняться Будде, совершать обряды и участвовать в религиозных мероприятиях пагоды. В местной жизни она помогает сохранять духовную жизнь и традиционные верования, связанные с общиной на протяжении времени.",
+        "Пагода Биньан находится в районе с жилой застройкой и сельскохозяйственным производством на южной равнине провинции Тэйнинь. Вместе с другими религиозными объектами она образует местную сеть культурной и духовной жизни."
       ]
     },
     "th": {
-      "title": "วัดบิ่ญอาน - เตยนิญ | Deep Culture",
-      "description": "ตั้งอยู่ในเขตเจิวถั่ญ วัดบิ่ญอานเป็นสถานที่ปฏิบัติธรรมอันสงบร่มเย็นที่เปี่ยมด้วยกลิ่นอายจิตวิญญาณแห่งภาคใต้...",
+      "title": "วัดบิ่ญอาน - เต็ยนิง | Deep Culture",
+      "description": "วัดบิ่ญอานตั้งอยู่ในเจิวถั่ญ เป็นอารามอันเงียบสงบที่เปี่ยมด้วยจิตวิญญาณแห่งภาคใต้ของเวียดนาม วัดต้อนรับผู้มาเยือนด้วยบริเวณอันร่มรื่น...",
       "h1": "วัดบิ่ญอาน",
       "headings": [
-        "ข้อมูล",
-        "วัดบิ่ญอาน สถานที่ศรัทธาของชาวท้องถิ่น",
-        "วัดที่ผูกพันกับชีวิตชุมชน",
-        "จุดสักการะบูชาในเขตชุมชนทางตอนใต้ของจังหวัด"
+        "วัดบิ่ญอาน ศูนย์รวมความศรัทธาของชาวบ้านในท้องถิ่น",
+        "วัดที่ผูกพันกับวิถีชีวิตชุมชน",
+        "สถานที่สักการะในย่านชุมชนทางตอนใต้ของจังหวัด"
       ],
       "blocks": [
-        "Tay Ninh",
-        "วัดบิ่ญอานตั้งอยู่ในเขตเติ่มหวู จังหวัดเตยนิญ เป็นสถานที่ทางพุทธศาสนาที่ตอบสนองความต้องการในการสักการะพระพุทธเจ้าและกิจกรรมทางศรัทธาของชาวท้องถิ่น",
-        "ที่นี่เป็นสถานที่สักการะบูชาที่รับใช้ชุมชนผู้อยู่อาศัยในพื้นที่ ชาวบ้านสามารถมาสักการะพระพุทธเจ้า ปฏิบัติพิธีกรรม และเข้าร่วมกิจกรรมทางศรัทธาที่จัดขึ้นที่วัด ในชีวิตของท้องถิ่น วัดมีส่วนช่วยรักษาชีวิตทางจิตใจและขนบธรรมเนียมศรัทธาที่ผูกพันกับชุมชนมาช้านาน",
-        "วัดบิ่ญอานตั้งอยู่ในพื้นที่ซึ่งมีลักษณะเฉพาะด้านประชากรและการผลิตทางการเกษตรของที่ราบทางตอนใต้ของจังหวัดเตยนิญ เช่นเดียวกับสถานที่ศรัทธาอื่น ๆ วัดแห่งนี้มีส่วนช่วยสร้างเครือข่ายกิจกรรมทางวัฒนธรรมและศรัทธาของท้องถิ่น"
+        "เต็ยนิง",
+        "วัดบิ่ญอานตั้งอยู่ในย่านเติ่มหวู จังหวัดเต็ยนิง เป็นศาสนสถานทางพุทธศาสนาที่รองรับความต้องการด้านการไหว้พระและกิจกรรมความเชื่อของชาวบ้านในท้องถิ่น",
+        "ที่นี่เป็นสถานที่สักการะสำหรับชุมชนผู้อยู่อาศัยในพื้นที่ ประชาชนสามารถมาสักการะพระพุทธเจ้า ประกอบพิธีกรรม และเข้าร่วมกิจกรรมทางศาสนาที่จัดขึ้นภายในวัด ในวิถีชีวิตท้องถิ่น วัดมีส่วนช่วยรักษาการดำเนินชีวิตทางจิตใจและธรรมเนียมความเชื่อที่ผูกพันกับชุมชนมายาวนาน",
+        "วัดบิ่ญอานตั้งอยู่ในพื้นที่ที่มีลักษณะของชุมชนที่อยู่อาศัยและการผลิตทางการเกษตรบริเวณที่ราบทางตอนใต้ของจังหวัดเต็ยนิง ร่วมกับศาสนสถานอื่นๆ วัดแห่งนี้ช่วยสร้างเครือข่ายกิจกรรมทางวัฒนธรรมและความเชื่อของท้องถิ่น"
       ]
     },
     "id": {
-      "title": "Pagoda Bình An - Tay Ninh | Deep Culture",
-      "description": "Terletak di Châu Thành, Pagoda Bình An adalah tempat meditasi yang tenang dengan nuansa spiritual khas Vietnam Selatan. Pagoda ini menyambut langkah...",
-      "h1": "Pagoda Bình An",
+      "title": "Pagoda Binh An - Tay Ninh | Deep Culture",
+      "description": "Terletak di Chau Thanh, Pagoda Binh An adalah tempat ibadah yang tenang dan kental dengan nuansa spiritual Vietnam Selatan. Pagoda ini menyambut pengunjung dengan halaman yang rindang...",
+      "h1": "Pagoda Binh An",
       "headings": [
-        "Informasi",
-        "Pagoda Bình An, sebuah tempat ibadah bagi penduduk lokal",
-        "Sebuah pagoda yang terikat dengan kehidupan masyarakat",
-        "Tempat ibadah di kawasan permukiman bagian selatan provinsi"
+        "Pagoda Binh An, tempat ibadah masyarakat setempat",
+        "Pagoda yang erat dengan kehidupan komunitas",
+        "Tempat pemujaan di kawasan permukiman selatan provinsi"
       ],
       "blocks": [
         "Tay Ninh",
-        "Pagoda Bình An terletak di kawasan Tầm Vu, provinsi Tây Ninh, merupakan sebuah lembaga Buddhis yang melayani kebutuhan sembahyang dan kegiatan keagamaan penduduk lokal.",
-        "Ini adalah tempat ibadah yang melayani komunitas penduduk di kawasan tersebut. Penduduk dapat datang untuk bersembahyang, menjalankan berbagai ritual, dan mengikuti kegiatan keagamaan yang diselenggarakan di pagoda. Dalam kehidupan lokal, pagoda ini turut menjaga kegiatan spiritual dan kebiasaan keagamaan yang telah melekat pada masyarakat seiring waktu.",
-        "Pagoda Bình An berada di kawasan dengan karakteristik penduduk dan produksi pertanian dataran rendah bagian selatan provinsi Tây Ninh. Bersama dengan tempat ibadah lainnya, pagoda ini turut membentuk jaringan kegiatan budaya dan keagamaan di daerah tersebut."
+        "Pagoda Binh An terletak di kawasan Tam Vu, provinsi Tay Ninh, sebagai tempat ibadah Buddhis yang melayani kebutuhan sembahyang dan kehidupan keagamaan warga setempat.",
+        "Ini merupakan tempat pemujaan bagi komunitas penduduk di wilayah tersebut. Warga dapat datang untuk beribadah kepada Buddha, menjalankan ritual, dan mengikuti kegiatan keagamaan yang diselenggarakan di pagoda. Dalam kehidupan lokal, pagoda ini berperan menjaga aktivitas spiritual dan tradisi kepercayaan yang telah lama melekat di masyarakat.",
+        "Pagoda Binh An berada di kawasan bercirikan permukiman dan produksi pertanian di dataran selatan provinsi Tay Ninh. Bersama tempat ibadah lainnya, pagoda ini turut membentuk jaringan kegiatan budaya dan keagamaan setempat."
       ]
     },
     "lo": {
       "title": "ວັດບິ່ງອານ - ໄຕນິງ | Deep Culture",
-      "description": "ຕັ້ງຢູ່ເມືອງເຈົາຖານ, ວັດບິ່ງອານແມ່ນສະຖານທີ່ປະຕິບັດທຳອັນສະຫງົບສຸກທີ່ມີລັກສະນະທາງຈິດວິນຍານຂອງພາກໃຕ້ຢ່າງເດັ່ນຊັດ...",
+      "description": "ຕັ້ງຢູ່ເຈົາແທັງ, ວັດບິ່ງອານເປັນສະຖານທີ່ທາງພຸດທະສາສະໜາທີ່ສະຫງົບເຊິ່ງເຕັມໄປດ້ວຍຈິດວິນຍານແບບພາກໃຕ້ຫວຽດນາມ. ວັດຕ້ອນຮັບນັກທ່ອງທ່ຽວດ້ວຍບໍລິເວນທີ່ຮົ່ມເຢັນ...",
       "h1": "ວັດບິ່ງອານ",
       "headings": [
-        "ຂໍ້ມູນ",
-        "ວັດບິ່ງອານ, ສະຖານທີ່ສັດທາຂອງປະຊາຊົນທ້ອງຖິ່ນ",
-        "ວັດທີ່ຜູກພັນກັບຊີວິດຊຸມຊົນ",
-        "ສະຖານທີ່ບູຊາໃນເຂດປະຊາກອນພາກໃຕ້ຂອງແຂວງ"
+        "ວັດບິ່ງອານ, ສະຖານທີ່ຄວາມເຊື່ອຂອງປະຊາຊົນທ້ອງຖິ່ນ",
+        "ວັດທີ່ຕິດພັນກັບຊີວິດຊຸມຊົນ",
+        "ຈຸດສັກກາລະໃນເຂດຊຸມຊົນທາງພາກໃຕ້ຂອງແຂວງ"
       ],
       "blocks": [
-        "Tay Ninh",
-        "ວັດບິ່ງອານຕັ້ງຢູ່ເຂດຕາ່ມວູ, ແຂວງໄຕນິງ, ແມ່ນສະຖານທີ່ພຸດທະສາສະໜາທີ່ຮັບໃຊ້ຄວາມຕ້ອງການບູຊາພະພຸດ ແລະ ການເຄື່ອນໄຫວທາງສັດທາຂອງປະຊາຊົນທ້ອງຖິ່ນ.",
-        "ນີ້ແມ່ນສະຖານທີ່ບູຊາທີ່ຮັບໃຊ້ຊຸມຊົນປະຊາກອນໃນເຂດ. ປະຊາຊົນສາມາດມາບູຊາພະພຸດ, ປະຕິບັດພິທີກຳຕ່າງໆ ແລະ ເຂົ້າຮ່ວມກິດຈະກຳທາງສັດທາທີ່ຈັດຂຶ້ນຢູ່ວັດ. ໃນຊີວິດທ້ອງຖິ່ນ, ວັດແຫ່ງນີ້ປະກອບສ່ວນຮັກສາການເຄື່ອນໄຫວທາງຈິດໃຈ ແລະ ຮີດຄອງປະເພນີທາງສັດທາທີ່ຜູກພັນກັບຊຸມຊົນມາເປັນເວລາດົນນານ.",
-        "ວັດບິ່ງອານຕັ້ງຢູ່ໃນເຂດທີ່ມີລັກສະນະປະຊາກອນ ແລະ ການຜະລິດກະສິກຳຂອງພື້ນທີ່ຮາບພຽງພາກໃຕ້ຂອງແຂວງໄຕນິງ. ພ້ອມກັບສະຖານທີ່ສັດທາອື່ນໆ, ວັດແຫ່ງນີ້ປະກອບສ່ວນສ້າງເຄືອຂ່າຍການເຄື່ອນໄຫວທາງວັດທະນະທຳ ແລະ ສັດທາຂອງທ້ອງຖິ່ນ."
+        "ໄຕນິງ",
+        "ວັດບິ່ງອານຕັ້ງຢູ່ເຂດເຕິ່ມວູ ແຂວງໄຕນິງ, ເປັນສະຖານທີ່ພຸດທະສາສະໜາທີ່ຮັບໃຊ້ຄວາມຕ້ອງການໄຫວ້ພະ ແລະ ກິດຈະກຳຄວາມເຊື່ອຂອງປະຊາຊົນທ້ອງຖິ່ນ.",
+        "ນີ້ແມ່ນສະຖານທີ່ບູຊາຮັບໃຊ້ຊຸມຊົນປະຊາຊົນໃນເຂດນີ້. ປະຊາຊົນສາມາດມາໄຫວ້ພະ, ປະຕິບັດພິທີກຳ ແລະ ເຂົ້າຮ່ວມກິດຈະກຳຄວາມເຊື່ອທີ່ຈັດຂຶ້ນຢູ່ວັດ. ໃນຊີວິດທ້ອງຖິ່ນ, ວັດຊ່ວຍຮັກສາການເຄື່ອນໄຫວທາງຈິດໃຈ ແລະ ຮີດຄອງຄວາມເຊື່ອທີ່ຜູກພັນກັບຊຸມຊົນມາຕະຫຼອດ.",
+        "ວັດບິ່ງອານຕັ້ງຢູ່ໃນເຂດທີ່ມີລັກສະນະຊຸມຊົນ ແລະ ການຜະລິດກະສິກຳຢູ່ທົ່ງພຽງພາກໃຕ້ຂອງແຂວງໄຕນິງ. ຮ່ວມກັບສະຖານທີ່ຄວາມເຊື່ອອື່ນໆ, ວັດຊ່ວຍສ້າງເຄືອຂ່າຍກິດຈະກຳວັດທະນະທຳ ແລະ ຄວາມເຊື່ອຂອງທ້ອງຖິ່ນ."
       ]
     },
     "ar": {
-      "title": "باغودا بينه آن - تاي نينه | Deep Culture",
-      "description": "تقع باغودا بينه آن في تشاو ثانه، وهي ملاذ بوذي هادئ يحمل طابعاً روحياً عميقاً لسكان جنوب فيتنام. تستقبل الباغودا خطوات الزوار بساحة مظللة بالأشجار الخضراء،...",
-      "h1": "باغودا بينه آن",
+      "title": "معبد بينه آن - تاي نينه | Deep Culture",
+      "description": "يقع معبد بينه آن في تشاو ثانه، وهو ملاذ روحي هادئ يفيض بروحانية جنوب فيتنام. يستقبل المعبد زواره بفنائه الظليل...",
+      "h1": "معبد بينه آن",
       "headings": [
-        "معلومات",
-        "باغودا بينه آن، مقصد ديني لسكان المنطقة",
-        "باغودا مرتبطة بحياة المجتمع",
-        "مكان عبادة في المنطقة السكنية جنوب المقاطعة"
+        "معبد بينه آن، معلم إيماني للسكان المحليين",
+        "معبد مرتبط بالحياة المجتمعية",
+        "مكان للعبادة في المنطقة السكنية جنوب المحافظة"
       ],
       "blocks": [
-        "Tay Ninh",
-        "تقع باغودا بينه آن في منطقة تام فو، مقاطعة تاي نينه، وهي مؤسسة بوذية تخدم احتياجات العبادة والأنشطة الدينية لسكان المنطقة.",
-        "إنها مكان عبادة يخدم المجتمع السكاني في المنطقة. يمكن للسكان القدوم للصلاة أمام بوذا وممارسة الطقوس والمشاركة في الأنشطة الدينية التي تُقام في الباغودا. وفي الحياة المحلية، تساهم الباغودا في الحفاظ على الحياة الروحية والعادات الدينية المرتبطة بالمجتمع عبر الزمن.",
-        "تقع باغودا بينه آن في منطقة تتميز بخصائص سكانية وزراعية في السهل الجنوبي لمقاطعة تاي نينه. وإلى جانب المؤسسات الدينية الأخرى، تساهم الباغودا في تشكيل شبكة الأنشطة الثقافية والدينية المحلية."
+        "تاي نينه",
+        "يقع معبد بينه آن في منطقة تام فو بمحافظة تاي نينه، وهو مؤسسة بوذية تلبي احتياجات العبادة والأنشطة الدينية للسكان المحليين.",
+        "يُعد هذا المعبد مكاناً للعبادة يخدم المجتمع السكني في المنطقة، حيث يمكن للأهالي القدوم لأداء الصلاة لبوذا وممارسة الطقوس والمشاركة في الأنشطة الدينية المنظمة فيه. وفي الحياة المحلية، يسهم المعبد في استمرارية الممارسات الروحية والتقاليد الإيمانية المرتبطة بالمجتمع عبر الزمن.",
+        "يقع معبد بينه آن ضمن منطقة تتميز بطابعها السكني وإنتاجها الزراعي في السهول الجنوبية لمحافظة تاي نينه. ومع المؤسسات الدينية الأخرى، يشكل المعبد جزءاً من شبكة الحياة الثقافية والروحية المحلية."
       ]
     },
     "cs": {
-      "title": "Pagoda Bình An - Tay Ninh | Deep Culture",
-      "description": "Pagoda Bình An se nachází v Chau Thành a je klidným klášterním místem s výraznými duchovními rysy jižního Vietnamu. Pagoda vítá návštěvníky areálem plným...",
-      "h1": "Pagoda Bình An",
+      "title": "Pagoda Binh An - Tay Ninh | Deep Culture",
+      "description": "Pagoda Binh An se nachází v okrese Chau Thanh a je klidnou svatyní prostoupenou jihovietnamskou spiritualitou. Návštěvníky vítá stinným nádvořím...",
+      "h1": "Pagoda Binh An",
       "headings": [
-        "Informace",
-        "Pagoda Bình An, místo víry místních obyvatel",
+        "Pagoda Binh An, duchovní místo místních obyvatel",
         "Pagoda spjatá s životem komunity",
-        "Místo uctívání v obydlené oblasti na jihu provincie"
+        "Místo uctívání v jižní obytné oblasti provincie"
       ],
       "blocks": [
         "Tay Ninh",
-        "Pagoda Bình An se nachází v oblasti Tầm Vu v provincii Tây Ninh a je buddhistickým zařízením sloužícím potřebám uctívání Buddhy a náboženského života místních obyvatel.",
-        "Je to místo uctívání sloužící komunitě obyvatel v této oblasti. Lidé sem mohou přijít uctívat Buddhu, vykonávat obřady a účastnit se náboženských aktivit pořádaných v pagodě. V místním životě pagoda přispívá k udržování duchovního života a náboženských zvyklostí, které jsou s komunitou spjaty již dlouhou dobu.",
-        "Pagoda Bình An se nachází v oblasti charakteristické osídlením a zemědělskou výrobou nížinné části jižního Tây Ninh. Spolu s dalšími náboženskými zařízeními pagoda přispívá k vytváření sítě místního kulturního a náboženského života."
+        "Pagoda Binh An se nachází v oblasti Tam Vu v provincii Tay Ninh a slouží jako buddhistická instituce pro modlitbu a náboženský život místních obyvatel.",
+        "Jedná se o místo uctívání pro okolní komunitu. Lidé sem mohou přicházet uctívat Buddhu, vykonávat rituály a účastnit se náboženských aktivit pořádaných v pagodě. V místním životě pomáhá pagoda udržovat duchovní činnost a tradiční zvyky dlouhodobě spjaté s komunitou.",
+        "Pagoda Binh An leží v oblasti charakterizované obytnou zástavbou a zemědělskou výrobou v jižní nížině provincie Tay Ninh. Spolu s dalšími svatyněmi tvoří místní síť kulturního a duchovního života."
       ]
     },
     "pl": {
-      "title": "Pagoda Bình An - Tay Ninh | Deep Culture",
-      "description": "Położona w Châu Thành Pagoda Bình An jest cichym miejscem medytacji o głębokim duchowym charakterze Południowego Wietnamu. Świątynia wita kroki...",
-      "h1": "Pagoda Bình An",
+      "title": "Pagoda Binh An - Tay Ninh | Deep Culture",
+      "description": "Położona w Chau Thanh pagoda Binh An to spokojne sanktuarium przesiąknięte duchowością południowego Wietnamu. Świątynia wita odwiedzających zacienionym dziedzińcem...",
+      "h1": "Pagoda Binh An",
       "headings": [
-        "Informacje",
-        "Pagoda Bình An, miejsce kultu lokalnej społeczności",
-        "Świątynia związana z życiem wspólnoty",
-        "Miejsce kultu w rejonie osadniczym południowej części prowincji"
+        "Pagoda Binh An, miejsce kultu lokalnych mieszkańców",
+        "Pagoda związana z życiem społeczności",
+        "Miejsce modlitwy w południowej części mieszkalnej prowincji"
       ],
       "blocks": [
         "Tay Ninh",
-        "Pagoda Bình An znajduje się w rejonie Tầm Vu, w prowincji Tây Ninh, i jest ośrodkiem buddyjskim służącym potrzebom oddawania czci Buddzie oraz praktykom religijnym miejscowej ludności.",
-        "Jest to miejsce kultu służące wspólnocie mieszkańców tego obszaru. Ludzie mogą przychodzić, aby oddawać cześć Buddzie, praktykować obrzędy i uczestniczyć w działalności religijnej organizowanej w świątyni. W życiu lokalnym świątynia przyczynia się do podtrzymywania życia duchowego oraz zwyczajów religijnych związanych ze wspólnotą od dawna.",
-        "Pagoda Bình An leży na obszarze o charakterystycznym osadnictwie i produkcji rolnej równinnej części południowej prowincji Tây Ninh. Wraz z innymi ośrodkami kultu świątynia współtworzy sieć życia kulturalnego i religijnego miejscowości."
+        "Pagoda Binh An znajduje się w rejonie Tam Vu w prowincji Tay Ninh i jest ośrodkiem buddyjskim służącym potrzebom modlitewnym i religijnym lokalnej ludności.",
+        "To miejsce kultu służące pobliskiej społeczności. Mieszkańcy mogą tu przychodzić, aby oddawać cześć Buddzie, odprawiać obrzędy i uczestniczyć w wydarzeniach religijnych organizowanych w pagodzie. W życiu lokalnym świątynia pomaga podtrzymywać praktyki duchowe i tradycje wierzeniowe związane ze społecznością od lat.",
+        "Pagoda Binh An leży na obszarze o charakterze mieszkalno-rolniczym na południowych równinach prowincji Tay Ninh. Wraz z innymi miejscami kultu współtworzy lokalną sieć życia kulturalnego i religijnego."
       ]
     }
   }

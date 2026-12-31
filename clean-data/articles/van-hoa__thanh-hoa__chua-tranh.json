@@ -27,331 +27,317 @@
     },
     "en": {
       "title": "Tranh Pagoda - Thanh Hoa | Deep Culture",
-      "description": "(Reference) A serene riverside pagoda, a spiritual anchor for the local community.",
+      "description": "(Reference) A serene riverside pagoda serving as a spiritual pillar for the local community.",
       "h1": "Tranh Pagoda",
       "headings": [
-        "Tranh Pagoda – An Ancient Temple's Mark on Trường Lệ Mountain in Thanh Hóa",
-        "A Buddhist Mark Tied to the Land of Sầm Sơn",
-        "Traditional Architecture and Surviving Traces",
-        "A Serene Space Amidst the Scenery of Trường Lệ Mountain"
+        "Tranh Pagoda – An Ancient Pagoda Mark on Truong Le Mountain in Thanh Hoa",
+        "Buddhist heritage intertwined with the land of Sam Son",
+        "Traditional architecture and preserved relics",
+        "A peaceful sanctuary amid the scenery of Truong Le Mountain"
       ],
       "blocks": [
         "Thanh Hoa",
-        "Tranh Pagoda, also known by its literary name La Hán Tự, is located on the southwestern slope of Trường Lệ Mountain, now in Sầm Sơn Ward, Thanh Hóa Province. The pagoda was built on the mountain in 1927, then underwent upheavals and multiple renovations. Tranh Pagoda is a place of Buddhist practice and worship closely tied to the cultural life of the local people.",
-        "Tranh Pagoda has a history linked to the spiritual life of local residents. According to surviving documents, before being built on Trường Lệ Mountain, the pagoda was once located near the sea. After natural upheavals, the worship objects were moved up the mountain, and in 1927, the locals built the pagoda on the slope of Trường Lệ Mountain.",
-        "Through the changes of time, Tranh Pagoda has become a place of practice and worship for monks, nuns, Buddhists, and local people. The pagoda contributes to creating a cultural and spiritual space tied to the land of Sầm Sơn across generations.",
-        "Tranh Pagoda was built with a layout in the shape of the character Đinh, consisting of a Front Hall and a Rear Sanctuary. The structure has a wooden frame, brick walls, and tiled roof, bearing the appearance of traditional pagoda architecture. After historical upheavals, the pagoda was renovated on the old foundation, maintaining the basic orientation and scale of the previous pagoda.",
-        "Inside the worship space, the system of Buddha statues is solemnly arranged. The pagoda currently preserves a number of traces and artifacts such as a stone bell, column bases, stone steps, door thresholds, stone incense burners, along with some ceramic and porcelain items, contributing to reflecting the pagoda's traces over time.",
-        "Located on the slope of Trường Lệ Mountain, Tranh Pagoda possesses a tranquil space, blending with the natural landscape of the Sầm Sơn area. The pagoda's space together with the mountain scenery creates a peaceful spiritual destination, helping visitors find relaxation and tranquility.",
-        "On Buddhist holidays and the days of the full moon and first day of the lunar month, Tranh Pagoda is where locals and Buddhists come to offer incense and worship. The pagoda today continues to be a place of cultural and spiritual activity tied to the life of the local people, contributing to enriching the cultural values and spiritual destinations of Sầm Sơn, Thanh Hóa."
+        "Tranh Pagoda, also known by its formal name La Han Tu, sits on the southwestern slope of Truong Le Mountain in Sam Son Ward, Thanh Hoa Province. Built on the mountain in 1927, it subsequently weathered historical shifts and underwent multiple restorations. Today, Tranh Pagoda remains a Buddhist worship site closely tied to the cultural life of local residents.",
+        "The history of Tranh Pagoda is deeply connected with local religious traditions. According to surviving records, before it was built on Truong Le Mountain, the pagoda stood closer to the coast. Following natural changes, its ritual objects were moved uphill, and in 1927 villagers constructed the temple on the slope of Truong Le Mountain.",
+        "Over time, Tranh Pagoda became a place of practice and pilgrimage for monks, nuns, Buddhists, and villagers alike, contributing to the spiritual and cultural landscape of Sam Son across generations.",
+        "Tranh Pagoda follows a Dinh-shaped (T-shaped) floor plan comprising a front hall and a rear sanctuary. Constructed with a wooden frame, brick walls, and a tiled roof, it preserves the classic silhouette of a traditional Vietnamese pagoda. After historical upheavals, it was restored on its original foundation while keeping its basic orientation and scale.",
+        "Inside the worship space, Buddhist statues are arranged with reverence. The pagoda still preserves several relics and artifacts including a stone chime, column pedestals, stone step railings, thresholds, stone incense burners, and antique ceramics—each reflecting its enduring past.",
+        "Perched on the slope of Truong Le Mountain, Tranh Pagoda enjoys a quiet setting seamlessly integrated with Sam Son's natural landscape. The temple grounds and surrounding hills create a tranquil spiritual destination where visitors find relaxation and stillness.",
+        "During Buddhist festivals as well as on full-moon days and the first day of each lunar month, locals and devotees come to Tranh Pagoda to offer incense and pray. Today, the pagoda continues to enrich the cultural values and spiritual heritage of Sam Son and Thanh Hoa."
       ]
     },
     "ja": {
-      "title": "チャン寺 - タインホア省 | Deep Culture",
-      "description": "（参考）川沿いの静かな寺、村の人々の精神的支え。",
-      "h1": "チャン寺",
+      "title": "チャイン寺 - タインホア省 | Deep Culture",
+      "description": "（参考）川辺に佇む静謐な寺院。村落の人々の心の支えとなっている。",
+      "h1": "チャイン寺",
       "headings": [
-        "詳細情報",
-        "チャン寺 – タインホア地方のチュオン・レー山にある古刹の面影",
-        "サムソンの地に根付く仏教の面影",
-        "伝統的建築と残された痕跡",
-        "チュオン・レー山の景色の中の静寂な空間"
+        "チャイン寺 – タインホアのチュオンレー山に残る古刹の面影",
+        "サムソンの地と結びついた仏教の歴史",
+        "伝統建築と今に残る遺構の数々",
+        "チュオンレー山の自然に抱かれた静謐な空間"
       ],
       "blocks": [
         "タインホア省",
-        "チャン寺は、漢字で羅漢寺とも呼ばれ、チュオン・レー山の南西斜面、現在のタインホア省サムソン坊に位置しています。この寺は1927年に山の上に建立され、その後、変遷を経て何度か修復されました。チャン寺は、地元の人々の文化生活と結びついた仏教信仰の活動の場です。",
-        "チャン寺の歴史は、地元住民の信仰生活と結びついています。残された資料によると、チュオン・レー山に建立される前、寺は海の近くにありました。自然の変動の後、祭祀具が山に移され、1927年に人々がチュオン・レー山の斜面に寺を建立しました。",
-        "時の流れの中で、チャン寺は僧侶や仏教徒、地元の人々が修行し参拝する場となりました。この寺は、何世代にもわたってサムソンの地と結びついた文化・精神空間を形成する一翼を担っています。",
-        "チャン寺は「丁」字型の平面構成で建てられ、前殿と後宮から成ります。建物は木造の骨組み、煉瓦の壁、瓦葺きの屋根を持ち、伝統的な寺院建築の姿をとどめています。歴史的な変動の後、寺は古い基礎の上に修復され、以前の寺の向きと基本的な規模を保っています。",
-        "礼拝空間の内部には、仏像の体系が厳かに配置されています。寺には現在も、石磬、礎石、石欄干、敷居、石香炉、およびいくつかの陶磁器など、いくつかの痕跡や遺物が保存されており、時の流れの中での寺の面影を反映しています。",
-        "チュオン・レー山の斜面に位置するチャン寺は、静寂な空間を持ち、サムソンの地の自然景観と調和しています。寺の空間と山々の景色は、平和な精神的な目的地を形成し、訪れる人々に安らぎと静けさをもたらします。",
-        "仏教の祭日や旧暦の15日、1日には、チャン寺は地元の人々や仏教徒が香を捧げ、参拝する場所となります。今日の寺は、地元の人々の生活と結びついた文化・精神活動の場であり続け、サムソン、タインホア地方の文化的価値と精神的な目的地を豊かにする一助となっています。"
+        "チャイン寺（漢字名：羅漢寺）は、タインホア省サムソン坊にあるチュオンレー山の南西斜面に位置しています。1927年に山上に建立され、その後さまざまな変遷と幾度もの修復を経てきました。地域住民の文化生活と深く結びついた、仏教および信仰の拠点です。",
+        "チャイン寺の歴史は地元の人々の信仰生活と密接に関わっています。現存する資料によれば、チュオンレー山に建てられる以前、この寺院は海に近い場所にありました。自然災害による変化を経て仏具や祭器が山へ移され、1927年に住民たちの手によってチュオンレー山の斜面に再建されたのです。",
+        "時の流れの中で、チャイン寺は僧侶や仏教徒、地域住民が修行と礼拝に訪れる場となりました。幾世代にもわたり、サムソンの地に根付いた文化・精神空間の形成に寄与してきました。",
+        "チャイン寺は前殿と後宮から成る「丁」字型の平面構成を持っています。木造の軸組にレンガの壁、瓦葺きの屋根を備え、伝統的な寺院建築の佇まいを残しています。歴史的な変動を経た後も旧来の基礎の上に修復され、かつての方位と基本規模が保たれています。",
+        "堂内には仏像が厳かに安置されています。寺院には石磬（石製の打楽器）、礎石、欄干の石材、敷居、石造の香炉、陶磁器などの遺構・遺物が残されており、長い歳月の足跡を今に伝えています。",
+        "チュオンレー山の斜面に佇むチャイン寺は、サムソンの自然景観と調和した静かな環境にあります。寺院の佇まいと山々の景色が相まって、訪れる人が安らぎと静けさを取り戻せる穏やかな霊場となっています。",
+        "仏教の祝祭日や旧暦の満月・朔日には、多くの住民や仏教徒が線香を手向けて参拝に訪れます。今日のチャイン寺は地域住民の文化と信仰の場として親しまれ、タインホア省サムソンの文化価値と精神的魅力をいっそう豊かなものにしています。"
       ]
     },
     "ko": {
-      "title": "쭈아짜인 - 타인호아 | Deep Culture",
-      "description": "(참고) 강가의 청정한 사찰로, 마을 주민들의 정신적 의지처입니다.",
-      "h1": "쭈아짜인",
+      "title": "짠 사원 - 타인호아 | Deep Culture",
+      "description": "(참고) 강변의 고요한 사찰로, 마을 주민들의 정신적 버팀목이 되는 곳입니다.",
+      "h1": "짠 사원",
       "headings": [
-        "정보",
-        "쭈아찌에우 – 타인 땅 쯔엉레산의 고찰 흔적",
-        "삼선 지역과 연결된 불교의 흔적",
-        "전통 건축과 남아 있는 흔적들",
-        "쯔엉레산 경치 속의 청정한 공간"
+        "짠 사원 – 타인호아 쯔엉레산에 새겨진 옛 사찰의 자취",
+        "섬선 땅과 함께한 불교의 흔적",
+        "전통 건축과 남아 있는 유물들",
+        "쯔엉레산 풍경 속의 고요한 공간"
       ],
       "blocks": [
-        "타인호아",
-        "쭈아찌에우는 라한뜨(羅漢寺)라는 한자 이름으로도 알려져 있으며, 쯔엉레산 남서쪽 비탈에 자리하고 있으며, 현재 타인호아성 삼선방에 속합니다. 이 사찰은 1927년 산 위에 세워졌으며, 이후 여러 변천과 여러 차례의 중수를 거쳤습니다. 쭈아찌에우는 불교 신앙 활동 장소이자 지역 주민들의 문화 생활과 밀접하게 연결된 곳입니다.",
-        "쭈아찌에우는 지역 주민들의 신앙 생활과 관련된 역사를 가지고 있습니다. 남아 있는 자료에 따르면, 쯔엉레산에 세워지기 전에 사찰은 바다 근처 지역에 있었습니다. 자연의 변동 이후 예불 도구들이 산으로 옮겨졌고, 1927년에 주민들이 쯔엉레산 비탈에 사찰을 세웠습니다.",
-        "시간의 변천을 거치면서 쭈아찌에우는 승려, 불자 및 지역 주민들의 수행과 참배 장소가 되었습니다. 이 사찰은 여러 세대에 걸쳐 삼선 지역과 연결된 문화적, 영적 공간을 형성하는 데 기여하고 있습니다.",
-        "쭈아찌에우는 정(丁)자 평면 배치로 지어졌으며, 전전(前殿)과 후궁(後宮)으로 구성되어 있습니다. 이 건축물은 목재 골조, 벽돌 벽, 기와 지붕을 갖추고 있어 전통 사찰 건축의 모습을 보여줍니다. 역사적 변동 이후 사찰은 옛 기초 위에 중수되었으며, 이전 사찰의 방향과 기본 규모를 유지하고 있습니다.",
-        "예불 공간 내부에는 불상 시스템이 장엄하게 배치되어 있습니다. 사찰은 현재 석경(石磬), 초석, 석난간, 문지방, 석향로 및 일부 도자기 등 여러 흔적과 유물을 보존하고 있으며, 이는 시간이 지남에 따른 사찰의 흔적을 반영합니다.",
-        "쯔엉레산 비탈에 자리한 쭈아찌에우는 삼선 지역의 자연 경관과 어우러진 청정한 공간을 가지고 있습니다. 사찰 공간과 산수의 경치는 평화로운 영적 목적지를 만들어 내어, 방문객들이 편안함과 고요함을 찾을 수 있도록 합니다.",
-        "불교 명절과 음력 보름, 초하루에는 쭈아찌에우에서 주민과 불자들이 향을 올리고 참배합니다. 오늘날 이 사찰은 지역 주민들의 생활과 연결된 문화적, 영적 활동 장소로 계속되고 있으며, 삼선과 타인 땅의 문화적 가치와 영적 목적지를 더욱 풍부하게 하는 데 기여하고 있습니다."
+        "타인호아",
+        "라한뜨라는 한자 이름으로도 알려진 짠 사원은 타인호아성 섬선동에 속한 쯔엉레산 남서쪽 기슭에 자리하고 있습니다. 이 사원은 1927년 산 위에 세워진 뒤 여러 변화와 중수를 거쳤습니다. 짠 사원은 지역 주민들의 문화생활과 깊이 맞닿아 있는 불교 신앙의 공간입니다.",
+        "짠 사원의 역사는 지역 주민들의 신앙생활과 이어져 있습니다. 남아 있는 자료에 따르면 쯔엉레산에 건립되기 전, 사원은 원래 바닷가 인근에 있었다고 합니다. 자연환경의 변화 이후 제기와 불상을 산으로 옮겼고, 1927년 주민들이 쯔엉레산 기슭에 사원을 세웠습니다.",
+        "세월의 흐름 속에서 짠 사원은 승려와 불자, 그리고 지역 주민들이 수행하고 참배하는 공간으로 자리 잡았습니다. 여러 세대에 걸쳐 섬선 땅과 어우러진 문화적·정신적 공간을 이루는 데 기여해 왔습니다.",
+        "짠 사원은 전당과 후궁으로 구성된 정자형 평면 배치로 지어졌습니다. 목조 가구, 벽돌 벽체, 기와지붕을 갖추어 전통 사찰 건축의 면모를 보여줍니다. 역사적 변동을 겪은 뒤 옛 터 위에 중수되었으며, 이전 사원의 기본 방향과 규모를 유지하고 있습니다.",
+        "예배 공간 내부에는 불상들이 엄숙하게 모셔져 있습니다. 사원에는 현재 돌로 만든 경쇠, 주춧돌, 돌 난간 계단, 문지방, 돌 향로와 일부 도자기 등 사찰의 오랜 흔적을 보여주는 유구와 유물이 남아 있습니다.",
+        "쯔엉레산 기슭에 자리한 짠 사원은 섬선의 자연경관과 조화를 이루는 고요한 분위기를 지니고 있습니다. 사찰 공간과 산의 풍경이 어우러져 방문객들이 마음의 여유와 평온을 찾을 수 있는 평화로운 정신적 명소를 이룹니다.",
+        "불교 행사나 음력 보름, 초하루가 되면 지역 주민과 불자들이 짠 사원을 찾아 향을 피우고 참배합니다. 오늘날에도 이 사원은 지역 주민의 삶과 함께하는 문화적·정신적 활동 공간으로서 타인호아 섬선의 문화적 가치와 정신적 명소를 더욱 풍성하게 하고 있습니다."
       ]
     },
     "zh": {
       "title": "争寺 - 清化 | Deep Culture",
-      "description": "（参考）江畔清净之寺，乡民的精神依托。",
+      "description": "（参考）坐落于河畔的清幽寺院，是乡村民众的精神支柱。",
       "h1": "争寺",
       "headings": [
-        "详细介绍",
-        "陈寺——清化长丽山上的古寺印记",
-        "与岑山地区相连的佛教印记",
-        "传统建筑与留存遗迹",
-        "长丽山景色中的清净空间"
+        "争寺——清化长丽山上的古刹印记",
+        "与岑山大地相连的佛教印记",
+        "传统建筑与保存至今的遗迹",
+        "长丽山景致中的宁静空间"
       ],
       "blocks": [
         "清化",
-        "陈寺，又称罗汉寺，坐落于长丽山西南坡，今属清化省岑山坊。该寺于1927年在山上建成，此后历经变迁，多次修缮。陈寺是佛教活动与信仰场所，与当地民众的文化生活紧密相连。",
-        "陈寺的历史与当地居民的信仰生活息息相关。据现存资料记载，在长丽山上建寺之前，寺庙曾位于近海区域。历经自然变迁后，供奉器物被移至山上，至1927年，民众在长丽山坡上建起了寺庙。",
-        "历经岁月沧桑，陈寺成为僧尼、佛子及当地民众修行、朝拜之地。这座寺庙为岑山地区世代相传的文化与心灵空间增添了光彩。",
-        "陈寺按“丁”字平面布局建造，包括前殿和后宫。建筑为木构架、砖墙、瓦顶，呈现传统寺庙建筑风貌。历经历史变迁，寺庙在旧基上修缮，基本保持了原寺的朝向和规模。",
-        "在供奉空间内，佛像系统布置庄严。寺内至今仍保存有一些遗迹和实物，如石磬、柱础、石栏阶、门槛、石香炉以及一些陶瓷器，反映了寺庙历经岁月的痕迹。",
-        "陈寺坐落于长丽山坡，拥有清幽的空间，与岑山地区的自然景观融为一体。寺庙空间与山峦景色共同构成一处宁静的心灵胜地，让游人寻得闲适与静谧。",
-        "在佛教节日及农历初一、十五，陈寺是民众和佛子前来上香、朝拜之地。今日之寺庙继续作为与当地民众生活相连的文化与心灵活动场所，为岑山、清化的文化价值和心灵胜地增添了丰富内涵。"
+        "争寺（又称“罗汉寺”）位于清化省岑山坊长丽山西南坡。该寺于1927年迁建至山上，此后历经风云变迁与多次修缮，一直是当地民众文化与信仰生活中重要的佛教活动场所。",
+        "争寺历史与当地居民的信仰传统密切相关。据现有资料记载，在长丽山建寺之前，寺院曾位于靠海区域；后因自然环境变迁，祭器迁至山上，1927年民众在长丽山坡重建寺院。",
+        "历经岁月洗礼，争寺成为僧尼、信众与当地居民修行瞻拜之所，数代以来共同塑造了岑山的文化与心灵空间。",
+        "争寺采用“丁”字形平面布局，由前殿和后宫组成。建筑采用木框架、砖墙与瓦顶结构，呈现传统佛教寺院风貌。历经历史变故后，寺院在原址基础上修缮，保留了原有朝向与基本规模。",
+        "殿内佛像陈设庄重。寺内至今仍保存着石磬、柱础、石栏杆、门槛、石香炉及古陶瓷等遗存与文物，见证了寺院历经岁月的印记。",
+        "依山而建的争寺环境清幽，与岑山的自然风光浑然一体。寺院空间与山峦景致共同构成宁静的心灵胜地，令游人寻得舒心与静谧。",
+        "每逢佛教节日及农历初一、十五，民众与信众纷纷来到争寺进香礼佛。如今，争寺依然是当地重要的文化与精神空间，为岑山乃至清化的文化价值与心灵旅游增添了丰富内涵。"
       ]
     },
     "fr": {
       "title": "Pagode Tranh - Thanh Hoa | Deep Culture",
-      "description": "Une pagode paisible au bord de la rivière, un pilier spirituel pour les habitants du village.",
+      "description": "(Référence) Une pagode paisible au bord de la rivière, point d'ancrage spirituel de la communauté villageoise.",
       "h1": "Pagode Tranh",
       "headings": [
-        "Informations",
-        "Pagode Tranh – Empreinte d'un ancien temple sur le mont Trường Lệ dans la région de Thanh",
-        "Empreinte bouddhique liée à la terre de Sầm Sơn",
-        "Architecture traditionnelle et vestiges conservés",
-        "Espace paisible au milieu du paysage du mont Trường Lệ"
+        "Pagode Tranh – l'empreinte d'un ancien temple sur le mont Truong Le dans la terre de Thanh",
+        "L'empreinte bouddhiste liée au terroir de Sam Son",
+        "Architecture traditionnelle et vestiges préservés",
+        "Un espace serein au cœur des paysages du mont Truong Le"
       ],
       "blocks": [
         "Thanh Hoa",
-        "Pagode Tranh, également connue sous son nom sino-vietnamien La Hán Tự, est située sur le versant sud-ouest du mont Trường Lệ, aujourd'hui dans le quartier de Sầm Sơn, province de Thanh Hóa. La pagode a été construite sur la montagne en 1927, puis a traversé des bouleversements et plusieurs restaurations. Pagode Tranh est un lieu de pratique bouddhique et de croyance étroitement lié à la vie culturelle des habitants locaux.",
-        "Pagode Tranh a une histoire liée à la vie spirituelle des habitants locaux. Selon les documents conservés, avant d'être construite sur le mont Trường Lệ, la pagode se trouvait autrefois dans une zone proche de la mer. Après les bouleversements naturels, les objets de culte ont été transférés sur la montagne et en 1927, les habitants ont construit la pagode sur le versant du mont Trường Lệ.",
-        "Au fil des vicissitudes du temps, la pagode Tranh est devenue un lieu de pratique et de vénération pour les moines, les bouddhistes et les habitants locaux. La pagode contribue à créer un espace culturel et spirituel lié à la terre de Sầm Sơn à travers de nombreuses générations.",
-        "Pagode Tranh a été construite selon un plan en forme de caractère Đinh, comprenant une salle avant et un sanctuaire arrière. L'ouvrage possède une charpente en bois, des murs en briques et un toit en tuiles, présentant l'aspect de l'architecture traditionnelle des pagodes. Après les bouleversements historiques, la pagode a été restaurée sur les anciennes fondations, conservant l'orientation et l'échelle de base de la pagode précédente.",
-        "À l'intérieur de l'espace de culte, le système de statues de Bouddha est disposé solennellement. La pagode conserve encore aujourd'hui certains vestiges et objets tels qu'un gong en pierre, des bases de colonnes, des dalles de pierre, des seuils, un brûle-encens en pierre ainsi que quelques objets en céramique et porcelaine, contribuant à refléter les traces de la pagode au fil du temps.",
-        "Située sur le versant du mont Trường Lệ, la pagode Tranh possède un espace paisible, en harmonie avec le paysage naturel de la terre de Sầm Sơn. L'espace de la pagode et le paysage montagneux forment une destination spirituelle paisible, aidant les visiteurs à retrouver sérénité et quiétude.",
-        "Lors des fêtes bouddhiques et des jours de pleine lune et de premier jour du mois lunaire, la pagode Tranh est un lieu où les habitants et les bouddhistes viennent offrir de l'encens et vénérer. La pagode d'aujourd'hui continue d'être un lieu de vie culturelle et spirituelle lié à la vie des habitants locaux, contribuant à enrichir les valeurs culturelles et les destinations spirituelles de Sầm Sơn, dans la région de Thanh."
+        "La pagode Tranh, également connue sous son nom lettré de La Han Tu, est située sur le versant sud-ouest du mont Truong Le, aujourd'hui dans le quartier de Sam Son, province de Thanh Hoa. Édifiée sur la montagne en 1927, elle a traversé plusieurs bouleversements et connu de nombreuses restaurations. Elle constitue un lieu de pratique bouddhiste et de dévotion profondément lié à la vie culturelle locale.",
+        "L'histoire de la pagode Tranh est étroitement associée aux croyances de la population locale. Selon les documents conservés, avant d'être élevée sur le mont Truong Le, elle se trouvait près de la mer. À la suite d'aléas naturels, les objets de culte furent déplacés sur la montagne et, en 1927, les habitants reconstruisirent la pagode sur le flanc du mont Truong Le.",
+        "Au fil du temps, la pagode Tranh est devenue un lieu de pratique et de pèlerinage pour les moines, les fidèles bouddhistes et les riverains. Elle contribue à façonner un espace culturel et spirituel attaché à Sam Son depuis plusieurs générations.",
+        "La pagode Tranh adopte un plan en forme de caractère Dinh, composé d'une salle antérieure et d'un sanctuaire arrière. Dotée d'une charpente en bois, de murs en briques et d'un toit de tuiles, elle revêt l'allure d'une pagode traditionnelle. Après les vicissitudes historiques, elle a été restaurée sur ses anciennes fondations en conservant son orientation et ses proportions d'origine.",
+        "À l'intérieur du sanctuaire, les statues de Bouddha sont disposées avec solennité. La pagode conserve encore plusieurs vestiges et objets anciens tels qu'un gong de pierre, des bases de colonnes, des dalles de pierre, des seuils, un brûle-encens en pierre et quelques céramiques, témoignant de sa continuité au fil des époques.",
+        "Perchée sur le versant du mont Truong Le, la pagode Tranh offre un cadre tranquille en harmonie avec la nature de Sam Son. L'association du temple et du relief montagneux crée une destination spirituelle paisible, propice au recueillement et à la sérénité.",
+        "Lors des fêtes bouddhistes ainsi que les jours de pleine lune et de nouvelle lune, les habitants et les fidèles viennent y offrir de l'encens et prier. Aujourd'hui encore, la pagode demeure un foyer culturel et spirituel vivant, enrichissant le patrimoine de Sam Son et de la province de Thanh Hoa."
       ]
     },
     "de": {
       "title": "Pagode Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Referenz) Eine friedliche Pagode am Flussufer, ein spiritueller Anker für die Dorfbewohner.",
+      "description": "(Zur Orientierung) Eine stille Pagode am Fluss und ein geistiger Rückhalt der Dorfgemeinschaft.",
       "h1": "Pagode Tranh",
       "headings": [
-        "Informationen",
-        "Pagode Tranh – Ein alter Tempel auf dem Berg Trường Lệ im Land Thanh",
-        "Buddhistische Spuren, die mit dem Land Sầm Sơn verbunden sind",
-        "Traditionelle Architektur und erhaltene Spuren",
-        "Ein friedlicher Raum in der Landschaft des Berges Trường Lệ"
+        "Pagode Tranh – Spuren einer alten Pagode auf dem Berg Truong Le in Thanh Hoa",
+        "Buddhistisches Erbe in der Region Sam Son",
+        "Traditionelle Architektur und erhaltene Relikte",
+        "Stille Einkehr in der Landschaft des Berges Truong Le"
       ],
       "blocks": [
         "Thanh Hoa",
-        "Die Pagode Tranh, auch unter ihrem Schriftnamen La Hán Tự bekannt, liegt am südwestlichen Hang des Berges Trường Lệ, heute im Stadtviertel Sầm Sơn, Provinz Thanh Hóa. Die Pagode wurde 1927 auf dem Berg errichtet und erlebte danach Veränderungen und mehrere Renovierungen. Die Pagode Tranh ist ein Ort buddhistischer Aktivitäten und Glaubens, der eng mit dem kulturellen Leben der lokalen Bevölkerung verbunden ist.",
-        "Die Pagode Tranh hat eine Geschichte, die mit dem Glaubensleben der lokalen Bevölkerung verbunden ist. Nach erhaltenen Dokumenten befand sich die Pagode vor ihrer Errichtung auf dem Berg Trường Lệ in der Nähe des Meeres. Nach Naturereignissen wurden die Kultgegenstände auf den Berg gebracht, und im Jahr 1927 errichteten die Bewohner die Pagode am Hang des Berges Trường Lệ.",
-        "Im Laufe der Zeit wurde die Pagode Tranh zu einem Ort der Praxis und Verehrung für Mönche, Nonnen, Buddhisten und die lokale Bevölkerung. Die Pagode trägt zur Schaffung eines kulturellen und spirituellen Raums bei, der über viele Generationen mit dem Land Sầm Sơn verbunden ist.",
-        "Die Pagode Tranh wurde nach einem Grundriss in Form des Schriftzeichens Đinh erbaut, bestehend aus Vorhalle und Hinterem Heiligtum. Das Bauwerk hat ein Holzrahmensystem, gemauerte Wände und ein Ziegeldach und trägt die Züge traditioneller Pagodenarchitektur. Nach historischen Veränderungen wurde die Pagode auf dem alten Fundament renoviert, wobei die Ausrichtung und der grundlegende Umfang der früheren Pagode erhalten blieben.",
-        "Im Inneren des Andachtsraums ist das System der Buddha-Statuen feierlich angeordnet. Die Pagode bewahrt noch einige Spuren und Artefakte wie einen Stein-Gong, Säulenbasen, Steinbalustraden, Türschwellen, einen Stein-Weihrauchbrenner sowie einige Keramik- und Porzellangegenstände, die die Spuren der Pagode im Laufe der Zeit widerspiegeln.",
-        "Die Pagode Tranh liegt am Hang des Berges Trường Lệ und verfügt über einen ruhigen Raum, der mit der natürlichen Landschaft der Region Sầm Sơn verschmilzt. Der Raum der Pagode zusammen mit der Berglandschaft bildet ein friedliches spirituelles Ziel, das Besuchern hilft, Entspannung und Ruhe zu finden.",
-        "An buddhistischen Feiertagen sowie an Vollmond- und Neumondtagen des Mondkalenders ist die Pagode Tranh ein Ort, an dem die Bevölkerung und Buddhisten Weihrauch darbringen und verehren. Die Pagode ist heute weiterhin ein Ort kultureller und spiritueller Aktivitäten, der mit dem Leben der lokalen Bevölkerung verbunden ist und zur Bereicherung der kulturellen Werte und spirituellen Ziele von Sầm Sơn im Land Thanh beiträgt."
+        "Die Pagode Tranh, auch bekannt unter dem Schriftzeichennamen La Han Tu, liegt am Südwestabhang des Berges Truong Le im heutigen Bezirk Sam Son der Provinz Thanh Hoa. Sie wurde 1927 am Berg errichtet und seither mehrfach restauriert. Die Pagode ist ein Ort des buddhistischen und religiösen Lebens, der eng mit der örtlichen Kultur verbunden ist.",
+        "Die Geschichte der Pagode Tranh ist tief im Glaubensleben der Region verwurzelt. Erhaltenen Quellen zufolge stand sie früher näher am Meer. Nach Naturveränderungen wurden die Kultgegenstände auf den Berg gebracht, wo die Bewohner 1927 das neue Gotteshaus am Hang des Truong Le errichteten.",
+        "Im Lauf der Zeit entwickelte sich die Pagode Tranh zu einem Ort der Praxis und Verehrung für Mönche, Gläubige und Einheimische und prägt über Generationen hinweg den spirituellen Raum von Sam Son.",
+        "Die Pagode besitzt einen T-förmigen Grundriss (Chu Dinh) mit Vorhalle und hinterem Altarraum. Das Holztragwerk, die Ziegelmauern und das Ziegeldach folgen der traditionellen Tempelbauweise. Nach historischen Umbrüchen wurde sie auf den alten Fundamenten unter Beibehaltung der ursprünglichen Ausrichtung und Grundgröße wiederhergestellt.",
+        "Im Inneren sind die Buddhastatuen würdevoll angeordnet. Die Pagode bewahrt mehrere historische Spuren und Gegenstände auf, darunter einen Steingong, Säulenbasen, Steinbalustraden, Türschwellen, ein steinernes Räuchergefäß sowie Keramikstücke, die von der Vergangenheit des Ortes zeugen.",
+        "Am Hang des Berges Truong Le gelegen, fügt sich die Pagode Tranh harmonisch in die ruhige Natur von Sam Son ein. Die Verbindung von Klosteranlage und Berglandschaft macht sie zu einem friedlichen Ziel für Besinnung und Einkehr.",
+        "An buddhistischen Festtagen sowie zu Vollmond und Neumond kommen Einheimische und Gläubige hierher, um Räucherstäbchen darzubringen und zu beten. Heute bereichert die Pagode Tranh das kulturelle und spirituelle Erbe von Sam Son in Thanh Hoa."
       ]
     },
     "es": {
-      "title": "Pagoda Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Referencia) Una pagoda serena junto al río, pilar espiritual de los aldeanos.",
+      "title": "Pagoda Tranh - Thanh Hóa | Deep Culture",
+      "description": "(Referencia) Una pagoda apacible junto al río, pilar espiritual de la comunidad local.",
       "h1": "Pagoda Tranh",
       "headings": [
-        "Información",
-        "Pagoda Tranh – Huella de una antigua pagoda en la montaña Trường Lệ de la región de Thanh",
-        "Huella budista ligada a la tierra de Sầm Sơn",
+        "Pagoda Tranh – La huella de un antiguo templo en el monte Trường Lệ de Thanh Hóa",
+        "La impronta budista unida a la tierra de Sầm Sơn",
         "Arquitectura tradicional y vestigios conservados",
-        "Espacio sereno entre el paisaje de la montaña Trường Lệ"
+        "Un espacio sereno entre los paisajes del monte Trường Lệ"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "La Pagoda Tranh, también conocida por su nombre en caracteres La Hán Tự, se encuentra en la ladera suroeste de la montaña Trường Lệ, hoy en el barrio Sầm Sơn, provincia de Thanh Hóa. La pagoda fue construida en la montaña en 1927, y luego pasó por vicisitudes y varias restauraciones. La Pagoda Tranh es un lugar de actividad budista y de creencias vinculado a la vida cultural de los habitantes locales.",
-        "La Pagoda Tranh tiene una historia vinculada a la vida de creencias de los habitantes locales. Según los documentos que se conservan, antes de ser construida en la montaña Trường Lệ, la pagoda estuvo ubicada en una zona cercana al mar. Tras los cambios de la naturaleza, los objetos de culto fueron trasladados a la montaña y en 1927 los habitantes construyeron la pagoda en la ladera de la montaña Trường Lệ.",
-        "A través de las vicisitudes del tiempo, la Pagoda Tranh se convirtió en un lugar de práctica y veneración para monjes, monjas, budistas y habitantes locales. La pagoda contribuye a crear un espacio cultural y espiritual vinculado a la tierra de Sầm Sơn a lo largo de muchas generaciones.",
-        "La Pagoda Tranh fue construida con una planta en forma de la letra Đinh, compuesta por el Salón Frontal y el Santuario Posterior. La obra tiene una estructura de madera, paredes de ladrillo y techo de tejas, con la apariencia de la arquitectura tradicional de pagoda. Tras las vicisitudes históricas, la pagoda fue restaurada sobre los cimientos antiguos, manteniendo la orientación y la escala básica de la pagoda anterior.",
-        "En el interior del espacio de culto, el sistema de estatuas de Buda está dispuesto solemnemente. La pagoda conserva actualmente algunos vestigios y objetos como una campana de piedra, bases de columnas, balaustradas de piedra, umbrales, incensarios de piedra y algunas piezas de cerámica, que contribuyen a reflejar el rastro de la pagoda a través del tiempo.",
-        "Situada en la ladera de la montaña Trường Lệ, la Pagoda Tranh posee un espacio sereno, en armonía con el paisaje natural de la tierra de Sầm Sơn. El espacio de la pagoda junto con el paisaje montañoso conforman un destino espiritual tranquilo, que ayuda a los visitantes a encontrar sosiego y quietud.",
-        "En las ocasiones de festividades budistas y los días de luna llena y primero del mes lunar, la Pagoda Tranh es el lugar donde los habitantes y budistas acuden a ofrecer incienso y venerar. La pagoda hoy continúa siendo un lugar de actividad cultural y espiritual vinculado a la vida de los habitantes locales, contribuyendo a enriquecer los valores culturales y los destinos espirituales de Sầm Sơn, en la región de Thanh."
+        "Thanh Hóa",
+        "La pagoda Tranh, también conocida por su nombre literario La Hán Tự, se alza en la ladera suroeste del monte Trường Lệ, hoy en el barrio de Sầm Sơn, provincia de Thanh Hóa. Fue construida en la montaña en 1927 y, tras diversas vicisitudes y restauraciones, sigue siendo un lugar de práctica budista y vida espiritual ligado a la cultura local.",
+        "La historia de la pagoda Tranh está estrechamente vinculada a la devoción de los habitantes de la zona. Según los registros conservados, antes de levantarse en el monte Trường Lệ se ubicaba cerca del mar. Tras cambios naturales, los objetos rituales fueron trasladados a la montaña y, en 1927, los vecinos edificaron el templo en la ladera actual.",
+        "Con el paso del tiempo, la pagoda Tranh se convirtió en centro de práctica y peregrinación para monjes, fieles y residentes, contribuyendo a configurar el espacio cultural y espiritual de Sầm Sơn durante generaciones.",
+        "El edificio presenta una planta en forma del carácter Đinh, compuesta por un pabellón delantero y un santuario posterior. Cuenta con estructura de madera, muros de ladrillo y cubierta de tejas tradicionales. Tras los avatares históricos, fue restaurado sobre los antiguos cimientos manteniendo su orientación y escala básica.",
+        "En el interior, el conjunto de estatuas de Buda se dispone con solemnidad. La pagoda conserva aún varios vestigios y objetos como una campana de piedra, basas de columna, barandillas de piedra, umbrales, un incensario de piedra y piezas de cerámica que reflejan el paso del tiempo.",
+        "Situada en la ladera del monte Trường Lệ, la pagoda ofrece un ambiente tranquilo en armonía con la naturaleza de Sầm Sơn. La unión del recinto sagrado y el paisaje serrano crea un destino espiritual sosegado, ideal para el recogimiento.",
+        "En las festividades budistas, así como los días primero y decimoquinto de cada mes lunar, fieles y vecinos acuden a ofrecer incienso y orar. Hoy sigue siendo un espacio cultural y espiritual esencial que enriquece el patrimonio de Sầm Sơn y de Thanh Hóa."
       ]
     },
     "it": {
       "title": "Pagoda Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Riferimento) Una pagoda serena lungo il fiume, punto di riferimento spirituale per la comunità del villaggio.",
+      "description": "(Riferimento) Serena pagoda lungo il fiume, punto di sostegno spirituale per la comunità di villaggio.",
       "h1": "Pagoda Tranh",
       "headings": [
-        "Informazioni",
-        "Pagoda Tranh – Impronta di un antico tempio sul monte Trường Lệ nella regione di Thanh",
-        "Impronta buddista legata alla terra di Sầm Sơn",
-        "Architettura tradizionale e tracce conservate",
-        "Spazio sereno tra il paesaggio del monte Trường Lệ"
+        "Pagoda Tranh – L'impronta di un antico tempio sul monte Truong Le a Thanh Hoa",
+        "Tracce buddiste legate alla terra di Sam Son",
+        "Architettura tradizionale e testimonianze conservate",
+        "Uno spazio silenzioso tra i paesaggi del monte Truong Le"
       ],
       "blocks": [
         "Thanh Hoa",
-        "La Pagoda Tranh, conosciuta anche con il nome sinico La Hán Tự, si trova sul versante sud-occidentale del monte Trường Lệ, oggi nel quartiere Sầm Sơn, provincia di Thanh Hóa. La pagoda fu costruita sul monte nel 1927, poi attraversò vicissitudini e diversi restauri. La Pagoda Tranh è un luogo di pratica buddista e di culto legato alla vita culturale della popolazione locale.",
-        "La Pagoda Tranh ha una storia legata alla vita religiosa degli abitanti del luogo. Secondo i documenti conservati, prima di essere costruita sul monte Trường Lệ, la pagoda si trovava in una zona vicino al mare. Dopo eventi naturali, gli oggetti di culto furono trasferiti sul monte e nel 1927 la popolazione costruì la pagoda sul versante del monte Trường Lệ.",
-        "Attraverso le vicissitudini del tempo, la Pagoda Tranh è diventata un luogo di pratica e di venerazione per monaci, monache, buddisti e popolazione locale. La pagoda contribuisce a creare uno spazio culturale e spirituale legato alla terra di Sầm Sơn attraverso molte generazioni.",
-        "La Pagoda Tranh è stata costruita secondo una pianta a carattere Đinh, comprendente la Sala Anteriore e il Santuario Posteriore. L'edificio ha una struttura in legno, muri in mattoni e tetto in tegole, con l'aspetto dell'architettura tradizionale delle pagode. Dopo le vicissitudini storiche, la pagoda è stata restaurata sulle vecchie fondamenta, mantenendo l'orientamento e le dimensioni di base della pagoda precedente.",
-        "All'interno dello spazio di culto, il sistema di statue del Buddha è disposto in modo solenne. La pagoda conserva ancora alcune tracce e reperti come campane di pietra, basi di colonne, pietre di balaustra, soglie, incensieri in pietra e alcuni oggetti in ceramica, che contribuiscono a riflettere le tracce della pagoda nel tempo.",
-        "Situata sul versante del monte Trường Lệ, la Pagoda Tranh gode di uno spazio tranquillo, immerso nel paesaggio naturale della terra di Sầm Sơn. Lo spazio della pagoda insieme al paesaggio montano crea una destinazione spirituale pacifica, che aiuta i visitatori a ritrovare relax e quiete.",
-        "In occasione delle festività buddiste e nei giorni di luna piena e di luna nuova del calendario lunare, la Pagoda Tranh è il luogo dove la popolazione e i buddisti vengono a offrire incenso e a venerare. La pagoda oggi continua ad essere un luogo di attività culturale e spirituale legato alla vita della popolazione locale, contribuendo ad arricchire i valori culturali e le destinazioni spirituali di Sầm Sơn, nella regione di Thanh."
+        "La pagoda Tranh, nota anche con il nome letterario La Han Tu, sorge sul versante sud-occidentale del monte Truong Le, oggi nel quartiere di Sam Son, provincia di Thanh Hoa. Fu costruita sul monte nel 1927 e successivamente attraversò varie vicende e restauri. Rappresenta un luogo di pratica buddista e devozione strettamente legato alla vita culturale locale.",
+        "La sua storia affonda nelle tradizioni religiose degli abitanti del posto. Secondo le fonti conservate, prima di essere edificata sul monte Truong Le la pagoda sorgeva in un'area vicina al mare. In seguito a mutamenti naturali, gli arredi sacri furono trasferiti sul monte e nel 1927 la popolazione costruì l'attuale tempio sul pendio.",
+        "Con il passare del tempo, la pagoda Tranh divenne luogo di studio e preghiera per monaci, fedeli e residenti, contribuendo da generazioni a definire il paesaggio culturale e spirituale di Sam Son.",
+        "La pagoda segue una pianta a forma di carattere Dinh, composta dal padiglione anteriore (Tien Dien) e dal santuario posteriore (Hau Cung). La struttura presenta telaio in legno, pareti in mattoni e tetto in tegole, nel solco dell'architettura tradizionale. Dopo le vicissitudini storiche è stata restaurata sulle fondamenta originarie, mantenendone l'orientamento e le proporzioni essenziali.",
+        "All'interno dello spazio di culto, le statue buddiste sono disposte con raccoglimento. La pagoda conserva ancora alcune testimonianze e oggetti antichi, come un gong di pietra, basi di colonne, gradini in pietra, soglie, un bruciaincenso in pietra e alcune ceramiche che raccontano la storia del sito nel tempo.",
+        "Immersa nel versante del monte Truong Le, la pagoda Tranh offre un'atmosfera quieta e armoniosamente integrata nella natura di Sam Son. Il tempio e i rilievi circostanti creano una meta spirituale serena, ideale per ritrovare distensione e calma interiore.",
+        "Durante le festività buddiste, nei giorni di luna piena e all'inizio del mese lunare, residenti e fedeli vi si recano per offrire incenso e pregare. Oggi la pagoda continua a essere un punto di riferimento culturale e spirituale che arricchisce il patrimonio di Sam Son e di Thanh Hoa."
       ]
     },
     "ru": {
-      "title": "Пагода Чань - Тхань Хоа | Deep Culture",
-      "description": "(Справочно) Тихая пагода у реки, духовная опора сельской общины.",
+      "title": "Пагода Чань - Тханьхоа | Deep Culture",
+      "description": "(Справочно) Тихая пагода у реки, духовная опора жителей местных деревень.",
       "h1": "Пагода Чань",
       "headings": [
-        "Информация",
-        "Пагода Чань – след древнего храма на горе Чыонг Ле в земле Тхань",
-        "Буддийский след, связанный с землёй Шамшон",
-        "Традиционная архитектура и сохранившиеся следы",
-        "Тихое пространство среди пейзажей горы Чыонг Ле"
+        "Пагода Чань — облик древней обители на горе Чыонгле в крае Тханьхоа",
+        "Буддийское наследие, связанное с землёй Самшон",
+        "Традиционная архитектура и сохранившиеся реликвии",
+        "Умиротворённое пространство среди пейзажей горы Чыонгле"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "Пагода Чань, известная также под иероглифическим названием Ла Хан Ты, расположена на юго-западном склоне горы Чыонг Ле, ныне в квартале Шамшон провинции Тханьхоа. Пагода была построена на горе в 1927 году, затем пережила потрясения и неоднократные обновления. Пагода Чань является местом буддийской и религиозной жизни, связанным с культурной жизнью местных жителей.",
-        "История пагоды Чань связана с религиозной жизнью местных жителей. Согласно сохранившимся материалам, до того как её построили на горе Чыонг Ле, пагода находилась в районе близ моря. После природных потрясений предметы культа были перенесены на гору, и в 1927 году жители построили пагоду на склоне горы Чыонг Ле.",
-        "Пройдя через превратности времени, пагода Чань стала местом монашеской практики и поклонения для монахов, монахинь, буддистов и местных жителей. Пагода способствует созданию культурного и духовного пространства, связанного с землёй Шамшон на протяжении многих поколений.",
-        "Пагода Чань построена по планировочной схеме в форме иероглифа «динь», включающей Передний зал и Задний зал. Сооружение имеет деревянный каркас, кирпичные стены и черепичную крышу, что придаёт ему облик традиционной пагодной архитектуры. После исторических потрясений пагода была обновлена на старом фундаменте, сохранив ориентацию и основные размеры прежней пагоды.",
-        "Внутри культового пространства система буддийских статуй расположена торжественно. В пагоде до сих пор сохраняются некоторые следы и артефакты, такие как каменный колокол, основания колонн, каменные перила, пороги, каменные курильницы, а также некоторые керамические и фарфоровые изделия, что отражает следы пагоды сквозь время.",
-        "Расположенная на склоне горы Чыонг Ле, пагода Чань обладает тихим пространством, сливающимся с природным пейзажем земли Шамшон. Пространство пагоды вместе с горными пейзажами создаёт мирное духовное место, помогающее посетителям обрести расслабление и покой.",
-        "В дни буддийских праздников и в дни полнолуния и первого дня лунного месяца пагода Чань является местом, куда приходят местные жители и буддисты, чтобы воскурить благовония и поклониться. Сегодня пагода продолжает оставаться местом культурной и духовной жизни, связанным с жизнью местных жителей, способствуя обогащению культурных ценностей и духовных достопримечательностей Шамшона, земли Тхань."
+        "Тханьхоа",
+        "Пагода Чань, известная также под классическим названием Лаханты, расположена на юго-западном склоне горы Чыонгле в нынешнем квартале Самшон провинции Тханьхоа. Обитель была возведена на горе в 1927 году, после чего пережила исторические перемены и неоднократно обновлялась. Пагода Чань является важным центром буддийской жизни и духовной культуры местных жителей.",
+        "История пагоды Чань тесно связана с верованиями местного населения. Согласно сохранившимся сведениям, до возведения на горе Чыонгле она находилась ближе к морю. После природных перемен культовые предметы перенесли на гору, а в 1927 году жители построили пагоду на склоне Чыонгле.",
+        "С течением времени пагода Чань стала местом подвижничества и поклонения для монахов, мирян и местных жителей, формируя культурно-духовное пространство земли Самшон на протяжении многих поколений.",
+        "Пагода построена по традиционной Т-образной планировке и включает передний зал и заднее святилище. Деревянный каркас, кирпичные стены и черепичная кровля отражают облик классического храмового зодчества. После исторических потрясений обитель обновили на старом фундаменте, сохранив прежнюю ориентацию и основные масштабы.",
+        "Внутри храмового пространства торжественно размещены статуи Будды. В пагоде сохранились каменное било, базы колонн, каменные элементы перил, порог, каменная курильница и ряд керамических изделий, свидетельствующих о её истории.",
+        "Расположенная на склоне горы Чыонгле, пагода Чань отличается тишиной и гармонией с природой Самшона, даря паломникам и гостям покой и внутреннее равновесие.",
+        "В буддийские праздники, полнолуния и первые дни лунного месяца верующие приходят сюда возжечь благовония и помолиться. Сегодня пагода продолжает обогащать культурную и духовную жизнь Самшона и всей провинции Тханьхоа."
       ]
     },
     "th": {
-      "title": "วัดจันห์ - ทัญฮว้า | Deep Culture",
-      "description": "(อ้างอิง) วัดอันสงบเงียบริมแม่น้ำ เป็นที่ยึดเหนี่ยวจิตใจของชาวบ้านในหมู่บ้าน",
-      "h1": "วัดจันห์",
+      "title": "วัดจัญ - ทัญฮว้า | Deep Culture",
+      "description": "(อ้างอิง) วัดอันเงียบสงบริมแม่น้ำ ที่พึ่งทางจิตใจของชาวบ้านในชุมชน",
+      "h1": "วัดจัญ",
       "headings": [
-        "ข้อมูล",
-        "วัดจันห์ – ร่องรอยโบราณสถานบนเขาจื่องเล่แห่งแดนถัญ",
-        "ร่องรอยพุทธศาสนาที่ผูกพันกับแผ่นดินซัมเซิน",
-        "สถาปัตยกรรมดั้งเดิมและร่องรอยที่ยังคงเหลืออยู่",
-        "พื้นที่อันสงบเงียบท่ามกลางทิวทัศน์เขาจื่องเล่"
+        "วัดจัญ – ร่องรอยวัดโบราณบนภูเขาเจื่องเหล่แห่งดินแดนทัญฮว้า",
+        "ร่องรอยพระพุทธศาสนาที่ผูกพันกับดินแดนซัมเซิน",
+        "สถาปัตยกรรมดั้งเดิมและร่องรอยโบราณวัตถุที่ยังหลงเหลือ",
+        "พื้นที่อันสงบเงียบท่ามกลางทิวทัศน์ภูเขาเจื่องเหล่"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "วัดจันห์ หรือที่รู้จักกันในชื่อจีนว่า ลาเหียนตื่อ ตั้งอยู่บนไหล่เขาด้านทิศตะวันตกเฉียงใต้ของเขาจื่องเล่ ปัจจุบันอยู่ในแขวงซัมเซิน จังหวัดทัญฮว้า วัดนี้สร้างขึ้นบนภูเขาในปี ค.ศ. 1927 หลังจากนั้นได้ผ่านความเปลี่ยนแปลงและได้รับการบูรณะหลายครั้ง วัดจันห์เป็นสถานที่ประกอบกิจกรรมทางพุทธศาสนาและความเชื่อที่ผูกพันกับชีวิตทางวัฒนธรรมของชาวท้องถิ่น",
-        "วัดจันห์มีประวัติศาสตร์ที่ผูกพันกับชีวิตทางความเชื่อของชาวท้องถิ่น ตามเอกสารที่ยังคงเหลืออยู่ ก่อนที่จะสร้างบนเขาจื่องเล่ วัดเคยตั้งอยู่ในบริเวณใกล้ทะเล หลังจากความเปลี่ยนแปลงทางธรรมชาติ เครื่องบูชาได้ถูกเคลื่อนย้ายขึ้นภูเขา และในปี ค.ศ. 1927 ชาวบ้านได้สร้างวัดบนไหล่เขาจื่องเล่",
-        "เมื่อผ่านกาลเวลาและความเปลี่ยนแปลง วัดจันห์ได้กลายเป็นสถานที่ปฏิบัติธรรมและสักการะของพระสงฆ์ สามเณร พุทธศาสนิกชน และชาวท้องถิ่น วัดแห่งนี้มีส่วนสร้างพื้นที่ทางวัฒนธรรมและจิตวิญญาณที่ผูกพันกับแผ่นดินซัมเซินมาหลายชั่วอายุคน",
-        "วัดจันห์สร้างตามผังพื้นรูปตัวดิ่ญ ประกอบด้วยวิหารหน้าและเรือนหลัง โครงสร้างมีระบบโครงไม้ ผนังก่ออิฐ และหลังคามุงกระเบื้อง มีลักษณะของสถาปัตยกรรมวัดแบบดั้งเดิม หลังจากความเปลี่ยนแปลงทางประวัติศาสตร์ วัดได้รับการบูรณะบนฐานรากเดิม โดยคงทิศทางและขนาดโดยพื้นฐานของวัดเดิมไว้",
-        "ภายในพื้นที่บูชา มีการจัดวางพระพุทธรูปอย่างสง่างาม วัดยังคงเก็บรักษาร่องรอยและโบราณวัตถุบางส่วน เช่น ฆ้องหิน ฐานเสาหิน แผ่นหินขั้นบันได ธรณีประตู กระถางธูปหิน ตลอดจนเครื่องปั้นดินเผาและเครื่องเคลือบจำนวนหนึ่ง ซึ่งสะท้อนร่องรอยของวัดที่มีมาผ่านกาลเวลา",
-        "วัดจันห์ตั้งอยู่บนไหล่เขาจื่องเล่ มีพื้นที่อันสงบเงียบกลมกลืนกับทิวทัศน์ธรรมชาติของแผ่นดินซัมเซิน พื้นที่ของวัดพร้อมทิวทัศน์ภูเขาสร้างจุดหมายทางจิตวิญญาณอันเงียบสงบ ช่วยให้ผู้มาเยือนได้พบความผ่อนคลายและความสงบภายใน",
-        "ในโอกาสวันสำคัญทางพุทธศาสนาและวันขึ้น 15 ค่ำ วันแรกของเดือนตามจันทรคติ วัดจันห์เป็นสถานที่ที่ชาวบ้านและพุทธศาสนิกชนมาถวายธูปและสักการะ วัดในปัจจุบันยังคงเป็นสถานที่ประกอบกิจกรรมทางวัฒนธรรมและจิตวิญญาณที่ผูกพันกับชีวิตของชาวท้องถิ่น มีส่วนทำให้คุณค่าทางวัฒนธรรมและจุดหมายทางจิตวิญญาณของซัมเซิน แดนถัญมีความหลากหลายยิ่งขึ้น"
+        "ทัญฮว้า",
+        "วัดจัญ หรือที่รู้จักในชื่ออักษรว่า ล๊าฮ้านตื่อ ตั้งอยู่บนไหล่เขาด้านตะวันตกเฉียงใต้ของภูเขาเจื่องเหล่ ปัจจุบันอยู่ในแขวงซัมเซิน จังหวัดทัญฮว้า วัดแห่งนี้สร้างขึ้นบนภูเขาในปี ค.ศ. 1927 จากนั้นผ่านความเปลี่ยนแปลงและการบูรณะหลายครั้ง วัดจัญเป็นสถานที่ประกอบกิจกรรมทางพระพุทธศาสนาและความเชื่อที่ผูกพันกับวิถีวัฒนธรรมของชาวท้องถิ่น",
+        "วัดจัญมีประวัติศาสตร์ผูกพันกับชีวิตทางความเชื่อของชาวบ้านในพื้นที่ ตามเอกสารที่ยังหลงเหลือ ก่อนที่จะสร้างขึ้นบนภูเขาเจื่องเหล่ วัดเคยตั้งอยู่บริเวณใกล้ทะเล ต่อมาหลังความเปลี่ยนแปลงทางธรรมชาติ จึงมีการย้ายเครื่องบูชาขึ้นไปยังภูเขา และในปี ค.ศ. 1927 ชาวบ้านได้ร่วมกันสร้างวัดขึ้นบนไหล่เขาเจื่องเหล่",
+        "ตลอดช่วงเวลาที่ผันผ่าน วัดจัญกลายเป็นสถานที่ปฏิบัติธรรมและกราบไหว้ของพระภิกษุ ภิกษุณี พุทธศาสนิกชน และชาวท้องถิ่น วัดมีส่วนสร้างพื้นที่ทางวัฒนธรรมและจิตวิญญาณที่ผูกพันกับดินแดนซัมเซินมาหลายชั่วอายุคน",
+        "วัดจัญสร้างขึ้นตามผังรูปอักษรจื๋อดิญ ประกอบด้วยอาคารด้านหน้าและวิหารด้านหลัง ตัวอาคารมีโครงสร้างไม้ ผนังก่ออิฐ และหลังคามุงกระเบื้อง แสดงถึงเอกลักษณ์สถาปัตยกรรมวัดแบบดั้งเดิม หลังผ่านความผันผวนทางประวัติศาสตร์ วัดได้รับการบูรณะบนฐานรากเดิม โดยยังคงทิศทางและขนาดพื้นฐานของวัดในอดีตไว้",
+        "ภายในพื้นที่สักการะมีการจัดวางพระพุทธรูปอย่างสง่างาม ปัจจุบันวัดยังคงเก็บรักษาร่องรอยและโบราณวัตถุบางส่วน เช่น ระฆังหิน ฐานเสา หินราวบันได ธรณีประตู กระถางธูปหิน และเครื่องปั้นดินเผาบางชิ้น ซึ่งสะท้อนให้เห็นถึงเรื่องราวของวัดตลอดกาลเวลา",
+        "ด้วยทำเลบนไหล่เขาเจื่องเหล่ วัดจัญจึงมีบรรยากาศสงบเงียบ กลมกลืนกับธรรมชาติของดินแดนซัมเซิน พื้นที่วัดผสานกับทิวทัศน์ขุนเขาสร้างเป็นจุดหมายทางจิตวิญญาณอันร่มรื่น ช่วยให้ผู้มาเยือนได้สัมผัสความผ่อนคลายและความสงบในจิตใจ",
+        "ในวันสำคัญทางพระพุทธศาสนา รวมถึงวันขึ้นสิบห้าค่ำและวันขึ้นหนึ่งค่ำตามปฏิทินจันทรคติ วัดจัญเป็นสถานที่ที่ชาวบ้านและพุทธศาสนิกชนเดินทางมาจุดธูปสักการะ ปัจจุบันวัดยังคงเป็นศูนย์กลางกิจกรรมทางวัฒนธรรมและจิตวิญญาณที่ผูกพันกับวิถีชีวิตของคนในท้องถิ่น ช่วยเติมเต็มคุณค่าทางวัฒนธรรมและสถานที่สำคัญทางจิตวิญญาณของซัมเซินและจังหวัดทัญฮว้า"
       ]
     },
     "id": {
       "title": "Pagoda Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Referensi) Pagoda yang tenang di tepi sungai, penopang spiritual bagi warga desa.",
+      "description": "(Referensi) Pagoda tenang di tepi sungai, tumpuan batin masyarakat desa.",
       "h1": "Pagoda Tranh",
       "headings": [
-        "Informasi",
-        "Pagoda Tranh – Jejak Kuil Kuno di Gunung Trường Lệ, Tanah Thanh",
-        "Jejak Buddhisme yang Melekat pada Tanah Sầm Sơn",
-        "Arsitektur Tradisional dan Jejak yang Masih Terpelihara",
-        "Ruang Tenang di Tengah Pemandangan Gunung Trường Lệ"
+        "Pagoda Tranh – Jejak Pagoda Kuno di Gunung Truong Le Thanh Hoa",
+        "Jejak Buddhisme yang Melekat pada Tanah Sam Son",
+        "Arsitektur Tradisional dan Peninggalan yang Tersisa",
+        "Ruang Tenang di Tengah Panorama Gunung Truong Le"
       ],
       "blocks": [
         "Thanh Hoa",
-        "Pagoda Tranh, juga dikenal dengan nama huruf La Hán Tự, terletak di lereng barat daya Gunung Trường Lệ, kini termasuk kelurahan Sầm Sơn, provinsi Thanh Hóa. Pagoda ini dibangun di atas gunung pada tahun 1927, kemudian mengalami berbagai perubahan dan beberapa kali pemugaran. Pagoda Tranh merupakan tempat kegiatan keagamaan Buddha dan kepercayaan yang erat kaitannya dengan kehidupan budaya masyarakat setempat.",
-        "Pagoda Tranh memiliki sejarah yang terkait dengan kehidupan kepercayaan penduduk setempat. Menurut dokumen-dokumen yang masih tersimpan, sebelum dibangun di Gunung Trường Lệ, pagoda pernah berada di area dekat laut. Setelah berbagai perubahan alam, peralatan pemujaan dipindahkan ke gunung dan pada tahun 1927, penduduk membangun pagoda di lereng Gunung Trường Lệ.",
-        "Melalui berbagai perubahan zaman, Pagoda Tranh menjadi tempat beribadah dan berziarah bagi para biksu, umat Buddha, dan masyarakat setempat. Pagoda ini turut menciptakan ruang budaya dan spiritual yang terkait dengan tanah Sầm Sơn selama beberapa generasi.",
-        "Pagoda Tranh dibangun dengan tata letak denah huruf Đinh, terdiri dari Tiền điện dan Hậu cung. Bangunan ini memiliki rangka kayu, dinding bata, dan atap genteng, membawa corak arsitektur pagoda tradisional. Setelah berbagai perubahan sejarah, pagoda dipugar di atas fondasi lama, mempertahankan arah dan skala dasar pagoda sebelumnya.",
-        "Di dalam ruang pemujaan, sistem patung Buddha ditata dengan khidmat. Pagoda saat ini masih menyimpan beberapa jejak dan artefak seperti lonceng batu, alas tiang, batu langkan, ambang pintu, tempat dupa batu, serta beberapa barang keramik, yang turut mencerminkan jejak pagoda sepanjang waktu.",
-        "Terletak di lereng Gunung Trường Lệ, Pagoda Tranh memiliki ruang yang tenang, menyatu dengan pemandangan alam tanah Sầm Sơn. Ruang pagoda bersama pemandangan pegunungan menciptakan destinasi spiritual yang damai, membantu pengunjung menemukan ketenangan dan kedamaian.",
-        "Pada kesempatan hari raya Buddha dan hari-hari rằm, tanggal satu bulan lunar, Pagoda Tranh menjadi tempat masyarakat dan umat Buddha datang untuk membakar dupa dan berziarah. Pagoda ini kini terus menjadi tempat kegiatan budaya dan spiritual yang terkait dengan kehidupan masyarakat setempat, turut memperkaya nilai-nilai budaya dan destinasi spiritual Sầm Sơn, tanah Thanh."
+        "Pagoda Tranh, yang juga dikenal dengan nama aksara La Han Tu, terletak di lereng barat daya Gunung Truong Le, kini masuk wilayah Kelurahan Sam Son, Provinsi Thanh Hoa. Pagoda ini dibangun di atas gunung pada tahun 1927, lalu melewati berbagai perubahan zaman dan beberapa kali pemugaran. Pagoda Tranh menjadi ruang kegiatan keagamaan Buddha dan kepercayaan yang lekat dengan kehidupan budaya warga setempat.",
+        "Sejarah Pagoda Tranh berhubungan erat dengan kehidupan spiritual masyarakat lokal. Menurut catatan yang tersisa, sebelum dibangun di Gunung Truong Le, pagoda ini pernah berdiri di dekat pantai. Akibat perubahan alam, perlengkapan ibadah dipindahkan ke atas gunung hingga pada tahun 1927 warga mendirikan pagoda di lereng Gunung Truong Le.",
+        "Seiring berjalannya waktu, Pagoda Tranh menjadi tempat praktik Dharma dan beribadah bagi para biksu, umat Buddha, serta penduduk lokal. Pagoda ini turut membentuk ruang budaya dan spiritual yang melekat pada tanah Sam Son selama beberapa generasi.",
+        "Pagoda Tranh dibangun dengan tata letak denah berbentuk huruf Dinh, terdiri atas Tien Dien dan Hau Cung. Bangunan berkonstruksi rangka kayu, berdinding bata, dan beratap genteng, menampilkan karakter arsitektur pagoda tradisional. Setelah melewati berbagai peristiwa sejarah, pagoda dipugar di atas fondasi lama dengan mempertahankan arah hadap serta skala dasarnya.",
+        "Di dalam ruang ibadah, jajaran patung Buddha ditata secara khidmat. Pagoda ini masih menyimpan sejumlah jejak dan artefak seperti lonceng batu (khanh), umpak tiang, batu tangga, ambang pintu, pedupaan batu, serta beberapa keramik yang merekam perjalanan panjang pagoda.",
+        "Berdiri di lereng Gunung Truong Le, Pagoda Tranh memiliki suasana yang tenang dan menyatu dengan lanskap alam Sam Son. Perpaduan ruang suci dan panorama pegunungan menjadikannya destinasi spiritual yang damai untuk mencari ketenangan dan kesejukan batin.",
+        "Pada hari-hari besar Buddha serta setiap tanggal 1 dan 15 penanggalan lunar, warga dan umat Buddha mendatangi Pagoda Tranh untuk menyalakan dupa dan bersembahyang. Kini, pagoda tersebut terus menjadi ruang kehidupan budaya dan spiritual warga lokal yang memperkaya nilai budaya serta destinasi religi Sam Son di Thanh Hoa."
       ]
     },
     "lo": {
-      "title": "ວັດຈານ - ແທັງຮວາ | Deep Culture",
-      "description": "(ອ້າງອີງ) ວັດທີ່ສະຫງົບງຽບຢູ່ລິມແມ່ນ້ຳ, ເປັນທີ່ພຶ່ງທາງດ້ານຈິດໃຈຂອງຊາວບ້ານ.",
-      "h1": "ວັດຈານ",
+      "title": "ວັດຈັນ - ແທງຮວ້າ | Deep Culture",
+      "description": "(ຂໍ້ມູນອ້າງອີງ) ວັດອັນສະຫງົບແຄມແມ່ນ້ຳ ທີ່ເພິ່ງທາງໃຈຂອງຊາວບ້ານ.",
+      "h1": "ວັດຈັນ",
       "headings": [
-        "ຂໍ້ມູນ",
-        "ວັດຈານ – ຮ່ອງຮອຍວັດເກົ່າແກ່ເທິງພູເຈື່ອງເລ້ ແດນແທງ",
-        "ຮ່ອງຮອຍພຸດທະສາສະໜາທີ່ຜູກພັນກັບແຜ່ນດິນຊຳເຊີນ",
-        "ສະຖາປັດຕະຍະກຳພື້ນເມືອງ ແລະ ຮ່ອງຮອຍທີ່ຍັງຫຼົງເຫຼືອ",
-        "ພື້ນທີ່ສະຫງົບງຽບທ່າມກາງທິວທັດພູເຈື່ອງເລ້"
+        "ວັດຈັນ – ຮ່ອງຮອຍວັດເກົ່າແກ່ເທິງພູເຈື່ອງເລ ແຂວງແທງຮວ້າ",
+        "ຮ່ອງຮອຍພຸດທະສາສະໜາທີ່ຕິດພັນກັບດິນແດນຊຳເຊີນ",
+        "ສະຖາປັດຕະຍະກຳແບບດັ້ງເດີມ ແລະ ຮ່ອງຮອຍທີ່ຍັງເຫຼືອໄວ້",
+        "ບັນຍາກາດອັນສະຫງົບທ່າມກາງທິວທັດພູເຈື່ອງເລ"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "ວັດຈານ, ຍັງເປັນທີ່ຮູ້ຈັກກັນໃນຊື່ອັກສອນວ່າ ລາຮານຕື້, ຕັ້ງຢູ່ເທິງພູຜາທາງທິດຕາເວັນຕົກສ່ຽງໃຕ້ຂອງພູເຈື່ອງເລ້, ປັດຈຸບັນຢູ່ໃນຄຸ້ມຊຳເຊີນ, ແຂວງແທງຮວາ. ວັດໄດ້ຖືກສ້າງຂຶ້ນເທິງພູໃນປີ 1927, ຫຼັງຈາກນັ້ນໄດ້ຜ່ານການຜັນແປຕ່າງໆ ແລະ ໄດ້ຮັບການບູລະນະຫຼາຍຄັ້ງ. ວັດຈານເປັນສະຖານທີ່ປະຕິບັດພຸດທະສາສະໜາ, ຄວາມເຊື່ອຖືທີ່ຜູກພັນກັບຊີວິດວັດທະນະທຳຂອງປະຊາຊົນທ້ອງຖິ່ນ.",
-        "ວັດຈານມີປະຫວັດສາດທີ່ຜູກພັນກັບຊີວິດຄວາມເຊື່ອຖືຂອງຊາວທ້ອງຖິ່ນ. ຕາມເອກະສານທີ່ຍັງຫຼົງເຫຼືອ, ກ່ອນທີ່ຈະໄດ້ຮັບການສ້າງຂຶ້ນເທິງພູເຈື່ອງເລ້, ວັດເຄີຍຕັ້ງຢູ່ບໍລິເວນໃກ້ທະເລ. ຫຼັງຈາກການຜັນແປຂອງທຳມະຊາດ, ເຄື່ອງບູຊາໄດ້ຖືກຍ້າຍຂຶ້ນພູ ແລະ ຮອດປີ 1927, ປະຊາຊົນໄດ້ສ້າງວັດຂຶ້ນເທິງພູຜາຂອງພູເຈື່ອງເລ້.",
-        "ຜ່ານການຜັນແປຂອງເວລາ, ວັດຈານໄດ້ກາຍເປັນສະຖານທີ່ປະຕິບັດທຳ, ສັກກະລະບູຊາຂອງພະສົງ, ພຸດທະສາສະນິກະຊົນ ແລະ ປະຊາຊົນທ້ອງຖິ່ນ. ວັດໄດ້ປະກອບສ່ວນສ້າງພື້ນທີ່ວັດທະນະທຳ, ຈິດວິນຍານທີ່ຜູກພັນກັບແຜ່ນດິນຊຳເຊີນຜ່ານຫຼາຍລຸ້ນຄົນ.",
-        "ວັດຈານໄດ້ຖືກສ້າງຂຶ້ນຕາມຜັງແຜນຮູບຕົວໜັງສື ດິງ, ປະກອບມີ ຕຽນດ້ຽນ ແລະ ເຮົ້າກຸ່ງ. ສິ່ງກໍ່ສ້າງມີໂຄງສ້າງໄມ້, ຝາເຮັດດ້ວຍດິນຈີ່ ແລະ ຫຼັງຄາເຮັດດ້ວຍກະເບື້ອງ, ມີຮູບຊົງຂອງສະຖາປັດຕະຍະກຳວັດພື້ນເມືອງ. ຫຼັງຈາກການຜັນແປທາງປະຫວັດສາດ, ວັດໄດ້ຮັບການບູລະນະເທິງພື້ນຖານເກົ່າ, ຮັກສາທິດທາງ ແລະ ຂະໜາດພື້ນຖານຂອງວັດເກົ່າ.",
-        "ພາຍໃນພື້ນທີ່ບູຊາ, ລະບົບພະພຸດທະຮູບໄດ້ຖືກຈັດວາງຢ່າງສັກສິດ. ວັດປັດຈຸບັນຍັງຮັກສາຮ່ອງຮອຍ ແລະ ວັດຖຸບູຮານຈຳນວນໜຶ່ງ ເຊັ່ນ ຄານຫີນ, ຕີນເສົາຫີນ, ຫີນລານໄກ້, ຂອບປະຕູ, ອ່າງທູບຫີນ ພ້ອມກັບເຄື່ອງປັ້ນດິນເຜົາຈຳນວນໜຶ່ງ, ປະກອບສ່ວນສະທ້ອນຮ່ອງຮອຍຂອງວັດຜ່ານການເວລາ.",
-        "ຕັ້ງຢູ່ເທິງພູຜາຂອງພູເຈື່ອງເລ້, ວັດຈານມີພື້ນທີ່ສະຫງົບງຽບ, ກົມກືນກັບທິວທັດທຳມະຊາດຂອງແຜ່ນດິນຊຳເຊີນ. ພື້ນທີ່ວັດພ້ອມກັບທິວທັດພູຜາໄດ້ສ້າງເປັນຈຸດໝາຍປາຍທາງທາງຈິດວິນຍານທີ່ສະຫງົບ, ຊ່ວຍໃຫ້ຜູ້ມາທ່ຽວຊົມຄົ້ນພົບຄວາມສະບາຍໃຈ ແລະ ຄວາມສະຫງົບ.",
-        "ໃນໂອກາດບຸນພຸດທະສາສະໜາ ແລະ ວັນຄຳ່ 15 ຄຳ່ 1 ຕາມຈັນທະປະຕິທິນ, ວັດຈານເປັນສະຖານທີ່ທີ່ປະຊາຊົນ, ພຸດທະສາສະນິກະຊົນມາຖະຫວາຍທູບທຽນ, ສັກກະລະບູຊາ. ວັດໃນປັດຈຸບັນຍັງສືບຕໍ່ເປັນສະຖານທີ່ປະຕິບັດວັດທະນະທຳ, ຈິດວິນຍານທີ່ຜູກພັນກັບຊີວິດຂອງປະຊາຊົນທ້ອງຖິ່ນ, ປະກອບສ່ວນເຮັດໃຫ້ຄຸນຄ່າວັດທະນະທຳ ແລະ ຈຸດໝາຍປາຍທາງທາງຈິດວິນຍານຂອງຊຳເຊີນ, ແດນແທງ ອຸດົມສົມບູນຍິ່ງຂຶ້ນ."
+        "ແທງຮວ້າ",
+        "ວັດຈັນ ຫຼື ຊື່ຕາມອັກສອນບູຮານວ່າ ລາຮ້ານຕື ຕັ້ງຢູ່ເທິງເນີນພູທາງທິດຕາເວັນຕົກສຽງໃຕ້ຂອງພູເຈື່ອງເລ ປັດຈຸບັນຂຶ້ນກັບຕາແສງຊຳເຊີນ ແຂວງແທງຮວ້າ. ວັດແຫ່ງນີ້ສ້າງຂຶ້ນເທິງພູໃນປີ 1927 ຈາກນັ້ນໄດ້ຜ່ານການປ່ຽນແປງ ແລະ ການບູລະນະຫຼາຍຄັ້ງ. ວັດຈັນເປັນສະຖານທີ່ປະກອບກິດຈະກຳທາງພຸດທະສາສະໜາ ແລະ ຄວາມເຊື່ອທີ່ຕິດພັນກັບຊີວິດວັດທະນະທຳຂອງປະຊາຊົນທ້ອງຖິ່ນ.",
+        "ວັດຈັນມີປະຫວັດຕິດພັນກັບຊີວິດຄວາມເຊື່ອຂອງຊາວບ້ານທ້ອງຖິ່ນ. ຕາມເອກະສານທີ່ຍັງເຫຼືອໄວ້ ກ່ອນທີ່ຈະສ້າງຂຶ້ນເທິງພູເຈື່ອງເລ ວັດເຄີຍຕັ້ງຢູ່ໃກ້ທະເລ. ຫຼັງຈາກເກີດການປ່ຽນແປງຂອງທຳມະຊາດ ເຄື່ອງສັກກາລະຈຶ່ງຖືກຍ້າຍຂຶ້ນພູ ແລະ ໃນປີ 1927 ປະຊາຊົນໄດ້ສ້າງວັດຂຶ້ນເທິງເນີນພູເຈື່ອງເລ.",
+        "ຜ່ານການເວລາທີ່ຜັນຜ່ານ ວັດຈັນໄດ້ກາຍເປັນບ່ອນປະຕິບັດທຳ ແລະ ກາບໄຫວ້ຂອງພະສົງ ພຸດທະສາສະນິກະຊົນ ແລະ ປະຊາຊົນທ້ອງຖິ່ນ. ວັດແຫ່ງນີ້ປະກອບສ່ວນສ້າງພື້ນທີ່ວັດທະນະທຳ ແລະ ຈິດວິນຍານທີ່ຕິດພັນກັບດິນແດນຊຳເຊີນມາຫຼາຍຊົ່ວອາຍຸຄົນ.",
+        "ວັດຈັນກໍ່ສ້າງຕາມຜັງຮູບຕົວຈຶງ ປະກອບດ້ວຍໂຖງໜ້າ ແລະ ໂຖງຫຼັງ. ອາຄານມີໂຄງໄມ້ ຝາກໍ່ດິນຈີ່ ແລະ ຫຼັງຄາມຸງກະເບື້ອງ ຕາມລັກສະນະສະຖາປັດຕະຍະກຳວັດແບບດັ້ງເດີມ. ຫຼັງຈາກການປ່ຽນແປງທາງປະຫວັດສາດ ວັດໄດ້ຮັບການບູລະນະເທິງພື້ນຖານເດີມ ໂດຍຮັກສາທິດທາງ ແລະ ຂະໜາດພື້ນຖານຂອງວັດເກົ່າ.",
+        "ພາຍໃນພື້ນທີ່ສັກກາລະ ພະພຸດທະຮູບໄດ້ຖືກຈັດວາງຢ່າງສົມກຽດ. ປັດຈຸບັນວັດຍັງເກັບຮັກສາຮ່ອງຮອຍ ແລະ ວັດຖຸບູຮານຈຳນວນໜຶ່ງ ເຊັ່ນ ຄ້ອງຫີນ ຕີນເສົາຫີນ ຫີນຂັ້ນໄດ ຂອບປະຕູ ກະຖາງທູບຫີນ ແລະ ເຄື່ອງປັ້ນດິນເຜົາຈຳນວນໜຶ່ງ ເຊິ່ງສະທ້ອນເຖິງຮ່ອງຮອຍຂອງວັດຜ່ານການເວລາ.",
+        "ຕັ້ງຢູ່ເທິງເນີນພູເຈື່ອງເລ ວັດຈັນມີບັນຍາກາດສະຫງົບ ກົມກືນກັບທິວທັດທຳມະຊາດຂອງດິນແດນຊຳເຊີນ. ພື້ນທີ່ວັດພ້ອມທິວທັດພູຜາສ້າງເປັນຈຸດໝາຍປາຍທາງທາງຈິດວິນຍານທີ່ງຽບສະຫງົບ ຊ່ວຍໃຫ້ຜູ້ມາຢ້ຽມຊົມພົບຄວາມຜ່ອນຄາຍ ແລະ ຄວາມສະຫງົບໃຈ.",
+        "ໃນໂອກາດວັນບຸນພຸດທະສາສະໜາ ວັນເພັງ ແລະ ວັນຂຶ້ນໜຶ່ງຄ່ຳຕາມຈັນທະຄະຕິ ວັດຈັນເປັນບ່ອນທີ່ປະຊາຊົນ ແລະ ພຸດທະສາສະນິກະຊົນມາຈູດທູບ ແລະ ກາບໄຫວ້. ວັດແຫ່ງນີ້ໃນປັດຈຸບັນຍັງຄົງເປັນສະຖານທີ່ກິດຈະກຳວັດທະນະທຳ ແລະ ຈິດວິນຍານທີ່ຕິດພັນກັບຊີວິດຂອງປະຊາຊົນທ້ອງຖິ່ນ ປະກອບສ່ວນເພີ່ມພູນຄຸນຄ່າວັດທະນະທຳ ແລະ ແຫຼ່ງທ່ອງທ່ຽວທາງຈິດວິນຍານຂອງຊຳເຊີນ ແຂວງແທງຮວ້າ."
       ]
     },
     "ar": {
-      "title": "باغودا تران - ثانه هوا | Deep Culture",
-      "description": "(مرجع) باغودا هادئة على ضفاف النهر، سند روحي لأهالي القرية.",
-      "h1": "باغودا تران",
+      "title": "معبد ترانه - ثانه هوا | Deep Culture",
+      "description": "(مرجع) معبد هادئ يقع على ضفة النهر ويشكّل سندًا معنويًا لأهالي القرية.",
+      "h1": "معبد ترانه",
       "headings": [
-        "معلومات",
-        "باغودا تران – أثر معبد قديم على جبل ترونغ لي في أرض ثانه",
-        "أثر بوذي مرتبط بأرض سام سون",
-        "العمارة التقليدية والآثار الباقية",
-        "فضاء هادئ وسط مناظر جبل ترونغ لي"
+        "معبد ترانه – بصمة معبد عتيق على جبل ترونغ لي في ثانه هوا",
+        "بصمات البوذية المرتبطة بأرض سام سون",
+        "عمارة تقليدية وآثار لا تزال محفوظة",
+        "مساحة هادئة وسط جماليات جبل ترونغ لي"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "تقع باغودا تران، المعروفة أيضاً باسمها الحرفي لا هان تو، على السفح الجنوبي الغربي لجبل ترونغ لي، وتتبع الآن حي سام سون، محافظة ثانه هوا. بُنيت الباغودا على الجبل عام 1927، ثم مرّت بتقلبات وأُعيد ترميمها عدة مرات. تُعد باغودا تران مكاناً للنشاط البوذي والمعتقدات المرتبطة بالحياة الثقافية للسكان المحليين.",
-        "يرتبط تاريخ باغودا تران بحياة المعتقدات للسكان المحليين. وفقاً للوثائق المتبقية، قبل بنائها على جبل ترونغ لي، كانت الباغودا تقع في منطقة قريبة من البحر. بعد التقلبات الطبيعية، نُقلت أدوات العبادة إلى الجبل، وفي عام 1927 بنى السكان الباغودا على سفح جبل ترونغ لي.",
-        "عبر تقلبات الزمن، أصبحت باغودا تران مكاناً للعبادة والزيارة للرهبان والبوذيين والسكان المحليين. تساهم الباغودا في تشكيل فضاء ثقافي وروحي مرتبط بأرض سام سون عبر أجيال عديدة.",
-        "بُنيت باغودا تران وفق مخطط أرضي على شكل حرف دينه، وتضم القاعة الأمامية والجناح الخلفي. يحتوي المبنى على هيكل خشبي وجدران من الطوب وسقف من القرميد، مما يمنحه طابع العمارة التقليدية للباغودا. بعد التقلبات التاريخية، أُعيد ترميم الباغودا على الأساس القديم، مع الحفاظ على الاتجاه والحجم الأساسي للباغودا السابقة.",
-        "داخل فضاء العبادة، رُتّبت تماثيل بوذا بشكل مهيب. لا تزال الباغودا تحتفظ ببعض الآثار والتحف مثل الجرس الحجري وقواعد الأعمدة الحجرية ودرابزين الحجر وعتبات الأبواب ومباخر الحجر وبعض الخزفيات، مما يعكس آثار الباغودا عبر الزمن.",
-        "تقع باغودا تران على سفح جبل ترونغ لي، وتتمتع بفضاء هادئ يندمج مع المناظر الطبيعية لمنطقة سام سون. يشكّل فضاء الباغودا مع مناظر الجبال وجهة روحية سلمية، تساعد الزوار على البحث عن الراحة والسكينة.",
-        "في المناسبات البوذية وأيام الرابع عشر والأول من الشهر القمري، تكون باغودا تران مكاناً للسكان والبوذيين لتقديم البخور والزيارة. لا تزال الباغودا اليوم مكاناً للنشاط الثقافي والروحي المرتبط بحياة السكان المحليين، مما يساهم في إثراء القيم الثقافية والوجهات الروحية لسام سون، أرض ثانه."
+        "ثانه هوا",
+        "يقع معبد ترانه، المعروف أيضًا باسمه الصيني-الفيتنامي لا هان تو، على السفح الجنوبي الغربي لجبل ترونغ لي ضمن حي سام سون في مقاطعة ثانه هوا. بُني المعبد على الجبل عام 1927 ثم شهد تقلبات وخضع لعدة عمليات ترميم، ويُعد موقعًا للأنشطة البوذية والدينية المرتبطة بالحياة الثقافية للسكان المحليين.",
+        "يرتبط تاريخ معبد ترانه بالحياة الدينية لأهالي المنطقة؛ إذ تشير الوثائق المحفوظة إلى أن المعبد كان يقع في منطقة قريبة من البحر قبل بنائه على جبل ترونغ لي، وبعد تقلبات طبيعية نُقلت أدوات العبادة إلى الجبل، وفي عام 1927 شيّده السكان على سفح جبل ترونغ لي.",
+        "مع مرور الزمن، أصبح معبد ترانه مكانًا للتعبد والزيارة للرهبان والمصلين والسكان المحليين، مسهمًا في تكوين مساحة ثقافية وروحية ارتبطت بأرض سام سون عبر أجيال متعاقبة.",
+        "بُني معبد ترانه وفق مخطط معماري على شكل حرف التاء (الدينغ)، يتكون من قاعة أمامية وقاعة خلفية، بهيكل خشبي وجدران من الطوب وسقف قرميدي يعكس طراز المعابد التقليدية. وبعد التقلبات التاريخية، رُمّم المعبد على أسسه القديمة محافظًا على اتجاهه وحجمه الأساسي.",
+        "في داخل قاعة العبادة نُصبت تماثيل بوذا بوقار، كما لا يزال المعبد يحتفظ ببعض الآثار والمقتنيات مثل الناقوس الحجري، وقواعد الأعمدة، وحجارة الدرابزين، وعتبات الأبواب، والمبخرة الحجرية، إضافة إلى بعض الخزفيات التي تروي تاريخ المعبد عبر الزمن.",
+        "يتمتع معبد ترانه بموقعه على سفح جبل ترونغ لي بأجواء هادئة تتناغم مع الطبيعة الخلابة لمنطقة سام سون، مما يشكّل وجهة روحانية مطمئنة تمنح الزوار الراحة والسكينة.",
+        "خلال الأعياد البوذية ومنتصف كل شهر قمري وأوله، يقصد السكان والمصلون معبد ترانه لإشعال البخور وأداء الصلوات. ويواصل المعبد اليوم أداء دوره كموقع ثقافي وروحي يسهم في إثراء القيم الثقافية والوجهات الروحانية في سام سون وثانه هوا."
       ]
     },
     "cs": {
       "title": "Pagoda Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Pro informaci) Klidná pagoda u řeky, duchovní opora vesničanů.",
+      "description": "(Pro referenci) Klidná pagoda u řeky, duchovní opora místních vesničanů.",
       "h1": "Pagoda Tranh",
       "headings": [
-        "Informace",
-        "Pagoda Tranh – stopa starobylého chrámu na hoře Trường Lệ v zemi Thanh",
-        "Buddhistická stopa spjatá s krajem Sầm Sơn",
-        "Tradiční architektura a dochované stopy",
-        "Klidný prostor uprostřed scenérie hory Trường Lệ"
+        "Pagoda Tranh – Stopa starobylého chrámu na hoře Truong Le v kraji Thanh",
+        "Stopy buddhismu spjaté s krajem Sam Son",
+        "Tradiční architektura a dochované památky",
+        "Klidné prostředí uprostřed scenérie hory Truong Le"
       ],
       "blocks": [
         "Thanh Hoa",
-        "Pagoda Tranh, známá také pod svým literárním názvem La Hán Tự, se nachází na jihozápadním svahu hory Trường Lệ, dnes v obvodu Sầm Sơn, provincie Thanh Hóa. Pagoda byla postavena na hoře v roce 1927, poté prošla zvraty a několikerým obnovením. Pagoda Tranh je místem buddhistického a náboženského života úzce spjatého s kulturním životem místních obyvatel.",
-        "Historie pagody Tranh je spjata s náboženským životem místních obyvatel. Podle dochovaných pramenů se pagoda před postavením na hoře Trường Lệ nacházela v oblasti blízko moře. Po přírodních zvratech byly bohoslužebné předměty přeneseny na horu a v roce 1927 obyvatelé postavili pagodu na svahu hory Trường Lệ.",
-        "Během proměn času se pagoda Tranh stala místem duchovní praxe a uctívání mnichů, buddhistů a místních obyvatel. Pagoda přispívá k vytváření kulturního a duchovního prostoru spjatého s krajem Sầm Sơn po mnoho generací.",
-        "Pagoda Tranh byla postavena v půdorysném uspořádání ve tvaru písmene Đinh, sestávající z přední síně a zadní svatyně. Stavba má dřevěnou konstrukci, cihlové zdi a taškovou střechu, což jí dodává vzhled tradiční pagodové architektury. Po historických zvratech byla pagoda obnovena na starých základech, přičemž si zachovala orientaci a základní rozměry původní pagody.",
-        "Uvnitř bohoslužebného prostoru je slavnostně uspořádán systém buddhistických soch. Pagoda dosud uchovává řadu stop a předmětů, jako je kamenný zvon, patky sloupů, kamenné zábradlí, prahy dveří, kamenné kadidelnice a některé keramické a porcelánové předměty, což přispívá k odrazu stop pagody v průběhu času.",
-        "Pagoda Tranh se nachází na svahu hory Trường Lệ a nabízí klidný prostor, který splývá s přírodní scenérií kraje Sầm Sơn. Prostor pagody spolu s horskou scenérií vytváří poklidné duchovní místo, které návštěvníkům pomáhá nalézt uvolnění a klid.",
-        "Při buddhistických svátcích a ve dnech úplňku a novoluní podle lunárního kalendáře je pagoda Tranh místem, kam obyvatelé a buddhisté přicházejí zapálit kadidlo a uctívat. Pagoda dnes nadále zůstává místem kulturního a duchovního života spjatého s životem místních obyvatel a přispívá k obohacení kulturních hodnot a duchovních cílů Sầm Sơn v zemi Thanh."
+        "Pagoda Tranh, známá také pod tradičním názvem La Han Tu, leží na jihozápadním svahu hory Truong Le, dnes v městské části Sam Son v provincii Thanh Hoa. Byla postavena na hoře v roce 1927 a poté prošla historickými změnami i mnoha rekonstrukcemi. Pagoda Tranh je místem buddhistického a duchovního života úzce spjatým s kulturou místních obyvatel.",
+        "Historie pagody Tranh je spjata s náboženským životem místní komunity. Podle dochovaných pramenů stála pagoda před svým vybudováním na hoře Truong Le v blízkosti moře. Po přírodních změnách byly obřadní předměty přeneseny na horu a v roce 1927 místní obyvatelé postavili pagodu na svahu hory Truong Le.",
+        "V průběhu času se pagoda Tranh stala místem duchovní praxe a uctívání pro mnichy, mnišky, buddhisty i místní obyvatele. Po mnoho generací přispívá k utváření kulturního a duchovního prostoru spjatého s oblastí Sam Son.",
+        "Pagoda Tranh má půdorys ve tvaru znaku Dinh a skládá se z přední síně a zadní svatyně. Stavba má dřevěnou konstrukci, cihlové zdi a taškovou střechu, čímž nese rysy tradiční chrámové architektury. Po historických událostech byla pagoda obnovena na původních základech při zachování původní orientace a základního rozsahu.",
+        "Uvnitř obřadního prostoru je důstojně uspořádán soubor soch Buddhy. Pagoda dodnes uchovává řadu stop a artefaktů, jako je kamenná zvonice (khanh da), kamenné patky sloupů, prvky kamenného zábradlí, prahy, kamenná kadidelnice a keramické předměty, které svědčí o historii chrámu v průběhu času.",
+        "Na svahu hory Truong Le nabízí pagoda Tranh tiché prostředí harmonicky spjaté s přírodní krajinou oblasti Sam Son. Prostor chrámu spolu s horskou scenérií vytváří klidné duchovní místo, kde návštěvníci nacházejí odpočinek a vnitřní vyrovnanost.",
+        "O buddhistických svátcích a v dnech úplňku i novoluní lunárního měsíce přicházejí místní obyvatelé a věřící do pagody Tranh zapálit vonné tyčinky a pomodlit se. I dnes je pagoda místem kulturního a duchovního života místní komunity a obohacuje kulturní hodnoty i duchovní cíle oblasti Sam Son v provincii Thanh Hoa."
       ]
     },
     "pl": {
-      "title": "Pagoda Tranh - Thanh Hoa | Deep Culture",
-      "description": "(Odniesienie) Spokojna pagoda nad rzeką, duchowe oparcie dla mieszkańców wsi.",
+      "title": "Pagoda Tranh - Thanh Hóa | Deep Culture",
+      "description": "(Odniesienie) Spokojna nadrzeczna pagoda, duchowa opoka mieszkańców wsi.",
       "h1": "Pagoda Tranh",
       "headings": [
-        "Informacje",
-        "Pagoda Tranh – ślad starożytnej świątyni na górze Trường Lệ w krainie Thanh",
-        "Buddyjskie piętno związane z ziemią Sầm Sơn",
-        "Tradycyjna architektura i zachowane ślady",
-        "Spokojna przestrzeń wśród krajobrazu góry Trường Lệ"
+        "Pagoda Tranh – Ślad dawnej świątyni na górze Trường Lệ w Thanh Hóa",
+        "Dziedzictwo buddyzmu związane z ziemią Sầm Sơn",
+        "Tradycyjna architektura i zachowane zabytki",
+        "Spokojna przestrzeń w scenerii góry Trường Lệ"
       ],
       "blocks": [
-        "Thanh Hoa",
-        "Pagoda Tranh, znana również pod nazwą literacką La Hán Tự, znajduje się na południowo-zachodnim zboczu góry Trường Lệ, obecnie w dzielnicy Sầm Sơn, prowincji Thanh Hóa. Pagoda została zbudowana na górze w 1927 roku, a następnie przeszła przez zawirowania i kilkakrotne renowacje. Pagoda Tranh jest miejscem praktyk buddyjskich i kultu, związanym z życiem kulturalnym miejscowej ludności.",
-        "Pagoda Tranh ma historię związaną z życiem religijnym miejscowej ludności. Według zachowanych materiałów, zanim została zbudowana na górze Trường Lệ, pagoda znajdowała się w pobliżu morza. Po klęskach żywiołowych przedmioty kultu zostały przeniesione na górę, a w 1927 roku mieszkańcy zbudowali pagodę na zboczu góry Trường Lệ.",
-        "Po przemianach czasu pagoda Tranh stała się miejscem praktyk, pielgrzymek mnichów, wyznawców i miejscowej ludności. Pagoda przyczynia się do tworzenia przestrzeni kulturalnej i duchowej związanej z ziemią Sầm Sơn przez wiele pokoleń.",
-        "Pagoda Tranh została zbudowana według układu w kształcie znaku Đinh, składającego się z przedniej sali i tylnej części. Budowla ma drewnianą konstrukcję szkieletową, murowane ściany i dach kryty dachówką, przypominając tradycyjną architekturę pagod. Po zawirowaniach historycznych pagoda została odrestaurowana na starych fundamentach, zachowując orientację i podstawową skalę poprzedniej pagody.",
-        "Wewnątrz przestrzeni kultu system posągów Buddy jest uroczyście rozmieszczony. Pagoda zachowuje obecnie pewne ślady i artefakty, takie jak kamienny dzwon, kamienne podstawy kolumn, kamienne balustrady, progi drzwi, kamienne kadzielnice oraz niektóre wyroby ceramiczne i porcelanowe, co przyczynia się do odzwierciedlenia śladów pagody na przestrzeni czasu.",
-        "Położona na zboczu góry Trường Lệ, pagoda Tranh posiada spokojną przestrzeń, zharmonizowaną z naturalnym krajobrazem ziemi Sầm Sơn. Przestrzeń pagody wraz z górskim krajobrazem tworzy spokojne miejsce duchowe, pomagające odwiedzającym odnaleźć relaks i ciszę.",
-        "Podczas buddyjskich świąt oraz w dni pełni i pierwszego dnia miesiąca księżycowego pagoda Tranh jest miejscem, gdzie mieszkańcy i wyznawcy przychodzą składać ofiary i oddawać cześć. Pagoda dzisiaj nadal jest miejscem życia kulturalnego i duchowego związanego z życiem miejscowej ludności, przyczyniając się do wzbogacenia wartości kulturalnych i miejsc duchowych Sầm Sơn w krainie Thanh."
+        "Thanh Hóa",
+        "Pagoda Tranh, znana również pod klasyczną nazwą La Hán Tự, znajduje się na południowo-zachodnim zboczu góry Trường Lệ, w dzisiejszej dzielnicy Sầm Sơn w prowincji Thanh Hóa. Wzniesiono ją na górze w 1927 roku, po czym przechodziła różne koleje losu i wielokrotne renowacje. Pagoda Tranh jest ośrodkiem życia buddyjskiego i wierzeń silnie zakorzenionych w kulturze miejscowej ludności.",
+        "Historia pagody Tranh jest ściśle spleciona z religijnością lokalnej społeczności. Według zachowanych przekazów, zanim stanęła na górze Trường Lệ, znajdowała się bliżej morza. Po zmianach przyrodniczych wyposażenie kultowe przeniesiono wyżej, a w 1927 roku mieszkańcy wznieśli świątynię na zboczu góry Trường Lệ.",
+        "Z biegiem czasu pagoda Tranh stała się miejscem praktyki i modlitwy mnichów, mniszek, buddystów oraz mieszkańców. Przez pokolenia współtworzyła kulturową i duchową przestrzeń ziemi Sầm Sơn.",
+        "Pagoda Tranh ma plan litery Đinh i składa się z hali przedniej (Tiền điện) oraz tylnego sanktuarium (Hậu cung). Konstrukcja drewniana, ceglane ściany i dach kryty dachówką oddają styl tradycyjnej architektury świątynnej. Po burzliwych wydarzeniach historycznych obiekt odnowiono na dawnych fundamentach, zachowując pierwotną orientację i skalę.",
+        "Wewnątrz strefy kultu godnie rozmieszczono posągi Buddy. Do dziś w świątyni przechowywane są dawne elementy i artefakty, takie jak kamienny gong (khánh đá), bazy kolumn, kamienne stopnie, próg, kamienna kadzielnica oraz ceramika, świadczące o wieloletnich dziejach tego miejsca.",
+        "Położona na zboczu góry Trường Lệ pagoda Tranh oferuje wyciszoną przestrzeń wtopioną w naturalny krajobraz Sầm Sơn. Połączenie architektury sakralnej z górską przyrodą tworzy spokojną przystań duchową sprzyjającą odpoczynkowi i refleksji.",
+        "Podczas świąt buddyjskich oraz w dni pełni i nowiu księżyca mieszkańcy i wierni przybywają do pagody Tranh zapalić kadzidło i oddać cześć Buddzie. Świątynia pozostaje ważnym ośrodkiem życia kulturalnego i duchowego, wzbogacając dziedzictwo Sầm Sơn i całego regionu Thanh Hóa."
       ]
     }
   }

@@ -27,331 +27,317 @@
     },
     "en": {
       "title": "Hong Son Temple - Nghe An | Deep Culture",
-      "description": "Hong Son Temple is a precious national-level relic in Nghe An. It features beautiful Nguyen Dynasty architecture and is the only temple in the former Vinh...",
+      "description": "Hong Son Temple is a prized national relic in Nghe An. Featuring ornate Nguyen-dynasty architecture, it is the only temple in Vinh City...",
       "h1": "Hong Son Temple",
       "headings": [
-        "Hong Son Temple - A Masterpiece of Traditional Wooden Architecture from the Nguyen Dynasty in the Land of Lam Hong",
-        "A Place Co-worshipping Saint Tran",
-        "Three-Compartment Architecture in the 'Tam' Character and a System of Rare Artifacts",
-        "A Serene Space Preserving the Soul of Vinh City"
+        "Hong Son Temple – A Masterpiece of Nguyen-Dynasty Wooden Architecture in Lam Hong Land",
+        "A Sanctuary Co-Worshipping Duc Thanh Tran",
+        "Three-Hall Tam Architecture and Rare Historical Artifacts",
+        "A Serene Space Preserving the Spirit of Vinh City"
       ],
       "blocks": [
         "Nghe An",
-        "Hong Son Temple is located in Truong Vinh Ward , Nghe An Province. The structure dates back to the 19th century and is one of the long-standing religious architectural relics of Vinh City. The temple was built in the 19th century, undergoing many historical upheavals and restorations, and to this day retains many traditional architectural, artistic, and religious values. On August 30, 1984 , the Ministry of Culture issued Decision No. 114-VH/QD , ranking Hong Son Temple as an architectural relic protected by the State.",
-        "According to historical research documents, Hong Son Temple was originally named Vo Mieu , built in the 19th century to worship Quan Van Truong, a general of the Three Kingdoms period revered for his loyalty and righteousness. After historical events and the process of merging temples, it became a convergence of beliefs from many temples, pagodas, and shrines in the area and was renamed Hong Son Temple.",
-        "The current worship space of the temple reflects the interweaving of many traditional belief forms. The temple co-worships Hung Kings, Saint Tran, Three Palaces of Holy Mothers, Quan Hoang Muoi, Jade Emperor along with many other figures and deities revered by the people. Annually, the temple holds major ceremonies such as Hung Kings Commemoration on the 10th day of the 3rd lunar month, Saint Tran's Death Anniversary on the 20th day of the 8th lunar month, and Mother Lieu Hanh's Death Anniversary on the 3rd day of the 3rd lunar month , attracting a large number of locals and visitors from afar.",
-        "Hong Son Temple bears the characteristics of Nguyen Dynasty architecture with many items arranged in a harmonious whole. The current complex includes many structures such as the main gate, side gate, surrounding walls, semi-circular pond, royal courtyard, Upper Hall, Middle Hall, and bell tower, among others. Documentation on the relic states that the temple grounds have 19 architectural structures , including both preserved and newly built items.",
-        "The temple currently preserves a rich system of artifacts in terms of materials and types, including statues, bells, gongs, steles, royal decrees, horizontal plaques, parallel sentences, and other artifacts of cultural and artistic value. Documents introducing the relic record 383 artifacts here, made from various materials such as wood, stone, bronze, and paper. The horizontal plaques, parallel sentences, along with the system of statues and worship objects contribute to the ancient, solemn appearance and distinctive artistic value of Hong Son Temple.",
-        "Located in the urban area of Vinh and near Vinh Market, Hong Son Temple has a spacious, airy campus with many trees, creating a quiet and solemn space amidst the pace of city life. The temple sits on elevated ground, facing the Cua Tien River, contributing to a harmonious landscape between the religious structure and the natural surroundings.",
-        "Through time and historical changes, Hong Son Temple has been restored and embellished to preserve its architectural, artistic, and religious values. The preservation of the relic helps maintain the ancient, solemn character of a Nguyen Dynasty architectural work in the heart of the city. Today, Hong Son Temple is not only a spiritual anchor for the people but also a typical cultural, historical, and religious destination in the journey to explore Vinh City and the land of Nghe An."
+        "Hong Son Temple is situated in Truong Vinh Ward, Nghe An Province. Dating back to the 19th century, it is one of the oldest surviving religious architectural monuments in Vinh City. Having weathered historical upheavals and multiple restorations, the temple continues to preserve significant architectural, artistic, and traditional belief values. On August 30, 1984, the Ministry of Culture issued Decision No. 114-VH/QD classifying Hong Son Temple as a state-protected architectural relic.",
+        "According to historical research documents, Hong Son Temple was originally named Vo Mieu (Martial Temple), built in the 19th century to honor Quan Van Truong (Guan Yu), the Three Kingdoms general revered for his loyalty and righteousness. Following historical changes and a process of consolidating local shrines, it became a gathering place for the beliefs of numerous nearby temples and pagodas and received the name Hong Son Temple.",
+        "Its current worship space reflects the interplay of multiple traditional belief systems. The temple co-worships the Hung Kings, Duc Thanh Tran (Tran Hung Dao), the Three Holy Mothers (Tam Toa Thanh Mau), Prince Hoang Muoi, the Jade Emperor, and other venerated figures and deities. Major annual festivals—including Hung Kings’ Commemoration Day (10th day of the 3rd lunar month), Duc Thanh Tran’s Anniversary (20th day of the 8th lunar month), and Holy Mother Lieu Hanh’s Anniversary (3rd day of the 3rd lunar month)—draw large numbers of residents and pilgrims.",
+        "Hong Son Temple showcases characteristic Nguyen-dynasty architecture arranged within a harmonious ensemble. The current complex comprises the main gate, side gates, surrounding walls, semicircular pond, royal garden courtyard, Upper Hall (Thuong Dien), Middle Hall (Trung Dien), bell pavilion, and other structures. Relic records note a total of 19 architectural structures within the grounds, combining preserved original buildings with newer additions.",
+        "The temple still safeguards a rich collection of artifacts diverse in material and form, including statues, bells, stone chimes, steles, royal decrees, horizontal lacquered boards, parallel couplets, and other culturally and artistically valuable items. Documentation records 383 artifacts in wood, stone, bronze, and paper. The lacquered boards, couplets, statues, and ritual furnishings lend the temple an ancient, solemn aura and remarkable artistic distinction.",
+        "Set within urban Vinh near Vinh Market, Hong Son Temple enjoys spacious, airy grounds filled with greenery, creating a calm and reverent sanctuary amid city life. Positioned on elevated ground facing the Cua Tien River, it achieves a pleasing harmony between sacred architecture and natural surroundings.",
+        "Over time and through historical shifts, Hong Son Temple has been carefully restored to protect its architectural, artistic, and spiritual legacy. Preserving the monument sustains the dignified antiquity of a Nguyen-dynasty structure in the heart of the city. Today, Hong Son Temple serves not only as a spiritual anchor for local residents but also as a flagship cultural, historical, and religious landmark when exploring Vinh and Nghe An."
       ]
     },
     "ja": {
       "title": "ホンソン廟 - ゲアン省 | Deep Culture",
-      "description": "ホンソン寺はゲアン省にある貴重な国家級遺跡です。ここは美しい阮朝時代の建築様式を有し、旧ヴィン市（ゲアン省）で唯一、18代の雄王の位牌を祀り保管する寺院です。",
-      "h1": "ホンソン寺",
+      "description": "ホンソン廟はゲアン省にある貴重な国家級歴史遺跡です。美しいグエン朝時代の建築様式を有し、ヴィン市で唯一の廟として...",
+      "h1": "ホンソン廟",
       "headings": [
-        "詳細情報",
-        "ホンソン寺 - ラムホンの地に伝わる阮朝時代の伝統的木造建築の傑作",
-        "聖陳を合祀する場所",
-        "三字型の三殿建築と貴重な遺物の体系",
-        "ヴィン都市の魂を保持する静謐な空間"
+        "ホンソン廟 - ラムホン（藍紅）の地に息づくグエン朝伝統木造建築の傑作",
+        "チャンフンダオ聖人を合祀する場",
+        "「三」字型の三棟建築と貴重な文化財の数々",
+        "ヴィン市街の精神を静かに伝える清らかな空間"
       ],
       "blocks": [
-        "ゲアン省",
-        "ホンソン寺は チュオンヴィン坊 、ゲアン省に位置しています。この建造物は 19世紀 に起源を持ち、ヴィン市で最も古い信仰建築遺跡の一つです。寺は19世紀に建てられ、多くの歴史的変動と修復、改修を経て、今日に至るまで多くの建築的、芸術的、伝統的信仰的価値を保持しています。 1984年8月30日 、文化省は決定番号 114-VH/QĐ を発令し、ホンソン寺を国家保護の建築遺跡に指定しました。",
-        "歴史研究資料によると、ホンソン寺は元々 武廟 と呼ばれ、19世紀に三国時代の武将で忠義の心で尊敬される関雲長を祀るために建てられました。歴史的出来事と合祀の過程を経て、寺は地域の多くの寺、仏閣、廟の信仰が集まる場所となり、ホンソン寺という名前になりました。",
-        "現在の寺の祭祀空間は、多くの伝統的信仰形態の交わりを示しています。寺は 雄王、聖陳、三座聖母、黄十公、玉皇上帝 と、人々に尊敬される多くの人物や神々を合祀しています。毎年、寺は 旧暦3月10日の雄王忌日、旧暦8月20日の聖陳忌日、旧暦3月3日の柳杏母忌日 などの大きな祭礼を開催し、多くの人々や四方からの観光客を惹きつけています。",
-        "ホンソン寺は阮朝時代の建築の特徴を有し、多くの項目が調和のとれた全体の中に配置されています。現在の建造物群は、正門、副門、塀、半月池、御苑庭、上殿、中殿、鐘楼などの多くの建造物で構成されています。遺跡に関する資料によると、寺の敷地には 19の建築建造物 があり、保存された項目と新しく建設された項目の両方が含まれています。",
-        "寺は現在、素材と種類において豊富な遺物体系を保持しており、像、鐘、磬、碑、勅封、横額、対聯、その他の文化的、芸術的価値のある遺物が含まれています。遺跡を紹介する資料によると、ここには 383点の遺物 が残されており、木、石、銅、紙などの多くの素材で作られています。横額、対聯、像や祭祀具の体系は、ホンソン寺の古風で厳粛な外観と独特の芸術的価値を生み出すのに貢献しています。",
-        "ヴィン市街地の中心、ヴィン市場の近くに位置するホンソン寺は、多くの緑に囲まれた広々とした敷地を持ち、都市生活の喧騒の中で静かで厳粛な空間を生み出しています。寺は高台にあり、クアティエン川に面しており、信仰建造物と自然空間の調和のとれた景観を形成しています。",
-        "時間と歴史的変動を経て、ホンソン寺は建築的、芸術的、信仰的価値を保存するために修復、改修されてきました。遺跡の保存は、都市の中心にある阮朝時代の建築建造物の古風で厳粛な特徴を維持するのに貢献しています。今日、ホンソン寺は人々の精神的支えであるだけでなく、ヴィン市とゲアン地方を探索する旅における典型的な文化、歴史、信仰の場所でもあります。"
+        "ゲアン省",
+        "ホンソン廟はゲアン省チュオンヴィン区に位置しています。19世紀に遡る歴史を持ち、ヴィン市で最も古い宗教建築遺跡の一つです。19世紀の創建以来、多くの歴史的変遷と修復を経て、現在も建築・芸術・伝統信仰における高い価値を今に伝えています。1984年8月30日、文化省は決定第114-VH/QD号により、ホンソン廟を国家保護の建築遺跡に指定しました。",
+        "歴史研究資料によると、ホンソン廟はもともと「武廟（ヴォーミエウ）」と呼ばれ、19世紀に忠義の武将として崇敬される三国時代の関羽を祀るために建立されました。その後の歴史的出来事や合祀の過程を経て、周辺の多くの廟や寺院の信仰が集まる場となり、ホンソン廟と改称されました。",
+        "現在の祭祀空間には、さまざまな伝統信仰の習合が見られます。フン王、聖人チャン（チャン・フンダオ）、三座聖母、第十皇子（クアン・ホアン・ムオイ）、玉皇上帝をはじめ、民衆から敬われる多くの神々や人物が合祀されています。毎年、旧暦3月10日のフン王命日、旧暦8月20日の聖人チャン命日、旧暦3月3日の聖母リエウハイン命日などの大祭が執り行われ、多くの住民や参拝客が訪れます。",
+        "ホンソン廟はグエン朝建築の特徴を備え、多数の建物が調和の取れた配置で並んでいます。現在の境内は、正門、副門、塀、半月池、御苑、上殿、中殿、鐘楼などの建築物で構成されています。遺跡資料によれば、境内には保存された建築物と新築の施設を合わせて19棟の建物があります。",
+        "廟内には、神像、釣鐘、磬（けい）、石碑、勅封、扁額、対聯など、素材も種類も豊富な文化・芸術的価値の高い文化財が保管されています。遺跡紹介資料では、木・石・青銅・紙など多様な素材の383点の収蔵品が記録されています。これらの扁額や対聯、神像、祭具は、ホンソン廟の古雅で厳粛な佇まいと優れた芸術性を際立たせています。",
+        "ヴィン市街地かつヴィン市場の近くにありながら、ホンソン廟は緑豊かな広々とした境内を有し、都市の喧騒の中に静寂で荘厳な空間を作り出しています。高台に位置しクアティエン川を望む立地も、宗教建築と自然景観の調和を一層引き立てています。",
+        "歳月と歴史的変遷の中で、ホンソン廟は建築・芸術・信仰の価値を守るための修復が重ねられてきました。この遺跡の保存は、都市の中心部にグエン朝建築の古風で厳かな趣を残すことにつながっています。今日、ホンソン廟は地域住民の心の拠り所であるだけでなく、ヴィン市とゲアン省を巡る旅において欠かせない文化・歴史・信仰の名所となっています。"
       ]
     },
     "ko": {
-      "title": "홍선 사당 - 응에안 | Deep Culture",
-      "description": "홍선 사당은 응에안성에 있는 소중한 국가급 국가유산입니다. 이곳은 아름다운 응우옌 왕조 시대의 건축 양식을 갖추고 있으며, 구 빈시(응에안성)에서 18대 훙 왕의 위패를 봉안하고 보존하는 유일한 사당입니다.",
+      "title": "홍선 사당 - 응에안 | Deep Culture",
+      "description": "홍선 사당은 응에안의 소중한 국가 사적지입니다. 이곳은 아름다운 응우옌 왕조 시대의 건축 양식을 간직하고 있으며 빈시에서 유일한 사당으로서...",
       "h1": "홍선 사당",
       "headings": [
-        "정보",
-        "홍선 사당 - 람홍 땅에 있는 응우옌 왕조 시대 전통 목조 건축의 걸작",
-        "득 탄 쩐을 함께 모시는 곳",
-        "삼(三)자 형태의 삼좌 건축과 희귀 유물 시스템",
-        "빈 도시의 혼을 간직한 청정한 공간"
+        "홍선 사당 - 람홍의 땅에 자리한 응우옌 왕조 전통 목조 건축의 걸작",
+        "득탄쩐을 함께 모시는 공간",
+        "삼자형 삼전 건축과 귀중한 유물 체계",
+        "빈 도심의 정취를 간직한 고요한 공간"
       ],
       "blocks": [
-        "응에안",
-        "홍선 사당은 쯔엉빈 프엉 , 응에안성에 위치해 있습니다. 이 건축물은 19세기 부터 역사를 가지고 있으며 빈시의 오래된 신앙 건축 유산 중 하나입니다. 사당은 19세기에 건립되어 여러 역사적 변동과 여러 차례의 보수, 중수를 거쳐 오늘날까지 많은 건축적, 예술적, 전통 신앙적 가치를 보존하고 있습니다. 1984년 8월 30일 , 문화부는 홍선 사당을 국가 보호 건축 유산으로 지정하는 결정 제 114-VH/QĐ 호를 발표했습니다.",
-        "역사 연구 자료에 따르면, 홍선 사당은 원래 무묘 라는 이름으로 19세기에 건립되어 충의로 존경받는 삼국 시대 장수 관운장을 모시기 위해 세워졌습니다. 역사적 사건과 합사 과정을 거쳐 사당은 지역 내 여러 사당, 절, 묘의 신앙이 모이는 곳이 되었고 홍선 사당이라는 이름을 갖게 되었습니다.",
-        "현재 사당의 제사 공간은 여러 전통 신앙 형태 간의 교류를 보여줍니다. 사당은 훙 왕, 득 탄 쩐, 삼좌 성모, 관황 므어이, 옥황상제 와 민중이 존경하는 여러 인물 및 신들을 함께 모시고 있습니다. 매년 사당은 음력 3월 10일 훙 왕 기일, 음력 8월 20일 득 탄 쩐 기일, 음력 3월 3일 마우 리에우 한 기일 등 큰 제례를 거행하여 많은 민중과 사방에서 온 방문객을 끌어들입니다.",
-        "홍선 사당은 응우옌 왕조 시대 건축의 특징을 지니고 있으며 여러 항목이 조화로운 전체 안에 배치되어 있습니다. 현재 건축군은 정문, 부문, 담장, 반월 호수, 어원 마당, 상전, 중전, 종루 및 기타 항목 등 여러 건축물로 구성되어 있습니다. 유산에 관한 자료에 따르면 사당 경내에는 보존 및 신축 항목을 포함하여 19개의 건축물 이 있습니다.",
-        "사당은 현재 재질과 유형이 다양한 풍부한 유물 시스템을 보존하고 있으며, 상, 종, 경, 비, 사칙, 편액, 주련 및 문화적, 예술적 가치가 있는 기타 유물을 포함합니다. 유산을 소개하는 자료에 따르면 이곳에는 목재, 석재, 동, 종이 등 다양한 재질의 383점의 유물 이 있습니다. 편액, 주련과 상 및 제기 시스템은 홍선 사당의 고풍스럽고 엄숙한 아름다움과 독특한 예술적 가치를 형성하는 데 기여합니다.",
-        "빈 도시 지역과 빈 시장 근처에 위치한 홍선 사당은 많은 녹지가 있는 넓고 탁 트인 경내를 갖추고 있어 도시 생활의 리듬 속에서 조용하고 엄숙한 공간을 만들어냅니다. 사당은 높은 지대에 위치하여 꾸어띠엔 강을 향하고 있어 신앙 건축물과 자연 공간 사이의 조화로운 경관을 형성하는 데 기여합니다.",
-        "시간과 역사적 변동을 거치면서 홍선 사당은 건축적, 예술적, 신앙적 가치를 보존하기 위해 보수되고 중수되었습니다. 유산을 지키는 것은 도시 한복판에 있는 응우옌 왕조 시대 건축물의 고풍스럽고 엄숙한 모습을 유지하는 데 기여합니다. 오늘날 홍선 사당은 민중의 정신적 의지처일 뿐만 아니라 빈 성과 응에안 땅을 탐험하는 여정에서 대표적인 문화, 역사, 신앙 명소입니다."
+        "응에안",
+        "홍선 사당은 응에안성 쯔엉빈동에 자리 잡고 있습니다. 19세기에 세워진 이 건축물은 빈시에서 가장 오래된 신앙 건축 유적 중 하나입니다. 수많은 역사적 변화와 보수·복원을 거치며 오늘날까지 전통적인 건축, 예술, 신앙적 가치를 간직하고 있습니다. 1984년 8월 30일, 문화부는 결정문 제114-VH/QD호를 통해 홍선 사당을 국가 보호 건축 유적으로 지정했습니다.",
+        "역사 연구 자료에 따르면 홍선 사당은 본래 19세기에 무묘로 세워졌으며, 충의로 추앙받는 삼국시대의 장수 관운장을 모셨습니다. 이후 여러 역사적 사건과 사당 통합 과정을 거치면서 일대의 여러 사찰과 사당의 신앙이 모이는 중심지가 되었고, 이름도 홍선 사당으로 불리게 되었습니다.",
+        "오늘날 사당의 제향 공간은 다양한 전통 신앙이 어우러진 모습을 보여 줍니다. 이곳에서는 훙왕, 득탄쩐, 삼좌성모, 꽌호앙므어이, 옥황상제 등 백성이 공경하는 여러 인물과 신령을 함께 모십니다. 매년 음력 3월 10일 훙왕 기일, 음력 8월 20일 득탄쩐 기일, 음력 3월 3일 리에우하인 성모 기일 등 큰 제례가 열려 많은 시민과 방문객이 찾습니다.",
+        "홍선 사당은 응우옌 왕조 시대 건축의 특징을 잘 담고 있으며, 여러 건물이 조화로운 배치를 이루고 있습니다. 현재 경내에는 정문, 쪽문, 담장, 반달 연못, 어원 마당, 상전, 중전, 종각 등 다양한 건축물이 자리합니다. 유적 소개 자료에 따르면 경내에는 보존된 건물과 신축 건물을 포함해 모두 19채의 건축물이 있습니다.",
+        "사당 안에는 불상과 신상, 종, 경쇠, 비석, 칙봉문, 편액, 주련 등 문화적·예술적 가치가 높은 다양한 재질과 유형의 유물이 보존되어 있습니다. 관련 자료에 따르면 이곳에는 나무, 돌, 청동, 종이 등으로 만들어진 유물 383점이 남아 있습니다. 편액과 주련, 그리고 신상과 제기는 홍선 사당에 고풍스럽고 장엄한 멋과 뛰어난 예술적 가치를 더해 줍니다.",
+        "빈 도심 한가운데 빈 시장 인근에 위치한 홍선 사당은 울창한 나무들이 어우러진 넓고 쾌적한 경내를 갖추어 분주한 도시 속에서도 고요하고 경건한 분위기를 자아냅니다. 높은 터에 자리 잡아 끄어띠엔강을 바라보는 배치 역시 신앙 건축과 자연 경관의 조화를 보여 줍니다.",
+        "오랜 세월과 역사의 풍파 속에서도 홍선 사당은 건축, 예술, 신앙적 가치를 지키기 위해 꾸준히 보수되고 정비되어 왔습니다. 이러한 보존 노력은 도심 속 응우옌 왕조 건축의 고풍스럽고 엄숙한 면모를 이어 가게 합니다. 오늘날 홍선 사당은 지역 주민들의 정신적 안식처일 뿐만 아니라 빈시와 응에안 지역을 탐방할 때 꼭 들러 볼 만한 대표적인 문화·역사·신앙 공간입니다."
       ]
     },
     "zh": {
       "title": "鸿山祠 - 乂安 | Deep Culture",
-      "description": "鸿山祠是乂安省珍贵的国家级遗迹。这里拥有美丽的阮朝建筑风格，是旧荣市（乂安省）唯一供奉和保存十八代雄王牌位的祠堂。",
+      "description": "鸿山祠是乂安省珍贵的国家级文物古迹。这里拥有华美的阮朝建筑风格，也是荣市唯一的一座...",
       "h1": "鸿山祠",
       "headings": [
-        "详细介绍",
-        "鸿山祠——蓝红之地阮朝传统木构建筑杰作",
-        "兼祀陈圣之地",
-        "三座“三”字格局建筑与珍贵文物体系",
-        "保存荣市城市之魂的清净空间"
+        "鸿山祠——蓝红之地阮朝传统木构建筑的杰作",
+        "陈圣德配祀之地",
+        "三进“三”字形建筑布局与珍贵文物系统",
+        "留存荣市城市魂魄的清静空间"
       ],
       "blocks": [
         "乂安",
-        "鸿山祠坐落于乂安省长荣坊。该建筑始建于19世纪，是荣市历史悠久的信仰建筑遗迹之一。祠堂建于19世纪，历经历史变迁与多次修缮、重建，至今仍保留着诸多传统建筑、艺术与信仰价值。1984年8月30日，文化部颁布第114-VH/QD号决定，将其列为国家级遗迹。",
-        "据历史研究资料记载，鸿山祠原名 武庙 ，建于19世纪，用以供奉三国时期以忠义著称的将领关云长。历经历史变故与合祀过程，祠堂成为区域内多座寺、庙、祠的信仰汇聚之地，并更名为鸿山祠。",
-        "祠堂如今的祭祀空间体现了多种传统信仰形式的交融。祠堂兼祀 雄王、陈圣、三座圣娘、十皇关、玉皇上帝 以及众多受民众尊崇的人物和神灵。每年，祠堂举办 农历三月初十雄王忌日、农历八月二十陈圣忌日及农历三月初三柳杏圣母忌日 等重大祭典，吸引众多民众和四方游客前来。",
-        "鸿山祠具有阮朝建筑的典型特征，众多建筑项目布局于和谐统一的整体之中。现存的建筑群包括正门、侧门、围墙、半月湖、御苑庭院、上殿、中殿和钟楼等多个项目。遗迹资料显示，祠堂园区内有 19座建筑 ，包括保护项目和新建项目。",
-        "祠堂现保存有材质和类型丰富的文物体系，包括雕像、钟、磬、碑、敕封、匾额、楹联及其他具有文化、艺术价值的文物。介绍遗迹的资料记载，此处共有 383件文物 ，材质包括木、石、铜和纸等。匾额、楹联以及神像和祭祀器物体系，共同造就了鸿山祠古朴、庄严的风貌和独特的艺术价值。",
-        "鸿山祠位于荣市城区之中，靠近荣市市场，拥有宽敞开阔的园区，绿树成荫，在都市生活节奏中营造出一片宁静而庄严的空间。祠堂坐落于地势较高之处，面向前门河，使信仰建筑与自然空间形成和谐景观。",
-        "历经岁月与历史变迁，鸿山祠经过修缮和重建，以保护其建筑、艺术和信仰价值。对遗迹的维护有助于保持这座阮朝建筑在都市中心古朴、庄严的风貌。如今，鸿山祠不仅是民众的精神依托，更是探索荣市和乂安大地旅程中具有代表性的文化、历史和信仰胜地。"
+        "鸿山祠位于乂安省长荣坊。该建筑始建于19世纪，是荣市历史最为悠久的信仰建筑古迹之一。寺院建于19世纪，历经多次历史变迁与修缮重修，至今仍保留着丰富的建筑、艺术与传统信仰价值。1984年8月30日，文化部颁布第114-VH/QD号决定，将鸿山祠列为受国家保护的建筑古迹。",
+        "据历史研究资料记载，鸿山祠原名武庙，始建于19世纪，供奉以忠义著称的三国名将关云长。历经历史变迁与合祀过程后，该祠汇集了周边多座庙宇、佛寺与小祠的信仰香火，并更名为鸿山祠。",
+        "如今祠内的供奉空间体现了多种传统信仰的交融。祠中并祀雄王、陈圣德、三座圣母、十皇官、玉皇上帝以及众多受百姓敬仰的历史人物与神明。每年，鸿山祠举办多场大型祭典，如农历三月初十的雄王忌辰、农历八月二十的陈圣德忌辰以及农历三月初三的柳杏圣母忌辰，吸引大批民众与各地游客前来。",
+        "鸿山祠具有典型的阮朝建筑特色，各项建筑错落有序，构成和谐的整体。现有建筑群包括正门、侧门、围墙、半月湖、御苑广场、上殿、中殿和钟楼等。关于该古迹的资料显示，祠内园区共有19处建筑工程，涵盖保存下来的原有建筑与新建项目。",
+        "祠内至今保存着材质与门类丰富的文物系统，包括神像、铜钟、石磬、碑刻、敕封、匾额、对联及其他具有文化艺术价值的文物。相关古迹介绍资料记载，此处仍存有383件木、石、铜、纸等多种材质的文物。这些匾额、对联与造像祭器共同营造出鸿山祠古朴庄严的气韵与独特的艺术价值。",
+        "地处荣市市区且毗邻荣市市场，鸿山祠拥有宽敞开阔、绿树成荫的庭院，在喧嚣的市井生活中开辟出一处宁静而庄重的空间。祠堂坐落于高爽地带，面向前门河，使宗教建筑与自然景观和谐相融。",
+        "历经岁月洗礼与历史风云，鸿山祠经多次修缮保护，以延续其建筑、艺术与信仰价值。对这座古迹的保护，有助于在现代都市中心留存阮朝建筑的古雅与庄严。如今，鸿山祠不仅是当地民众的精神寄托，也是探访荣市与乂安土地过程中极具代表性的历史文化与信仰地标。"
       ]
     },
     "fr": {
-      "title": "Temple de Hồng Sơn - Nghe An | Deep Culture",
-      "description": "Le temple de Hồng Sơn est un précieux site classé au niveau national à Nghệ An. Il possède une architecture raffinée de l'époque Nguyễn et est le seul...",
-      "h1": "Temple de Hồng Sơn",
+      "title": "Temple Hồng Sơn - Nghệ An | Deep Culture",
+      "description": "Le temple Hồng Sơn est un précieux monument national de Nghệ An. Il arbore une élégante architecture de la dynastie Nguyễn et demeure l’unique temple de la ville de Vinh...",
+      "h1": "Temple Hồng Sơn",
       "headings": [
-        "Informations",
-        "Temple de Hồng Sơn - Chef-d'œuvre d'architecture en bois traditionnelle de l'époque Nguyễn sur la terre de Lam Hồng",
-        "Lieu de culte conjoint de Đức Thánh Trần",
-        "Architecture des trois sanctuaires en forme de caractère Tam et système d'objets rares et précieux",
-        "Un espace paisible préservant l'âme de la ville de Vinh"
+        "Temple Hồng Sơn – Chef-d’œuvre de l’architecture en bois des Nguyễn au pays de Lam Hồng",
+        "Un lieu associé au culte de Saint Trần",
+        "Architecture en trois salles « Tam » et collection d’objets rares",
+        "Un espace de quiétude préservant l’âme urbaine de Vinh"
       ],
       "blocks": [
-        "Nghe An",
-        "Le temple de Hồng Sơn est situé dans le quartier de Trường Vinh , province de Nghệ An. L'ouvrage remonte au XIXe siècle et constitue l'un des plus anciens monuments d'architecture religieuse de la ville de Vinh. Le temple a été construit au XIXe siècle, a traversé de nombreux bouleversements historiques et plusieurs campagnes de restauration et d'embellissement, et conserve encore aujourd'hui de nombreuses valeurs architecturales, artistiques et religieuses traditionnelles. Le 30/08/1984 , le ministère de la Culture a promulgué la décision n° 114-VH/QĐ classant le temple de Hồng Sơn comme monument architectural protégé par l'État.",
-        "Selon les documents de recherche historique, le temple de Hồng Sơn s'appelait à l'origine Võ Miếu , construit au XIXe siècle pour vénérer Quan Vân Trường, un général de l'époque des Trois Royaumes vénéré pour sa loyauté et sa droiture. Après les bouleversements historiques et le processus de fusion des cultes, le temple est devenu un lieu de convergence des croyances de nombreux temples, pagodes et sanctuaires de la région et a pris le nom de temple de Hồng Sơn.",
-        "L'espace de culte actuel du temple témoigne de l'interpénétration de nombreuses formes de croyances traditionnelles. Le temple honore conjointement les rois Hùng, Đức Thánh Trần, les Trois Saintes Mères, Quan Hoàng Mười, l'Empereur de Jade ainsi que de nombreux personnages et divinités vénérés par la population. Chaque année, le temple organise de grandes cérémonies telles que l'anniversaire des rois Hùng le 10/3 du calendrier lunaire, l'anniversaire de Đức Thánh Trần le 20/8 du calendrier lunaire et l'anniversaire de la Mère Liễu Hạnh le 3/3 du calendrier lunaire , attirant une foule nombreuse de fidèles et de visiteurs venus de partout.",
-        "Le temple de Hồng Sơn présente les caractéristiques de l'architecture de l'époque Nguyễn avec de nombreux éléments disposés dans un ensemble harmonieux. L'ensemble actuel comprend plusieurs ouvrages tels que le portail principal, le portail secondaire, le mur d'enceinte, l'étang semi-circulaire, la cour Ngự Uyển, le sanctuaire supérieur, le sanctuaire central et le pavillon de la cloche, entre autres. Les sources documentaires sur le site indiquent que l'enceinte du temple compte 19 ouvrages architecturaux , y compris des éléments conservés et nouvellement construits.",
-        "Le temple conserve encore un riche ensemble d'objets de matériaux et de types variés, comprenant des statues, des cloches, des gongs, des stèles, des décrets d'investiture, des panneaux horizontaux, des sentences parallèles et d'autres objets de valeur culturelle et artistique. Les documents de présentation du site mentionnent 383 objets en divers matériaux tels que le bois, la pierre, le bronze et le papier. Les panneaux horizontaux, les sentences parallèles ainsi que le système de statues et d'objets rituels contribuent à créer l'aspect ancien, solennel et la valeur artistique exceptionnelle du temple de Hồng Sơn.",
-        "Situé au milieu de la zone urbaine de Vinh et près du marché de Vinh, le temple de Hồng Sơn dispose d'une enceinte spacieuse et aérée avec de nombreux arbres, créant un espace calme et solennel au milieu du rythme de la vie urbaine. Le temple est situé sur un terrain élevé, orienté vers la rivière Cửa Tiền, contribuant à créer un paysage harmonieux entre l'ouvrage religieux et l'espace naturel.",
-        "Au fil du temps et des bouleversements historiques, le temple de Hồng Sơn a été restauré et embelli pour préserver ses valeurs architecturales, artistiques et religieuses. La préservation du site contribue à maintenir l'aspect ancien et solennel d'un ouvrage architectural de l'époque Nguyễn au cœur de la ville. Aujourd'hui, le temple de Hồng Sơn n'est pas seulement un pilier spirituel pour la population, mais aussi une adresse culturelle, historique et religieuse emblématique dans le parcours de découverte de la ville de Vinh et de la terre de Nghệ An."
+        "Nghệ An",
+        "Le temple Hồng Sơn se situe dans le quartier de Trường Vinh, province de Nghệ An. Fondé au XIXe siècle, il compte parmi les monuments architecturaux et religieux les plus anciens de Vinh. Malgré les bouleversements historiques et plusieurs restaurations, il conserve de riches valeurs architecturales, artistiques et spirituelles traditionnelles. Le 30 août 1984, le ministère de la Culture l’a classé monument architectural protégé par l’État en vertu de la Décision n° 114-VH/QD.",
+        "Selon les recherches historiques, le temple portait à l’origine le nom de Võ Miếu (temple martial) et fut érigé au XIXe siècle pour vénérer Guan Yu (Quan Vân Trường), général des Trois Royaumes célébré pour sa loyauté. À la suite des vicissitudes de l’histoire et du regroupement de plusieurs sanctuaires locaux, il devint le lieu de convergence religieuse de la région sous le nom de temple Hồng Sơn.",
+        "L’espace cultuel actuel reflète la rencontre de nombreuses croyances traditionnelles : on y honore les rois Hùng, Saint Trần (Đức Thánh Trần), les Trois Palais des Déesses Mères, le Prince Quan Hoàng Mười, l’Empereur de Jade et bien d’autres figures vénérées. Chaque année, le temple célèbre de grandes fêtes telles que la commémoration des rois Hùng (10e jour du 3e mois lunaire), celle de Saint Trần (20e jour du 8e mois lunaire) et celle de la Mère Liễu Hạnh (3e jour du 3e mois lunaire).",
+        "Le temple Hồng Sơn présente les caractéristiques architecturales de la dynastie Nguyễn dans un ensemble harmonieux. Il comprend aujourd’hui un portail principal, des portes latérales, un mur d’enceinte, un bassin semi-circulaire, une cour cérémonielle, les sanctuaires supérieur et médian, un beffroi et plusieurs annexes. Les archives recensent 19 ouvrages architecturaux sur le site, mêlant constructions préservées et édifices plus récents.",
+        "Le temple conserve également un riche patrimoine matériel composé de statues, cloches, plaques sonores, stèles, décrets royaux, panneaux horizontaux et sentences parallèles. Les documents de présentation mentionnent 383 objets en bois, pierre, bronze et papier. Cet ensemble confère au sanctuaire son cachet ancien, sa solennité et sa grande valeur artistique.",
+        "Situé au cœur du tissu urbain de Vinh, à proximité du marché central, le temple Hồng Sơn dispose d’un vaste domaine arboré offrant calme et recueillement loin de l’agitation. Établi sur un terrain surélevé tourné vers la rivière Cửa Tiền, il s’intègre harmonieusement à son environnement.",
+        "Restauré et entretenu au fil du temps, le temple Hồng Sơn incarne la préservation d’un monument de la dynastie Nguyễn en plein centre-ville. Aujourd’hui, il demeure à la fois un repère spirituel pour les habitants et une étape culturelle et historique majeure lors d’une découverte de Vinh et du Nghệ An."
       ]
     },
     "de": {
-      "title": "Hồng-Sơn-Tempel - Nghe An | Deep Culture",
-      "description": "Der Hồng-Sơn-Tempel ist ein wertvolles nationales Denkmal in Nghệ An. Er besitzt eine elegante Architektur aus der Nguyễn-Zeit und ist der einzige Tempel in...",
+      "title": "Hồng-Sơn-Tempel - Nghệ An | Deep Culture",
+      "description": "Der Hồng-Sơn-Tempel ist ein wertvolles nationales Kulturdenkmal in Nghệ An. Er besticht durch seine prachtvolle Architektur aus der Nguyễn-Zeit und ist der einzige Tempel in der Stadt Vinh...",
       "h1": "Hồng-Sơn-Tempel",
       "headings": [
-        "Informationen",
-        "Hồng-Sơn-Tempel - Meisterwerk traditioneller Holzarchitektur aus der Nguyễn-Zeit auf dem Land Lam Hồng",
-        "Ort der gemeinsamen Verehrung von Đức Thánh Trần",
-        "Architektur der drei Heiligtümer in Form des Schriftzeichens Tam und System seltener Kostbarkeiten",
-        "Ein ruhiger Raum, der die Seele der Stadt Vinh bewahrt"
+        "Hồng-Sơn-Tempel – Meisterwerk traditioneller Holzarchitektur der Nguyễn-Zeit in Lam Hồng",
+        "Stätte der Mitverehrung von Đức Thánh Trần",
+        "Dreihallige Architektur in Tam-Form und seltene historische Artefakte",
+        "Ein ruhiger Ort, der die Seele der Stadt Vinh bewahrt"
       ],
       "blocks": [
-        "Nghe An",
-        "Der Hồng-Sơn-Tempel befindet sich im Stadtviertel Trường Vinh , Provinz Nghệ An. Das Bauwerk hat eine Geschichte aus dem 19. Jahrhundert und ist eines der ältesten religiösen Architekturdenkmäler der Stadt Vinh. Der Tempel wurde im 19. Jahrhundert erbaut, hat viele historische Umwälzungen und mehrere Restaurierungs- und Verschönerungsarbeiten durchgemacht und bewahrt bis heute viele architektonische, künstlerische und traditionelle religiöse Werte. Am 30.08.1984 erließ das Kulturministerium die Entscheidung Nr. 114-VH/QĐ , mit der der Hồng-Sơn-Tempel als staatlich geschütztes Architekturdenkmal eingestuft wurde.",
-        "Historischen Forschungsdokumenten zufolge hieß der Hồng-Sơn-Tempel ursprünglich Võ Miếu und wurde im 19. Jahrhundert erbaut, um Quan Vân Trường zu verehren, einen General aus der Zeit der Drei Reiche, der für seine Loyalität und Rechtschaffenheit verehrt wird. Nach historischen Ereignissen und dem Prozess der Zusammenlegung von Kultstätten wurde der Tempel zu einem Ort, an dem sich die Glaubensvorstellungen vieler Tempel, Pagoden und Schreine der Region vereinen, und erhielt den Namen Hồng-Sơn-Tempel.",
-        "Der heutige Kultraum des Tempels zeigt die Durchdringung vieler traditioneller Glaubensformen. Der Tempel verehrt gemeinsam die Hùng-Könige, Đức Thánh Trần, die Drei Heiligen Mütter, Quan Hoàng Mười, den Jadekaiser sowie viele von der Bevölkerung verehrte Persönlichkeiten und Gottheiten. Jährlich organisiert der Tempel große Zeremonien wie den Todestag der Hùng-Könige am 10.3. des Mondkalenders, den Todestag von Đức Thánh Trần am 20.8. des Mondkalenders und den Todestag der Mutter Liễu Hạnh am 3.3. des Mondkalenders , die zahlreiche Gläubige und Besucher von überall anziehen.",
-        "Der Hồng-Sơn-Tempel weist die Merkmale der Architektur der Nguyễn-Zeit auf, mit vielen Elementen, die in einem harmonischen Gesamtensemble angeordnet sind. Die heutige Anlage umfasst mehrere Bauwerke wie das Haupttor, das Nebentor, die Umfassungsmauer, den halbkreisförmigen Teich, den Ngự-Uyển-Hof, das obere Heiligtum, das mittlere Heiligtum und den Glockenturm sowie weitere Elemente. Die Dokumentationsquellen über das Denkmal geben an, dass das Tempelgelände 19 architektonische Bauwerke umfasst, einschließlich erhaltener und neu errichteter Elemente.",
-        "Der Tempel bewahrt noch einen reichen Bestand an Objekten verschiedener Materialien und Typen, darunter Statuen, Glocken, Gongsteine, Stelen, Investiturschreiben, Horizontaltafeln, Parallelsprüche und andere Objekte von kulturellem und künstlerischem Wert. Die Dokumente zur Vorstellung des Denkmals verzeichnen hier 383 Objekte aus verschiedenen Materialien wie Holz, Stein, Bronze und Papier. Die Horizontaltafeln, Parallelsprüche sowie das System von Statuen und Ritualgegenständen tragen zur altertümlichen, feierlichen Erscheinung und zum besonderen künstlerischen Wert des Hồng-Sơn-Tempels bei.",
-        "Der Hồng-Sơn-Tempel liegt mitten im Stadtgebiet von Vinh und nahe dem Markt von Vinh. Er verfügt über ein weitläufiges, luftiges Gelände mit vielen Bäumen, das einen ruhigen und feierlichen Raum im Rhythmus des städtischen Lebens schafft. Der Tempel liegt auf einem erhöhten Gelände und ist zum Fluss Cửa Tiền ausgerichtet, was zu einer harmonischen Landschaft zwischen dem religiösen Bauwerk und dem natürlichen Raum beiträgt.",
-        "Im Laufe der Zeit und der historischen Umwälzungen wurde der Hồng-Sơn-Tempel restauriert und verschönert, um seine architektonischen, künstlerischen und religiösen Werte zu bewahren. Die Erhaltung des Denkmals trägt dazu bei, den altertümlichen, feierlichen Charakter eines Architekturwerks aus der Nguyễn-Zeit im Herzen der Stadt zu bewahren. Heute ist der Hồng-Sơn-Tempel nicht nur ein spiritueller Anker der Bevölkerung, sondern auch eine bedeutende kulturelle, historische und religiöse Adresse auf dem Weg der Entdeckung der Stadt Vinh und des Landes Nghệ An."
+        "Nghệ An",
+        "Der Hồng-Sơn-Tempel liegt im Stadtbezirk Trường Vinh in der Provinz Nghệ An. Er stammt aus dem 19. Jahrhundert und zählt zu den ältesten religiösen Baudenkmälern der Stadt Vinh. Trotz historischer Umbrüche und mehrfacher Restaurierungen bewahrt er bis heute bedeutende architektonische, künstlerische und religiöse Werte. Am 30. August 1984 stellte ihn das Kulturministerium mit dem Beschluss Nr. 114-VH/QD unter staatlichen Denkmalschutz.",
+        "Historischen Quellen zufolge hieß der Tempel ursprünglich Võ Miếu und wurde im 19. Jahrhundert zur Verehrung von Quan Vân Trường erbaut, einem General aus der Zeit der Drei Reiche, der für seine Treue und Rechtschaffenheit verehrt wird. Nach historischen Ereignissen und der Zusammenlegung mehrerer Kultstätten vereinigte er die Glaubenstraditionen verschiedener Tempel und Pagoden der Umgebung und erhielt den Namen Hồng-Sơn-Tempel.",
+        "Der heutige Kultraum verbindet verschiedene traditionelle Glaubensformen. Neben Quan Vân Trường werden hier die Hùng-Könige, Đức Thánh Trần, die Drei Heiligen Mütter (Tam Tòa Thánh Mẫu), Quan Hoàng Mười, der Jadekaiser sowie weitere vom Volk verehrte Gottheiten und Persönlichkeiten angebetet. Jedes Jahr zieht der Tempel zu großen Festen wie dem Gedenktag der Hùng-Könige am 10. Tag des 3. Mondmonats, dem Gedenktag für Đức Thánh Trần am 20. Tag des 8. Mondmonats und dem Gedenktag der Mutter Liễu Hạnh am 3. Tag des 3. Mondmonats zahlreiche Gläubige und Besucher an.",
+        "Der Hồng-Sơn-Tempel trägt die charakteristischen Züge der Architektur der Nguyễn-Zeit und ordnet seine Bauten zu einem harmonischen Gesamtensemble an. Zu den heutigen Anlagen zählen Haupt- und Nebentore, Umfassungsmauern, ein halbmondförmiger Teich, der Hofgarten, die Obere und Mittlere Halle sowie der Glockenturm. Den Dokumentationsunterlagen zufolge umfasst das Gelände 19 Bauwerke, darunter sowohl erhaltene historische als auch neu errichtete Bauten.",
+        "Darüber hinaus bewahrt der Tempel eine reiche Sammlung von Artefakten unterschiedlicher Materialien und Formen, darunter Statuen, Glocken, Steingongs, Stelen, königliche Erlasse, horizontale Schrifttafeln und Spruchpaare. Die Quellen verzeichnen 383 Kulturgüter aus Holz, Stein, Bronze und Papier, die dem Tempel sein ehrwürdiges, feierliches und künstlerisch bedeutendes Erscheinungsbild verleihen.",
+        "Mitten im Stadtgebiet von Vinh nahe dem Vinh-Markt gelegen, bietet der Hồng-Sơn-Tempel ein großzügiges, begrüntes Gelände und damit einen ruhigen, würdevollen Rückzugsort im geschäftigen Stadtleben. Die erhöhte Lage mit Ausrichtung zum Fluss Cửa Tiền unterstreicht das harmonische Zusammenspiel von Sakralbau und Natur.",
+        "Durch sorgfältige Restaurierungen konnte der alte Charme dieses Bauwerks aus der Nguyễn-Zeit bewahrt werden. Heute ist der Hồng-Sơn-Tempel nicht nur ein geistlicher Ankerpunkt für die Bevölkerung, sondern auch ein repräsentatives Kultur-, Geschichts- und Glaubensziel bei einer Entdeckungstour durch Vinh und die Provinz Nghệ An."
       ]
     },
     "es": {
       "title": "Templo Hong Son - Nghe An | Deep Culture",
-      "description": "El Templo Hong Son es un valioso patrimonio nacional en Nghe An. Este lugar posee una hermosa arquitectura de la era Nguyen y es el único templo en la...",
+      "description": "El templo Hong Son es un valioso monumento nacional de Nghe An. Posee una magnífica arquitectura de la dinastía Nguyen y es el único templo de la ciudad de Vinh...",
       "h1": "Templo Hong Son",
       "headings": [
-        "Información",
-        "Templo Hong Son - Obra Maestra de Arquitectura en Madera Tradicional de la Era Nguyen en la Tierra de Lam Hong",
-        "Lugar de Veneración Conjunta con Duc Thanh Tran",
-        "Arquitectura de Tres Edificios en Forma de la Letra Tam y Sistema de Objetos Valiosos",
-        "Espacio Sereno que Conserva el Alma de la Ciudad de Vinh"
+        "Templo Hong Son: obra maestra de la arquitectura tradicional en madera de la época Nguyen en la tierra de Lam Hong",
+        "Lugar de culto conjunto a Duc Thanh Tran",
+        "Arquitectura de tres pabellones en forma de Tam y valioso conjunto de reliquias",
+        "Un espacio sereno que preserva el alma urbana de Vinh"
       ],
       "blocks": [
         "Nghe An",
-        "El Templo Hong Son se encuentra en el Barrio Truong Vinh , provincia de Nghe An. Esta construcción tiene una historia que data del siglo XIX y es uno de los sitios arquitectónicos religiosos más antiguos de la ciudad de Vinh. El templo fue construido en el siglo XIX, atravesando numerosos acontecimientos históricos y varias restauraciones y renovaciones, y hasta hoy conserva muchos valores arquitectónicos, artísticos y de creencia tradicional. El 30/08/1984 , el Ministerio de Cultura emitió la Decisión N.º 114-VH/QĐ que clasifica el Templo Hong Son como sitio arquitectónico protegido por el Estado.",
-        "Según documentos de investigación histórica, el Templo Hong Son originalmente se llamaba Vo Mieu , construido en el siglo XIX para venerar a Quan Van Truong, general de la era de los Tres Reinos respetado por su lealtad. Tras diversos acontecimientos históricos y el proceso de fusión de templos, el templo se convirtió en un lugar de convergencia de creencias de varios templos, pagodas y santuarios de la zona, y recibió el nombre de Templo Hong Son.",
-        "El espacio de veneración del templo actual muestra la fusión entre diversas formas de creencia tradicional. El templo venera conjuntamente a los Reyes Hung, Duc Thanh Tran, Tam Toa Thanh Mau, Quan Hoang Muoi, Ngoc Hoang Thuong De junto con diversas personalidades y deidades respetadas por el pueblo. Cada año, el templo organiza grandes ceremonias como el Aniversario de los Reyes Hung el 10/3 del calendario lunar, el Aniversario de Duc Thanh Tran el 20/8 del calendario lunar y el Aniversario de Mau Lieu Hanh el 3/3 del calendario lunar , atrayendo a numerosos ciudadanos y visitantes de todas partes.",
-        "El Templo Hong Son presenta las características de la arquitectura de la era Nguyen con diversos componentes dispuestos en un conjunto armonioso. El complejo actual comprende varias construcciones como la puerta principal, puertas secundarias, muro perimetral, estanque semicircular, patio del jardín real, Sala Superior, Sala Central y campanario, junto con otros elementos. Las fuentes documentales sobre el sitio indican que el recinto del templo cuenta con 19 construcciones arquitectónicas , incluyendo tanto las conservadas como las de nueva construcción.",
-        "El templo aún conserva un rico sistema de objetos en cuanto a materiales y tipos, incluyendo estatuas, campanas, gongs, estelas, decretos reales, tablillas con inscripciones, pareados y otros objetos de valor cultural y artístico. Los documentos de presentación del sitio registran 383 objetos elaborados con diversos materiales como madera, piedra, bronce y papel. Las tablillas con inscripciones, los pareados, junto con el sistema de estatuas y utensilios de culto, contribuyen a crear la apariencia antigua, solemne y el valor artístico excepcional del Templo Hong Son.",
-        "Situado en medio del área urbana de Vinh y cerca del Mercado de Vinh, el Templo Hong Son posee un recinto amplio y espacioso con numerosos árboles verdes, creando un espacio tranquilo y solemne en medio del ritmo de vida urbano. El templo se encuentra en un terreno elevado, orientado hacia el río Cua Tien, contribuyendo a crear un paisaje armonioso entre la construcción religiosa y el espacio natural.",
-        "A través del tiempo y diversos acontecimientos históricos, el Templo Hong Son ha sido restaurado y renovado para conservar sus valores arquitectónicos, artísticos y de creencia. La preservación del sitio contribuye a mantener el carácter antiguo y solemne de una construcción arquitectónica de la era Nguyen en el corazón de la ciudad. Hoy en día, el Templo Hong Son no solo es un apoyo espiritual para el pueblo, sino también un destino cultural, histórico y de creencia representativo en el recorrido de exploración de la ciudad de Vinh y la tierra de Nghe An."
+        "El templo Hong Son se encuentra en el barrio de Truong Vinh, provincia de Nghe An. La construcción data del siglo XIX y es uno de los monumentos arquitectónicos y religiosos más antiguos de la ciudad de Vinh. Erigido en el siglo XIX, tras numerosas vicisitudes históricas y sucesivas obras de restauración y embellecimiento, aún conserva importantes valores arquitectónicos, artísticos y de culto tradicional. El 30 de agosto de 1984, el Ministerio de Cultura promulgó la Decisión n.º 114-VH/QD por la que declaró el templo Hong Son monumento arquitectónico protegido por el Estado.",
+        "Según los documentos históricos, el templo Hong Son se llamaba originalmente Vo Mieu (Templo Marcial) y fue construido en el siglo XIX para rendir culto a Quan Van Truong, general de la época de los Tres Reinos venerado por su lealtad y rectitud. Tras diversos acontecimientos históricos y un proceso de unificación de cultos, el templo se convirtió en un punto de convergencia espiritual para numerosos templos, pagodas y santuarios de la zona, y pasó a denominarse Templo Hong Son.",
+        "El espacio de culto actual del templo refleja la confluencia de múltiples creencias tradicionales. En él se venera conjuntamente a los Reyes Hung, a Duc Thanh Tran, a las Tres Madres Santas (Tam Toa Thanh Mau), a Quan Hoang Muoi, al Emperador de Jade (Ngoc Hoang Thuong De) y a otras figuras y deidades reverenciadas por el pueblo. Cada año celebra importantes festividades, como el Aniversario de los Reyes Hung el día 10 del tercer mes lunar, el aniversario de Duc Thanh Tran el día 20 del octavo mes lunar y el aniversario de la Madre Lieu Hanh el día 3 del tercer mes lunar, atrayendo a numerosos habitantes locales y visitantes de todo el país.",
+        "El templo Hong Son presenta las características propias de la arquitectura de la dinastía Nguyen, con diversas estructuras dispuestas en un conjunto armonioso. El complejo actual comprende el portón principal, los portones laterales, la muralla perimetral, el estanque en forma de media luna, el patio Ngu Uyen, el pabellón superior (Thuong Dien), el pabellón central (Trung Dien), el campanario y otras dependencias. Las fuentes documentales sobre el monumento señalan que el recinto alberga 19 construcciones arquitectónicas, incluidas tanto estructuras conservadas como otras de nueva edificación.",
+        "El templo conserva un rico acervo de reliquias de diversos materiales y tipologías, como estatuas, campanas, gongs de piedra, estelas, decretos reales, tableros horizontales inscritos (hoanh phi), dísticos paralelos (cau doi) y otros objetos de alto valor cultural y artístico. Los registros del monumento documentan la presencia de 383 piezas elaboradas en madera, piedra, bronce y papel. Los tableros, dísticos, estatuas y objetos rituales contribuyen a realzar el carácter antiguo, solemne y el singular valor artístico del templo Hong Son.",
+        "Situado en plena zona urbana de Vinh y cerca del mercado de Vinh, el templo Hong Son cuenta con un recinto amplio y despejado, rodeado de abundante vegetación que crea un ambiente tranquilo y solemne en medio del ritmo cotidiano de la ciudad. El templo se asienta sobre un terreno elevado orientado hacia el río Cua Tien, conformando un paisaje armonioso entre la arquitectura religiosa y el entorno natural.",
+        "A lo largo del tiempo y pese a los avatares de la historia, el templo Hong Son ha sido restaurado y renovado para preservar sus valores arquitectónicos, artísticos y espirituales. La conservación del monumento ayuda a mantener la solemnidad y el aire ancestral de una obra de la época Nguyen en el corazón de la urbe. Hoy en día, el templo Hong Son no solo es un referente espiritual para la población local, sino también un destacado destino cultural, histórico y religioso en el recorrido por la ciudad de Vinh y la tierra de Nghe An."
       ]
     },
     "it": {
-      "title": "Tempio di Hồng Sơn - Nghe An | Deep Culture",
-      "description": "Il tempio di Hồng Sơn è un prezioso sito classificato a livello nazionale a Nghệ An. Possiede un'architettura raffinata dell'epoca Nguyễn ed è l'unico...",
-      "h1": "Tempio di Hồng Sơn",
+      "title": "Tempio Hồng Sơn - Nghệ An | Deep Culture",
+      "description": "Il tempio Hồng Sơn è un prezioso monumento nazionale del Nghệ An. Presenta un’elegante architettura della dinastia Nguyễn ed è l’unico tempio della città di Vinh...",
+      "h1": "Tempio Hồng Sơn",
       "headings": [
-        "Informazioni",
-        "Tempio di Hồng Sơn - Capolavoro di architettura in legno tradizionale dell'epoca Nguyễn sulla terra di Lam Hồng",
-        "Luogo di culto congiunto di Đức Thánh Trần",
-        "Architettura dei tre santuari a forma di carattere Tam e sistema di oggetti rari e preziosi",
-        "Uno spazio tranquillo che custodisce l'anima della città di Vinh"
+        "Tempio Hồng Sơn – Capolavoro dell’architettura in legno dei Nguyễn nella terra di Lam Hồng",
+        "Un luogo legato al culto di San Trần",
+        "Architettura a tre sale «Tam» e preziosi reperti antichi",
+        "Uno spazio di quiete che custodisce l’anima urbana di Vinh"
       ],
       "blocks": [
-        "Nghe An",
-        "Il tempio di Hồng Sơn si trova nel quartiere di Trường Vinh , provincia di Nghệ An. L'opera risale al XIX secolo ed è uno dei più antichi monumenti di architettura religiosa della città di Vinh. Il tempio fu costruito nel XIX secolo, ha attraversato numerosi sconvolgimenti storici e diversi interventi di restauro e abbellimento, e ancora oggi conserva molti valori architettonici, artistici e religiosi tradizionali. Il 30/08/1984 , il Ministero della Cultura ha emanato la decisione n. 114-VH/QĐ che classifica il tempio di Hồng Sơn come monumento architettonico protetto dallo Stato.",
-        "Secondo i documenti di ricerca storica, il tempio di Hồng Sơn era originariamente chiamato Võ Miếu , costruito nel XIX secolo per venerare Quan Vân Trường, un generale dell'epoca dei Tre Regni venerato per la sua lealtà e rettitudine. Dopo gli sconvolgimenti storici e il processo di fusione dei culti, il tempio è diventato un luogo di convergenza delle credenze di numerosi templi, pagode e santuari della zona e ha preso il nome di tempio di Hồng Sơn.",
-        "L'attuale spazio di culto del tempio testimonia l'interpenetrazione di molte forme di credenze tradizionali. Il tempio venera congiuntamente i re Hùng, Đức Thánh Trần, le Tre Sante Madri, Quan Hoàng Mười, l'Imperatore di Giada e numerosi personaggi e divinità venerati dalla popolazione. Ogni anno il tempio organizza grandi cerimonie come l'anniversario dei re Hùng il 10/3 del calendario lunare, l'anniversario di Đức Thánh Trần il 20/8 del calendario lunare e l'anniversario della Madre Liễu Hạnh il 3/3 del calendario lunare , attirando una folla numerosa di fedeli e visitatori provenienti da ogni dove.",
-        "Il tempio di Hồng Sơn presenta le caratteristiche dell'architettura dell'epoca Nguyễn con numerosi elementi disposti in un insieme armonioso. L'attuale complesso comprende diverse opere come il portale principale, il portale secondario, il muro di cinta, lo stagno semicircolare, il cortile Ngự Uyển, il santuario superiore, il santuario centrale e il campanile, tra gli altri. Le fonti documentarie sul sito indicano che il recinto del tempio conta 19 opere architettoniche , compresi elementi conservati e di nuova costruzione.",
-        "Il tempio conserva ancora un ricco insieme di oggetti di materiali e tipi vari, tra cui statue, campane, gong, stele, decreti d'investitura, pannelli orizzontali, sentenze parallele e altri oggetti di valore culturale e artistico. I documenti di presentazione del sito menzionano 383 oggetti in vari materiali come legno, pietra, bronzo e carta. I pannelli orizzontali, le sentenze parallele e il sistema di statue e oggetti rituali contribuiscono a creare l'aspetto antico, solenne e il valore artistico eccezionale del tempio di Hồng Sơn.",
-        "Situato nel mezzo dell'area urbana di Vinh e vicino al mercato di Vinh, il tempio di Hồng Sơn dispone di un recinto spazioso e arioso con molti alberi, creando uno spazio tranquillo e solenne nel ritmo della vita cittadina. Il tempio si trova su un terreno elevato, orientato verso il fiume Cửa Tiền, contribuendo a creare un paesaggio armonioso tra l'opera religiosa e lo spazio naturale.",
-        "Nel corso del tempo e degli sconvolgimenti storici, il tempio di Hồng Sơn è stato restaurato e abbellito per preservare i suoi valori architettonici, artistici e religiosi. La conservazione del sito contribuisce a mantenere l'aspetto antico e solenne di un'opera architettonica dell'epoca Nguyễn nel cuore della città. Oggi il tempio di Hồng Sơn non è solo un pilastro spirituale per la popolazione, ma anche un indirizzo culturale, storico e religioso rappresentativo nel percorso di scoperta della città di Vinh e della terra di Nghệ An."
+        "Nghệ An",
+        "Il tempio Hồng Sơn si trova nel quartiere di Trường Vinh, provincia di Nghệ An. Risalente al XIX secolo, è uno dei monumenti architettonici e religiosi più antichi di Vinh. Nonostante le vicende storiche e diversi restauri, conserva tuttora importanti valori architettonici, artistici e spirituali tradizionali. Il 30 agosto 1984 il Ministero della Cultura ha emanato la Decisione n. 114-VH/QD che classifica il tempio come monumento architettonico protetto dallo Stato.",
+        "Secondo le ricerche storiche, il tempio si chiamava originariamente Võ Miếu (tempio marziale) e fu costruito nel XIX secolo per venerare Guan Yu (Quan Vân Trường), generale dei Tre Regni celebre per la sua lealtà. In seguito agli eventi storici e all’accorpamento di diversi santuari locali, divenne il centro spirituale della zona assumendo il nome di tempio Hồng Sơn.",
+        "L’odierno spazio di culto riflette l’incontro di molteplici credenze tradizionali: vi si venerano i re Hùng, San Trần (Đức Thánh Trần), i Tre Palazzi delle Dee Madri, il Principe Quan Hoàng Mười, l’Imperatore di Giada e molte altre figure care alla devozione popolare. Ogni anno il tempio celebra grandi feste come la commemorazione dei re Hùng (10° giorno del 3° mese lunare), quella di San Trần (20° giorno dell’8° mese lunare) e quella della Madre Liễu Hạnh (3° giorno del 3° mese lunare).",
+        "Il tempio Hồng Sơn esprime i tratti tipici dell’architettura della dinastia Nguyễn in un insieme armonioso. Il complesso comprende oggi portale principale, ingressi laterali, mura di cinta, stagno semicircolare, corte cerimoniale, santuario superiore, santuario mediano, torre campanaria e altri edifici. Le fonti documentano 19 strutture architettoniche all’interno del complesso, tra elementi storici preservati e costruzioni più recenti.",
+        "Il tempio custodisce inoltre un ricco patrimonio di reperti: statue, campane, lastre sonore, stele, decreti reali, pannelli orizzontali e coppie poetiche. I documenti ne registrano 383 in legno, pietra, bronzo e carta, che conferiscono al santuario un fascino antico, solenne e artisticamente pregevole.",
+        "Situato nel tessuto urbano di Vinh, vicino al mercato centrale, il tempio Hồng Sơn dispone di un ampio cortile alberato che offre pace e raccoglimento rispetto al ritmo cittadino. Sorge su un terreno rialzato rivolto verso il fiume Cửa Tiền, creando un equilibrio armonioso tra architettura sacra e paesaggio naturale.",
+        "Restaurato e curato nel corso del tempo, il tempio Hồng Sơn mantiene viva la maestosità di un’opera di epoca Nguyễn nel cuore della città. Oggi è al tempo stesso un punto di riferimento spirituale e una tappa culturale e storica imperdibile per scoprire Vinh e il Nghệ An."
       ]
     },
     "ru": {
-      "title": "Храм Хонгшон - Nghe An | Deep Culture",
-      "description": "Храм Хонгшон — ценный национальный памятник в провинции Нгеан. Он обладает изысканной архитектурой эпохи Нгуен и является единственным храмом в старом...",
+      "title": "Храм Хонгшон — Нгеан | Deep Culture",
+      "description": "Храм Хонгшон — ценный памятник национального значения в провинции Нгеан. Он отличается изысканной архитектурой эпохи Нгуен и является единственным храмом такого рода в городе Винь...",
       "h1": "Храм Хонгшон",
       "headings": [
-        "Информация",
         "Храм Хонгшон — шедевр традиционной деревянной архитектуры эпохи Нгуен на земле Ламхонг",
-        "Место совместного поклонения Дык Тхань Чан",
-        "Архитектура трёх святилищ в форме иероглифа Там и система редких ценных экспонатов",
-        "Тихое пространство, хранящее душу города Винь"
+        "Место совместного почитания святого Дык Тхань Чана",
+        "Трехзальная архитектура в форме иероглифа «там» и собрание редких реликвий",
+        "Умиротворенное пространство, хранящее дух города Винь"
       ],
       "blocks": [
-        "Nghe An",
-        "Храм Хонгшон расположен в квартале Чыонгвинь , провинция Нгеан. Сооружение имеет историю с XIX века и является одним из старейших памятников культовой архитектуры города Винь. Храм был построен в XIX веке, пережил множество исторических потрясений и несколько реставраций и благоустройств, и до сих пор сохраняет многие архитектурные, художественные и традиционные религиозные ценности. 30.08.1984 Министерство культуры издало решение № 114-VH/QĐ , согласно которому храм Хонгшон был признан охраняемым государством архитектурным памятником.",
-        "Согласно историческим исследовательским документам, храм Хонгшон изначально назывался Во Мьеу и был построен в XIX веке для поклонения Куан Ван Чыонгу, полководцу эпохи Троецарствия, почитаемому за верность и праведность. После исторических событий и процесса объединения культов храм стал местом сосредоточения верований многих храмов, пагод и святилищ региона и получил название храм Хонгшон.",
-        "Современное культовое пространство храма отражает взаимопроникновение многих форм традиционных верований. В храме совместно почитаются короли Хунги, Дык Тхань Чан, Три Святые Матери, Куан Хоанг Мыой, Нефритовый Император , а также многие почитаемые народом персонажи и божества. Ежегодно храм проводит крупные церемонии, такие как день памяти королей Хунгов 10/3 по лунному календарю, день памяти Дык Тхань Чан 20/8 по лунному календарю и день памяти Матери Лиеу Хань 3/3 по лунному календарю , привлекая множество верующих и посетителей со всех сторон.",
-        "Храм Хонгшон обладает характерными чертами архитектуры эпохи Нгуен с множеством элементов, расположенных в гармоничном ансамбле. Современный комплекс включает несколько сооружений, таких как главные ворота, боковые ворота, ограда, полукруглый пруд, двор Нгы Уен, верхнее святилище, среднее святилище и колокольня, а также другие элементы. Согласно документальным источникам о памятнике, на территории храма насчитывается 19 архитектурных сооружений , включая как сохранившиеся, так и новопостроенные элементы.",
-        "В храме до сих пор хранится богатая коллекция экспонатов различных материалов и типов, включая статуи, колокола, гонги, стелы, указы об инвеституре, горизонтальные таблички, параллельные надписи и другие предметы культурной и художественной ценности. В документах, представляющих памятник, упоминается 383 экспоната из различных материалов, таких как дерево, камень, бронза и бумага. Горизонтальные таблички, параллельные надписи, а также система статуй и ритуальных предметов создают старинный, торжественный облик и исключительную художественную ценность храма Хонгшон.",
-        "Расположенный в центре городской зоны Винь и недалеко от рынка Винь, храм Хонгшон располагает просторной, хорошо проветриваемой территорией с множеством деревьев, создавая тихое и торжественное пространство в ритме городской жизни. Храм находится на возвышенном участке, обращённом к реке Кыа Тиен, что способствует созданию гармоничного пейзажа между культовым сооружением и природным пространством.",
-        "С течением времени и исторических потрясений храм Хонгшон был отреставрирован и благоустроен для сохранения его архитектурных, художественных и религиозных ценностей. Сохранение памятника способствует поддержанию старинного, торжественного облика архитектурного сооружения эпохи Нгуен в сердце города. Сегодня храм Хонгшон является не только духовной опорой народа, но и значимым культурным, историческим и религиозным адресом на пути знакомства с городом Винь и землёй Нгеан."
+        "Нгеан",
+        "Храм Хонгшон расположен в квартале Чыонгвинь, провинция Нгеан. Построенный в XIX веке, он относится к старейшим культовым архитектурным памятникам города Винь. Пережив множество исторических потрясений и реставраций, храм по-прежнему сохраняет высокую архитектурную, художественную и духовную ценность. 30 августа 1984 года Министерство культуры издало Постановление № 114-VH/QD о включении храма Хонгшон в перечень архитектурных памятников, охраняемых государством.",
+        "Согласно историческим исследованиям, храм Хонгшон первоначально носил название Во Миеу и был возведен в XIX веке в честь Гуань Юя — полководца эпохи Троецарствия, почитаемого за верность и справедливость. После исторических событий и объединения местных святынь храм стал центром почитания сразу нескольких храмов, пагод и святилищ округи и получил название Хонгшон.",
+        "Современное сакральное пространство храма отражает переплетение различных традиционных верований. Здесь совместно почитают королей Хунгов, святого Дык Тхань Чана, Трех Матерей (Там Тоа Тхань Мау), Куан Хоанг Мыоя, Нефритового императора и других божеств и исторических деятелей, уважаемых народом. Ежегодно в храме проходят крупные праздники: день поминовения королей Хунгов 10-го числа 3-го лунного месяца, день памяти святого Дык Тхань Чана 20-го числа 8-го лунного месяца и день памяти Матушки Льеу Хань 3-го числа 3-го лунного месяца, привлекающие множество жителей и паломников.",
+        "Храм Хонгшон выполнен в характерном стиле архитектуры эпохи Нгуен, где все постройки образуют гармоничный ансамбль. В современный комплекс входят главные и боковые ворота, ограда, пруд в форме полумесяца, императорский двор, Верхний зал, Средний зал, колокольня и другие сооружения. По архивным данным о памятнике, на территории храма насчитывается 19 архитектурных объектов, включая как сохранившиеся старинные, так и вновь построенные.",
+        "В храме хранится богатая коллекция артефактов, разнообразных по материалам и формам: статуи, колокола, каменные гонги, стелы, императорские грамоты, горизонтальные таблички, парные изречения и другие предметы культурной и художественной ценности. По официальным описаниям, здесь насчитывается 383 экспоната из дерева, камня, бронзы и бумаги. Таблички, каллиграфические изречения, статуи и культовая утварь придают храму торжественность, дух древности и особую художественную выразительность.",
+        "Расположенный в городской черте Виня неподалеку от рынка Винь, храм Хонгшон занимает просторный, тенистый участок с обилием зелени, создавая тихое и величественное пространство посреди шумной городской жизни. Он стоит на возвышенности и обращен к реке Кыатьен, что усиливает гармонию между культовой архитектурой и природным окружением.",
+        "На протяжении времени и исторических перемен храм Хонгшон неоднократно реставрировался для сохранения его архитектурной, художественной и духовной ценности. Бережное отношение к памятнику позволяет поддерживать строгий и древний облик постройки эпохи Нгуен в самом сердце города. Сегодня храм Хонгшон служит не только духовной опорой для местных жителей, но и значимым культурно-историческим объектом на маршруте знакомства с Винем и провинцией Нгеан."
       ]
     },
     "th": {
-      "title": "วัดหงส์เซิน - Nghe An | Deep Culture",
-      "description": "วัดหงส์เซินเป็นมรดกแห่งชาติอันล้ำค่าของจังหวัดเหงะอาน สถานที่แห่งนี้มีสถาปัตยกรรมสมัยราชวงศ์เหงียนอันงดงาม และเป็นวัดแห่งเดียวในเมืองวิญเดิม...",
-      "h1": "วัดหงส์เซิน",
+      "title": "ศาลเจ้าห่งเซิน - เหงะอาน | Deep Culture",
+      "description": "ศาลเจ้าห่งเซินเป็นโบราณสถานระดับชาติอันล้ำค่าในจังหวัดเหงะอาน โดดเด่นด้วยสถาปัตยกรรมสมัยราชวงศ์เหงียนอันงดงาม และเป็นศาลเจ้าเพียงแห่งเดียวในเมืองวิญ...",
+      "h1": "ศาลเจ้าห่งเซิน",
       "headings": [
-        "ข้อมูล",
-        "วัดหงส์เซิน - ผลงานชิ้นเอกสถาปัตยกรรมไม้โบราณสมัยราชวงศ์เหงียน ณ แผ่นดินลามหงส์",
-        "สถานที่สักการะร่วมกับดึ๊กถั่ญจั่น",
-        "สถาปัตยกรรมสามหลังรูปตัวอักษรตามและระบบโบราณวัตถุล้ำค่า",
-        "พื้นที่สงบเงียบที่รักษาจิตวิญญาณของเมืองวิญ"
+        "ศาลเจ้าห่งเซิน - สุดยอดสถาปัตยกรรมไม้โบราณสมัยราชวงศ์เหงียนแห่งแผ่นดินลามห่ง",
+        "สถานที่ร่วมสักการะท่านดึ๊กทัญเจิ่น",
+        "สถาปัตยกรรมสามวิหารรูปตัวซานและระบบโบราณวัตถุล้ำค่า",
+        "พื้นที่อันเงียบสงบที่เก็บรักษาจิตวิญญาณของเมืองวิญ"
       ],
       "blocks": [
-        "Nghe An",
-        "วัดหงส์เซินตั้งอยู่ที่ แขวงเจื่องวิญ จังหวัดเหงะอาน สิ่งก่อสร้างนี้มีประวัติศาสตร์ตั้งแต่ ศตวรรษที่ 19 และเป็นหนึ่งในโบราณสถานทางสถาปัตยกรรมความเชื่อที่เก่าแก่ที่สุดของเมืองวิญ วัดถูกสร้างขึ้นในศตวรรษที่ 19 ผ่านความผันผวนทางประวัติศาสตร์หลายครั้งและการบูรณะปฏิสังขรณ์หลายครั้ง จนถึงปัจจุบันยังคงรักษาคุณค่าทางสถาปัตยกรรม ศิลปะ และความเชื่อดั้งเดิมไว้มากมาย วันที่ 30/08/1984 กระทรวงวัฒนธรรมได้ออกประกาศเลขที่ 114-VH/QĐ จัดอันดับวัดหงส์เซินเป็นโบราณสถานทางสถาปัตยกรรมที่ได้รับการคุ้มครองจากรัฐ",
-        "ตามเอกสารวิจัยทางประวัติศาสตร์ วัดหงส์เซินเดิมมีชื่อว่า หวอเมียว สร้างขึ้นในศตวรรษที่ 19 เพื่อสักการะกวนวันเจื่อง แม่ทัพสมัยสามก๊กที่ได้รับความเคารพจากความซื่อสัตย์ หลังเหตุการณ์ทางประวัติศาสตร์และกระบวนการรวมศาลเจ้า วัดได้กลายเป็นศูนย์รวมความเชื่อของวัด ศาลเจ้า และศาลต่างๆ ในพื้นที่ และได้ชื่อว่าวัดหงส์เซิน",
-        "พื้นที่สักการะของวัดในปัจจุบันแสดงให้เห็นถึงการผสมผสานระหว่างรูปแบบความเชื่อดั้งเดิมหลายอย่าง วัดสักการะร่วมกับ กษัตริย์หุ่ง ดึ๊กถั่ญจั่น ตัมโต๊ะถั่ญเหม่า กวนหว่างเหมื่อย หง็อกหว่างเทื่องเด้ พร้อมกับบุคคลและเทพเจ้าอื่นๆ ที่ประชาชนเคารพนับถือ ทุกปี วัดจัดพิธีกรรมใหญ่ เช่น พิธีรำลึกกษัตริย์หุ่งวันที่ 10/3 ตามปฏิทินจันทรคติ พิธีรำลึกดึ๊กถั่ญจั่นวันที่ 20/8 ตามปฏิทินจันทรคติ และพิธีรำลึกแม่หลิวหัญวันที่ 3/3 ตามปฏิทินจันทรคติ ดึงดูดประชาชนและนักท่องเที่ยวจากทั่วสารทิศเป็นจำนวนมาก",
-        "วัดหงส์เซินมีลักษณะเด่นของสถาปัตยกรรมสมัยราชวงศ์เหงียน โดยมีองค์ประกอบหลายส่วนจัดวางในภาพรวมที่กลมกลืน ปัจจุบันกลุ่มอาคารประกอบด้วยสิ่งก่อสร้างหลายอย่าง เช่น ประตูหลัก ประตูรอง กำแพงล้อม สระน้ำครึ่งวงกลม ลานพระราชอุทยาน พระอุโบสถชั้นบน พระอุโบสถชั้นกลาง และหอระฆัง พร้อมองค์ประกอบอื่นๆ เอกสารเกี่ยวกับโบราณสถานระบุว่าบริเวณวัดมี สิ่งก่อสร้าง 19 แห่ง รวมถึงรายการที่ได้รับการอนุรักษ์และสร้างใหม่",
-        "วัดยังคงเก็บรักษาระบบโบราณวัตถุที่หลากหลายทั้งวัสดุและประเภท รวมถึงรูปปั้น ระฆัง ฆ้อง แผ่นศิลาจารึก พระราชโองการ ป้ายอักษรแนวนอน คำกลอนคู่ และโบราณวัตถุอื่นๆ ที่มีคุณค่าทางวัฒนธรรมและศิลปะ เอกสารแนะนำโบราณสถานบันทึกว่าที่นี่มี โบราณวัตถุ 383 ชิ้น ที่ทำจากวัสดุหลายชนิด เช่น ไม้ หิน ทองสัมฤทธิ์ และกระดาษ ป้ายอักษรแนวนอน คำกลอนคู่ พร้อมระบบรูปปั้นและเครื่องสักการะ ช่วยสร้างความเก่าแก่ ความศักดิ์สิทธิ์ และคุณค่าทางศิลปะอันโดดเด่นของวัดหงส์เซิน",
-        "ตั้งอยู่กลางเขตเมืองวิญและใกล้ตลาดวิญ วัดหงส์เซินมีบริเวณกว้างขวาง โปร่งสบาย มีต้นไม้เขียวขจีมากมาย สร้างพื้นที่เงียบสงบและศักดิ์สิทธิ์ท่ามกลางจังหวะชีวิตของเมือง วัดตั้งอยู่บนที่ดอน หันหน้าสู่แม่น้ำกื๋อาเตี่ยน ช่วยสร้างทัศนียภาพที่กลมกลืนระหว่างสิ่งก่อสร้างทางความเชื่อและพื้นที่ธรรมชาติ",
-        "ผ่านกาลเวลาและความผันผวนทางประวัติศาสตร์ วัดหงส์เซินได้รับการบูรณะปฏิสังขรณ์เพื่อรักษาคุณค่าทางสถาปัตยกรรม ศิลปะ และความเชื่อ การอนุรักษ์โบราณสถานช่วยรักษาความเก่าแก่และความศักดิ์สิทธิ์ของสิ่งก่อสร้างสมัยราชวงศ์เหงียนท่ามกลางใจกลางเมือง ปัจจุบันวัดหงส์เซินไม่เพียงเป็นที่พึ่งทางจิตวิญญาณของประชาชน แต่ยังเป็นสถานที่ทางวัฒนธรรม ประวัติศาสตร์ และความเชื่อที่เป็นเอกลักษณ์ในการเดินทางสำรวจเมืองวิญและแผ่นดินเหงะอาน"
+        "เหงะอาน",
+        "ศาลเจ้าห่งเซินตั้งอยู่ที่แขวงเจื่องวิญ จังหวัดเหงะอาน โบราณสถานแห่งนี้มีประวัติศาสตร์ตั้งแต่ศตวรรษที่ 19 และเป็นหนึ่งในสถาปัตยกรรมทางความเชื่อที่เก่าแก่ที่สุดของเมืองวิญ แม้ผ่านความผันผวนทางประวัติศาสตร์และการบูรณะปฏิสังขรณ์หลายครั้ง แต่ปัจจุบันยังคงรักษาคุณค่าทางสถาปัตยกรรม ศิลปกรรม และความเชื่อดั้งเดิมไว้ได้เป็นอย่างดี เมื่อวันที่ 30 สิงหาคม ค.ศ. 1984 กระทรวงวัฒนธรรมได้ออกประกาศคำสั่งเลขที่ 114-VH/QD ขึ้นทะเบียนศาลเจ้าห่งเซินเป็นโบราณสถานทางสถาปัตยกรรมที่ได้รับการคุ้มครองโดยรัฐ",
+        "ตามเอกสารการวิจัยทางประวัติศาสตร์ ศาลเจ้าห่งเซินเดิมมีชื่อว่าหวอเหมียว สร้างขึ้นในศตวรรษที่ 19 เพื่อบูชากวนอู แม่ทัพยุคสามก๊กผู้ได้รับการเคารพนับถือในความซื่อสัตย์และกตัญญู หลังผ่านเหตุการณ์ทางประวัติศาสตร์และการรวมสถานที่สักการะในพื้นที่ ศาลเจ้าแห่งนี้จึงกลายเป็นศูนย์รวมความเชื่อของวัดและศาลเจ้าหลายแห่งในบริเวณใกล้เคียง และได้รับชื่อว่าศาลเจ้าห่งเซิน",
+        "พื้นที่สักการะของศาลเจ้าในปัจจุบันสะท้อนการผสมผสานของความเชื่อดั้งเดิมหลากหลายรูปแบบ โดยร่วมบูชากษัตริย์หุ่ง ท่านดึ๊กทัญเจิ่น พระแม่สามองค์ กวานหว่างเหมื่อย เง็กเซียนฮ่องเต้ ตลอดจนบุคคลและเทพเจ้าอีกหลายองค์ที่ประชาชนเคารพนับถือ ทุกปีศาลเจ้าจัดงานพิธีสำคัญหลายวาระ เช่น วันรำลึกกษัตริย์หุ่งตรงกับขึ้น 10 ค่ำ เดือน 3 จันทรคติ วันรำลึกท่านดึ๊กทัญเจิ่นตรงกับแรม 5 ค่ำ เดือน 8 จันทรคติ และวันรำลึกพระแม่เลียวหั่ญตรงกับขึ้น 3 ค่ำ เดือน 3 จันทรคติ ดึงดูดประชาชนและนักท่องเที่ยวจำนวนมาก",
+        "ศาลเจ้าห่งเซินโดดเด่นด้วยสถาปัตยกรรมสมัยราชวงศ์เหงียนที่จัดวางอาคารต่าง ๆ อย่างกลมกลืน กลุ่มอาคารปัจจุบันประกอบด้วยประตูใหญ่ ประตูรอง กำแพงล้อม สระน้ำรูปพระจันทร์เสี้ยว ลานสวนหลวง วิหารบน วิหารกลาง หอระฆัง และส่วนประกอบอื่น ๆ เอกสารเกี่ยวกับโบราณสถานระบุว่าภายในบริเวณศาลเจ้ามีอาคารสถาปัตยกรรมรวมทั้งสิ้น 19 หลัง ทั้งส่วนที่ได้รับการอนุรักษ์และส่วนที่สร้างขึ้นใหม่",
+        "ปัจจุบันศาลเจ้ายังคงเก็บรักษาโบราณวัตถุหลากหลายประเภทและวัสดุ ทั้งเทวรูป ระฆัง ฆ้องหิน ศิลาจารึก พระราชโองการแต่งตั้ง ป้ายอักษร โคลงคู่ และวัตถุอื่น ๆ ที่มีคุณค่าทางวัฒนธรรมและศิลปะ เอกสารแนะนำโบราณสถานบันทึกว่ามีโบราณวัตถุคงเหลืออยู่ 383 ชิ้น ทำจากไม้ หิน สำริด และกระดาษ ป้ายอักษร โคลงคู่ รูปเคารพ และเครื่องบูชาต่าง ๆ ล้วนช่วยเสริมความเก่าแก่ ขรึมขลัง และคุณค่าทางศิลปะอันโดดเด่นให้กับศาลเจ้าห่งเซิน",
+        "ศาลเจ้าห่งเซินตั้งอยู่ใจกลางเขตเมืองวิญ ใกล้ตลาดวิญ มีบริเวณกว้างขวาง โปร่งสบาย และร่มรื่นด้วยต้นไม้ใหญ่ สร้างบรรยากาศที่สงบเงียบและศักดิ์สิทธิ์ท่ามกลางจังหวะชีวิตในเมือง ตัวศาลเจ้าตั้งอยู่บนพื้นที่สูง หันหน้าไปทางแม่น้ำเกื๋อเตี่ยน จึงเกิดทัศนียภาพที่กลมกลืนระหว่างสถาปัตยกรรมทางความเชื่อกับธรรมชาติ",
+        "ตลอดกาลเวลาและความเปลี่ยนแปลงทางประวัติศาสตร์ ศาลเจ้าห่งเซินได้รับการบูรณะปฏิสังขรณ์เพื่ออนุรักษ์คุณค่าทางสถาปัตยกรรม ศิลปะ และความเชื่อ การดูแลรักษาโบราณสถานแห่งนี้ช่วยคงไว้ซึ่งความเก่าแก่และสง่างามของงานสถาปัตยกรรมสมัยราชวงศ์เหงียนใจกลางเมือง ปัจจุบันศาลเจ้าห่งเซินไม่เพียงเป็นหลักยึดทางจิตใจของประชาชน แต่ยังเป็นแหล่งเรียนรู้ทางวัฒนธรรม ประวัติศาสตร์ และความเชื่อที่สำคัญในการเที่ยวชมเมืองวิญและจังหวัดเหงะอาน"
       ]
     },
     "id": {
       "title": "Kuil Hong Son - Nghe An | Deep Culture",
-      "description": "Kuil Hong Son adalah situs warisan nasional yang berharga di Nghe An. Tempat ini memiliki arsitektur era Nguyen yang indah dan merupakan satu-satunya kuil...",
+      "description": "Kuil Hong Son adalah cagar budaya nasional bernilai tinggi di Nghe An. Tempat ini menampilkan arsitektur indah masa Dinasti Nguyen dan merupakan satu-satunya kuil di Kota Vinh...",
       "h1": "Kuil Hong Son",
       "headings": [
-        "Informasi",
-        "Kuil Hong Son - Mahakarya Arsitektur Kayu Tradisional Era Nguyen di Tanah Lam Hong",
+        "Kuil Hong Son - Mahakarya Arsitektur Kayu Tradisional Dinasti Nguyen di Tanah Lam Hong",
         "Tempat Pemujaan Bersama Duc Thanh Tran",
-        "Arsitektur Tiga Bangunan Berbentuk Huruf Tam dan Koleksi Artefak Langka",
-        "Ruang Hening yang Menjaga Jiwa Kota Vinh"
+        "Arsitektur Tiga Aula Berbentuk Aksara Tam dan Koleksi Artefak Langka",
+        "Ruang Tenang yang Menyimpan Jiwa Kota Vinh"
       ],
       "blocks": [
         "Nghe An",
-        "Kuil Hong Son terletak di Kelurahan Truong Vinh , Provinsi Nghe An. Bangunan ini memiliki sejarah sejak abad ke-19 dan merupakan salah satu situs arsitektur keagamaan tertua di kota Vinh. Kuil ini dibangun pada abad ke-19, melewati berbagai gejolak sejarah dan beberapa kali renovasi serta restorasi, hingga kini masih mempertahankan banyak nilai arsitektur, seni, dan kepercayaan tradisional. Pada tanggal 30/08/1984 , Kementerian Kebudayaan mengeluarkan Keputusan Nomor 114-VH/QĐ yang menetapkan Kuil Hong Son sebagai situs arsitektur yang dilindungi negara.",
-        "Menurut dokumen penelitian sejarah, Kuil Hong Son awalnya bernama Vo Mieu , dibangun pada abad ke-19 untuk memuja Quan Van Truong, jenderal era Tiga Kerajaan yang dihormati karena kesetiaannya. Setelah berbagai peristiwa sejarah dan proses penggabungan tempat ibadah, kuil ini menjadi tempat berkumpulnya kepercayaan dari berbagai kuil, pagoda, dan tempat ibadah di wilayah tersebut dan diberi nama Kuil Hong Son.",
-        "Ruang pemujaan kuil saat ini menunjukkan perpaduan antara berbagai bentuk kepercayaan tradisional. Kuil ini memuja bersama Raja Hung, Duc Thanh Tran, Tam Toa Thanh Mau, Quan Hoang Muoi, Ngoc Hoang Thuong De serta berbagai tokoh dan dewa yang dihormati masyarakat. Setiap tahun, kuil menyelenggarakan upacara besar seperti Peringatan Raja Hung pada tanggal 10/3 penanggalan lunar, Peringatan Duc Thanh Tran pada tanggal 20/8 penanggalan lunar, dan Peringatan Mau Lieu Hanh pada tanggal 3/3 penanggalan lunar , yang menarik banyak masyarakat dan wisatawan dari berbagai daerah.",
-        "Kuil Hong Son memiliki ciri khas arsitektur era Nguyen dengan berbagai komponen yang ditata dalam keseluruhan yang harmonis. Kompleks saat ini terdiri dari berbagai bangunan seperti gerbang utama, gerbang samping, tembok keliling, kolam setengah bulan, halaman taman kerajaan, Ruang Pemujaan Utama, Ruang Pemujaan Tengah, dan menara lonceng serta komponen lainnya. Sumber data tentang situs ini menyebutkan bahwa area kuil memiliki 19 bangunan arsitektur , termasuk yang dilestarikan dan yang dibangun baru.",
-        "Kuil ini masih menyimpan koleksi artefak yang kaya akan bahan dan jenis, termasuk patung, lonceng, gong, prasasti, dekrit kerajaan, papan bertuliskan aksara, pantun berpasangan, dan artefak lain yang bernilai budaya dan seni. Dokumen pengenalan situs mencatat bahwa di sini terdapat 383 artefak dengan berbagai bahan seperti kayu, batu, perunggu, dan kertas. Papan bertuliskan aksara, pantun berpasangan, serta sistem patung dan peralatan pemujaan berkontribusi menciptakan kesan kuno, sakral, dan nilai seni yang khas dari Kuil Hong Son.",
-        "Terletak di tengah kawasan perkotaan Vinh dan dekat Pasar Vinh, Kuil Hong Son memiliki area yang luas dan terbuka dengan banyak pohon hijau, menciptakan ruang yang tenang dan sakral di tengah denyut kehidupan kota. Kuil ini berada di tanah yang tinggi, menghadap ke Sungai Cua Tien, berkontribusi menciptakan lanskap yang harmonis antara bangunan keagamaan dan ruang alam.",
-        "Melalui waktu dan berbagai gejolak sejarah, Kuil Hong Son telah direnovasi dan direstorasi untuk melestarikan nilai arsitektur, seni, dan kepercayaan. Pelestarian situs ini berkontribusi mempertahankan kesan kuno dan sakral dari bangunan arsitektur era Nguyen di tengah jantung kota. Kini, Kuil Hong Son bukan hanya menjadi sandaran spiritual masyarakat, tetapi juga merupakan alamat budaya, sejarah, dan kepercayaan yang representatif dalam perjalanan menjelajahi kota Vinh dan tanah Nghe An."
+        "Kuil Hong Son terletak di Kelurahan Truong Vinh, Provinsi Nghe An. Bangunan ini memiliki sejarah sejak abad ke-19 dan merupakan salah satu situs arsitektur keagamaan tertua di Kota Vinh. Dibangun pada abad ke-19, setelah melewati berbagai gejolak sejarah serta sejumlah pemugaran, hingga kini kuil ini tetap menyimpan banyak nilai arsitektur, seni, dan kepercayaan tradisional. Pada tanggal 30 Agustus 1984, Kementerian Kebudayaan menerbitkan Keputusan Nomor 114-VH/QD yang menetapkan Kuil Hong Son sebagai cagar arsitektur yang dilindungi negara.",
+        "Menurut dokumen penelitian sejarah, Kuil Hong Son awalnya bernama Vo Mieu dan dibangun pada abad ke-19 untuk memuja Quan Van Truong, panglima masa Tiga Kerajaan yang dihormati karena kesetiaan dan kebajikannya. Setelah berbagai peristiwa sejarah dan proses penggabungan tempat ibadah, kuil ini menjadi pusat kepercayaan dari berbagai kuil, pagoda, dan tempat pemujaan di sekitarnya serta dikenal dengan nama Kuil Hong Son.",
+        "Ruang pemujaan di kuil ini sekarang mencerminkan perpaduan berbagai tradisi kepercayaan lokal. Kuil ini turut memuja Raja-raja Hung, Duc Thanh Tran, Tiga Ibu Suci (Tam Toa Thanh Mau), Quan Hoang Muoi, Kaisar Giok (Ngoc Hoang Thuong De), serta banyak tokoh dan dewa yang dihormati masyarakat. Setiap tahun, kuil menggelar upacara besar seperti Hari Peringatan Leluhur Raja Hung pada tanggal 10 bulan 3 Imlek, Hari Peringatan Duc Thanh Tran pada tanggal 20 bulan 8 Imlek, dan Hari Peringatan Ibu Suci Lieu Hanh pada tanggal 3 bulan 3 Imlek, yang menarik banyak warga dan peziarah dari berbagai penjuru.",
+        "Kuil Hong Son menampilkan ciri khas arsitektur masa Dinasti Nguyen dengan berbagai bangunan yang ditata secara harmonis. Kompleks saat ini meliputi gerbang utama, gerbang samping, tembok keliling, kolam berbentuk bulan sabit, halaman taman kerajaan, Aula Atas (Thuong Dien), Aula Tengah (Trung Dien), dan menara lonceng beserta bangunan pendukung lainnya. Sumber dokumentasi mencatat terdapat 19 bangunan arsitektur di kompleks kuil, termasuk struktur yang dilestarikan maupun yang dibangun baru.",
+        "Kuil ini menyimpan beragam koleksi artefak dari berbagai bahan dan jenis, seperti patung, lonceng, gong batu, prasasti, piagam kerajaan, plakat horizontal (hoanh phi), bait sejajar (cau doi), serta benda bernilai budaya dan seni lainnya. Data pengenalan situs mencatat terdapat 383 artefak berbahan kayu, batu, perunggu, dan kertas. Plakat, bait sejajar, patung, dan perlengkapan ibadah tersebut memperkaya nuansa kuno, khidmat, serta nilai artistik Kuil Hong Son.",
+        "Terletak di tengah kawasan perkotaan Vinh dan dekat dengan Pasar Vinh, Kuil Hong Son memiliki halaman yang luas, asri, dan rimbun oleh pepohonan, menghadirkan suasana tenang serta khidmat di tengah hiruk-pikuk kota. Kuil ini berdiri di atas lahan tinggi yang menghadap Sungai Cua Tien, menciptakan lanskap harmonis antara bangunan ibadah dan lingkungan alam.",
+        "Melewati perjalanan waktu dan dinamika sejarah, Kuil Hong Son terus dipugar untuk melestarikan nilai arsitektur, seni, dan kepercayaannya. Upaya pelestarian ini menjaga pesona kuno dan wibawa bangunan era Dinasti Nguyen di tengah kota. Kini, Kuil Hong Son bukan hanya menjadi sandaran spiritual masyarakat, melainkan juga destinasi budaya, sejarah, dan religi penting dalam menjelajahi Kota Vinh dan wilayah Nghe An."
       ]
     },
     "lo": {
-      "title": "ວັດຫົງເຊີນ - Nghe An | Deep Culture",
-      "description": "ວັດຫົງເຊີນແມ່ນມໍລະດົກແຫ່ງຊາດອັນລ້ຳຄ່າຢູ່ແຂວງເຫງະອານ. ສະຖານທີ່ແຫ່ງນີ້ມີສະຖາປັດຕະຍະກຳສະໄໝລາດຊະວົງຫງວຽນອັນງົດງາມ ແລະ ເປັນວັດແຫ່ງດຽວໃນເມືອງວິງເກົ່າ...",
-      "h1": "ວັດຫົງເຊີນ",
+      "title": "ສານເຈົ້າຮົ່ງເຊີນ - ເຫງະອານ | Deep Culture",
+      "description": "ສານເຈົ້າຮົ່ງເຊີນເປັນບູຮານສະຖານລະດັບຊາດອັນລ້ຳຄ່າຢູ່ແຂວງເຫງະອານ ໂດດເດັ່ນດ້ວຍສະຖາປັດຕະຍະກຳສະໄໝລາຊະວົງຫງວຽນອັນງົດງາມ ແລະ ເປັນສານເຈົ້າພຽງແຫ່ງດຽວຢູ່ເມືອງວິງ...",
+      "h1": "ສານເຈົ້າຮົ່ງເຊີນ",
       "headings": [
-        "ຂໍ້ມູນ",
-        "ວັດຫົງເຊີນ - ຜົນງານສິລະປະສະຖາປັດຕະຍະກຳໄມ້ບູຮານສະໄໝລາດຊະວົງຫງວຽນ ຢູ່ແຜ່ນດິນລາມຫົງ",
-        "ສະຖານທີ່ສັກກະລະບູຊາຮ່ວມກັບດຶກຖັ່ງເຈິ່ນ",
-        "ສະຖາປັດຕະຍະກຳສາມຫຼັງຮູບຕົວອັກສອນຕາມ ແລະ ລະບົບວັດຖຸບູຮານອັນລ້ຳຄ່າ",
-        "ພື້ນທີ່ສະຫງົບທີ່ຮັກສາຈິດວິນຍານຂອງເມືອງວິງ"
+        "ສານເຈົ້າຮົ່ງເຊີນ - ສຸດຍອດສະຖາປັດຕະຍະກຳໄມ້ບູຮານສະໄໝລາຊະວົງຫງວຽນແຫ່ງແຜ່ນດິນລາມຮົ່ງ",
+        "ສະຖານທີ່ຮ່ວມສັກກາລະທ່ານດຶກແທງເຈີ່ນ",
+        "ສະຖາປັດຕະຍະກຳສາມວິຫານຮູບຕົວຊານ ແລະ ລະບົບບູຮານວັດຖຸລ້ຳຄ່າ",
+        "ພື້ນທີ່ອັນສະຫງົບທີ່ເກັບຮັກສາຈິດວິນຍານຂອງເມືອງວິງ"
       ],
       "blocks": [
-        "Nghe An",
-        "ວັດຫົງເຊີນຕັ້ງຢູ່ ຄຸ້ມເຈືອງວິງ , ແຂວງເຫງະອານ. ສິ່ງກໍ່ສ້າງນີ້ມີປະຫວັດສາດຕັ້ງແຕ່ ສະຕະວັດທີ 19 ແລະ ເປັນໜຶ່ງໃນບັນດາມໍລະດົກສະຖາປັດຕະຍະກຳຄວາມເຊື່ອຖືທີ່ເກົ່າແກ່ທີ່ສຸດຂອງເມືອງວິງ. ວັດໄດ້ຖືກສ້າງຂຶ້ນໃນສະຕະວັດທີ 19, ຜ່ານຄວາມຜັນຜວນທາງປະຫວັດສາດຫຼາຍຄັ້ງ ແລະ ການບູລະນະປະຕິສັງຂອນຫຼາຍຄັ້ງ, ຈົນເຖິງປັດຈຸບັນຍັງຄົງຮັກສາຄຸນຄ່າທາງສະຖາປັດຕະຍະກຳ, ສິລະປະ ແລະ ຄວາມເຊື່ອຖືແບບດັ້ງເດີມໄວ້ຫຼາຍຢ່າງ. ວັນທີ 30/08/1984 , ກະຊວງວັດທະນະທຳໄດ້ອອກຄຳສັ່ງເລກທີ 114-VH/QĐ ຈັດອັນດັບວັດຫົງເຊີນເປັນມໍລະດົກສະຖາປັດຕະຍະກຳທີ່ໄດ້ຮັບການຄຸ້ມຄອງຈາກລັດ.",
-        "ຕາມເອກະສານຄົ້ນຄວ້າທາງປະຫວັດສາດ, ວັດຫົງເຊີນເດີມມີຊື່ວ່າ ຫວໍມຽວ , ຖືກສ້າງຂຶ້ນໃນສະຕະວັດທີ 19 ເພື່ອສັກກະລະບູຊາກວານວັນເຈືອງ, ນາຍພົນສະໄໝສາມກົກທີ່ໄດ້ຮັບຄວາມເຄົາລົບຈາກຄວາມຊື່ສັດ. ຫຼັງຈາກເຫດການທາງປະຫວັດສາດ ແລະ ຂະບວນການລວມສານເຈົ້າ, ວັດໄດ້ກາຍເປັນສູນລວມຄວາມເຊື່ອຖືຂອງວັດ, ສານເຈົ້າ ແລະ ສານຕ່າງໆໃນພື້ນທີ່ ແລະ ມີຊື່ວ່າວັດຫົງເຊີນ.",
-        "ພື້ນທີ່ສັກກະລະບູຊາຂອງວັດໃນປັດຈຸບັນສະແດງໃຫ້ເຫັນເຖິງການປະສົມປະສານລະຫວ່າງຮູບແບບຄວາມເຊື່ອຖືດັ້ງເດີມຫຼາຍຢ່າງ. ວັດສັກກະລະບູຊາຮ່ວມກັບ ກະສັດຮຸ່ງ, ດຶກຖັ່ງເຈິ່ນ, ຕາມຕົວຖັ່ງເມົາ, ກວານຫວາງເມື່ອຍ, ຫງອກຫວາງທື້ອງເດ້ ພ້ອມກັບບຸກຄົນ ແລະ ເທວະດາອື່ນໆທີ່ປະຊາຊົນເຄົາລົບນັບຖື. ທຸກປີ, ວັດຈັດພິທີກຳໃຫຍ່ ເຊັ່ນ ພິທີລະນຶກກະສັດຮຸ່ງວັນທີ 10/3 ຕາມປະຕິທິນຈັນທະຄະຕິ, ພິທີລະນຶກດຶກຖັ່ງເຈິ່ນວັນທີ 20/8 ຕາມປະຕິທິນຈັນທະຄະຕິ ແລະ ພິທີລະນຶກແມ່ລຽວຫັນວັນທີ 3/3 ຕາມປະຕິທິນຈັນທະຄະຕິ , ດຶງດູດປະຊາຊົນ ແລະ ນັກທ່ອງທ່ຽວຈາກທົ່ວສາລະທິດເປັນຈຳນວນຫຼາຍ.",
-        "ວັດຫົງເຊີນມີລັກສະນະເດັ່ນຂອງສະຖາປັດຕະຍະກຳສະໄໝລາດຊະວົງຫງວຽນ ໂດຍມີອົງປະກອບຫຼາຍສ່ວນຈັດວາງໃນພາບລວມທີ່ກົມກຽວ. ປັດຈຸບັນກຸ່ມອາຄານປະກອບດ້ວຍສິ່ງກໍ່ສ້າງຫຼາຍຢ່າງ ເຊັ່ນ ປະຕູຫຼັກ, ປະຕູຮອງ, ກຳແພງອ້ອມ, ສະນ້ຳເຄິ່ງວົງມົນ, ລານສວນຫຼວງ, ພະອຸໂບສົດຊັ້ນເທິງ, ພະອຸໂບສົດຊັ້ນກາງ ແລະ ຫໍລະຄັງ ພ້ອມອົງປະກອບອື່ນໆ. ເອກະສານກ່ຽວກັບມໍລະດົກລະບຸວ່າເຂດວັດມີ ສິ່ງກໍ່ສ້າງ 19 ແຫ່ງ , ລວມທັງລາຍການທີ່ໄດ້ຮັບການອະນຸລັກ ແລະ ສ້າງໃໝ່.",
-        "ວັດຍັງຄົງເກັບຮັກສາລະບົບວັດຖຸບູຮານທີ່ອຸດົມສົມບູນທັງວັດສະດຸ ແລະ ປະເພດ ລວມທັງຮູບປັ້ນ, ລະຄັງ, ຄ້ອງ, ສິລາຈາລຶກ, ພະລາຊະໂອງການ, ປ້າຍອັກສອນ, ຄຳກອນຄູ່ ແລະ ວັດຖຸບູຮານອື່ນໆທີ່ມີຄຸນຄ່າທາງວັດທະນະທຳ ແລະ ສິລະປະ. ເອກະສານແນະນຳມໍລະດົກບັນທຶກວ່າທີ່ນີ້ມີ ວັດຖຸບູຮານ 383 ຊິ້ນ ທີ່ເຮັດຈາກວັດສະດຸຫຼາຍຊະນິດ ເຊັ່ນ ໄມ້, ຫີນ, ທອງສຳລິດ ແລະ ເຈ້ຍ. ປ້າຍອັກສອນ, ຄຳກອນຄູ່ ພ້ອມລະບົບຮູບປັ້ນ ແລະ ເຄື່ອງສັກກະລະບູຊາ ຊ່ວຍສ້າງຄວາມເກົ່າແກ່, ຄວາມສັກສິດ ແລະ ຄຸນຄ່າທາງສິລະປະອັນໂດດເດັ່ນຂອງວັດຫົງເຊີນ.",
-        "ຕັ້ງຢູ່ກາງເຂດຕົວເມືອງວິງ ແລະ ໃກ້ຕະຫຼາດວິງ, ວັດຫົງເຊີນມີເຂດກວ້າງຂວາງ ໂປ່ງໃສ ມີຕົ້ນໄມ້ຂຽວຫຼາຍ, ສ້າງພື້ນທີ່ງຽບສະຫງົບ ແລະ ສັກສິດທ່າມກາງຈັງຫວະຊີວິດຂອງເມືອງ. ວັດຕັ້ງຢູ່ເທິງດິນສູງ, ຫັນໜ້າສູ່ແມ່ນ້ຳກືອາເຕິ່ນ, ຊ່ວຍສ້າງທັດສະນີຍະພາບທີ່ກົມກຽວລະຫວ່າງສິ່ງກໍ່ສ້າງທາງຄວາມເຊື່ອຖື ແລະ ພື້ນທີ່ທຳມະຊາດ.",
-        "ຜ່ານການເວລາ ແລະ ຄວາມຜັນຜວນທາງປະຫວັດສາດ, ວັດຫົງເຊີນໄດ້ຮັບການບູລະນະປະຕິສັງຂອນ ເພື່ອອະນຸລັກຄຸນຄ່າທາງສະຖາປັດຕະຍະກຳ, ສິລະປະ ແລະ ຄວາມເຊື່ອຖື. ການອະນຸລັກມໍລະດົກຊ່ວຍຮັກສາຄວາມເກົ່າແກ່ ແລະ ຄວາມສັກສິດຂອງສິ່ງກໍ່ສ້າງສະໄໝລາດຊະວົງຫງວຽນທ່າມກາງໃຈກາງເມືອງ. ປັດຈຸບັນ, ວັດຫົງເຊີນບໍ່ພຽງແຕ່ເປັນທີ່ພິ່ງທາງຈິດວິນຍານຂອງປະຊາຊົນ ແຕ່ຍັງເປັນສະຖານທີ່ທາງວັດທະນະທຳ, ປະຫວັດສາດ ແລະ ຄວາມເຊື່ອຖືທີ່ເປັນເອກະລັກໃນການເດີນທາງສຳຫຼວດເມືອງວິງ ແລະ ແຜ່ນດິນເຫງະອານ."
+        "ເຫງະອານ",
+        "ສານເຈົ້າຮົ່ງເຊີນຕັ້ງຢູ່ຄຸ້ມເຈື່ອງວິງ ແຂວງເຫງະອານ. ບູຮານສະຖານແຫ່ງນີ້ມີປະຫວັດສາດຕັ້ງແຕ່ສະຕະວັດທີ 19 ແລະ ເປັນໜຶ່ງໃນສະຖາປັດຕະຍະກຳທາງຄວາມເຊື່ອທີ່ເກົ່າແກ່ທີ່ສຸດຂອງເມືອງວິງ. ເຖິງວ່າຜ່ານຄວາມຜັນຜວນທາງປະຫວັດສາດ ແລະ ການບູລະນະຫຼາຍຄັ້ງ, ແຕ່ປັດຈຸບັນຍັງຄົງຮັກສາຄຸນຄ່າທາງສະຖາປັດຕະຍະກຳ, ສິລະປະກຳ ແລະ ຄວາມເຊື່ອດັ້ງເດີມໄວ້ໄດ້. ວັນທີ 30 ສິງຫາ 1984 ກະຊວງວັດທະນະທຳໄດ້ອອກຂໍ້ຕົກລົງເລກທີ 114-VH/QD ຈັດອັນດັບສານເຈົ້າຮົ່ງເຊີນເປັນບູຮານສະຖານທາງສະຖາປັດຕະຍະກຳທີ່ໄດ້ຮັບການປົກປ້ອງຈາກລັດ.",
+        "ຕາມເອກະສານການຄົ້ນຄວ້າປະຫວັດສາດ, ສານເຈົ້າຮົ່ງເຊີນເດີມມີຊື່ວ່າຫວໍໝ້ຽວ ສ້າງຂຶ້ນໃນສະຕະວັດທີ 19 ເພື່ອບູຊາກວານເວີນເຈື່ອງ ແມ່ທັບສະໄໝສາມກົກຜູ້ໄດ້ຮັບການເຄົາລົບນັບຖືໃນຄວາມຊື່ສັດ ແລະ ຈົງຮັກພັກດີ. ຫຼັງຈາກຜ່ານເຫດການທາງປະຫວັດສາດ ແລະ ການລວມສະຖານທີ່ສັກກາລະໃນພື້ນທີ່, ສານເຈົ້າແຫ່ງນີ້ຈຶ່ງກາຍເປັນສູນລວມຄວາມເຊື່ອຂອງວັດ ແລະ ສານເຈົ້າຫຼາຍແຫ່ງໃນບໍລິເວນໃກ້ຄຽງ ແລະ ໃສ່ຊື່ວ່າສານເຈົ້າຮົ່ງເຊີນ.",
+        "ພື້ນທີ່ສັກກາລະຂອງສານເຈົ້າໃນປັດຈຸບັນສະແດງເຖິງການປະສົມປະສານຂອງຄວາມເຊື່ອດັ້ງເດີມຫຼາຍຮູບແບບ. ພາຍໃນສານເຈົ້າໄດ້ຮ່ວມບູຊາກະສັດຮຸ່ງ, ທ່ານດຶກແທງເຈີ່ນ, ພະແມ່ສາມອົງ, ກວານຮວ່າງເໝື່ອຍ, ງອກຮວ່າງເທືອງເດ ຕະຫຼອດຮອດບຸກຄົນ ແລະ ເທບພະເຈົ້າຫຼາຍອົງທີ່ປະຊາຊົນເຄົາລົບນັບຖື. ທຸກປີສານເຈົ້າຈັດພິທີໃຫຍ່ຫຼາຍຄັ້ງ ເຊັ່ນ: ວັນລະນຶກກະສັດຮຸ່ງວັນທີ 10 ເດືອນ 3 ຈັນທະຄະຕິ, ວັນລະນຶກທ່ານດຶກແທງເຈີ່ນວັນທີ 20 ເດືອນ 8 ຈັນທະຄະຕິ ແລະ ວັນລະນຶກພະແມ່ລຽວແຮັງວັນທີ 3 ເດືອນ 3 ຈັນທະຄະຕິ ດຶງດູດປະຊາຊົນ ແລະ ນັກທ່ອງທ່ຽວຈຳນວນຫຼາຍ.",
+        "ສານເຈົ້າຮົ່ງເຊີນມີລັກສະນະສະຖາປັດຕະຍະກຳສະໄໝລາຊະວົງຫງວຽນທີ່ຈັດວາງອາຄານຕ່າງໆຢ່າງກົມກຽວ. ກຸ່ມອາຄານປັດຈຸບັນປະກອບດ້ວຍປະຕູໃຫຍ່, ປະຕູຮອງ, ກຳແພງອ້ອມ, ໜອງນ້ຳຮູບວົງເດືອນ, ເດີ່ນສວນຫຼວງ, ວິຫານເທິງ, ວິຫານກາງ, ຫໍລະຄັງ ແລະ ສ່ວນປະກອບອື່ນໆ. ເອກະສານກ່ຽວກັບບູຮານສະຖານລະບຸວ່າພາຍໃນບໍລິເວນສານເຈົ້າມີອາຄານສະຖາປັດຕະຍະກຳລວມ 19 ຫຼັງ ທັງສ່ວນທີ່ໄດ້ຮັບການອະນຸລັກ ແລະ ສ່ວນທີ່ສ້າງຂຶ້ນໃໝ່.",
+        "ປັດຈຸບັນສານເຈົ້າຍັງຄົງເກັບຮັກສາບູຮານວັດຖຸຫຼາກຫຼາຍປະເພດ ແລະ ວັດສະດຸ ປະກອບດ້ວຍຮູບປັ້ນ, ລະຄັງ, ຄ້ອງຫີນ, ສິລາຈາລຶກ, ພະລາຊະໂອງການແຕ່ງຕັ້ງ, ປ້າຍອັກສອນ, ກອນຄູ່ ແລະ ວັດຖຸອື່ນໆທີ່ມີຄຸນຄ່າທາງວັດທະນະທຳ ແລະ ສິລະປະ. ເອກະສານແນະນຳບູຮານສະຖານບັນທຶກວ່າມີບູຮານວັດຖຸເຫຼືອຢູ່ 383 ຊິ້ນ ເຮັດດ້ວຍໄມ້, ຫີນ, ທອງເຫຼືອງ ແລະ ເຈ້ຍ. ປ້າຍອັກສອນ, ກອນຄູ່, ຮູບເຄົາລົບ ແລະ ເຄື່ອງບູຊາຊ່ວຍເພີ່ມຄວາມເກົ່າແກ່, ສະຫງ່າງາມ ແລະ ຄຸນຄ່າທາງສິລະປະອັນໂດດເດັ່ນໃຫ້ສານເຈົ້າຮົ່ງເຊີນ.",
+        "ຕັ້ງຢູ່ໃຈກາງເຂດເມືອງວິງ ແລະ ໃກ້ຕະຫຼາດວິງ, ສານເຈົ້າຮົ່ງເຊີນມີບໍລິເວນກວ້າງຂວາງ, ໂປ່ງໃສ ແລະ ຮົ່ມເຢັນດ້ວຍຕົ້ນໄມ້ຂຽວ ສ້າງພື້ນທີ່ອັນສະຫງົບ ແລະ ສັກສິດທ່າມກາງຈັງຫວະຊີວິດໃນເມືອງ. ສານເຈົ້າຕັ້ງຢູ່ເທິງພື້ນທີ່ສູງ ຫັນໜ້າໄປທາງແມ່ນ້ຳເກືອຕ່ຽນ ປະກອບສ່ວນສ້າງທິວທັດທີ່ກົມກຽວລະຫວ່າງສິ່ງກໍ່ສ້າງທາງຄວາມເຊື່ອ ແລະ ທຳມະຊາດ.",
+        "ຜ່ານການເວລາ ແລະ ຄວາມຜັນຜວນທາງປະຫວັດສາດ, ສານເຈົ້າຮົ່ງເຊີນໄດ້ຮັບການບູລະນະເພື່ອອະນຸລັກຄຸນຄ່າທາງສະຖາປັດຕະຍະກຳ, ສິລະປະ ແລະ ຄວາມເຊື່ອ. ການຮັກສາບູຮານສະຖານແຫ່ງນີ້ຊ່ວຍຄົງໄວ້ເຊິ່ງຄວາມເກົ່າແກ່ ແລະ ສະຫງ່າງາມຂອງສະຖາປັດຕະຍະກຳສະໄໝລາຊະວົງຫງວຽນຢູ່ໃຈກາງເມືອງ. ປັດຈຸບັນສານເຈົ້າຮົ່ງເຊີນບໍ່ພຽງເປັນທີ່ເພິ່ງທາງຈິດໃຈຂອງປະຊາຊົນ ແຕ່ຍັງເປັນແຫຼ່ງວັດທະນະທຳ, ປະຫວັດສາດ ແລະ ຄວາມເຊື່ອທີ່ໂດດເດັ່ນໃນການທ່ຽວຊົມເມືອງວິງ ແລະ ແຂວງເຫງະອານ."
       ]
     },
     "ar": {
-      "title": "معبد هونغ سون - Nghe An | Deep Culture",
-      "description": "معبد هونغ سون هو موقع أثري وطني ثمين في نغي آن. يمتلك هذا المكان طرازاً معمارياً من عهد أسرة نغوين الجميل، وهو المعبد الوحيد في مدينة فينه القديمة (محافظة...",
+      "title": "معبد هونغ سون - نغي آن | Deep Culture",
+      "description": "يُعد معبد هونغ سون أثراً تاريخياً وطنياً قيّماً في مقاطعة نغي آن. يتميز بطراز معماري بديع يعود إلى عهد أسرة نغوين، وهو المعبد الوحيد في مدينة فينه...",
       "h1": "معبد هونغ سون",
       "headings": [
-        "معلومات",
         "معبد هونغ سون - تحفة معمارية خشبية تقليدية من عهد أسرة نغوين في أرض لام هونغ",
-        "مكان العبادة المشتركة للقديس تران",
-        "العمارة الثلاثية على شكل حرف تام ونظام القطع الأثرية النادرة",
-        "فضاء نقي يحفظ روح مدينة فينه الحضرية"
+        "مكان مشترك لتكريم القديس تران",
+        "عمارة الأجنحة الثلاثة على هيئة الحرف الصيني تام ومجموعة التحف النادرة",
+        "مساحة هادئة تحفظ روح مدينة فينه"
       ],
       "blocks": [
-        "Nghe An",
-        "يقع معبد هونغ سون في حي ترونغ فينه ، محافظة نغي آن. يعود تاريخ هذا الصرح إلى القرن التاسع عشر ، وهو أحد أقدم المعالم المعمارية الدينية في مدينة فينه. بُني المعبد في القرن التاسع عشر، ومر عبر تقلبات تاريخية عديدة وعمليات ترميم وتجميل، ولا يزال حتى اليوم يحتفظ بالعديد من القيم المعمارية والفنية والدينية التقليدية. في 30/08/1984 ، أصدرت وزارة الثقافة القرار رقم 114-VH/QĐ الذي يصنف معبد هونغ سون كموقع معماري محمي من قبل الدولة.",
-        "وفقاً للوثائق البحثية التاريخية، كان معبد هونغ سون يُعرف أصلاً باسم فو ميو ، وقد بُني في القرن التاسع عشر لعبادة كوان فان ترونغ، الجنرال في عصر الممالك الثلاث الذي يُكرم لولائه وإخلاصه. بعد الأحداث التاريخية وعملية دمج المعابد، أصبح المعبد مكاناً لتجمع معتقدات العديد من المعابد والصوامع والمزارات في المنطقة وحمل اسم معبد هونغ سون.",
-        "تعكس مساحة العبادة الحالية في المعبد التقاء العديد من أشكال المعتقدات التقليدية. يعبد المعبد بشكل مشترك ملوك هونغ، القديس تران، الثالوث المقدس للأمهات، كوان هوانغ موي، الإمبراطور اليشم الأعلى إلى جانب العديد من الشخصيات والآلهة التي يوقرها الناس. سنوياً، ينظم المعبد مناسبات كبيرة مثل ذكرى ملوك هونغ في 10/3 من التقويم القمري، وذكرى القديس تران في 20/8 من التقويم القمري، وذكرى الأم ليو هانه في 3/3 من التقويم القمري ، مما يجذب أعداداً كبيرة من الناس والزوار من كل مكان.",
-        "يحمل معبد هونغ سون خصائص العمارة من عهد أسرة نغوين مع العديد من العناصر المرتبة في كل متناغم. يشمل المجمع الحالي العديد من المنشآت مثل البوابة الرئيسية، والبوابة الفرعية، والسور، والبحيرة نصف الدائرية، وساحة نغو أوين، والقاعة العليا، والقاعة الوسطى، وبرج الجرس وعناصر أخرى. تشير المصادر المتعلقة بالموقع الأثري إلى أن ساحة المعبد تضم 19 منشأة معمارية ، بما في ذلك العناصر المحفوظة والمبنية حديثاً.",
-        "لا يزال المعبد يحتفظ بنظام غني من القطع الأثرية من حيث المواد والأنواع، بما في ذلك التماثيل والأجراس والألواح الحجرية والشواهد والمراسيم الملكية واللوحات الأفقية والأزواج الشعرية وغيرها من القطع ذات القيمة الثقافية والفنية. تسجل الوثائق التي تقدم الموقع الأثري 383 قطعة أثرية بمواد متنوعة مثل الخشب والحجر والبرونز والورق. تساهم اللوحات الأفقية والأزواج الشعرية ونظام التماثيل والأدوات الطقسية في خلق المظهر العريق والمهيب والقيمة الفنية المتميزة لمعبد هونغ سون.",
-        "يقع معبد هونغ سون في وسط منطقة فينه الحضرية وقريباً من سوق فينه، ويتمتع بساحة واسعة ومفتوحة مع العديد من الأشجار الخضراء، مما يخلق مساحة هادئة ومهيبة وسط إيقاع الحياة الحضرية. يقع المعبد على أرض مرتفعة، ويتجه نحو نهر كوا تين، مما يساهم في خلق منظر متناغم بين المنشأة الدينية والفضاء الطبيعي.",
-        "عبر الزمن والتقلبات التاريخية، تم ترميم معبد هونغ سون وتجميله للحفاظ على القيم المعمارية والفنية والدينية. يساهم الحفاظ على الموقع الأثري في صون الطابع العريق والمهيب لصرح معماري من عهد أسرة نغوين في قلب المدينة. اليوم، لم يعد معبد هونغ سون مجرد نقطة ارتكاز روحية للناس، بل هو أيضاً عنوان ثقافي وتاريخي وديني نموذجي في رحلة استكشاف مدينة فينه وأرض نغي آن."
+        "نغي آن",
+        "يقع معبد هونغ سون في حي ترونغ فينه بمقاطعة نغي آن. يعود تاريخ المعبد إلى القرن التاسع عشر، ويُعد من أقدم المعالم المعمارية الدينية في مدينة فينه. شُيّد المعبد في القرن التاسع عشر، ومرّ بتحولات تاريخية عديدة وأعمال ترميم وتجديد، ولا يزال حتى اليوم يحتفظ بقيم معمارية وفنية وروحية تقليدية عالية. وفي 30 أغسطس 1984، أصدرت وزارة الثقافة القرار رقم 114-VH/QD بتصنيف معبد هونغ سون أثراً معمارياً محمياً من قِبل الدولة.",
+        "ووفقاً للوثائق التاريخية، كان معبد هونغ سون يُعرف أصلاً باسم «فو ميو»، وقد بُني في القرن التاسع عشر لتكريم القائد العسكري كوان فان ترونغ من عصر الممالك الثلاث، المعروف بولائه وشجاعته. وبعد عدة أحداث تاريخية وعمليات دمج للعبادات، أصبح المعبد ملتقى لمعتقدات العديد من المعابد والمزارات في المنطقة وحمل اسم معبد هونغ سون.",
+        "تعكس مساحة العبادة الحالية في المعبد تداخلاً بين عدة تقاليد روحية. إذ يُكرَّم فيه ملوك هونغ، والقديس تران، والأمهات المقدسات الثلاث، والأمير العاشر هوانغ موي، والإمبراطور اليشمي الأعلى، إلى جانب العديد من الشخصيات والآلهة التي يجلّها الناس. ويقيم المعبد سنوياً احتفالات كبرى مثل ذكرى ملوك هونغ في اليوم العاشر من الشهر القمري الثالث، وذكرى القديس تران في اليوم العشرين من الشهر القمري الثامن، وذكرى الأم المقدسة ليو هانه في اليوم الثالث من الشهر القمري الثالث، مستقطباً أعداداً كبيرة من السكان والزوار.",
+        "يحمل معبد هونغ سون سمات عمارة عهد أسرة نغوين، حيث تتوزع مبانيه في تكوين متناغم. يضم المجمع الحالي البوابة الرئيسية والبوابات الجانبية والأسوار وبركة نصف القمر وفناء الحديقة الملكية والقصر العلوي والقصر الأوسط وبرج الجرس ومرافق أخرى. وتشير وثائق الموقع إلى وجود 19 منشأة معمارية داخل حرم المعبد، تشمل المباني المحفوظة والمباني المجددة.",
+        "يحتفظ المعبد اليوم بمجموعة غنية من المقتنيات المتنوعة في خاماتها وأنواعها، ومنها التماثيل والأجراس والنواقيس الحجرية والنصب التذكارية والمراسيم الملكية واللوحات الأفقية والأبيات الشعرية المزدوجة ذات القيمة الثقافية والفنية. وتوثق مصادر التعريف بالموقع وجود 383 قطعة أثرية مصنوعة من الخشب والحجر والبرونز والورق. وتضفي هذه اللوحات والأبيات والتماثيل وأدوات العبادة طابعاً عريقاً ومهيباً وقيمة فنية مميزة على معبد هونغ سون.",
+        "ورغم وقوعه في قلب مدينة فينه وبالقرب من سوقها المركزي، يتمتع معبد هونغ سون بفناء واسع ورحب تحيط به الأشجار الخضراء، ما يخلق مساحة هادئة ومهيبة وسط صخب المدينة. كما يقع على أرض مرتفعة تطل على نهر كوا تيين، ما يعزز التناغم بين العمارة الدينية والمشهد الطبيعي.",
+        "وعلى مر الزمن والتقلبات التاريخية، خضع معبد هونغ سون لأعمال ترميم وتجديد لصون قيمته المعمارية والفنية والروحية، ما ساهم في الحفاظ على ملامح عمارة أسرة نغوين العريقة في قلب المدينة. واليوم، لا يُعد معبد هونغ سون ملاذاً روحياً للسكان فحسب، بل أيضاً وجهة ثقافية وتاريخية ودينية بارزة في رحلة استكشاف مدينة فينه وأرض نغي آن."
       ]
     },
     "cs": {
       "title": "Chrám Hong Son - Nghe An | Deep Culture",
-      "description": "Chrám Hong Son je vzácná národní kulturní památka v Nghe An. Toto místo se pyšní krásnou architekturou z období dynastie Nguyen a je jediným chrámem ve...",
+      "description": "Chrám Hong Son je cennou národní historickou památkou v provincii Nghe An. Pyšní se nádhernou architekturou z období dynastie Nguyen a je jediným chrámem ve městě Vinh...",
       "h1": "Chrám Hong Son",
       "headings": [
-        "Informace",
-        "Chrám Hong Son - Mistrovské dílo tradiční dřevěné architektury z období dynastie Nguyen v zemi Lam Hong",
+        "Chrám Hong Son - Mistrovské dílo tradiční dřevěné architektury dynastie Nguyen v kraji Lam Hong",
         "Místo společného uctívání svatého Trana",
-        "Trojitá architektura ve tvaru písmene Tam a systém vzácných artefaktů",
+        "Architektura tří pavilonů ve tvaru znaku Tam a soubor vzácných artefaktů",
         "Klidný prostor uchovávající duši města Vinh"
       ],
       "blocks": [
         "Nghe An",
-        "Chrám Hong Son se nachází ve čtvrti Truong Vinh , provincie Nghe An. Stavba má historii sahající do 19. století a je jednou z nejstarších náboženských architektonických památek města Vinh. Chrám byl postaven v 19. století, prošel mnoha historickými zvraty a renovacemi a dodnes si zachovává mnoho architektonických, uměleckých a tradičních náboženských hodnot. Dne 30.08.1984 vydalo Ministerstvo kultury rozhodnutí č. 114-VH/QĐ , kterým byl chrám Hong Son zařazen jako architektonická památka chráněná státem.",
-        "Podle historických výzkumných dokumentů se chrám Hong Son původně jmenoval Vo Mieu a byl postaven v 19. století k uctívání Quan Van Truonga, generála z období Tří království, který je ctěn pro svou věrnost a oddanost. Po historických událostech a procesu sloučení chrámů se chrám stal místem, kde se setkávají víry mnoha chrámů, pagod a svatyní v oblasti, a přijal název Chrám Hong Son.",
-        "Současný bohoslužebný prostor chrámu odráží prolínání mnoha forem tradiční víry. Chrám společně uctívá krále Hungy, svatého Trana, Trojici svatých matek, Quan Hoang Muoi, Nejvyššího nefritového císaře spolu s mnoha dalšími osobnostmi a božstvy, které lidé ctí. Každoročně chrám pořádá velké obřady, jako jsou výročí králů Hungů 10.3. lunárního kalendáře, výročí svatého Trana 20.8. lunárního kalendáře a výročí matky Lieu Hanh 3.3. lunárního kalendáře , které přitahují velké množství lidí a návštěvníků odjinud.",
-        "Chrám Hong Son nese charakteristické rysy architektury z období dynastie Nguyen s mnoha prvky uspořádanými v harmonickém celku. Současný komplex zahrnuje mnoho staveb, jako je hlavní brána, vedlejší brána, obvodová zeď, půlkruhové jezero, dvůr Ngu Uyen, Horní síň, Střední síň a zvonice a další prvky. Prameny o památce uvádějí, že areál chrámu má 19 architektonických staveb , včetně zachovaných i nově postavených prvků.",
-        "Chrám stále uchovává bohatý systém artefaktů co do materiálů a typů, včetně soch, zvonů, gongů, stél, královských dekretů, horizontálních nápisů, paralelních dvojverší a dalších předmětů s kulturní a uměleckou hodnotou. Dokumenty představující památku uvádějí 383 artefaktů z různých materiálů, jako je dřevo, kámen, bronz a papír. Horizontální nápisy, paralelní dvojverší spolu se systémem soch a obřadního náčiní přispívají k vytvoření starobylého, důstojného vzhledu a výjimečné umělecké hodnoty chrámu Hong Son.",
-        "Chrám Hong Son se nachází v centru městské oblasti Vinh a blízko trhu Vinh, má rozlehlý, vzdušný areál s mnoha zelenými stromy, což vytváří tiché a důstojné místo uprostřed ruchu městského života. Chrám stojí na vyvýšeném pozemku, orientovaný k řece Cua Tien, což přispívá k vytvoření harmonické krajiny mezi náboženskou stavbou a přírodním prostorem.",
-        "Během času a historických zvratů byl chrám Hong Son renovován a zvelebován, aby se zachovaly architektonické, umělecké a náboženské hodnoty. Zachování památky přispívá k udržení starobylého, důstojného rázu architektonické stavby z období dynastie Nguyen v srdci města. Dnes není chrám Hong Son pouze duchovní oporou lidí, ale také významným kulturním, historickým a náboženským místem na cestě za poznáním města Vinh a země Nghe An."
+        "Chrám Hong Son se nachází v obvodu Truong Vinh v provincii Nghe An. Stavba má historii sahající do 19. století a patří k nejstarším sakrálním architektonickým památkám města Vinh. Od svého vzniku v 19. století prošel chrám mnoha historickými proměnami a opravami, přičemž si dosud uchovává vysokou architektonickou, uměleckou i duchovní hodnotu. Dne 30. srpna 1984 vydalo ministerstvo kultury rozhodnutí č. 114-VH/QD, jímž byl chrám Hong Son zařazen mezi státem chráněné architektonické památky.",
+        "Podle historických pramenů se chrám Hong Son původně jmenoval Vo Mieu a byl postaven v 19. století k uctívání vojevůdce Quan Van Truonga z období Tří říší, proslulého svou věrností a čestností. Po historických událostech a sloučení několika místních kultů se stal centrem víry mnoha okolních chrámů a svatyní a dostal jméno chrám Hong Son.",
+        "Současný sakrální prostor chrámu odráží prolínání více tradičních kultů. Společně jsou zde uctíváni králové Hung, svatý Tran, Tři svaté matky, desátý princ Quan Hoang Muoi, Nefritový císař a řada dalších lidem uctívaných osobností a božstev. Každoročně chrám pořádá významné slavnosti, například vzpomínku na krále Hung 10. dne 3. lunárního měsíce, svátek svatého Trana 20. dne 8. lunárního měsíce a svátek Matky Lieu Hanh 3. dne 3. lunárního měsíce, které přitahují množství věřících a návštěvníků.",
+        "Chrám Hong Son nese typické znaky architektury dynastie Nguyen s harmonicky uspořádanými stavbami. Dnešní areál tvoří hlavní a vedlejší brána, ohradní zeď, půlměsícový rybník, nádvoří, Horní síň, Střední síň, zvonice a další objekty. Památkové zdroje uvádějí, že se v areálu chrámu nachází 19 architektonických staveb, včetně původních zachovaných částí i nově vybudovaných objektů.",
+        "Chrám dodnes uchovává bohatou sbírku artefaktů rozmanitých materiálů a typů, zahrnující sochy, zvony, kamenné desky, stély, královské dekrety, horizontální nápisové desky a dvojverší s vysokou kulturní a uměleckou hodnotou. Informační materiály k památce evidují 383 předmětů ze dřeva, kamene, bronzu a papíru. Tyto desky, nápisy, sochy i obřadní předměty dodávají chrámu Hong Son starobylý, důstojný ráz a mimořádnou uměleckou hodnotu.",
+        "Ačkoli leží uprostřed městské zástavby Vinh a poblíž městské tržnice, má chrám Hong Son prostorný areál plný zeleně, který vytváří klidné a důstojné útočiště uprostřed ruchu města. Umístění na vyvýšeném místě obráceném k řece Cua Tien podtrhuje soulad mezi sakrální architekturou a přírodní krajinou.",
+        "Během staletí a dějinných změn prošel chrám Hong Son řadou rekonstrukcí, aby se zachovala jeho architektonická, umělecká i duchovní hodnota. Péče o tuto památku pomáhá uchovávat starobylý půvab architektury dynastie Nguyen přímo v srdci města. Dnes není chrám Hong Son jen duchovním zázemím místních obyvatel, ale také významným kulturním, historickým a náboženským cílem při poznávání města Vinh a provincie Nghe An."
       ]
     },
     "pl": {
       "title": "Świątynia Hong Son - Nghe An | Deep Culture",
-      "description": "Świątynia Hong Son jest cennym narodowym zabytkiem w Nghe An. Miejsce to posiada piękną architekturę z okresu dynastii Nguyen i jest jedyną świątynią w...",
+      "description": "Świątynia Hong Son to cenny zabytek rangi narodowej w prowincji Nghe An. Wyróżnia się wspaniałą architekturą dynastii Nguyen i jest jedyną taką świątynią w mieście Vinh...",
       "h1": "Świątynia Hong Son",
       "headings": [
-        "Informacje",
-        "Świątynia Hong Son - Arcydzieło tradycyjnej drewnianej architektury z okresu dynastii Nguyen w krainie Lam Hong",
-        "Miejsce wspólnego kultu świętego Trana",
-        "Potrójna architektura w kształcie litery Tam i system cennych artefaktów",
+        "Świątynia Hong Son – arcydzieło tradycyjnej architektury drewnianej dynastii Nguyen w krainie Lam Hong",
+        "Miejsce wspólnego kultu Świętego Trana",
+        "Trójdzielna architektura na planie znaku Tam i zbiór cennych zabytków",
         "Spokojna przestrzeń przechowująca duszę miasta Vinh"
       ],
       "blocks": [
         "Nghe An",
-        "Świątynia Hong Son znajduje się w dzielnicy Truong Vinh , prowincja Nghe An. Budowla ma historię sięgającą XIX wieku i jest jednym z najstarszych zabytków architektury religijnej miasta Vinh. Świątynia została zbudowana w XIX wieku, przeszła przez wiele historycznych zawirowań i renowacji, a do dziś zachowuje wiele wartości architektonicznych, artystycznych i tradycyjnych religijnych. W dniu 30.08.1984 Ministerstwo Kultury wydało decyzję nr 114-VH/QĐ , klasyfikując świątynię Hong Son jako zabytek architektury chroniony przez państwo.",
-        "Zgodnie z historycznymi dokumentami badawczymi, świątynia Hong Son pierwotnie nosiła nazwę Vo Mieu i została zbudowana w XIX wieku do czci Quan Van Truonga, generała z okresu Trzech Królestw, czczonego za lojalność i oddanie. Po wydarzeniach historycznych i procesie łączenia świątyń, świątynia stała się miejscem spotkania wierzeń wielu świątyń, pagód i kaplic w regionie i przyjęła nazwę Świątynia Hong Son.",
-        "Obecna przestrzeń kultowa świątyni odzwierciedla przenikanie się wielu form tradycyjnych wierzeń. Świątynia wspólnie czci królów Hung, świętego Trana, Trójcę Świętych Matek, Quan Hoang Muoi, Najwyższego Nefrytowego Cesarza wraz z wieloma innymi postaciami i bóstwami czczonymi przez ludzi. Corocznie świątynia organizuje wielkie uroczystości, takie jak rocznica królów Hung 10.3 kalendarza księżycowego, rocznica świętego Trana 20.8 kalendarza księżycowego i rocznica matki Lieu Hanh 3.3 kalendarza księżycowego , które przyciągają wielu ludzi i odwiedzających z różnych stron.",
-        "Świątynia Hong Son nosi cechy architektury z okresu dynastii Nguyen z wieloma elementami rozmieszczonymi w harmonijnej całości. Obecny kompleks obejmuje wiele budowli, takich jak główna brama, boczna brama, mur otaczający, półkoliste jezioro, dziedziniec Ngu Uyen, Górna Sala, Środkowa Sala i dzwonnica oraz inne elementy. Źródła dotyczące zabytku podają, że teren świątyni obejmuje 19 budowli architektonicznych , w tym elementy zachowane i nowo wybudowane.",
-        "Świątynia wciąż przechowuje bogaty system artefaktów pod względem materiałów i typów, w tym posągi, dzwony, gongi, stele, dekrety królewskie, napisy poziome, pary wierszy i inne przedmioty o wartości kulturowej i artystycznej. Dokumenty przedstawiające zabytek odnotowują 383 artefakty z różnych materiałów, takich jak drewno, kamień, brąz i papier. Napisy poziome, pary wierszy wraz z systemem posągów i przyborów rytualnych przyczyniają się do stworzenia starożytnego, dostojnego wyglądu i wyjątkowej wartości artystycznej świątyni Hong Son.",
-        "Świątynia Hong Son znajduje się w centrum obszaru miejskiego Vinh i blisko targu Vinh, posiada rozległy, przestronny teren z wieloma zielonymi drzewami, tworząc ciche i dostojne miejsce w rytmie miejskiego życia. Świątynia stoi na wyniesionym terenie, zwrócona w stronę rzeki Cua Tien, co przyczynia się do stworzenia harmonijnego krajobrazu między budowlą religijną a przestrzenią naturalną.",
-        "Przez czas i historyczne zawirowania świątynia Hong Son była odnawiana i upiększana, aby zachować wartości architektoniczne, artystyczne i religijne. Zachowanie zabytku przyczynia się do utrzymania starożytnego, dostojnego charakteru budowli architektonicznej z okresu dynastii Nguyen w sercu miasta. Dziś świątynia Hong Son jest nie tylko duchowym oparciem dla ludzi, ale także znaczącym miejscem kulturowym, historycznym i religijnym na drodze odkrywania miasta Vinh i krainy Nghe An."
+        "Świątynia Hong Son znajduje się w dzielnicy Truong Vinh w prowincji Nghe An. Obiekt pochodzi z XIX wieku i należy do najstarszych zabytków architektury sakralnej miasta Vinh. Po licznych przemianach historycznych i pracach konserwatorskich wciąż zachowuje wielką wartość architektoniczną, artystyczną i religijną. 30 sierpnia 1984 roku Ministerstwo Kultury decyzją nr 114-VH/QD wpisało świątynię na listę zabytków architektury chronionych przez państwo.",
+        "Według źródeł historycznych świątynia Hong Son pierwotnie nosiła nazwę Vo Mieu i została wzniesiona w XIX wieku ku czci Guan Yuna, słynnego wodza z epoki Trzech Królestw czczonego za wierność i prawość. Z czasem, w wyniku łączenia kultów okolicznych świątyń i chramów, stała się wspólnym miejscem modlitwy i przyjęła nazwę Hong Son.",
+        "Współczesna przestrzeń kultowa łączy różne tradycje religijne: czci się tu królów Hung, Świętego Trana, Trzy Boginie Matki, Quan Hoang Muoi, Nefrytowego Cesarza oraz inne postaci otaczane szacunkiem. Co roku odbywają się tu wielkie uroczystości, m.in. rocznica królów Hung (10 dnia 3. miesiąca księżycowego), Świętego Trana (20 dnia 8. miesiąca) oraz Matki Lieu Hanh (3 dnia 3. miesiąca).",
+        "Świątynia Hong Son nosi cechy architektury epoki Nguyen, a jej elementy tworzą harmonijny zespół obejmujący bramę główną, bramy boczne, mur, półkoliste jezioro, dziedziniec, Pawilon Górny, Pawilon Środkowy i dzwonnicę. Dokumentacja wskazuje, że na terenie obiektu znajduje się 19 budowli.",
+        "W świątyni przechowywany jest bogaty zbiór zabytków – posągów, dzwonów, gongów, stel, dekretów królewskich, tablic kaligraficznych i dwuwierszy. Źródła odnotowują tu 383 eksponaty wykonane z drewna, kamienia, brązu i papieru, które budują podniosły, starożytny charakter świątyni.",
+        "Położona w centrum miasta Vinh, w pobliżu miejscowego targu, świątynia Hong Son dysponuje rozległym, zielonym terenem, tworząc spokojną oazę wśród miejskiego zgiełku. Wznosi się na lekkim podwyższeniu zwróconym ku rzece Cua Tien.",
+        "Mimo upływu czasu i burzliwych dziejów świątynia została starannie odrestaurowana. Dziś stanowi nie tylko ważny punkt oparcia duchowego dla mieszkańców, lecz także reprezentatywny zabytek historii i kultury na mapie miasta Vinh oraz całej prowincji Nghe An."
       ]
     }
   }
