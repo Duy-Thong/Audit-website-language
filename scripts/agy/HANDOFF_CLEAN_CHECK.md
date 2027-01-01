@@ -1,12 +1,12 @@
-# Handoff: Dịch Lại Sạch Toàn Bộ 727 Bài Từ `locales.vi` (`clean-data/articles/`)
+# Handoff: Dịch Sạch Từ `locales.vi` (`clean-data/articles/`)
 
-Tài liệu này hướng dẫn phiên **Gemini / AGY** đọc trực tiếp nguồn tiếng Việt (`locales.vi`) trong `clean-data/articles/` và **dịch lại sạch hoàn chỉnh** sang các ngôn ngữ mục tiêu, **không đọc bản dịch cũ, không bắt lỗi** để tiết kiệm tối đa token và tránh sót lỗi cũ.
+Tài liệu này hướng dẫn phiên **Gemini / AGY** đọc trực tiếp nguồn tiếng Việt (`locales.vi`) trong `clean-data/articles/` và **dịch thẳng hoàn chỉnh** sang các ngôn ngữ mục tiêu, **không đọc bản dịch cũ, không bắt lỗi** để tiết kiệm tối đa token và tránh sót lỗi cũ.
 
 ---
 
 ## 1. Danh sách Batch
-- File batch: `scripts/agy/clean_check_batches.json`
-- Quy mô phần còn lại: **30 batches** (Batch `1..29` gồm 20 bài/batch, Batch `30` gồm 15 bài = **595 bài**, **8,639** cặp bài–ngôn ngữ còn thiếu / cần dịch lại; đã hoàn tất & import trước đó **2,266** cặp).
+- File batch: `scripts/agy/clean_check_batches.json` (30 batches: Batch `1..29` gồm 20 bài/batch, Batch `30` gồm 15 bài).
+- Khuyến nghị mỗi lần giao Gemini **2 batch** (~40 bài / 600 cặp) để giữ chất lượng ổn định; có thể mở nhiều tab/tài khoản chạy song song các batch không trùng nhau.
 - Cấu trúc mỗi item trong batch:
   ```json
   {
@@ -33,45 +33,41 @@ Chỉ đọc `locales.vi` (`title`, `description`, `h1`, `headings`, `blocks`), 
 ## 3. Prompt chuẩn giao cho Gemini
 
 ```text
-Bạn là chuyên gia dịch thuật văn hóa Việt Nam đa ngôn ngữ cho dự án Deep Culture.
-Nhiệm vụ: Đọc `locales.vi` của từng bài trong `clean-data/articles/<file>` theo danh sách batch được giao trong `scripts/agy/clean_check_batches.json` và DỊCH THẲNG sang các ngôn ngữ liệt kê trong `item["locales"]`.
+KHÔNG mở trình duyệt để xem GitHub. Hãy dùng terminal thực hiện ngay các bước sau:
 
-QUY TẮC BẮT BUỘC:
-1. CHỈ đọc `locales.vi` (`title`, `description`, `h1`, `headings`, `blocks`). KHÔNG đọc các bản dịch cũ trong file và KHÔNG làm bước bắt lỗi để tiết kiệm token.
-2. **CẤM DÙNG PYTHON / SCRIPT / API ĐỂ DỊCH:**
-   - **100% bản dịch phải do chính LLM (bạn) tự đọc hiểu ngữ cảnh văn hóa Việt Nam và tự viết trực tiếp.**
-   - **TUYỆT ĐỐI KHÔNG** viết script Python, hàm regex, từ điển ánh xạ, Google Translate/API dịch, hay bất kỳ logic tự động nào để dịch hoặc sinh văn bản.
-   - Python (như `openpyxl` / `pandas`) **CHỈ** được phép dùng ở bước cuối cùng để ghi các chuỗi bạn đã tự dịch xong ra file `.xlsx`.
-3. Dịch đầy đủ, chính xác ngữ nghĩa văn hóa Việt Nam, khớp 1-1 từng field (`title`, `description`, `h1`, `headings[i]`, `blocks[i]`):
-   - Không bỏ sót đoạn nào (đặc biệt `blocks[4]`).
+1. Clone repo về máy bằng lệnh:
+   git clone --depth 1 https://github.com/Duy-Thong/Audit-website-language.git && cd Audit-website-language
+   (Nếu thư mục đã tồn tại thì `cd Audit-website-language && git pull`).
+
+2. Đọc hướng dẫn tại `scripts/agy/HANDOFF_CLEAN_CHECK.md` và danh sách bài trong `scripts/agy/clean_check_batches.json`.
+
+3. Thực hiện dịch **Batch [X] đến Batch [Y]** (có thể chia nhiều agent chạy song song nếu hỗ trợ):
+   - CHỈ đọc `locales.vi` (`title`, `description`, `h1`, `headings`, `blocks`) trong `clean-data/articles/<file>`. KHÔNG đọc bản dịch cũ và KHÔNG làm bước bắt lỗi.
+   - **CẤM DÙNG PYTHON / SCRIPT / API ĐỂ DỊCH:** 100% bản dịch phải do chính LLM tự đọc hiểu ngữ cảnh văn hóa Việt Nam và tự viết trực tiếp. Python (`openpyxl`/`pandas`) CHỈ được dùng ở bước cuối cùng để ghi chuỗi đã dịch ra `.xlsx`.
+   - Dịch đầy đủ, khớp 1-1 từng field (`title`, `description`, `h1`, `headings[i]`, `blocks[i]`).
    - `ko`: thuần Hangul, tuyệt đối không dùng chữ Hán (Hanzi).
    - Không để lẫn ký tự sai hệ chữ hay sót từ phổ thông tiếng Việt chưa dịch.
-   - Nếu `vi.description` bị cắt cụt kết thúc bằng `...`, dịch đúng phần đang có và giữ `...`, không tự bịa thêm ý.
+   - Nếu `vi.description` kết thúc bằng `...`, dịch đúng phần đang có và giữ `...`, không tự bịa thêm ý.
    - Không chèn lời giải thích, không ngoặc kép thừa, không lỗi `**`.
-4. **Xuất kết quả ra file Excel (`.xlsx`, ví dụ `clean_translations_batch_1_5.xlsx`)** — chỉ xuất file `.xlsx`, không chạy script Python:
-   - Sheet 1 `Clean_Translations` gồm đúng các cột:
-     `Batch | Slug | Route | Locale | Field | VI Text | Clean Translation`
-     - `Field` **bắt buộc** dùng đúng ký hiệu để phân biệt trường đơn và phần tử mảng (đánh số từ `0` khớp với `locales.vi`):
-       - Trường đơn: `title`, `description`, `h1`
-       - Mảng `headings`: `headings[0]`, `headings[1]`, ..., `headings[M-1]`
-       - Mảng `blocks`: `blocks[0]`, `blocks[1]`, ..., `blocks[N-1]`
-     - `Clean Translation`: 100% chỉ chứa chuỗi bản dịch sạch hoàn chỉnh để nạp thẳng vào DB.
-   - Sheet 2 `Review_Coverage` gồm:
-     `Batch | Slug | Route | Translated Locales | Status`
+
+4. Xuất kết quả ra file `clean_translations_batch_[X]_[Y].xlsx` gồm đúng 2 sheet:
+   - Sheet 1 `Clean_Translations`: `Batch | Slug | Route | Locale | Field | VI Text | Clean Translation`
+     (`Field` dùng đúng `title`, `description`, `h1`, `headings[0..M-1]`, `blocks[0..N-1]`; `Clean Translation` chỉ chứa chuỗi bản dịch sạch).
+   - Sheet 2 `Review_Coverage`: `Batch | Slug | Route | Translated Locales | Status`
 ```
 
 ---
 
-## 4. Dành cho Dev / AGY (sau khi tải file `.xlsx` từ Gemini về)
+## 4. Dành cho Dev / AGY (sau khi tải file `.xlsx` từ Gemini về `temp/`)
 1. Chạy thử để kiểm tra trước (dry-run):
    ```bash
-   python3 scripts/agy/import_clean_translations.py <path_to_excel>.xlsx --dry-run
+   python scripts/agy/import_clean_translations.py temp/<file>.xlsx --dry-run
    ```
 2. Nạp thẳng vào `clean-data/articles/` và cập nhật `review_state.json`:
    ```bash
-   python3 scripts/agy/import_clean_translations.py <path_to_excel>.xlsx
+   python scripts/agy/import_clean_translations.py temp/<file>.xlsx
    ```
 3. Kiểm tra lại toàn bộ `clean-data/`:
    ```bash
-   python3 scripts/agy/validate_clean_data.py
+   python scripts/agy/validate_clean_data.py
    ```
